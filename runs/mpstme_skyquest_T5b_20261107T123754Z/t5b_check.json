@@ -1,0 +1,316 @@
+{
+ "panel_changes": [
+  {
+   "param": "ber",
+   "value": 0.0001,
+   "requested_t": 156.923,
+   "t": 157.021,
+   "old": 0.0,
+   "since_start_s": 20.4,
+   "before_30s": {
+    "fragments": 3798,
+    "delivered_share": 1.0,
+    "heartbeat_fragments": 3600,
+    "heartbeat_delivered_share": 1.0
+   },
+   "after_30s": {
+    "fragments": 3473,
+    "delivered_share": 0.8995,
+    "heartbeat_fragments": 3259,
+    "heartbeat_delivered_share": 0.9073
+   }
+  },
+  {
+   "param": "ber",
+   "value": 0.0,
+   "requested_t": 186.721,
+   "t": 186.821,
+   "old": 0.0001,
+   "since_start_s": 50.2,
+   "before_30s": {
+    "fragments": 3476,
+    "delivered_share": 0.8996,
+    "heartbeat_fragments": 3262,
+    "heartbeat_delivered_share": 0.9074
+   },
+   "after_30s": {
+    "fragments": 3867,
+    "delivered_share": 1.0,
+    "heartbeat_fragments": 3597,
+    "heartbeat_delivered_share": 1.0
+   }
+  },
+  {
+   "param": "extra_loss",
+   "value": 0.3,
+   "requested_t": 216.921,
+   "t": 217.021,
+   "old": 0.0,
+   "since_start_s": 80.4,
+   "before_30s": {
+    "fragments": 3873,
+    "delivered_share": 0.9995,
+    "heartbeat_fragments": 3603,
+    "heartbeat_delivered_share": 0.9994
+   },
+   "after_30s": {
+    "fragments": 3012,
+    "delivered_share": 0.7068,
+    "heartbeat_fragments": 2499,
+    "heartbeat_delivered_share": 0.7031
+   }
+  },
+  {
+   "param": "extra_loss",
+   "value": 0.0,
+   "requested_t": 246.621,
+   "t": 246.719,
+   "old": 0.3,
+   "since_start_s": 110.1,
+   "before_30s": {
+    "fragments": 3102,
+    "delivered_share": 0.7147,
+    "heartbeat_fragments": 2499,
+    "heartbeat_delivered_share": 0.7023
+   },
+   "after_30s": {
+    "fragments": 3780,
+    "delivered_share": 1.0,
+    "heartbeat_fragments": 3600,
+    "heartbeat_delivered_share": 1.0
+   }
+  }
+ ],
+ "panel_buttons": [
+  {
+   "t_common_s": 277.123,
+   "button": "recall",
+   "accepted": true,
+   "message": "recall requested: the GCS floods RECALL through the radio"
+  }
+ ],
+ "recall": {
+  "requested_from": [
+   "panel"
+  ],
+  "requested_t": 277.123,
+  "flooded_t": 277.223,
+  "received_t": {
+   "ardupilot_iris_gimbal_1": 277.223,
+   "ardupilot_iris_gimbal_0": 277.321,
+   "ardupilot_iris_gimbal_2": 277.319
+  },
+  "all_received": true
+ },
+ "landed": {
+  "ardupilot_iris_gimbal_0": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_1": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_2": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  }
+ },
+ "loop_rate_open_vs_closed": {
+  "closed_other_phases": {
+   "windows": 4,
+   "sim_s": 40.1,
+   "rtf": 0.5839,
+   "radio_ticks_per_sim_s": 19.9752,
+   "radio_tick_ms_mean": 0.504,
+   "gcs_loops_per_wall_s": 19.9612,
+   "panel_status_requests": 0.0,
+   "panel_status_build_ms": 0.0
+  },
+  "closed_sweep": {
+   "windows": 2,
+   "sim_s": 20.2,
+   "rtf": 0.5668,
+   "radio_ticks_per_sim_s": 16.386,
+   "radio_tick_ms_mean": 0.4755,
+   "gcs_loops_per_wall_s": 19.9195,
+   "panel_status_requests": 0.0,
+   "panel_status_build_ms": 0.0
+  },
+  "mixed_other_phases": {
+   "windows": 20,
+   "sim_s": 200.0,
+   "rtf": 0.359,
+   "radio_ticks_per_sim_s": 20.005,
+   "radio_tick_ms_mean": 1.6547,
+   "gcs_loops_per_wall_s": 19.9337,
+   "panel_status_requests": 14.75,
+   "panel_status_build_ms": 11.925
+  },
+  "mixed_sweep": {
+   "windows": 4,
+   "sim_s": 40.3,
+   "rtf": 0.5717,
+   "radio_ticks_per_sim_s": 16.5012,
+   "radio_tick_ms_mean": 0.4233,
+   "gcs_loops_per_wall_s": 19.9617,
+   "panel_status_requests": 5.75,
+   "panel_status_build_ms": 3.0795
+  },
+  "open_other_phases": {
+   "windows": 18,
+   "sim_s": 180.5,
+   "rtf": 0.4466,
+   "radio_ticks_per_sim_s": 19.3401,
+   "radio_tick_ms_mean": 0.4804,
+   "gcs_loops_per_wall_s": 19.9453,
+   "panel_status_requests": 25.9444,
+   "panel_status_build_ms": 13.5861
+  },
+  "open_sweep": {
+   "windows": 5,
+   "sim_s": 50.1,
+   "rtf": 0.5752,
+   "radio_ticks_per_sim_s": 15.8868,
+   "radio_tick_ms_mean": 0.4638,
+   "gcs_loops_per_wall_s": 19.9534,
+   "panel_status_requests": 16.4,
+   "panel_status_build_ms": 8.6704
+  },
+  "change_open_vs_closed_sweep_pct": {
+   "rtf": 1.48,
+   "radio_ticks_per_sim_s": -3.05,
+   "gcs_loops_per_wall_s": 0.17
+  },
+  "change_open_vs_closed_other_phases_pct": {
+   "rtf": -23.51,
+   "radio_ticks_per_sim_s": -3.18,
+   "gcs_loops_per_wall_s": -0.08
+  }
+ },
+ "packets_log": {
+  "compressed_bytes": 826961,
+  "uncompressed_bytes": 18318664,
+  "rows_incl_header": 99504,
+  "ratio": 22.2
+ },
+ "names": {
+  "our_run_folder": "mpstme_skyquest_T5b_20261107T123754Z",
+  "kit_run_folder": "mpstme_skyquest_20261107T123731Z",
+  "both_named_mpstme_skyquest": true
+ },
+ "kit_log": {
+  "speed": {
+   "ardupilot_iris_gimbal_0": {
+    "samples": 5490,
+    "over_0.1s": {
+     "horizontal": {
+      "max_mps": 8.995,
+      "at_sim_s": 141.01
+     },
+     "3d": {
+      "max_mps": 8.996,
+      "at_sim_s": 141.01
+     }
+    },
+    "over_1s": {
+     "horizontal": {
+      "max_mps": 8.722,
+      "at_sim_s": 192.1
+     },
+     "3d": {
+      "max_mps": 8.723,
+      "at_sim_s": 192.1
+     }
+    }
+   },
+   "ardupilot_iris_gimbal_1": {
+    "samples": 5490,
+    "over_0.1s": {
+     "horizontal": {
+      "max_mps": 9.086,
+      "at_sim_s": 246.88
+     },
+     "3d": {
+      "max_mps": 9.086,
+      "at_sim_s": 246.88
+     }
+    },
+    "over_1s": {
+     "horizontal": {
+      "max_mps": 8.827,
+      "at_sim_s": 247.39
+     },
+     "3d": {
+      "max_mps": 8.827,
+      "at_sim_s": 247.39
+     }
+    }
+   },
+   "ardupilot_iris_gimbal_2": {
+    "samples": 5490,
+    "over_0.1s": {
+     "horizontal": {
+      "max_mps": 8.865,
+      "at_sim_s": 109.17
+     },
+     "3d": {
+      "max_mps": 8.866,
+      "at_sim_s": 109.17
+     }
+    },
+    "over_1s": {
+     "horizontal": {
+      "max_mps": 8.694,
+      "at_sim_s": 109.59
+     },
+     "3d": {
+      "max_mps": 8.695,
+      "at_sim_s": 109.59
+     }
+    }
+   }
+  },
+  "max_speed_0.1s_mps": 9.086,
+  "speed_limit_mps": 9.9,
+  "speed_ok": true,
+  "min_airborne_separation_m": 51.606,
+  "min_separation_at_s": 372.52,
+  "min_separation_pair": [
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_2"
+  ],
+  "separation_ok": true,
+  "geofence_breaches": 0,
+  "first_breaches": [],
+  "end_positions": {
+   "ardupilot_iris_gimbal_0": {
+    "final_xyz": [
+     -355.752,
+     -14.997,
+     0.195
+    ],
+    "distance_from_pad_m": 0.248
+   },
+   "ardupilot_iris_gimbal_1": {
+    "final_xyz": [
+     -355.744,
+     -8.988,
+     0.195
+    ],
+    "distance_from_pad_m": 0.256
+   },
+   "ardupilot_iris_gimbal_2": {
+    "final_xyz": [
+     -355.754,
+     -2.987,
+     0.195
+    ],
+    "distance_from_pad_m": 0.246
+   }
+  }
+ }
+}

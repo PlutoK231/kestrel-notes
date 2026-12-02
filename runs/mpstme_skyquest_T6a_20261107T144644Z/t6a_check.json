@@ -1,0 +1,230 @@
+{
+ "positions_from": "our telemetry.csv (dry run)",
+ "flying": 12,
+ "plan": {
+  "surveyors": 9,
+  "relays": 3,
+  "flying": 12,
+  "extent": [
+   -250.0,
+   250.0,
+   -250.0,
+   250.0
+  ],
+  "launch_groups": [
+   [
+    "ardupilot_iris_gimbal_6",
+    "ardupilot_iris_gimbal_10"
+   ],
+   [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_4"
+   ],
+   [
+    "ardupilot_iris_gimbal_7",
+    "ardupilot_iris_gimbal_11"
+   ],
+   [
+    "ardupilot_iris_gimbal_1",
+    "ardupilot_iris_gimbal_5"
+   ],
+   [
+    "ardupilot_iris_gimbal_8"
+   ],
+   [
+    "ardupilot_iris_gimbal_2"
+   ],
+   [
+    "ardupilot_iris_gimbal_9"
+   ],
+   [
+    "ardupilot_iris_gimbal_3"
+   ]
+  ],
+  "sweep_end_after_first_takeoff_s": 768.4,
+  "sortie_cap_s": 1080.0
+ },
+ "closest_m": {
+  "airborne_pair_apron_zone": {
+   "metres": 24.0,
+   "t": 131.0,
+   "pair": [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_4"
+   ]
+  },
+  "airborne_pair_elsewhere": {
+   "metres": 24.0,
+   "t": 138.0,
+   "pair": [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_4"
+   ]
+  },
+  "airborne_to_parked": {
+   "metres": 6.291,
+   "t": 1061.1,
+   "pair": [
+    "ardupilot_iris_gimbal_6",
+    "ardupilot_iris_gimbal_7"
+   ]
+  }
+ },
+ "airborne_pairs_below_R_SAFE": 0,
+ "parked_pairs_below_parked_min": 0,
+ "geofence_breaches": 0,
+ "end_distance_from_own_pad_m": {
+  "ardupilot_iris_gimbal_6": 0.0,
+  "ardupilot_iris_gimbal_10": 0.0,
+  "ardupilot_iris_gimbal_0": 0.0,
+  "ardupilot_iris_gimbal_4": 0.0,
+  "ardupilot_iris_gimbal_7": 0.0,
+  "ardupilot_iris_gimbal_11": 0.0,
+  "ardupilot_iris_gimbal_1": 0.0,
+  "ardupilot_iris_gimbal_5": 0.0,
+  "ardupilot_iris_gimbal_8": 0.0,
+  "ardupilot_iris_gimbal_2": 0.0,
+  "ardupilot_iris_gimbal_9": 0.0,
+  "ardupilot_iris_gimbal_3": 0.0
+ },
+ "all_landed_on_own_pad": true,
+ "sortie_s": {
+  "ardupilot_iris_gimbal_6": 906.0,
+  "ardupilot_iris_gimbal_10": 912.0,
+  "ardupilot_iris_gimbal_0": 903.0,
+  "ardupilot_iris_gimbal_4": 907.0,
+  "ardupilot_iris_gimbal_7": 900.0,
+  "ardupilot_iris_gimbal_11": 903.0,
+  "ardupilot_iris_gimbal_1": 896.0,
+  "ardupilot_iris_gimbal_5": 900.0,
+  "ardupilot_iris_gimbal_8": 894.0,
+  "ardupilot_iris_gimbal_2": 892.0,
+  "ardupilot_iris_gimbal_9": 888.0,
+  "ardupilot_iris_gimbal_3": 887.0
+ },
+ "max_sortie_s": 912.0,
+ "sortie_cap_s": 1080.0,
+ "all_sorties_within_cap": true,
+ "launch_duration_s": 306.1,
+ "landing_duration_s_after_recall": 314.6,
+ "end_reason": "time_limit",
+ "gcs_times": {
+  "first_takeoff": 100.45800733566284,
+  "form": 316.16503953933716,
+  "start": 406.62483263015747,
+  "sweep": 408.93619537353516,
+  "recall": 868.9443826675415,
+  "home": 898.7682604789734,
+  "land": 972.559410572052,
+  "done": 1186.2212705612183
+ },
+ "connectivity_takeoff_to_landing": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 823,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 808,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_10": {
+   "samples": 830,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_11": {
+   "samples": 819,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 801,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_3": {
+   "samples": 787,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_4": {
+   "samples": 826,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_5": {
+   "samples": 812,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_6": {
+   "samples": 826,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_7": {
+   "samples": 815,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_8": {
+   "samples": 804,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_9": {
+   "samples": 793,
+   "share": 1.0
+  }
+ },
+ "connectivity_all_100pct": true,
+ "commands_reached": {
+  "start_received": {
+   "count": 12,
+   "of": 12
+  },
+  "recall_received": {
+   "count": 12,
+   "of": 12
+  },
+  "home_received": {
+   "count": 12,
+   "of": 12
+  }
+ },
+ "radio_ticks_per_sim_s_by_phase": {
+  "launch": {
+   "windows": 21,
+   "min": 19.908,
+   "mean": 20.001
+  },
+  "form": {
+   "windows": 9,
+   "min": 19.972,
+   "mean": 20.002
+  },
+  "sweep": {
+   "windows": 46,
+   "min": 10.94,
+   "mean": 16.962
+  },
+  "recall": {
+   "windows": 3,
+   "min": 10.76,
+   "mean": 12.726
+  },
+  "home": {
+   "windows": 7,
+   "min": 11.831,
+   "mean": 17.043
+  },
+  "land": {
+   "windows": 21,
+   "min": 12.197,
+   "mean": 18.373
+  },
+  "done": {
+   "windows": 1,
+   "min": 21.366,
+   "mean": 21.366
+  }
+ },
+ "safety_holds": 100,
+ "safety_holds_by_state": {
+  "holding": 81,
+  "returning": 15,
+  "to_pad": 4
+ },
+ "markers_reported": 0
+}

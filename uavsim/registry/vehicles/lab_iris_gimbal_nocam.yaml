@@ -1,0 +1,15 @@
+id: lab_iris_gimbal_nocam
+description: >
+  T6j recall lab ONLY. The shipped ardupilot_iris_gimbal with the gimbal kept (same mass,
+  links, joints, parameters) but its camera sensor switched off (payload gimbal_3axis_nocam).
+  Full missions and the organisers' runs keep ardupilot_iris_gimbal.
+airframe: iris
+backend: ardupilot
+
+payloads:
+  - type: gimbal_3axis_nocam
+    id: gimbal_cam
+    mount: belly
+
+backend_config:
+  param_files: [config/gazebo-iris-gimbal.parm]

@@ -1,0 +1,10 @@
+name: b003
+procs: 1
+speedup: 1.5
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+runs:
+- label: loss10
+  seed: 15
+  radio:
+  - 0:extra_loss:0.1

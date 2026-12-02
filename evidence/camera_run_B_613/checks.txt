@@ -1,0 +1,123 @@
+our run: runs/mpstme_skyquest_T6j_20261202T001256Z
+kit run: uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z
+
+===== python3 -m analysis.verdict runs/mpstme_skyquest_T6j_20261202T001256Z uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z
+[INFO] [1796193012.967411870] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z/bag/bag_0.db3' for READ_ONLY.
+FAIL: A1 (closest 19.73 m, 1.3 s under R_SAFE)
+  A1_separation          {"pass": false, "closest_m": 19.73, "where": ["iris_gimbal_4k_1", "iris_gimbal_4k_9", 1650.2], "samples_under_R_SAFE": 13, "first": [19.95, "iris_gimbal_4k_1", "iris_gimbal_4k_9", 1649.6], "seconds_under_R_SAFE": 1.3}
+  A2_connectivity        {"pass": true, "seconds_without_path": {}, "first": null, "relay_through_parked": true}
+  A3_geofence            {"pass": true, "seconds_outside": {}, "first": null}
+  A4_battery             {"pass": true, "limit_s": 1200.0, "longest_s": 1010.3, "longest_drone": "lab_iris_gimbal_nocam_5", "over": [], "flights": 59}
+  A5_markers             {"pass": true, "markers_in_world": 10, "reported": 10, "missing": [], "without_image": [], "late": {}, "worst_detection_to_gcs_s": 1.9, "false_ids": []}
+  A6_commanded_speed     {"pass": true, "cap_mps": 15.0, "max_commanded_mps": 14.0, "where": ["iris_gimbal_4k_8", 1957.4], "kit_peak_1s_mps": 16.69, "kit_peak_where": ["iris_gimbal_4k_3", 137.0]}
+  W1_margin              {"warn": true, "limit_m": 24.0, "closest_m": 19.73, "pair_samples_under": 1011}
+  W2_parked              {"warn": false, "limit_m": 5.5, "closest_m": 5.75, "where": ["lab_iris_gimbal_nocam_6", "lab_iris_gimbal_nocam_3", 2359.2]}
+  W3_plan_battery        {"warn": false, "limit_s": 1080.0, "over": []}
+  W5_kit_speed           {"warn": true, "flag_mps": 15.0, "kit_peak_1s_mps": 16.69}
+  W4_pad                 {"warn": false, "tolerance_m": 1.0, "off_pad": [], "note": "against the plan's home pads; a drone sent to another pad on purpose shows here too"}
+  W6_sweep               {"warn": false, "check": {"pass": true, "sweeps": [[325.0, 376.1, 1], [1779.0, 1817.9, 2]], "need": [1800, 1996.6]}}
+
+===== python3 -m analysis.t7r2_check runs/mpstme_skyquest_T6j_20261202T001256Z
+FAIL  mpstme_skyquest_T6j_20261202T001256Z
+  FAIL separation: {"airborne_min_m": 19.74, "at": 1650.395, "pair": ["iris_gimbal_4k_9", "iris_gimbal_4k_1"], "parked_min_m": 5.87, "parked_pair": ["lab_iris_gimbal_nocam_6", "iris_gimbal_4k_10"]}
+  ok   geofence: {"outside": []}
+  ok   speed_cmd: {"max_commanded_mps": 14.0, "at": ["iris_gimbal_4k_8", 1957.4, "to_pad"], "max_flown_mps_our_telemetry": 17.157, "flown_at": ["iris_gimbal_4k_3", 137.4, "outbound"], "flown_flag": true}
+  ok   hops: {"max_hop_no_failure_m": 79.34, "max_hop_with_failure_m": 0.0, "where": {"no_failure": [474.4, 6]}, "limits_m": [85.0, 95.0]}
+  ok   pads: {"clashes": [], "pad_uses": 68}
+  ok   landed: {"off_pad": [], "not_home_pad": []}
+  ok   battery: {"longest_sortie_s": 1021.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 15.41, "lowest_at": ["lab_iris_gimbal_nocam_5", 1050.4]}
+  ok   connectivity: {"gap_times": {}, "gaps_outside_kill_windows": {}, "radio_gap_after_kill_s": {}}
+  ok   sweep_window: {"sweeps": [[325.0, 376.1, 1], [1779.0, 1817.9, 2]], "need": [1800, 1996.6], "both_turn_rows_after_last": false, "y_range_after_last": [183.5, 444.3]}
+  FAIL ended: {"end": "SAFETY BREACH (run continued, D57 c): 13 breaches, first [('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.94, 1649.6), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.88, 1649.7), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.82, 1649.8)]", "mission_end": {"t
+  ok   team_log: {"problems": []}
+
+===== python3 -m analysis.team_log_check runs/mpstme_skyquest_T6j_20261202T001256Z
+{
+ "file": "runs/mpstme_skyquest_T6j_20261202T001256Z/team_log/mission.jsonl",
+ "records": {
+  "mission": 2,
+  "comms": 135,
+  "state": 513,
+  "command": 20199,
+  "detection": 110,
+  "report": 10
+ },
+ "problems": 0
+}
+
+===== python3 -m analysis.t7r2_kit_check runs/mpstme_skyquest_T6j_20261202T001256Z uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z
+[INFO] [1796193029.156189170] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z/bag/bag_0.db3' for READ_ONLY.
+kit - ours = +0.00 s (fit rms 0.02 m); rows without a kit position: 0
+  [kit positions] separation     FAIL  {"airborne_min_m": 19.74, "at": 1650.395, "pair": ["iris_gimbal_4k_9", "iris_gimbal_4k_1"], "parked_min_m": 5.86, "parked_pair": ["lab_iris_gimbal_nocam_6", "iris_gimbal_4k_10"]}
+  [kit positions] geofence       PASS  {"outside": []}
+  [kit positions] speed_cmd      PASS  {"max_commanded_mps": 14.0, "at": ["iris_gimbal_4k_8", 1957.4, "to_pad"], "max_flown_mps_our_telemetry": 17.072, "flown_at": ["iris_gimbal_4k_3", 137.4, "outbound"], "flown_flag": true}
+  [kit positions] hops           PASS  {"max_hop_no_failure_m": 79.34, "max_hop_with_failure_m": 0.0, "where": {"no_failure": [474.4, 6]}, "limits_m": [85.0, 95.0]}
+  [kit positions] pads           PASS  {"clashes": [], "pad_uses": 68}
+  [kit positions] landed         PASS  {"off_pad": [], "not_home_pad": []}
+  [kit positions] battery        PASS  {"longest_sortie_s": 1021.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 15.41, "lowest_at": ["lab_iris_gimbal_nocam_5", 1050.4]}
+  [kit positions] connectivity   PASS  {"share": {"iris_gimbal_4k_0": 1.0, "iris_gimbal_4k_1": 1.0, "iris_gimbal_4k_10": 1.0, "iris_gimbal_4k_2": 1.0, "iris_gimbal_4k_3": 1.0, "iris_gimbal_4k_4": 1.0, "iris_gimbal_4k_5": 1.0, "iris_gimbal_4k_6": 1.0, "iris_gi
+  [kit positions] sweep_window   PASS  {"sweeps": [[325.0, 376.1, 1], [1779.0, 1817.9, 2]], "need": [1800, 1996.6], "both_turn_rows_after_last": false, "y_range_after_last": [183.7, 444.2]}
+  [kit positions] ended          FAIL  {"end": "SAFETY BREACH (run continued, D57 c): 13 breaches, first [('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.94, 1649.6), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.88, 1649.7), ('separatio
+  [kit positions] team_log       PASS  {"records": {"mission": 2, "comms": 135, "state": 513, "command": 20199, "detection": 110, "report": 10}, "problems": []}
+  [kit 10 Hz]     separation_10hz FAIL  {"airborne_min_m": 19.73, "at_common_s": 1650.24, "pair": ["iris_gimbal_4k_1", "iris_gimbal_4k_9"], "r_safe_m": 20.0, "program_end_common_s": 2403.41, "after_program_end": {"airborne_min_m": null, "at_common_s": null, "p
+  [kit 10 Hz]     landed_kit     PASS  {"landings": 34, "off_pad_over_1m": []}
+  [kit 10 Hz]     speed_kit      PASS  {"peak_h_0p1s_mps": 17.31, "drone": "iris_gimbal_4k_3", "at_kit_s": 137.64, "peak_3d_0p1s_mps": 17.31, "peak_h_1s_mps": 16.69, "flag_above_mps": 12.0, "flagged": true}
+RESULT: FAIL separation, ended, separation_10hz
+
+===== python3 -m analysis.speed_check uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z runs/mpstme_skyquest_T6j_20261202T001256Z
+[INFO] [1796193189.609552745] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z/bag/bag_0.db3' for READ_ONLY.
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 17.31,
+ "within_limit": false
+}
+
+===== python3 -m analysis.t6b_score runs/mpstme_skyquest_T6j_20261202T001256Z uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z
+[INFO] [1796193203.963447408] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261202T001105Z/bag/bag_0.db3' for READ_ONLY.
+  {
+   "id": 3,
+   "why": "25.3 m from the truth"
+  },
+  {
+   "id": 7,
+   "why": "24.0 m from the truth"
+  },
+  {
+   "id": 0,
+   "why": "24.4 m from the truth"
+  },
+  {
+   "id": 6,
+   "why": "24.9 m from the truth"
+  },
+  {
+   "id": 8,
+   "why": "25.5 m from the truth"
+  }
+ ],
+ "all_within_10s_of_confirmation": true,
+ "all_with_both_images": true
+}
+reports: [{"id": 2, "drone": "iris_gimbal_4k_2", "latency_from_confirm_s": 0.408, "latency_from_first_frame_s": 0.608, "n_images": 2, "image_bytes": 13731}, {"id": 1, "drone": "iris_gimbal_4k_2", "latency_from_confirm_s": 0.458, "latency_from_first_frame_s": 0.658, "n_images": 2, "image_bytes": 13434}, {"id": 4, "drone": "iris_gimbal_4k_1", "latency_from_confirm_s": 0.357, "latency_from_first_frame_s": 0.857, "n_images": 2, "image_bytes": 13619}, {"id": 9, "drone": "iris_gimbal_4k_7", "latency_from_confirm_s": 1.057, "latency_from_first_frame_s": 1.257, "n_images": 2, "image_bytes": 13374}, {"id": 5, "drone": "iris_gimbal_4k_0", "latency_from_confirm_s": 0.3, "latency_from_first_frame_s": 0.9, "n_images": 2, "image_bytes": 12934}, {"id": 3, "drone": "iris_gimbal_4k_8", "latency_from_confirm_s": 0.614, "latency_from_first_frame_s": 1.214, "n_images": 2, "image_bytes": 13431}, {"id": 7, "drone": "iris_gimbal_4k_0", "latency_from_confirm_s": 0.644, "latency_from_first_frame_s": 0.844, "n_images": 2, "image_bytes": 13175}, {"id": 0, "drone": "iris_gimbal_4k_3", "latency_from_confirm_s": 1.7, "latency_from_first_frame_s": 1.9, "n_images": 2, "image_bytes": 13082}, {"id": 6, "drone": "iris_gimbal_4k_0", "latency_from_confirm_s": 0.305, "latency_from_first_frame_s": 1.005, "n_images": 2, "image_bytes": 13350}, {"id": 8, "drone": "iris_gimbal_4k_4", "latency_from_confirm_s": 0.643, "latency_from_first_frame_s": 0.843, "n_images": 2, "image_bytes": 13420}]
+
+SOME CHECK FAILED (see above)

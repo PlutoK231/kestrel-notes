@@ -1,0 +1,84 @@
+17:07:50 plan at 25 m: 7 lanes, spacing 71.2 m, footprint 77.9 x 58.4 m, y_turn 223.3 m, pass 48.7 s
+17:07:52 1 drones connected
+17:07:52 ardupilot_iris_gimbal_0: set mode GUIDED: done
+17:08:36 ardupilot_iris_gimbal_0: arm: done
+17:08:36 ardupilot_iris_gimbal_0: set speed 10 m/s: done
+17:09:05 ardupilot_iris_gimbal_0: take off to 45 m: done
+17:09:05 ardupilot_iris_gimbal_0: camera down: done
+17:09:41 ardupilot_iris_gimbal_0: go to (-214, -223, 45): done
+17:09:59 ardupilot_iris_gimbal_0: go to (-214, -223, 25): done
+17:09:59 sweep starts at sim 92.2 s; route 77 segments, 2397 s; stops at sim 1850 s
+17:09:59 segment 0: pass lane 0 at sim 92 s; 0 markers reported
+17:11:00 segment 1: shift lane 1 at sim 142 s; 0 markers reported
+17:11:16 segment 2: pass lane 1 at sim 154 s; 0 markers reported
+17:12:17 segment 3: shift lane 2 at sim 204 s; 0 markers reported
+17:12:32 segment 4: pass lane 2 at sim 216 s; 0 markers reported
+17:13:34 segment 5: shift lane 3 at sim 266 s; 0 markers reported
+17:13:49 segment 6: pass lane 3 at sim 278 s; 0 markers reported
+17:14:51 segment 7: shift lane 4 at sim 327 s; 0 markers reported
+17:15:06 segment 8: pass lane 4 at sim 339 s; 0 markers reported
+17:16:08 segment 9: shift lane 5 at sim 389 s; 0 markers reported
+17:16:23 segment 10: pass lane 5 at sim 401 s; 0 markers reported
+17:17:27 segment 11: shift lane 6 at sim 451 s; 0 markers reported
+17:17:45 segment 12: pass lane 6 at sim 463 s; 0 markers reported
+17:18:11 marker 2 confirmed at (199.8, -74.8) -> reported
+17:18:51 segment 13: shift lane 5 at sim 513 s; 1 markers reported
+17:19:07 segment 14: pass lane 5 at sim 525 s; 1 markers reported
+17:20:13 segment 15: shift lane 4 at sim 574 s; 1 markers reported
+17:20:29 segment 16: pass lane 4 at sim 587 s; 1 markers reported
+17:21:35 segment 17: shift lane 3 at sim 636 s; 1 markers reported
+17:21:52 segment 18: pass lane 3 at sim 648 s; 1 markers reported
+17:22:58 segment 19: shift lane 2 at sim 698 s; 1 markers reported
+17:23:14 segment 20: pass lane 2 at sim 710 s; 1 markers reported
+17:24:20 segment 21: shift lane 1 at sim 760 s; 1 markers reported
+17:24:36 segment 22: pass lane 1 at sim 772 s; 1 markers reported
+17:25:43 segment 23: shift lane 0 at sim 821 s; 1 markers reported
+17:25:59 segment 24: pass lane 0 at sim 834 s; 1 markers reported
+17:26:59 segment 25: shift lane 1 at sim 883 s; 1 markers reported
+17:27:12 segment 26: pass lane 1 at sim 895 s; 1 markers reported
+17:28:10 segment 27: shift lane 2 at sim 945 s; 1 markers reported
+17:28:23 segment 28: pass lane 2 at sim 957 s; 1 markers reported
+17:29:20 segment 29: shift lane 3 at sim 1007 s; 1 markers reported
+17:29:34 segment 30: pass lane 3 at sim 1019 s; 1 markers reported
+17:30:31 segment 31: shift lane 4 at sim 1069 s; 1 markers reported
+17:30:45 segment 32: pass lane 4 at sim 1081 s; 1 markers reported
+17:31:44 segment 33: shift lane 5 at sim 1130 s; 1 markers reported
+17:31:58 segment 34: pass lane 5 at sim 1142 s; 1 markers reported
+17:32:54 segment 35: shift lane 6 at sim 1192 s; 1 markers reported
+17:33:08 segment 36: pass lane 6 at sim 1204 s; 1 markers reported
+17:33:27 marker 2 confirmed at (199.7, -74.4)
+17:33:34 marker 5 confirmed at (203.9, -10.2) -> reported
+17:34:04 segment 37: shift lane 5 at sim 1254 s; 2 markers reported
+17:34:18 segment 38: pass lane 5 at sim 1266 s; 2 markers reported
+17:35:16 segment 39: shift lane 4 at sim 1316 s; 2 markers reported
+17:35:30 segment 40: pass lane 4 at sim 1328 s; 2 markers reported
+17:35:54 marker 7 confirmed at (82.0, -10.3) -> reported
+17:36:07 marker 1 confirmed at (40.2, 89.0) -> reported
+17:36:29 segment 41: shift lane 3 at sim 1377 s; 4 markers reported
+17:36:43 segment 42: pass lane 3 at sim 1390 s; 4 markers reported
+17:37:41 segment 43: shift lane 2 at sim 1439 s; 4 markers reported
+17:37:55 segment 44: pass lane 2 at sim 1451 s; 4 markers reported
+17:38:53 segment 45: shift lane 1 at sim 1501 s; 4 markers reported
+17:39:07 segment 46: pass lane 1 at sim 1513 s; 4 markers reported
+17:39:27 marker 4 confirmed at (-168.1, 49.3) -> reported
+17:39:42 marker 3 confirmed at (-164.8, -77.9) -> reported
+17:40:05 segment 47: shift lane 0 at sim 1563 s; 6 markers reported
+17:40:18 segment 48: pass lane 0 at sim 1575 s; 6 markers reported
+17:41:16 segment 49: shift lane 1 at sim 1625 s; 6 markers reported
+17:41:30 segment 50: pass lane 1 at sim 1637 s; 6 markers reported
+17:42:07 marker 3 confirmed at (-164.9, -78.0)
+17:42:29 segment 51: shift lane 2 at sim 1686 s; 6 markers reported
+17:42:43 segment 52: pass lane 2 at sim 1698 s; 6 markers reported
+17:43:38 segment 53: shift lane 3 at sim 1748 s; 6 markers reported
+17:43:52 segment 54: pass lane 3 at sim 1760 s; 6 markers reported
+17:44:48 segment 55: shift lane 4 at sim 1810 s; 6 markers reported
+17:45:02 segment 56: pass lane 4 at sim 1822 s; 6 markers reported
+17:45:30 marker 7 confirmed at (82.0, -10.4)
+17:45:33 marker 8 confirmed at (108.3, 16.6) -> reported
+17:45:34 sweep done at sim 1850.1 s
+17:45:55 ardupilot_iris_gimbal_0: go to (71, 33, 70): done
+17:46:48 ardupilot_iris_gimbal_0: go to (-356, -15, 70): done
+17:48:21 ardupilot_iris_gimbal_0: landed and disarmed: done
+17:48:21 landed 0.005 m from the spawn point, armed False
+17:48:21 done: {"ok": true, "failure": null, "altitude_m": 25.0, "wall_s": 2429.0, "sim_s": 1981.8, "rtf": 0.816, "end_sim_time_s": 1987.451, "landed_distance_m": 0.005, "armed_at_end": false, "plan": {"lanes_x": [-213.565, -142.377, -71.188, 0.0, 71.188, 142.377, 213.565], "spacing_m": 71.188, "footprint_m": [77.87, 58.403], "y_turn_m": 223.299}, "reported_ids": [1, 2, 3, 4, 5, 7, 8], "report_repeats_ignored": 0, "detector_stats": {"frames": 16898, "no_pose": 0, "markers_seen": 159, "invalid_ids": 6, "proc_wall_s": 150.019127368927}, "params": {"R_SAFE": 20.0, "R_COMM": 100.0, "T_MAX_BATTERY": 20.0}}
+EXIT CODE 0

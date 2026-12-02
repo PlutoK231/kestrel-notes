@@ -1,0 +1,157 @@
+name: d37
+spares: 11
+margin: 4
+set: [geofence.v.edge_half_width_m=120, 'swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]',
+  swaps.climb_mps=null, swaps.swap_s=null, swaps.timing.home_extra_s=0, swaps.timing.column_ops=false,
+  swaps.ride_slack_s=20, swaps.takeoff_overhead_s=11.2]
+note: 'T9-164: b020''s plan (rev2_ne ok_11_47_2, the best dry runs so far) rebuilt
+  exactly - its own timings (2.5 m/s climbs, 120 s swap, ride slack 20 s), spares
+  and pads - jobs 1-29; the three relay jobs after the mission end (never flown, D63)
+  dropped; then the end redesigned: late reliefs where a place''s last drone cannot
+  last the D63 end (first wave 360 s, trickle, 60 s).'
+rows:
+- - R1
+  - 440.043
+  - '17'
+  - null
+  - [-356.0, 15.0]
+- - R0
+  - 511.272
+  - '14'
+  - null
+  - [-356.0, -9.0]
+- - S7
+  - 535.895
+  - '2'
+  - null
+  - [-368.0, 15.0]
+- - R3
+  - 575.024
+  - '15'
+  - null
+  - [-356.0, 9.0]
+- - R2
+  - 637.54
+  - '22'
+  - null
+  - [-356.0, -15.0]
+- - S1
+  - 744.064
+  - '19'
+  - null
+  - [-362.0, -9.0]
+- - S3
+  - 768.074
+  - '16'
+  - null
+  - [-362.0, 9.0]
+- - S0
+  - 816.079
+  - '18'
+  - null
+  - [-362.0, -15.0]
+- - S2
+  - 852.503
+  - '23'
+  - null
+  - [-362.0, 15.0]
+- - S4
+  - 903.273
+  - '20'
+  - null
+  - [-368.0, -9.0]
+- - S5
+  - 975.318
+  - '10'
+  - null
+  - [-368.0, 9.0]
+- - S6
+  - 1008.981
+  - '12'
+  - null
+  - [-368.0, -15.0]
+- - S8
+  - 1124.368
+  - '4'
+  - null
+  - [-356.0, -9.0]
+- - S3
+  - 1238.368
+  - '6'
+  - null
+  - [-356.0, 15.0]
+- - R1
+  - 1148.027
+  - '21'
+  - null
+  - [-356.0, -15.0]
+- - S7
+  - 1168.368
+  - '9'
+  - null
+  - [-356.0, 9.0]
+- - R0
+  - 1215.368
+  - '5'
+  - null
+  - [-374.0, 15.0]
+- - R3
+  - 1317.552
+  - '13'
+  - null
+  - [-362.0, 9.0]
+- - R2
+  - 1412.368
+  - '11'
+  - null
+  - [-362.0, 15.0]
+- - S1
+  - 1450.368
+  - '0'
+  - null
+  - [-362.0, -9.0]
+- - S2
+  - 1497.368
+  - '7'
+  - null
+  - [-362.0, -15.0]
+- - S0
+  - 1541.368
+  - '1'
+  - null
+  - [-368.0, -9.0]
+- - S4
+  - 1594.368
+  - '3'
+  - null
+  - [-368.0, 9.0]
+- - S5
+  - 1647.368
+  - '2'
+  - null
+  - [-356.0, -9.0]
+- - S6
+  - 1700.368
+  - '14'
+  - null
+  - [-356.0, 9.0]
+- - S8
+  - 1756.368
+  - '15'
+  - null
+  - [-368.0, 15.0]
+- - R1
+  - 1809.368
+  - '17'
+  - null
+  - [-362.0, 9.0]
+- - S3
+  - 1830.368
+  - '8'
+  - null
+  - [-356.0, -15.0]
+- - S7
+  - 1851.368
+  - '16'
+  - null
+  - [-374.0, -9.0]

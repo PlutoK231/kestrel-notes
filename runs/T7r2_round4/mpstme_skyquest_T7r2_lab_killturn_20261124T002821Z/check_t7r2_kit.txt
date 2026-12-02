@@ -1,0 +1,19 @@
+$ python3 -m analysis.t7r2_kit_check runs/mpstme_skyquest_T7r2_lab_killturn_20261124T002821Z uavsim/uavsim_runs/mpstme_skyquest_lab3_20261124T002703Z
+(exit 0)
+kit - ours = +0.04 s (fit rms 0.05 m); rows without a kit position: 0
+  [kit positions] separation     PASS  {"airborne_min_m": 23.72, "at": 1678.3343, "pair": ["lab_iris_gimbal_nocam_9", "lab_iris_gimbal_nocam_3"], "parked_min_m": 6.27, "parked_pair": ["lab_iris_gimbal_nocam_13", "lab_iris_gimbal_nocam_7"]}
+  [kit positions] geofence       PASS  {"outside": []}
+  [kit positions] speed_cmd      PASS  {"max_commanded_mps": 10.0, "at": ["lab_iris_gimbal_nocam_0", 1827.3, "sweeping"], "max_flown_mps_our_telemetry": 11.871, "flown_at": ["lab_iris_gimbal_nocam_7", 1819.3, "sweeping"], "flown_flag": false}
+  [kit positions] hops           PASS  {"max_hop_no_failure_m": 69.05, "max_hop_with_failure_m": 85.46, "where": {"no_failure": [473.3, 4], "with_failure": [528.3, 3]}, "limits_m": [85.0, 95.0]}
+  [kit positions] pads           PASS  {"clashes": [], "pad_uses": 51}
+  [kit positions] landed         PASS  {"off_pad": [], "not_home_pad": []}
+  [kit positions] battery        PASS  {"longest_sortie_s": 982.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 20.04, "lowest_at": ["lab_iris_gimbal_nocam_12", 2424.3]}
+  [kit positions] connectivity   PASS  {"share": {"lab_iris_gimbal_nocam_0": 0.99681, "lab_iris_gimbal_nocam_1": 0.99546, "lab_iris_gimbal_nocam_10": 1.0, "lab_iris_gimbal_nocam_11": 0.99663, "lab_iris_gimbal_nocam_12": 1.0, "lab_iris_gimbal_nocam_13": 0.9964
+  [kit positions] sweep_window   PASS  {"sweeps": [[445.8, 524.3, 1], [1784.7, 1906.1, 2]], "need": [1800, 1906.1]}
+  [kit positions] ended          PASS  {"end": "done", "mission_end": {"t": 1906.1118, "reason": "lab_end_time"}}
+  [kit positions] team_log       PASS  {"records": {"mission": 2, "comms": 47, "state": 344, "command": 10030}, "problems": []}
+  [kit 10 Hz]     separation_10hz PASS  {"airborne_min_m": 23.52, "at_common_s": 1678.54, "pair": ["lab_iris_gimbal_nocam_3", "lab_iris_gimbal_nocam_9"], "r_safe_m": 20.0, "program_end_common_s": 2424.34, "after_program_end": {"airborne_min_m": null, "at_commo
+  [kit 10 Hz]     landed_kit     PASS  {"landings": 25, "off_pad_over_1m": []}
+  [kit 10 Hz]     speed_kit      PASS  {"peak_h_0p1s_mps": 12.202, "drone": "lab_iris_gimbal_nocam_7", "at_kit_s": 1819.11, "peak_3d_0p1s_mps": 12.207, "peak_h_1s_mps": 11.932, "flag_above_mps": 12.0, "flagged": true}
+RESULT: PASS
+[INFO] [1795505639.353697348] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_lab3_20261124T002703Z/bag/bag_0.db3' for READ_ONLY.

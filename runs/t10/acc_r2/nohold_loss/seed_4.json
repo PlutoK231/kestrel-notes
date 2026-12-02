@@ -1,0 +1,235 @@
+{
+ "min_sep_m": 22.99,
+ "min_sep_where": [
+  "12",
+  "15",
+  501.9
+ ],
+ "breach_samples": 0,
+ "radio_cut_s": 0,
+ "radio_first_cut": null,
+ "fence_out_s": 0,
+ "fence_worst_m": 0.0,
+ "longest_sortie_s": 1360,
+ "sortie_limit_s": 1050,
+ "over_limit": [
+  [
+   "13",
+   1360,
+   1150
+  ],
+  [
+   "_4",
+   1145,
+   915
+  ],
+  [
+   "_5",
+   1134,
+   1214
+  ]
+ ],
+ "open_sorties": [],
+ "vmax_mps": 10.78,
+ "trk_p99_m": 7.4,
+ "trk_p999_m": 22.33,
+ "trk_max_m": 34.25,
+ "cpa_brakes": 13,
+ "cpa_events": [
+  [
+   1360.3,
+   "_2",
+   "_7",
+   19.9,
+   0.6,
+   5.5,
+   false
+  ],
+  [
+   1360.4,
+   "_2",
+   "_7",
+   19.2,
+   0.6,
+   5.3,
+   false
+  ],
+  [
+   1360.4,
+   "_7",
+   "_2",
+   19.4,
+   5.3,
+   0.6,
+   true
+  ],
+  [
+   1360.5,
+   "_2",
+   "_7",
+   18.5,
+   0.6,
+   5.3,
+   false
+  ],
+  [
+   1360.5,
+   "_7",
+   "_2",
+   19.5,
+   5.2,
+   0.6,
+   true
+  ],
+  [
+   1360.6,
+   "_2",
+   "_7",
+   19.4,
+   0.5,
+   4.8,
+   false
+  ],
+  [
+   1360.6,
+   "_7",
+   "_2",
+   19.6,
+   4.8,
+   0.5,
+   true
+  ],
+  [
+   1360.7,
+   "_2",
+   "_7",
+   18.8,
+   0.4,
+   4.8,
+   false
+  ]
+ ],
+ "holds": 0,
+ "hold_events": [],
+ "forced_brakes": 0,
+ "cpa_straight_predictions": 48341,
+ "cmd_max_3d_mps": 10.0,
+ "real_max_3d_mps": 10.79,
+ "gov_fence_clamped": 70,
+ "gov_leash": 151,
+ "trk_by_phase": {
+  "climb": {
+   "n": 2674,
+   "p50": 5.61,
+   "p99": 6.3,
+   "max": 6.31,
+   "over_4m_pct": 99.55,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "corridor": {
+   "n": 6708,
+   "p50": 0.2,
+   "p99": 12.8,
+   "max": 23.93,
+   "over_4m_pct": 7.04,
+   "holding_pct": 0.0,
+   "braking_pct": 0.1
+  },
+  "ride": {
+   "n": 16420,
+   "p50": 0.2,
+   "p99": 26.97,
+   "max": 34.25,
+   "over_4m_pct": 4.62,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "beside": {
+   "n": 567,
+   "p50": 0.07,
+   "p99": 3.89,
+   "max": 4.01,
+   "over_4m_pct": 0.18,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "slide": {
+   "n": 755,
+   "p50": 0.19,
+   "p99": 1.85,
+   "max": 1.87,
+   "over_4m_pct": 0.0,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "place": {
+   "n": 218060,
+   "p50": 0.18,
+   "p99": 2.45,
+   "max": 27.97,
+   "over_4m_pct": 0.74,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "climb-out": {
+   "n": 4675,
+   "p50": 4.81,
+   "p99": 8.56,
+   "max": 8.64,
+   "over_4m_pct": 89.65,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "home": {
+   "n": 32765,
+   "p50": 0.19,
+   "p99": 11.87,
+   "max": 15.97,
+   "over_4m_pct": 6.49,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "descent": {
+   "n": 16000,
+   "p50": 0.08,
+   "p99": 2.54,
+   "max": 6.65,
+   "over_4m_pct": 0.16,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "LAND": {
+   "n": 1223,
+   "p50": 0.0,
+   "p99": 0.0,
+   "max": 0.0,
+   "over_4m_pct": 0.0,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  }
+ },
+ "track_rewrites": 0,
+ "track_rewrite_max_m": 0.0,
+ "rewrite_events": [],
+ "tracks_sent": 33708,
+ "tracks_lost": 3451,
+ "tick_ms_mean": 6.8,
+ "tick_ms_p99": 54.2,
+ "tick_ms_max": 163.7,
+ "all_down": true,
+ "end_s": 2551,
+ "cert_lost": 0,
+ "handovers": 29,
+ "jobs": 31,
+ "top_refusals": {
+  "lift:sep": 1639,
+  "lift:pad": 573,
+  "recall:sep": 418,
+  "lift:fence": 381
+ },
+ "seed": 4,
+ "loss": 0.1,
+ "ber": 1e-05,
+ "wall_s": 168.5
+}

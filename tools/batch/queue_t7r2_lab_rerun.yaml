@@ -1,0 +1,10 @@
+# queue_t7r2_lab_rerun.yaml - re-run of the lab case "relay killed mid-line" on the code with
+# decision 93 (its r2 run touched the corridor's north side: a re-spacing relay). Started by
+# tools/batch/t7r2_rerun.sh when the lab round has ended (next to camera mission B).
+batch: "t7r2-lab-r2"
+
+runs:
+  - {label: kill-relay-middle-d93, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 504, lane: 1,
+     overrides: {"mission.run_tag": "T7r2_lab_killmid",
+                 "mission.kills": [{"target": "relay:1", "at": "middle", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}

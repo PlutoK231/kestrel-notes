@@ -1,0 +1,27 @@
+18:22:45 plan at 20 m: 9 lanes, spacing 55.3 m, footprint 62.3 x 46.7 m, y_turn 229.1 m, pass 57.3 s
+18:22:45 1 drones connected
+18:22:45 ardupilot_iris_gimbal_0: set mode GUIDED: done
+18:23:27 ardupilot_iris_gimbal_0: arm: done
+18:23:27 ardupilot_iris_gimbal_0: set speed 8.5 m/s: done
+18:23:52 ardupilot_iris_gimbal_0: take off to 45 m: done
+18:23:52 ardupilot_iris_gimbal_0: camera down: done
+18:24:23 ardupilot_iris_gimbal_0: go to (-221, -229, 45): done
+18:24:42 ardupilot_iris_gimbal_0: go to (-221, -229, 20): done
+18:24:42 sweep starts at sim 97.5 s; route 15 segments, 543 s; stops at sim 400.0 s
+18:24:42 segment 0: pass lane 0 at sim 97 s; 0 markers reported
+18:25:47 segment 1: shift lane 1 at sim 156 s; 0 markers reported
+18:25:59 segment 2: pass lane 1 at sim 167 s; 0 markers reported
+18:26:22 marker 4 confirmed at (-167.9, 50.0) -> reported
+18:27:03 segment 3: shift lane 2 at sim 225 s; 1 markers reported
+18:27:16 segment 4: pass lane 2 at sim 236 s; 1 markers reported
+18:28:20 segment 5: shift lane 3 at sim 294 s; 1 markers reported
+18:28:32 segment 6: pass lane 3 at sim 305 s; 1 markers reported
+18:29:36 segment 7: shift lane 4 at sim 363 s; 1 markers reported
+18:29:48 segment 8: pass lane 4 at sim 374 s; 1 markers reported
+18:30:16 sweep done at sim 400.1 s
+18:30:40 ardupilot_iris_gimbal_0: go to (0, -30, 70): done
+18:31:23 ardupilot_iris_gimbal_0: go to (-356, -15, 70): done
+18:32:40 ardupilot_iris_gimbal_0: landed and disarmed: done
+18:32:40 landed 0.005 m from the spawn point, armed False
+18:32:40 done: {"ok": true, "failure": null, "altitude_m": 20.0, "wall_s": 594.2, "sim_s": 526.8, "rtf": 0.887, "end_sim_time_s": 532.454, "landed_distance_m": 0.005, "armed_at_end": false, "plan": {"lanes_x": [-221.352, -166.014, -110.676, -55.338, 0.0, 55.338, 110.676, 166.014, 221.352], "spacing_m": 55.338, "footprint_m": [62.296, 46.722], "y_turn_m": 229.139}, "reported_ids": [4], "report_repeats_ignored": 0, "detector_stats": {"frames": 2902, "no_pose": 0, "markers_seen": 41, "invalid_ids": 2, "proc_wall_s": 22.706710815429688}, "camera_clock_offset_s": 0.046, "params": {"R_SAFE": 20.0, "R_COMM": 100.0, "T_MAX_BATTERY": 20.0}}
+EXIT CODE 0

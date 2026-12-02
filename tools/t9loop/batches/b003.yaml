@@ -1,0 +1,10 @@
+# b003 - T9 Rev 2, rung 1: the 10 % packet-loss case again, on b001's schedule (rev2_t80_106).
+# b001's "loss10" run used the radio name "loss", which does not exist (the panel name is
+# "extra_loss": extra loss probability per fragment); that run's radio thread stopped and it flew
+# with NO extra loss, so it does not count as the loss case.
+name: b003
+procs: 1
+speedup: 1.5
+set: [swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json]
+runs:
+  - {label: loss10, seed: 15, radio: ["0:extra_loss:0.1"]}

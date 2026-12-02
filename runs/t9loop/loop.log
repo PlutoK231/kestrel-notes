@@ -1,0 +1,1036 @@
+2026-11-27 18:02:41 UTC watcher armed: SELFTEST waits for runs/t9_batches/selftest/DONE (pid 8596)
+2026-11-27 18:03:41 UTC watcher fired: runs/t9_batches/selftest/DONE exists
+2026-11-27 18:03:41 UTC start_round (watcher: SELFTEST finished (runs/t9_batches/selftest/DONE)): started tmux session t9round-1127-180341
+2026-11-27 18:03:41 UTC round start (watcher: SELFTEST finished (runs/t9_batches/selftest/DONE)), log runs/t9loop/rounds/round_1127-180341.log
+2026-11-27 18:03:46 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-180341.log
+2026-11-27 19:17:24 UTC watcher armed: rev2_m5 waits for runs/swap_plans/rev2_m5/DONE (pid 15002)
+2026-11-27 19:17:24 UTC watcher armed: rev2_m6e waits for runs/swap_plans/rev2_m6e/DONE (pid 15007)
+2026-11-27 19:17:30 UTC backstop: ok: work running, no round needed
+2026-11-27 19:27:38 UTC backstop: ok: work running, no round needed
+2026-11-27 19:37:39 UTC backstop: ok: work running, no round needed
+2026-11-27 19:45:24 UTC watcher fired: runs/swap_plans/rev2_m6e/DONE exists
+2026-11-27 19:45:24 UTC start_round (watcher: rev2_m6e finished (runs/swap_plans/rev2_m6e/DONE)): started tmux session t9round-1127-194524
+2026-11-27 19:45:24 UTC round start (watcher: rev2_m6e finished (runs/swap_plans/rev2_m6e/DONE)), log runs/t9loop/rounds/round_1127-194524.log
+2026-11-27 19:47:39 UTC backstop: a round is running (busy=1, unread: rev2_m6e)
+2026-11-27 19:50:47 UTC watcher armed: rev2_f1 waits for runs/swap_plans/rev2_f1/DONE (pid 16959)
+2026-11-27 19:50:47 UTC watcher armed: rev2_f2 waits for runs/swap_plans/rev2_f2/DONE (pid 16978)
+2026-11-27 19:51:32 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-194524.log
+2026-11-27 19:57:39 UTC backstop: finished but unread: rev2_m6e -> starting a round
+2026-11-27 19:57:39 UTC start_round (backstop: finished but not read yet: rev2_m6e): started tmux session t9round-1127-195739
+2026-11-27 19:57:39 UTC round start (backstop: finished but not read yet: rev2_m6e), log runs/t9loop/rounds/round_1127-195739.log
+2026-11-27 20:05:23 UTC watcher armed: rev2_w100 waits for runs/swap_plans/rev2_w100/DONE (pid 18483)
+2026-11-27 20:05:24 UTC watcher fired: runs/swap_plans/rev2_m5/DONE exists
+2026-11-27 20:05:24 UTC start_round (watcher: rev2_m5 finished (runs/swap_plans/rev2_m5/DONE)): a round is already running
+2026-11-27 20:07:39 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 20:15:17 UTC watcher fired: runs/swap_plans/rev2_f2/DONE exists
+2026-11-27 20:15:17 UTC start_round (watcher: rev2_f2 finished (runs/swap_plans/rev2_f2/DONE)): a round is already running
+2026-11-27 20:17:39 UTC backstop: a round is running (busy=1, unread: probe_bt rev2_f2)
+2026-11-27 20:18:17 UTC watcher fired: runs/swap_plans/rev2_f1/DONE exists
+2026-11-27 20:18:17 UTC start_round (watcher: rev2_f1 finished (runs/swap_plans/rev2_f1/DONE)): a round is already running
+2026-11-27 20:27:39 UTC backstop: a round is running (busy=1, unread: probe_bt probe_rs)
+2026-11-27 20:30:26 UTC watcher armed: rev2_br waits for runs/swap_plans/rev2_br/DONE (pid 20607)
+2026-11-27 20:33:23 UTC watcher fired: runs/swap_plans/rev2_w100/DONE exists
+2026-11-27 20:33:23 UTC start_round (watcher: rev2_w100 finished (runs/swap_plans/rev2_w100/DONE)): a round is already running
+2026-11-27 20:38:01 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 20:42:42 UTC watcher armed: rev2_m4br waits for runs/swap_plans/rev2_m4br/DONE (pid 21751)
+2026-11-27 20:44:11 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-195739.log
+2026-11-27 20:48:01 UTC backstop: ok: work running, no round needed
+2026-11-27 20:58:02 UTC backstop: ok: work running, no round needed
+2026-11-27 21:06:12 UTC watcher fired: runs/swap_plans/rev2_m4br/DONE exists
+2026-11-27 21:06:12 UTC start_round (watcher: rev2_m4br finished (runs/swap_plans/rev2_m4br/DONE)): started tmux session t9round-1127-210612
+2026-11-27 21:06:12 UTC round start (watcher: rev2_m4br finished (runs/swap_plans/rev2_m4br/DONE)), log runs/t9loop/rounds/round_1127-210612.log
+2026-11-27 21:08:02 UTC backstop: a round is running (busy=1, unread: rev2_m4br)
+2026-11-27 21:12:52 UTC watcher armed: rev2_ang waits for runs/swap_plans/rev2_ang/DONE (pid 23611)
+2026-11-27 21:18:09 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 21:28:27 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 21:38:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 21:39:57 UTC watcher fired: runs/swap_plans/rev2_br/DONE exists
+2026-11-27 21:39:57 UTC start_round (watcher: rev2_br finished (runs/swap_plans/rev2_br/DONE)): a round is already running
+2026-11-27 21:42:53 UTC watcher fired: runs/swap_plans/rev2_ang/DONE exists
+2026-11-27 21:42:53 UTC start_round (watcher: rev2_ang finished (runs/swap_plans/rev2_ang/DONE)): a round is already running
+2026-11-27 21:46:52 UTC watcher armed: rev2_c waits for runs/swap_plans/rev2_c/DONE (pid 26491)
+2026-11-27 21:48:20 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-210612.log
+2026-11-27 21:48:39 UTC backstop: ok: work running, no round needed
+2026-11-27 21:58:39 UTC backstop: ok: work running, no round needed
+2026-11-27 22:08:39 UTC backstop: ok: work running, no round needed
+2026-11-27 22:18:40 UTC backstop: ok: work running, no round needed
+2026-11-27 22:28:40 UTC backstop: ok: work running, no round needed
+2026-11-27 22:38:40 UTC backstop: ok: work running, no round needed
+2026-11-27 22:41:22 UTC watcher fired: runs/swap_plans/rev2_c/DONE exists
+2026-11-27 22:41:22 UTC start_round (watcher: rev2_c finished (runs/swap_plans/rev2_c/DONE)): started tmux session t9round-1127-224122
+2026-11-27 22:41:22 UTC round start (watcher: rev2_c finished (runs/swap_plans/rev2_c/DONE)), log runs/t9loop/rounds/round_1127-224122.log
+2026-11-27 22:42:41 UTC watcher armed: rev2_d waits for runs/swap_plans/rev2_d/DONE (pid 28962)
+2026-11-27 22:48:40 UTC backstop: a round is running (busy=1, unread: rev2_c)
+2026-11-27 22:56:18 UTC watcher armed: rev2_m4d waits for runs/swap_plans/rev2_m4d/DONE (pid 30181)
+2026-11-27 22:58:40 UTC backstop: a round is running (busy=1, unread: rev2_c)
+2026-11-27 23:03:21 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-224122.log
+2026-11-27 23:08:54 UTC backstop: ok: work running, no round needed
+2026-11-27 23:19:10 UTC backstop: ok: work running, no round needed
+2026-11-27 23:28:18 UTC watcher fired: runs/swap_plans/rev2_m4d/DONE exists
+2026-11-27 23:28:18 UTC start_round (watcher: rev2_m4d finished (runs/swap_plans/rev2_m4d/DONE)): started tmux session t9round-1127-232818
+2026-11-27 23:28:18 UTC round start (watcher: rev2_m4d finished (runs/swap_plans/rev2_m4d/DONE)), log runs/t9loop/rounds/round_1127-232818.log
+2026-11-27 23:29:30 UTC backstop: a round is running (busy=1, unread: rev2_m4d)
+2026-11-27 23:39:38 UTC backstop: a round is running (busy=1, unread: rev2_m4d)
+2026-11-27 23:49:36 UTC watcher armed: rev2_m4e waits for runs/swap_plans/rev2_m4e/DONE (pid 33564)
+2026-11-27 23:49:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-27 23:50:20 UTC round end (rc 0), log runs/t9loop/rounds/round_1127-232818.log
+2026-11-27 23:59:40 UTC backstop: ok: work running, no round needed
+2026-11-28 00:09:40 UTC backstop: ok: work running, no round needed
+2026-11-28 00:19:40 UTC backstop: ok: work running, no round needed
+2026-11-28 00:29:06 UTC watcher fired: runs/swap_plans/rev2_m4e/DONE exists
+2026-11-28 00:29:06 UTC start_round (watcher: rev2_m4e finished (runs/swap_plans/rev2_m4e/DONE)): started tmux session t9round-1128-002906
+2026-11-28 00:29:06 UTC round start (watcher: rev2_m4e finished (runs/swap_plans/rev2_m4e/DONE)), log runs/t9loop/rounds/round_1128-002906.log
+2026-11-28 00:29:48 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 00:30:07 UTC watcher armed: rev2_m4f waits for runs/swap_plans/rev2_m4f/DONE (pid 35540)
+2026-11-28 00:35:34 UTC watcher armed: rev2_m4g waits for runs/swap_plans/rev2_m4g/DONE (pid 36267)
+2026-11-28 00:39:51 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 00:43:44 UTC watcher armed: b001 waits for runs/t9_batches/b001/DONE (pid 37403)
+2026-11-28 00:45:05 UTC watcher armed: b002 waits for runs/t9_batches/b002/DONE (pid 38896)
+2026-11-28 00:48:05 UTC watcher armed: b003 waits for runs/t9_batches/b003/DONE (pid 40058)
+2026-11-28 00:48:57 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-002906.log
+2026-11-28 00:50:01 UTC backstop: finished but unread: rev2_t80_106 -> starting a round
+2026-11-28 00:50:01 UTC start_round (backstop: finished but not read yet: rev2_t80_106): started tmux session t9round-1128-005001
+2026-11-28 00:50:01 UTC round start (backstop: finished but not read yet: rev2_t80_106), log runs/t9loop/rounds/round_1128-005001.log
+2026-11-28 00:56:39 UTC watcher armed: b004 waits for runs/t9_batches/b004/DONE (pid 42217)
+2026-11-28 01:00:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 01:06:49 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-005001.log
+2026-11-28 01:10:02 UTC backstop: ok: work running, no round needed
+2026-11-28 01:20:09 UTC watcher fired: runs/t9_batches/b004/DONE exists
+2026-11-28 01:20:09 UTC start_round (watcher: b004 finished (runs/t9_batches/b004/DONE)): started tmux session t9round-1128-012009
+2026-11-28 01:20:09 UTC round start (watcher: b004 finished (runs/t9_batches/b004/DONE)), log runs/t9loop/rounds/round_1128-012009.log
+2026-11-28 01:20:09 UTC backstop: a round is running (busy=1, unread: b004)
+2026-11-28 01:29:45 UTC watcher armed: b005 waits for runs/t9_batches/b005/DONE (pid 45672)
+2026-11-28 01:30:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 01:40:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 01:43:39 UTC watcher armed: rev2_f6 waits for runs/swap_plans/rev2_f6/DONE (pid 47708)
+2026-11-28 01:43:40 UTC watcher armed: rev2_w100b waits for runs/swap_plans/rev2_w100b/DONE (pid 47724)
+2026-11-28 01:44:21 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-012009.log
+2026-11-28 01:50:11 UTC backstop: ok: work running, no round needed
+2026-11-28 02:00:20 UTC backstop: ok: work running, no round needed
+2026-11-28 02:10:38 UTC backstop: ok: work running, no round needed
+2026-11-28 02:20:40 UTC backstop: ok: work running, no round needed
+2026-11-28 02:30:40 UTC backstop: ok: work running, no round needed
+2026-11-28 02:39:16 UTC watcher fired: runs/t9_batches/b005/DONE exists
+2026-11-28 02:39:16 UTC start_round (watcher: b005 finished (runs/t9_batches/b005/DONE)): started tmux session t9round-1128-023916
+2026-11-28 02:39:16 UTC round start (watcher: b005 finished (runs/t9_batches/b005/DONE)), log runs/t9loop/rounds/round_1128-023916.log
+2026-11-28 02:40:40 UTC backstop: a round is running (busy=1, unread: b005)
+2026-11-28 02:44:55 UTC watcher armed: b006 waits for runs/t9_batches/b006/DONE (pid 51235)
+2026-11-28 02:50:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 03:00:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 03:01:25 UTC watcher fired: runs/t9_batches/b006/DONE exists
+2026-11-28 03:01:25 UTC start_round (watcher: b006 finished (runs/t9_batches/b006/DONE)): a round is already running
+2026-11-28 03:01:29 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-023916.log
+2026-11-28 03:10:40 UTC backstop: ok: work running, no round needed
+2026-11-28 03:20:47 UTC backstop: ok: work running, no round needed
+2026-11-28 03:31:08 UTC backstop: ok: work running, no round needed
+2026-11-28 03:41:10 UTC backstop: ok: work running, no round needed
+2026-11-28 03:51:12 UTC backstop: ok: work running, no round needed
+2026-11-28 04:01:18 UTC backstop: ok: work running, no round needed
+2026-11-28 04:11:38 UTC backstop: ok: work running, no round needed
+2026-11-28 04:21:40 UTC backstop: ok: work running, no round needed
+2026-11-28 04:31:40 UTC backstop: ok: work running, no round needed
+2026-11-28 04:41:40 UTC backstop: ok: work running, no round needed
+2026-11-28 04:52:00 UTC backstop: ok: work running, no round needed
+2026-11-28 04:58:41 UTC watcher fired: runs/swap_plans/rev2_w100b/DONE exists
+2026-11-28 04:58:41 UTC start_round (watcher: rev2_w100b finished (runs/swap_plans/rev2_w100b/DONE)): started tmux session t9round-1128-045841
+2026-11-28 04:58:41 UTC round start (watcher: rev2_w100b finished (runs/swap_plans/rev2_w100b/DONE)), log runs/t9loop/rounds/round_1128-045841.log
+2026-11-28 05:00:00 UTC watcher armed: b007 waits for runs/t9_batches/b007/DONE (pid 58541)
+2026-11-28 05:01:08 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-045841.log
+2026-11-28 05:02:00 UTC backstop: ok: work running, no round needed
+2026-11-28 05:12:01 UTC backstop: ok: work running, no round needed
+2026-11-28 05:17:00 UTC watcher fired: runs/t9_batches/b007/DONE exists
+2026-11-28 05:17:00 UTC start_round (watcher: b007 finished (runs/t9_batches/b007/DONE)): started tmux session t9round-1128-051700
+2026-11-28 05:17:00 UTC round start (watcher: b007 finished (runs/t9_batches/b007/DONE)), log runs/t9loop/rounds/round_1128-051700.log
+2026-11-28 05:22:01 UTC backstop: a round is running (busy=1, unread: b007)
+2026-11-28 05:26:33 UTC watcher armed: b008 waits for runs/t9_batches/b008/DONE (pid 61832)
+2026-11-28 05:32:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 05:42:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 05:45:06 UTC owner (interactive): b008 stopped, round 051700 stopped; interactive session holds the round lock (tmux t9-manual) while fixing for b009
+2026-11-28 05:52:10 UTC backstop: a round is running (busy=0, unread: none)
+2026-11-28 06:02:10 UTC backstop: a round is running (busy=0, unread: none)
+2026-11-28 06:11:33 UTC watcher armed: b009 waits for runs/t9_batches/b009/DONE (pid 66410)
+2026-11-28 06:12:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 06:22:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 06:32:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 06:42:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 06:44:57 UTC sim queue t9-shakedown-1 started (tmux sim-t9-shakedown-1, queue tools/batch/queue_t9_shakedown.yaml)
+2026-11-28 06:44:57 UTC watcher armed: t9-shakedown-1 waits for runs/t9loop/sitl/t9-shakedown-1/DONE (pid 72519)
+2026-11-28 06:45:27 UTC watcher fired: runs/t9loop/sitl/t9-shakedown-1/DONE exists
+2026-11-28 06:45:27 UTC start_round (watcher: t9-shakedown-1 finished (runs/t9loop/sitl/t9-shakedown-1/DONE)): a round is already running
+2026-11-28 06:45:34 UTC sim queue t9-shakedown-2 started (tmux sim-t9-shakedown-2, queue tools/batch/queue_t9_shakedown.yaml)
+2026-11-28 06:45:34 UTC watcher armed: t9-shakedown-2 waits for runs/t9loop/sitl/t9-shakedown-2/DONE (pid 73207)
+2026-11-28 06:52:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 06:53:07 UTC sim queue t9-shakedown-3 started (tmux sim-t9-shakedown-3, queue tools/batch/queue_t9_shakedown.yaml)
+2026-11-28 06:53:07 UTC watcher armed: t9-shakedown-3 waits for runs/t9loop/sitl/t9-shakedown-3/DONE (pid 77342)
+2026-11-28 07:02:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 07:07:09 UTC owner (interactive): done; round lock released; loop continues (watchers b009, t9-shakedown-3)
+2026-11-28 07:07:09 UTC backstop: ok: work running, no round needed
+2026-11-28 07:12:40 UTC backstop: ok: work running, no round needed
+2026-11-28 07:23:08 UTC backstop: ok: work running, no round needed
+2026-11-28 07:33:10 UTC backstop: ok: work running, no round needed
+2026-11-28 07:43:10 UTC backstop: ok: work running, no round needed
+2026-11-28 07:53:10 UTC backstop: ok: work running, no round needed
+2026-11-28 08:03:10 UTC backstop: ok: work running, no round needed
+2026-11-28 08:13:19 UTC backstop: ok: work running, no round needed
+2026-11-28 08:23:21 UTC backstop: ok: work running, no round needed
+2026-11-28 08:33:38 UTC backstop: ok: work running, no round needed
+2026-11-28 08:42:34 UTC watcher fired: runs/t9_batches/b009/DONE exists
+2026-11-28 08:42:34 UTC start_round (watcher: b009 finished (runs/t9_batches/b009/DONE)): started tmux session t9round-1128-084234
+2026-11-28 08:42:34 UTC round start (watcher: b009 finished (runs/t9_batches/b009/DONE)), log runs/t9loop/rounds/round_1128-084234.log
+2026-11-28 08:43:40 UTC backstop: a round is running (busy=1, unread: b009)
+2026-11-28 08:52:00 UTC watcher armed: rev2_la waits for runs/swap_plans/rev2_la/DONE (pid 138652)
+2026-11-28 08:53:40 UTC backstop: a round is running (busy=1, unread: b009)
+2026-11-28 08:55:19 UTC round 084234: b009 READ; T9-99 committed; search rev2_la + after_rev2_la (auto b010) running
+2026-11-28 08:55:44 UTC round end (rc 1), log runs/t9loop/rounds/round_1128-084234.log
+2026-11-28 09:03:40 UTC backstop: ok: work running, no round needed
+2026-11-28 09:13:40 UTC backstop: ok: work running, no round needed
+2026-11-28 09:23:40 UTC backstop: ok: work running, no round needed
+2026-11-28 09:33:40 UTC backstop: ok: work running, no round needed
+2026-11-28 09:43:40 UTC backstop: ok: work running, no round needed
+2026-11-28 09:53:40 UTC backstop: ok: work running, no round needed
+2026-11-28 10:03:40 UTC backstop: ok: work running, no round needed
+2026-11-28 10:13:40 UTC backstop: ok: work running, no round needed
+2026-11-28 10:23:40 UTC backstop: ok: work running, no round needed
+2026-11-28 10:33:41 UTC backstop: ok: work running, no round needed
+2026-11-28 10:44:02 UTC backstop: ok: work running, no round needed
+2026-11-28 10:54:02 UTC backstop: ok: work running, no round needed
+2026-11-28 11:04:05 UTC backstop: ok: work running, no round needed
+2026-11-28 11:14:10 UTC backstop: ok: work running, no round needed
+2026-11-28 11:17:52 UTC after_rev2_la: no complete verified schedule in rev2_la; b010 NOT started
+2026-11-28 11:18:00 UTC watcher fired: runs/swap_plans/rev2_la/DONE exists
+2026-11-28 11:18:00 UTC start_round (watcher: rev2_la finished (runs/swap_plans/rev2_la/DONE)): started tmux session t9round-1128-111800
+2026-11-28 11:18:00 UTC round start (watcher: rev2_la finished (runs/swap_plans/rev2_la/DONE)), log runs/t9loop/rounds/round_1128-111800.log
+2026-11-28 11:21:53 UTC watcher armed: rev2_lb waits for runs/swap_plans/rev2_lb/DONE (pid 211185)
+2026-11-28 11:22:10 UTC watcher armed: rev2_lc waits for runs/swap_plans/rev2_lc/DONE (pid 211397)
+2026-11-28 11:24:10 UTC backstop: a round is running (busy=1, unread: rev2_la)
+2026-11-28 11:30:08 UTC watcher fired: runs/t9loop/sitl/t9-shakedown-3/DONE exists
+2026-11-28 11:30:08 UTC start_round (watcher: t9-shakedown-3 finished (runs/t9loop/sitl/t9-shakedown-3/DONE)): a round is already running
+2026-11-28 11:30:16 UTC sim queue t9-shakedown-4 started (tmux sim-t9-shakedown-4, queue tools/batch/queue_t9_shakedown4.yaml)
+2026-11-28 11:30:16 UTC watcher armed: t9-shakedown-4 waits for runs/t9loop/sitl/t9-shakedown-4/DONE (pid 216138)
+2026-11-28 11:34:30 UTC backstop: a round is running (busy=1, unread: rev2_la)
+2026-11-28 11:42 UTC round 111800: shakedown-4 flying (run folder runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z), first RTF 0.054 (next to searches rev2_lb + rev2_lc, 22 procs); round ends, watchers: rev2_lb, rev2_lc, t9-shakedown-4; after-rev2_lb/lc arm b010
+2026-11-28 11:36:14 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-111800.log
+2026-11-28 11:44:30 UTC backstop: finished but unread: rev2_la -> starting a round
+2026-11-28 11:44:30 UTC start_round (backstop: finished but not read yet: rev2_la): started tmux session t9round-1128-114430
+2026-11-28 11:44:30 UTC round start (backstop: finished but not read yet: rev2_la), log runs/t9loop/rounds/round_1128-114430.log
+2026-11-28 11:48:55 UTC round 114430: rev2_la READ written (missing), T9-104 fixed (degraded relay key kept until climb-out), 466 tests; watchers rev2_lb/rev2_lc/t9-shakedown-4 alive; round ends
+2026-11-28 11:49:08 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-114430.log
+2026-11-28 11:54:30 UTC backstop: ok: work running, no round needed
+2026-11-28 12:04:38 UTC backstop: ok: work running, no round needed
+2026-11-28 12:14:40 UTC backstop: ok: work running, no round needed
+2026-11-28 12:24:40 UTC backstop: ok: work running, no round needed
+2026-11-28 12:34:40 UTC backstop: ok: work running, no round needed
+2026-11-28 12:44:44 UTC backstop: ok: work running, no round needed
+2026-11-28 12:55:08 UTC backstop: ok: work running, no round needed
+2026-11-28 13:05:10 UTC backstop: ok: work running, no round needed
+2026-11-28 13:15:18 UTC backstop: ok: work running, no round needed
+2026-11-28 13:25:25 UTC backstop: ok: work running, no round needed
+2026-11-28 13:35:38 UTC backstop: ok: work running, no round needed
+2026-11-28 13:45:40 UTC backstop: ok: work running, no round needed
+2026-11-28 13:55:40 UTC backstop: ok: work running, no round needed
+2026-11-28 14:05:40 UTC backstop: ok: work running, no round needed
+2026-11-28 14:15:40 UTC backstop: ok: work running, no round needed
+2026-11-28 14:26:01 UTC backstop: ok: work running, no round needed
+2026-11-28 14:36:02 UTC backstop: ok: work running, no round needed
+2026-11-28 14:46:02 UTC backstop: ok: work running, no round needed
+2026-11-28 14:56:10 UTC backstop: ok: work running, no round needed
+2026-11-28 15:06:13 UTC backstop: ok: work running, no round needed
+2026-11-28 15:16:38 UTC backstop: ok: work running, no round needed
+2026-11-28 15:26:40 UTC backstop: ok: work running, no round needed
+2026-11-28 15:36:40 UTC backstop: ok: work running, no round needed
+2026-11-28 15:46:40 UTC backstop: ok: work running, no round needed
+2026-11-28 15:56:40 UTC backstop: ok: work running, no round needed
+2026-11-28 16:06:40 UTC backstop: ok: work running, no round needed
+2026-11-28 16:12:48 UTC watcher fired: runs/t9loop/sitl/t9-shakedown-4/DONE exists
+2026-11-28 16:12:48 UTC start_round (watcher: t9-shakedown-4 finished (runs/t9loop/sitl/t9-shakedown-4/DONE)): started tmux session t9round-1128-161248
+2026-11-28 16:12:48 UTC round start (watcher: t9-shakedown-4 finished (runs/t9loop/sitl/t9-shakedown-4/DONE)), log runs/t9loop/rounds/round_1128-161248.log
+2026-11-28 16:16:40 UTC backstop: a round is running (busy=1, unread: t9-shakedown-4)
+2026-11-28 16:25:24 UTC watcher fired: runs/swap_plans/rev2_lb/DONE exists
+2026-11-28 16:25:24 UTC start_round (watcher: rev2_lb finished (runs/swap_plans/rev2_lb/DONE)): a round is already running
+2026-11-28 16:25:41 UTC after_search: no complete verified schedule in rev2_lb; b010 NOT started from it
+2026-11-28 16:26:58 UTC backstop: a round is running (busy=1, unread: rev2_lb t9-shakedown-4)
+2026-11-28 16:30:20 UTC watcher armed: rev2_ma waits for runs/swap_plans/rev2_ma/DONE (pid 356808)
+2026-11-28 16:30:26 UTC watcher armed: rev2_mb waits for runs/swap_plans/rev2_mb/DONE (pid 356875)
+2026-11-28 16:35:39 UTC round 161248: shakedown-4 READ (FAIL, RTF 0.09, 4 COMMAND), rev2_lb READ (0/88), rev2_lc stopped+READ (0/80); fixes T9-105/106/107, 473 tests; searches rev2_ma (V +-120) + rev2_mb (+-100) started 16:30 UTC, watchers watch-rev2_ma/mb alive, after-rev2_ma/mb arm b010; round ends
+2026-11-28 16:36:19 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-161248.log
+2026-11-28 16:37:00 UTC backstop: ok: work running, no round needed
+2026-11-28 16:47:06 UTC backstop: ok: work running, no round needed
+2026-11-28 16:57:10 UTC backstop: ok: work running, no round needed
+2026-11-28 17:07:10 UTC backstop: ok: work running, no round needed
+2026-11-28 17:17:10 UTC backstop: ok: work running, no round needed
+2026-11-28 17:27:10 UTC backstop: ok: work running, no round needed
+2026-11-28 17:37:10 UTC backstop: ok: work running, no round needed
+2026-11-28 17:47:18 UTC backstop: ok: work running, no round needed
+2026-11-28 17:50:22 UTC manual (owner): searches rev2_ma (14/84, 0 ok) and rev2_mb (8/48, 0 ok) stopped by hand, all at relay 3 = lane_ahead rule (T9-99); interactive session holds round.lock (tmux t9-manual)
+2026-11-28 17:57:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:03:26 UTC watcher armed: r001 waits for runs/t9_batches/r001/DONE (pid 368563)
+2026-11-28 18:03:34 UTC manual: replay library built (40 cases); r001 = baseline quick replay on current code, 16 procs, tmux batch-r001, watcher watch-r001 pid 368563 checked alive; backstop next in 4 min
+2026-11-28 18:07:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:17:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:27:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:37:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:48:01 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:58:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 18:59:39 UTC xreview start, log runs/t9loop/rounds/xreview_1128-185939.log
+2026-11-28T19:00Z xreview: T9X has only AGENTS.md (fc9da79) + draft PR #28, no T9X.md yet; nothing new to take; started Findings / From-the-other-team sections in T9.md (5ef8191)
+2026-11-28 19:00:57 UTC xreview end (rc 0)
+2026-11-28 19:08:05 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 19:13:04 UTC watcher armed: rev2_na waits for runs/swap_plans/rev2_na/DONE (pid 379440)
+2026-11-28 19:18:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 19:21:45 UTC watcher armed: rev2_nb waits for runs/swap_plans/rev2_nb/DONE (pid 380969)
+2026-11-28 19:22:05 UTC manual: rev2_na stopped (superseded); search rev2_nb started (T9-109 hold, T9-111/112 measured timings), watcher + after_search b010 armed
+2026-11-28 19:28:35 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 19:34:26 UTC watcher fired: runs/t9_batches/r001/DONE exists
+2026-11-28 19:34:26 UTC start_round (watcher: r001 finished (runs/t9_batches/r001/DONE)): a round is already running
+2026-11-28 19:36:26 UTC watcher armed: r002 waits for runs/t9_batches/r002/DONE (pid 382503)
+2026-11-28 19:38:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 19:42:04 UTC manual session: round lock released; work queued: search rev2_nb (watch-rev2_nb, after-rev2_nb -> b010), replay r002 (watch-r002); headless rounds may start again
+2026-11-28 19:48:40 UTC backstop: ok: work running, no round needed
+2026-11-28 19:58:40 UTC backstop: ok: work running, no round needed
+2026-11-28 19:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1128-195940.log
+2026-11-28T19:59Z xreview: T9X 7 set-up commits (x001 replay, xp001 search at +-120 m, camera-free guard, timers), no results yet; took dry-health missing-measurement check; warned them their branch lacks T9-111..113; no new Manager review
+2026-11-28 20:00:54 UTC xreview end (rc 0)
+2026-11-28 20:08:40 UTC backstop: ok: work running, no round needed
+2026-11-28 20:18:40 UTC backstop: ok: work running, no round needed
+2026-11-28 20:29:04 UTC backstop: ok: work running, no round needed
+2026-11-28 20:39:10 UTC backstop: ok: work running, no round needed
+2026-11-28 20:42:16 UTC watcher fired: runs/swap_plans/rev2_nb/DONE exists
+2026-11-28 20:42:16 UTC start_round (watcher: rev2_nb finished (runs/swap_plans/rev2_nb/DONE)): started tmux session t9round-1128-204216
+2026-11-28 20:42:16 UTC after_search: no complete verified schedule in rev2_nb; b010 NOT started from it
+2026-11-28 20:42:16 UTC round start (watcher: rev2_nb finished (runs/swap_plans/rev2_nb/DONE)), log runs/t9loop/rounds/round_1128-204216.log
+2026-11-28 20:44:09 UTC watcher armed: rev2_nc waits for runs/swap_plans/rev2_nc/DONE (pid 391917)
+2026-11-28 20:49:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 20:58:07 UTC watcher armed: rev2_nd waits for runs/swap_plans/rev2_nd/DONE (pid 393695)
+2026-11-28 20:59:31 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 20:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1128-205940.log
+2026-11-28 21:00:43 UTC xreview: T9X xp001 found 3/12 complete plans at 120 m / 49 s gap (old timings, no T9-111..113), x002 flying, x001 36/36 fail; idea to take: try gap 49 on our code; pushed 2055487
+2026-11-28 21:00:53 UTC xreview end (rc 0)
+2026-11-28 21:06:57 UTC watcher fired: runs/t9_batches/r002/DONE exists
+2026-11-28 21:06:57 UTC start_round (watcher: r002 finished (runs/t9_batches/r002/DONE)): a round is already running
+2026-11-28 21:09:38 UTC backstop: a round is running (busy=1, unread: r002)
+2026-11-28 21:11:50 UTC watcher armed: r003 waits for runs/t9_batches/r003/DONE (pid 395961)
+2026-11-28 21:19:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 21:21:50 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-204216.log
+2026-11-28 21:29:40 UTC backstop: ok: work running, no round needed
+2026-11-28 21:39:40 UTC backstop: ok: work running, no round needed
+2026-11-28 21:42:39 UTC watcher fired: runs/swap_plans/rev2_nc/DONE exists
+2026-11-28 21:42:39 UTC start_round (watcher: rev2_nc finished (runs/swap_plans/rev2_nc/DONE)): started tmux session t9round-1128-214239
+2026-11-28 21:42:39 UTC round start (watcher: rev2_nc finished (runs/swap_plans/rev2_nc/DONE)), log runs/t9loop/rounds/round_1128-214239.log
+2026-11-28 21:42:39 UTC after_search: no complete verified schedule in rev2_nc; b010 NOT started from it
+2026-11-28 21:44:09 UTC watcher armed: rev2_ne waits for runs/swap_plans/rev2_ne/DONE (pid 399398)
+2026-11-28 21:44:15 UTC watcher armed: rev2_nf waits for runs/swap_plans/rev2_nf/DONE (pid 399459)
+2026-11-28 21:45:26 UTC round 03:12 IST: rev2_nc READ 0/42; started rev2_ne (gap 47/49) + rev2_nf (far_first 2), both V +-120, watchers + after_search armed (T9-118)
+2026-11-28 21:46:05 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-214239.log
+2026-11-28 21:49:47 UTC backstop: ok: work running, no round needed
+2026-11-28 21:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1128-215940.log
+2026-11-28 21:59:48 UTC backstop: ok: work running, no round needed
+2026-11-28T22:00Z xreview: T9X x002 0/10 (all stop at job 17, drone 0 stuck in approach wait = spare supply, same wall as our rev2_nc); a79b75c own disarm timeout; findings +rev2_nc/T9-117/T9-118; no new Manager review
+2026-11-28 22:00:43 UTC xreview end (rc 0)
+2026-11-28 22:09:58 UTC backstop: ok: work running, no round needed
+2026-11-28 22:20:02 UTC backstop: ok: work running, no round needed
+2026-11-28 22:29:50 UTC watcher fired: runs/t9_batches/r003/DONE exists
+2026-11-28 22:29:50 UTC start_round (watcher: r003 finished (runs/t9_batches/r003/DONE)): started tmux session t9round-1128-222950
+2026-11-28 22:29:50 UTC round start (watcher: r003 finished (runs/t9_batches/r003/DONE)), log runs/t9loop/rounds/round_1128-222950.log
+2026-11-28 22:30:02 UTC backstop: a round is running (busy=1, unread: r003)
+2026-11-28 22:34:59 UTC watcher armed: b010 waits for runs/t9_batches/b010/DONE (pid 403782)
+2026-11-28 22:35:38 UTC round 03:59 IST: b010 started by hand on rev2_ne/ok_11_47_2.json (V +-120, gap 47, 10 seeds, procs 10); watch-b010 pid 403782 alive; rev2_nf stopped (T9-119)
+2026-11-28 22:39:26 UTC watcher armed: rev2_ng waits for runs/swap_plans/rev2_ng/DONE (pid 405230)
+2026-11-28 22:39:33 UTC round 03:59 IST: search rev2_ng (V +-120, gaps 47/49, seeds 14-37, 8 procs) waits for rev2_nd/DONE then starts; watch-rev2_ng pid 405230 alive
+2026-11-28 22:40:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-28 22:40:28 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-222950.log
+2026-11-28 22:47:38 UTC watcher fired: runs/swap_plans/rev2_nd/DONE exists
+2026-11-28 22:47:38 UTC start_round (watcher: rev2_nd finished (runs/swap_plans/rev2_nd/DONE)): started tmux session t9round-1128-224738
+2026-11-28 22:47:38 UTC round start (watcher: rev2_nd finished (runs/swap_plans/rev2_nd/DONE)), log runs/t9loop/rounds/round_1128-224738.log
+2026-11-28 22:47:38 UTC after_search: no complete verified schedule in rev2_nd; b010 NOT started from it
+2026-11-28 22:48:49 UTC round 04:17 IST: rev2_nd read (0/42), rev2_ng running, watchers b010/rev2_ne/rev2_ng alive, no code change (T9-120)
+2026-11-28 22:48:59 UTC round end (rc 0), log runs/t9loop/rounds/round_1128-224738.log
+2026-11-28 22:50:10 UTC backstop: ok: work running, no round needed
+2026-11-28 22:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1128-225940.log
+2026-11-28 23:00:10 UTC backstop: ok: work running, no round needed
+2026-11-28T23:00:23Z xreview: T9X 8ff9d23 report-only (x002 s4 wait timestamps 1066-1481 s), no code to take; findings updated: rev2_ne first complete plan (gap 47) flying in b010, rev2_nd/nf dead ends, T9-117 confirmed by r003
+2026-11-28 23:00:33 UTC xreview end (rc 0)
+2026-11-28 23:10:22 UTC backstop: ok: work running, no round needed
+2026-11-28 23:20:38 UTC backstop: ok: work running, no round needed
+2026-11-28 23:24:40 UTC watcher fired: runs/swap_plans/rev2_ne/DONE exists
+2026-11-28 23:24:40 UTC start_round (watcher: rev2_ne finished (runs/swap_plans/rev2_ne/DONE)): started tmux session t9round-1128-232440
+2026-11-28 23:24:40 UTC round start (watcher: rev2_ne finished (runs/swap_plans/rev2_ne/DONE)), log runs/t9loop/rounds/round_1128-232440.log
+2026-11-28 23:24:40 UTC after_search: rev2_ne has a plan (runs/swap_plans/rev2_ne/ok_11_47_2.json) but b010 was already started from another search
+2026-11-28 23:30:40 UTC backstop: a round is running (busy=1, unread: rev2_ne)
+2026-11-28 23:33:59 UTC watcher fired: runs/t9_batches/b010/DONE exists
+2026-11-28 23:33:59 UTC start_round (watcher: b010 finished (runs/t9_batches/b010/DONE)): a round is already running
+2026-11-28 23:34:40 UTC watcher armed: b011 waits for runs/t9_batches/b011/DONE (pid 409846)
+2026-11-28 23:34:41 UTC round end (rc 1), log runs/t9loop/rounds/round_1128-232440.log
+2026-11-28 23:40:40 UTC backstop: ok: work running, no round needed
+2026-11-28 23:50:40 UTC backstop: ok: work running, no round needed
+2026-11-28 23:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1128-235940.log
+2026-11-28 23:59:44 UTC xreview end (rc 1)
+2026-11-29 00:00:40 UTC backstop: ok: work running, no round needed
+2026-11-29 00:10:40 UTC backstop: ok: work running, no round needed
+2026-11-29 00:20:45 UTC backstop: ok: work running, no round needed
+2026-11-29 00:31:08 UTC backstop: ok: work running, no round needed
+2026-11-29 00:41:10 UTC backstop: ok: work running, no round needed
+2026-11-29 00:47:40 UTC watcher fired: runs/t9_batches/b011/DONE exists
+2026-11-29 00:47:40 UTC start_round (watcher: b011 finished (runs/t9_batches/b011/DONE)): started tmux session t9round-1129-004740
+2026-11-29 00:47:40 UTC round start (watcher: b011 finished (runs/t9_batches/b011/DONE)), log runs/t9loop/rounds/round_1129-004740.log
+2026-11-29 00:51:18 UTC backstop: a round is running (busy=1, unread: b011)
+2026-11-29 00:54:20 UTC watcher armed: b012 waits for runs/t9_batches/b012/DONE (pid 416403)
+2026-11-29 00:54:31 UTC watcher armed: r004 waits for runs/t9_batches/r004/DONE (pid 417339)
+2026-11-29 00:55:31 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-004740.log
+2026-11-29 00:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-005940.log
+2026-11-29T01:00:45Z xreview: T9X 5 new commits (x003 done 0/10; 1ac6024 adds relay-slide velocity term, candidate for us; their x002 pad block confirms our T9-121); findings list updated with T9-121..123
+2026-11-29 01:00:55 UTC xreview end (rc 0)
+2026-11-29 01:01:25 UTC backstop: finished but unread: rev2_ng -> starting a round
+2026-11-29 01:01:25 UTC start_round (backstop: finished but not read yet: rev2_ng): started tmux session t9round-1129-010125
+2026-11-29 01:01:25 UTC round start (backstop: finished but not read yet: rev2_ng), log runs/t9loop/rounds/round_1129-010125.log
+2026-11-29 01:01:27 UTC watcher fired: runs/swap_plans/rev2_ng/DONE exists
+2026-11-29 01:01:27 UTC start_round (watcher: rev2_ng finished (runs/swap_plans/rev2_ng/DONE)): a round is already running
+2026-11-29 01:02:44 UTC watcher armed: rev2_nh waits for runs/swap_plans/rev2_nh/DONE (pid 418725)
+2026-11-29 01:03:53 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-010125.log
+2026-11-29 01:11:27 UTC backstop: ok: work running, no round needed
+2026-11-29 01:21:38 UTC backstop: ok: work running, no round needed
+2026-11-29 01:31:40 UTC backstop: ok: work running, no round needed
+2026-11-29 01:41:40 UTC backstop: ok: work running, no round needed
+2026-11-29 01:51:40 UTC backstop: ok: work running, no round needed
+2026-11-29 01:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-015940.log
+2026-11-29T02:00:29Z xreview: T9X 4531026 read (x004 13/50: slide term 1ac6024 mixed, s7 better, s2/s5 worse, 10.155 m/s cmd; not taken); rev2_ng 0/48 + rev2_nh added to Findings; pushed 86b2b60
+2026-11-29 02:00:38 UTC xreview end (rc 0)
+2026-11-29 02:01:40 UTC backstop: ok: work running, no round needed
+2026-11-29 02:07:20 UTC watcher fired: runs/t9_batches/b012/DONE exists
+2026-11-29 02:07:20 UTC start_round (watcher: b012 finished (runs/t9_batches/b012/DONE)): started tmux session t9round-1129-020720
+2026-11-29 02:07:20 UTC round start (watcher: b012 finished (runs/t9_batches/b012/DONE)), log runs/t9loop/rounds/round_1129-020720.log
+2026-11-29 02:11:40 UTC backstop: a round is running (busy=1, unread: b012)
+2026-11-29 02:13:24 UTC watcher armed: b013 waits for runs/t9_batches/b013/DONE (pid 425282)
+2026-11-29 02:21:16 UTC watcher armed: b014 waits for runs/t9_batches/b014/DONE (pid 427510)
+2026-11-29 02:22:00 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 02:22:33 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-020720.log
+2026-11-29 02:32:01 UTC backstop: ok: work running, no round needed
+2026-11-29 02:42:01 UTC backstop: ok: work running, no round needed
+2026-11-29 02:52:01 UTC backstop: ok: work running, no round needed
+2026-11-29 02:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-025940.log
+2026-11-29T03:00:29Z xreview: T9X 73e09a9 report only; x004 x002_s4 still 16/31 handovers at 4000 s (slide term no help on full mission); nothing taken; findings added T9-125/125b/126 and rev2_nh dead end; no new Manager review
+2026-11-29 03:00:40 UTC xreview end (rc 0)
+2026-11-29 03:02:02 UTC backstop: ok: work running, no round needed
+2026-11-29 03:12:02 UTC backstop: ok: work running, no round needed
+2026-11-29 03:22:10 UTC backstop: ok: work running, no round needed
+2026-11-29 03:31:16 UTC watcher fired: runs/t9_batches/b014/DONE exists
+2026-11-29 03:31:16 UTC start_round (watcher: b014 finished (runs/t9_batches/b014/DONE)): started tmux session t9round-1129-033116
+2026-11-29 03:31:16 UTC round start (watcher: b014 finished (runs/t9_batches/b014/DONE)), log runs/t9loop/rounds/round_1129-033116.log
+2026-11-29 03:32:38 UTC backstop: a round is running (busy=1, unread: b014)
+2026-11-29 03:42:40 UTC backstop: a round is running (busy=1, unread: b014)
+2026-11-29 03:44:30 UTC watcher armed: b015 waits for runs/t9_batches/b015/DONE (pid 436262)
+2026-11-29 03:45:50 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-033116.log
+2026-11-29 03:52:40 UTC backstop: ok: work running, no round needed
+2026-11-29 03:57:45 UTC watcher fired: runs/swap_plans/rev2_nh/DONE exists
+2026-11-29 03:57:45 UTC start_round (watcher: rev2_nh finished (runs/swap_plans/rev2_nh/DONE)): started tmux session t9round-1129-035745
+2026-11-29 03:57:45 UTC round start (watcher: rev2_nh finished (runs/swap_plans/rev2_nh/DONE)), log runs/t9loop/rounds/round_1129-035745.log
+2026-11-29 03:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-035940.log
+2026-11-29T04:00Z xreview: T9X x004 slide term dead end (reverted 76be985); take their governor 3D cap on re-anchor; findings updated with b014 T9-127..130
+2026-11-29 04:00:29 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-035745.log
+2026-11-29 04:00:33 UTC xreview end (rc 0)
+2026-11-29 04:02:40 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:02:40 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-040240
+2026-11-29 04:02:40 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-040240.log
+2026-11-29 04:02:43 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-040240.log
+2026-11-29 04:12:40 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:12:40 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-041240
+2026-11-29 04:12:40 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-041240.log
+2026-11-29 04:12:43 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-041240.log
+2026-11-29 04:22:41 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:22:41 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-042241
+2026-11-29 04:22:41 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-042241.log
+2026-11-29 04:22:43 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-042241.log
+2026-11-29 04:32:47 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:32:47 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-043247
+2026-11-29 04:32:47 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-043247.log
+2026-11-29 04:32:50 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-043247.log
+2026-11-29 04:43:08 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:43:08 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-044308
+2026-11-29 04:43:08 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-044308.log
+2026-11-29 04:43:10 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-044308.log
+2026-11-29 04:53:10 UTC backstop: finished but unread: rev2_nh -> starting a round
+2026-11-29 04:53:10 UTC start_round (backstop: finished but not read yet: rev2_nh): started tmux session t9round-1129-045310
+2026-11-29 04:53:10 UTC round start (backstop: finished but not read yet: rev2_nh), log runs/t9loop/rounds/round_1129-045310.log
+2026-11-29 04:53:12 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-045310.log
+2026-11-29 04:54:30 UTC watcher fired: runs/t9_batches/b015/DONE exists
+2026-11-29 04:54:30 UTC start_round (watcher: b015 finished (runs/t9_batches/b015/DONE)): started tmux session t9round-1129-045430
+2026-11-29 04:54:30 UTC round start (watcher: b015 finished (runs/t9_batches/b015/DONE)), log runs/t9loop/rounds/round_1129-045430.log
+2026-11-29 04:54:32 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-045430.log
+2026-11-29 04:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-045940.log
+2026-11-29 04:59:42 UTC xreview end (rc 1)
+2026-11-29 05:03:10 UTC backstop: finished but unread: b015 rev2_nh -> starting a round
+2026-11-29 05:03:10 UTC start_round (backstop: finished but not read yet: b015 rev2_nh): started tmux session t9round-1129-050310
+2026-11-29 05:03:10 UTC round start (backstop: finished but not read yet: b015 rev2_nh), log runs/t9loop/rounds/round_1129-050310.log
+2026-11-29 05:03:12 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-050310.log
+2026-11-29 05:13:10 UTC backstop: finished but unread: b015 rev2_nh -> starting a round
+2026-11-29 05:13:10 UTC start_round (backstop: finished but not read yet: b015 rev2_nh): started tmux session t9round-1129-051310
+2026-11-29 05:13:10 UTC round start (backstop: finished but not read yet: b015 rev2_nh), log runs/t9loop/rounds/round_1129-051310.log
+2026-11-29 05:13:12 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-051310.log
+2026-11-29 05:23:31 UTC backstop: finished but unread: b015 rev2_nh -> starting a round
+2026-11-29 05:23:31 UTC start_round (backstop: finished but not read yet: b015 rev2_nh): started tmux session t9round-1129-052331
+2026-11-29 05:23:31 UTC round start (backstop: finished but not read yet: b015 rev2_nh), log runs/t9loop/rounds/round_1129-052331.log
+2026-11-29 05:23:33 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-052331.log
+2026-11-29 05:33:34 UTC backstop: finished but unread: b015 rev2_nh -> starting a round
+2026-11-29 05:33:34 UTC start_round (backstop: finished but not read yet: b015 rev2_nh): started tmux session t9round-1129-053334
+2026-11-29 05:33:34 UTC round start (backstop: finished but not read yet: b015 rev2_nh), log runs/t9loop/rounds/round_1129-053334.log
+2026-11-29 05:33:37 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-053334.log
+2026-11-29 05:43:38 UTC backstop: finished but unread: b015 rev2_nh -> starting a round
+2026-11-29 05:43:38 UTC start_round (backstop: finished but not read yet: b015 rev2_nh): started tmux session t9round-1129-054338
+2026-11-29 05:43:38 UTC round start (backstop: finished but not read yet: b015 rev2_nh), log runs/t9loop/rounds/round_1129-054338.log
+2026-11-29 05:53:39 UTC backstop: a round is running (busy=1, unread: b015 rev2_nh)
+2026-11-29 05:57:15 UTC watcher armed: b016 waits for runs/t9_batches/b016/DONE (pid 450334)
+2026-11-29 05:58:38 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-054338.log
+2026-11-29 05:59:21 UTC interactive session took the round lock (Review 8 / D63 work)
+2026-11-29 05:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-055940.log
+2026-11-29 06:00:45 UTC xreview: T9X x005 speed cap OK but still 0/10; their 30663ae pad fix = our T9-121; nothing new taken; findings T9-131..134 added (dd36332)
+2026-11-29 06:00:59 UTC xreview end (rc 0)
+2026-11-29 06:03:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 06:11:56 UTC watcher armed: e001 waits for runs/t9_batches/e001/DONE (pid 452870)
+2026-11-29 06:13:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 06:23:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 06:29:05 UTC interactive: e001 stopped (GCS end-phase log bug, fixed); e002 started (D63 shakedown, 4 seeds, mission end ~906 s); watcher armed
+2026-11-29 06:29:05 UTC watcher armed: e002 waits for runs/t9_batches/e002/DONE (pid 455526)
+2026-11-29 06:33:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 06:43:44 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 06:45:17 UTC interactive: e002 stopped (GCS 'formation' name clash, fixed); e003 started; watcher armed
+2026-11-29 06:45:17 UTC watcher armed: e003 waits for runs/t9_batches/e003/DONE (pid 457997)
+2026-11-29 06:48:03 UTC watcher fired: runs/t9_batches/r004/DONE exists
+2026-11-29 06:48:03 UTC start_round (watcher: r004 finished (runs/t9_batches/r004/DONE)): a round is already running
+2026-11-29 06:53:45 UTC backstop: a round is running (busy=1, unread: r004)
+2026-11-29 06:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-065940.log
+2026-11-29 07:00:48 UTC xreview: T9X 10 D63 commits read (reserved end pads, one-at-a-time relay strip move with path check, held return pads); no code taken; findings updated (D63, c501a3e/dd78d42 crashes, timing feedback 47ebb77); pushed 41c7735
+2026-11-29 07:01:02 UTC xreview end (rc 0)
+2026-11-29 07:04:01 UTC backstop: a round is running (busy=1, unread: r004)
+2026-11-29 07:07:15 UTC watcher fired: runs/t9_batches/b016/DONE exists
+2026-11-29 07:07:15 UTC start_round (watcher: b016 finished (runs/t9_batches/b016/DONE)): a round is already running
+2026-11-29 07:07:38 UTC search rev2_tf started (timing feedback: column_ops + home_extra_s 30; rev2_ne settings, gaps 47/49, seeds 0-11, 12 procs); watcher armed
+2026-11-29 07:07:38 UTC watcher armed: rev2_tf waits for runs/swap_plans/rev2_tf/DONE (pid 462141)
+2026-11-29 07:10:42 UTC interactive: e003 stopped (superseded); e004 started; search rev2_tf restarted via py.sh (first start failed: no repo on the path)
+2026-11-29 07:10:42 UTC watcher armed: e004 waits for runs/t9_batches/e004/DONE (pid 462719)
+2026-11-29 07:14:02 UTC backstop: a round is running (busy=1, unread: b016 r004)
+2026-11-29 07:24:02 UTC backstop: a round is running (busy=1, unread: b016 r004)
+2026-11-29 07:34:10 UTC backstop: a round is running (busy=1, unread: b016 r004)
+2026-11-29 07:44:10 UTC backstop: a round is running (busy=1, unread: b016 r004)
+2026-11-29 07:50:42 UTC watcher fired: runs/t9_batches/e004/DONE exists
+2026-11-29 07:50:42 UTC start_round (watcher: e004 finished (runs/t9_batches/e004/DONE)): a round is already running
+2026-11-29 07:51:08 UTC watcher fired: runs/swap_plans/rev2_tf/DONE exists
+2026-11-29 07:51:08 UTC start_round (watcher: rev2_tf finished (runs/swap_plans/rev2_tf/DONE)): a round is already running
+2026-11-29 07:53:30 UTC interactive: e004 READ (4/4 everyone landed after the end; s1/s3 via the wave time-out; fixed); e005 started; watcher armed
+2026-11-29 07:53:30 UTC watcher armed: e005 waits for runs/t9_batches/e005/DONE (pid 467304)
+2026-11-29 07:53:52 UTC watcher armed: rev2_tg waits for runs/swap_plans/rev2_tg/DONE (pid 467764)
+2026-11-29 07:53:52 UTC interactive: rev2_tf READ (0/24: first-round handovers no longer fit with column_ops+leave+home_extra); rev2_tg (column_ops, no leave, no home_extra) and rev2_th (home_extra 30 only) started, 6 procs each; watchers armed
+2026-11-29 07:53:52 UTC watcher armed: rev2_th waits for runs/swap_plans/rev2_th/DONE (pid 467776)
+2026-11-29 07:54:10 UTC backstop: a round is running (busy=1, unread: b016 r004)
+2026-11-29 07:54:32 UTC interactive session released the round lock
+2026-11-29 07:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-075940.log
+2026-11-29T07:59Z xreview: T9X no new commits since 62d0ef7, no new Manager review (nothing new); our Findings now list e004 4/4 landed after the end and rev2_tf 0/24
+2026-11-29 08:00:38 UTC xreview end (rc 0)
+2026-11-29 08:04:10 UTC backstop: finished but unread: b016 r004 -> starting a round
+2026-11-29 08:04:10 UTC start_round (backstop: finished but not read yet: b016 r004): started tmux session t9round-1129-080410
+2026-11-29 08:04:10 UTC round start (backstop: finished but not read yet: b016 r004), log runs/t9loop/rounds/round_1129-080410.log
+2026-11-29 08:05:07 UTC watcher armed: r005 waits for runs/t9_batches/r005/DONE (pid 469153)
+2026-11-29 08:11:13 UTC watcher armed: r005 waits for runs/t9_batches/r005/DONE (pid 470779)
+2026-11-29 08:11:39 UTC watcher armed: b017 waits for runs/t9_batches/b017/DONE (pid 471577)
+2026-11-29 08:12:26 UTC round: b016+r004 READ; T9-140 (column check 23.5 m, column_ops off); rev2_tg/th stopped (0 complete); b017 + r005 started, watchers armed (pids 471577, 470779)
+2026-11-29 08:12:42 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-080410.log
+2026-11-29 08:14:31 UTC backstop: ok: work running, no round needed
+2026-11-29 08:24:38 UTC backstop: ok: work running, no round needed
+2026-11-29 08:34:40 UTC backstop: ok: work running, no round needed
+2026-11-29 08:44:40 UTC backstop: ok: work running, no round needed
+2026-11-29 08:54:00 UTC watcher fired: runs/t9_batches/e005/DONE exists
+2026-11-29 08:54:00 UTC start_round (watcher: e005 finished (runs/t9_batches/e005/DONE)): started tmux session t9round-1129-085400
+2026-11-29 08:54:00 UTC round start (watcher: e005 finished (runs/t9_batches/e005/DONE)), log runs/t9loop/rounds/round_1129-085400.log
+2026-11-29 08:54:40 UTC backstop: a round is running (busy=1, unread: e005)
+2026-11-29 08:56:08 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-085400.log
+2026-11-29 08:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-085940.log
+2026-11-29T09:00Z xreview: T9X no new commits since 62d0ef7; new Manager review D64/Review 9 noted; findings top = T9-140 (23.5 m column check) + rev2_tg/th dead ends
+2026-11-29 09:00:30 UTC xreview end (rc 0)
+2026-11-29 09:04:40 UTC backstop: a round is running (busy=1, unread: e005)
+2026-11-29 09:14:58 UTC backstop: a round is running (busy=1, unread: e005)
+2026-11-29 09:22:09 UTC watcher fired: runs/t9_batches/b017/DONE exists
+2026-11-29 09:22:09 UTC start_round (watcher: b017 finished (runs/t9_batches/b017/DONE)): a round is already running
+2026-11-29 09:22:17 UTC interactive: e005 READ (all 4 stuck: relieved drone given its old pad by the wave re-send; fixed); e006 started; watcher armed
+2026-11-29 09:22:17 UTC watcher armed: e006 waits for runs/t9_batches/e006/DONE (pid 487006)
+2026-11-29 09:24:41 UTC interactive: rhythm sweep rhythm_a started (D64 d: G 44-60, t1 400-560, 7-11 spares, 10 procs); watcher armed
+2026-11-29 09:24:41 UTC watcher armed: rhythm_a waits for runs/swap_plans/rhythm_a/DONE (pid 487779)
+2026-11-29 09:25:10 UTC backstop: a round is running (busy=1, unread: b017)
+2026-11-29 09:33:22 UTC interactive: search rev2_ua started (D64 timings: 5 m/s climbs, 90 s swap; 9-11 spares, gaps 47/49/52, seeds 0-3, 8 procs); watcher armed
+2026-11-29 09:33:22 UTC watcher armed: rev2_ua waits for runs/swap_plans/rev2_ua/DONE (pid 489465)
+2026-11-29 09:34:13 UTC interactive session released the round lock
+2026-11-29 09:35:25 UTC backstop: ok: work running, no round needed
+2026-11-29 09:45:38 UTC backstop: ok: work running, no round needed
+2026-11-29 09:55:40 UTC backstop: ok: work running, no round needed
+2026-11-29 09:58:12 UTC watcher fired: runs/swap_plans/rhythm_a/DONE exists
+2026-11-29 09:58:12 UTC start_round (watcher: rhythm_a finished (runs/swap_plans/rhythm_a/DONE)): started tmux session t9round-1129-095812
+2026-11-29 09:58:12 UTC round start (watcher: rhythm_a finished (runs/swap_plans/rhythm_a/DONE)), log runs/t9loop/rounds/round_1129-095812.log
+2026-11-29 09:59:40 UTC xreview start, log runs/t9loop/rounds/xreview_1129-095940.log
+2026-11-29 10:00:33 UTC xreview: nothing new from T9X (no commits since 62d0ef7 06:22 UTC, PR #28 draft, no new Manager review since D64); Findings updated: rhythm_a 0 of 765 complete, T9-141, D63 fix f525ff9, b017 0 of 11; pushed a62a23d
+2026-11-29 10:00:40 UTC xreview end (rc 0)
+2026-11-29 10:05:15 UTC watcher armed: rhythm_b waits for runs/swap_plans/rhythm_b/DONE (pid 493910)
+2026-11-29 10:05:40 UTC backstop: a round is running (busy=1, unread: rhythm_a)
+2026-11-29 10:15:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 10:19:00 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-095812.log
+2026-11-29 10:22:47 UTC watcher fired: runs/t9_batches/e006/DONE exists
+2026-11-29 10:22:47 UTC start_round (watcher: e006 finished (runs/t9_batches/e006/DONE)): started tmux session t9round-1129-102247
+2026-11-29 10:22:47 UTC round start (watcher: e006 finished (runs/t9_batches/e006/DONE)), log runs/t9loop/rounds/round_1129-102247.log
+2026-11-29 10:25:40 UTC backstop: a round is running (busy=1, unread: e006)
+2026-11-29 10:25:46 UTC interactive (Fable 5.2, D66): stopped round 1129-102247 (old model; e006 read by the session), took the round lock
+2026-11-29 10:26:41 UTC xreview: nothing new (T9X 9149889, main 9aa7904); no round
+2026-11-29 10:26:42 UTC start_round (SELFTEST fable (D66)): a round is already running
+2026-11-29 10:29:20 UTC watcher armed: e007 waits for runs/t9_batches/e007/DONE (pid 498318)
+2026-11-29 10:31:39 UTC start_round (SELFTEST fable (D66)): started tmux session t9round-1129-103139
+2026-11-29 10:31:39 UTC round start (SELFTEST fable (D66)), log runs/t9loop/rounds/round_1129-103139.log
+2026-11-29 10:31:44 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-103139.log
+2026-11-29 10:36:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 10:46:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 10:56:25 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 10:59:41 UTC xreview start (new: T9X 9149889, main 9aa7904), log runs/t9loop/rounds/xreview_1129-105941.log
+2026-11-29 11:00:34 UTC xreview: T9X moved from Codex to Claude (Opus) on a new CPU node, 3 setup commits (to 9149889), x008/x010 re-queued, no results, passes still 0/0; Reviews 10-11 / D65-D66 noted; findings updated (rev2_ua and rhythm_b stopped, 0 complete); pushed f000175
+2026-11-29 11:00:41 UTC xreview end (rc 0)
+2026-11-29 11:03:58 UTC interactive: rhythm_c trial started (12 attempts: Review 9 rhythm + land_options=6, the lever found while designing)
+2026-11-29 11:06:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 11:16:40 UTC backstop: a round is running (busy=1, unread: rhythm_c)
+2026-11-29 11:26:40 UTC backstop: a round is running (busy=1, unread: rhythm_c)
+2026-11-29 11:29:48 UTC after_e007_b018: b018 started (12 seeds, current code); watcher armed
+2026-11-29 11:29:48 UTC watcher armed: b018 waits for runs/t9_batches/b018/DONE (pid 509129)
+2026-11-29 11:29:50 UTC watcher fired: runs/t9_batches/e007/DONE exists
+2026-11-29 11:29:50 UTC start_round (watcher: e007 finished (runs/t9_batches/e007/DONE)): a round is already running
+2026-11-29 11:36:40 UTC backstop: a round is running (busy=1, unread: rhythm_c)
+2026-11-29 11:46:04 UTC interactive session (Fable) released the round lock; b018 + r005 running, watchers armed
+2026-11-29 11:46:40 UTC backstop: finished but unread: rhythm_c -> starting a round
+2026-11-29 11:46:40 UTC start_round (backstop: finished but not read yet: rhythm_c): started tmux session t9round-1129-114640
+2026-11-29 11:46:40 UTC round start (backstop: finished but not read yet: rhythm_c), log runs/t9loop/rounds/round_1129-114640.log
+2026-11-29 11:57:01 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 11:59:42 UTC xreview start (new: T9X fc12a7c, main 9aa7904), log runs/t9loop/rounds/xreview_1129-115942.log
+2026-11-29 12:00:41 UTC xreview: T9X (Opus) designs d01-d28 stop at handover 9 of 13 at the pad area, same limit as ours; their x010 confirms our T9-147 battery overrun; ideas noted: 48.96 s phase-locked beat, apron look-ahead (8247307); no code taken; no new Manager review; findings section already current (17:25 IST); pushed bee26d3
+2026-11-29 12:00:49 UTC xreview end (rc 0)
+2026-11-29 12:07:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 12:17:25 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 12:27:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 12:37:40 UTC backstop: batch b018 runner (pid 509128) died with work left: restarting it
+2026-11-29 12:37:40 UTC backstop: batch r005 runner (pid 470778) died with work left: restarting it
+2026-11-29 12:37:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 12:47:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 12:50:37 UTC round 17:16 IST: rhythm_c read (0/12); DISK FULL 18:00 IST fixed by lossless gzip (T9-150), b018 + r005 restarted, watchers alive; design d14-d23 (first round 13/13, 21 placed)
+2026-11-29 12:50:59 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-114640.log
+2026-11-29 12:57:40 UTC backstop: ok: work running, no round needed
+2026-11-29 12:59:42 UTC xreview start (new: T9X 29f70fa, main 9aa7904), log runs/t9loop/rounds/xreview_1129-125942.log
+2026-11-29T13:00:23Z xreview: T9X 7 new commits (designs d29-d103, still stops at handover 9, no verify pass): pinned landing pad helps, lane spare waiting back from corridor exit (T9X-C16 f2cbde2) removes exit clash, left with two pads 21.6 m apart; we keep f2cbde2 as a candidate cherry-pick; no new Manager review; our findings section already current (18:30 entry); pushed 8f61c15
+2026-11-29 13:00:31 UTC xreview end (rc 0)
+2026-11-29 13:07:41 UTC backstop: ok: work running, no round needed
+2026-11-29 13:18:02 UTC backstop: ok: work running, no round needed
+2026-11-29 13:28:02 UTC backstop: ok: work running, no round needed
+2026-11-29 13:38:10 UTC backstop: ok: work running, no round needed
+2026-11-29 13:48:19 UTC watcher fired: runs/t9_batches/b018/DONE exists
+2026-11-29 13:48:19 UTC start_round (watcher: b018 finished (runs/t9_batches/b018/DONE)): started tmux session t9round-1129-134819
+2026-11-29 13:48:19 UTC round start (watcher: b018 finished (runs/t9_batches/b018/DONE)), log runs/t9loop/rounds/round_1129-134819.log
+2026-11-29 13:48:28 UTC backstop: a round is running (busy=1, unread: b018)
+2026-11-29 13:58:38 UTC backstop: a round is running (busy=1, unread: b018)
+2026-11-29 13:59:42 UTC xreview start (new: T9X 89170e0, main 9aa7904), log runs/t9loop/rounds/xreview_1129-135942.log
+2026-11-29 13:59:54 UTC watcher armed: b019 waits for runs/t9_batches/b019/DONE (pid 533185)
+2026-11-29 14:00:37 UTC xreview: T9X at 17 handovers placed (d258, round 1 + 4), no verify() pass; 5 new commits to 89170e0; no new Manager review; flagged: our d16 relay times 420/462/516/549 s vs relay_gap_s 60 - check next design round; findings += T9-152..154 (26aa97b)
+2026-11-29 14:00:45 UTC xreview end (rc 0)
+2026-11-29 14:08:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 14:20 UTC round 19:18 IST: b018 read (0/12 at 20 m and 19 m; every run hit the 900 s first-wave time-out); three plain end bugs fixed (T9-152..154, tests 543); b019 started + watcher 533185 alive; design d24-d36: second round complete, 28 placed (d34), stops at lane 7's third relief
+2026-11-29 14:17:30 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-134819.log
+2026-11-29 14:18:40 UTC backstop: ok: work running, no round needed
+2026-11-29 14:28:40 UTC backstop: ok: work running, no round needed
+2026-11-29 14:38:41 UTC backstop: ok: work running, no round needed
+2026-11-29 14:48:40 UTC backstop: ok: work running, no round needed
+2026-11-29 14:58:42 UTC backstop: ok: work running, no round needed
+2026-11-29 14:59:42 UTC xreview start (new: T9X f584b4e, main 9aa7904), log runs/t9loop/rounds/xreview_1129-145942.log
+2026-11-29 15:00:25 UTC xreview: T9X f584b4e read - no progress (still 17 handovers, d258; stuck on lane 7's second relief, deadline 1266 s; usage limit cost them an hour); nothing taken; no new Manager review; flagged again: relay_gap (60 s) vs our d34 relays 1/3 at 1134/1146 s unchecked; pushed 9fe7856
+2026-11-29 15:00:31 UTC xreview end (rc 0)
+2026-11-29 15:09:08 UTC backstop: ok: work running, no round needed
+2026-11-29 15:10:24 UTC watcher fired: runs/t9_batches/b019/DONE exists
+2026-11-29 15:10:24 UTC start_round (watcher: b019 finished (runs/t9_batches/b019/DONE)): started tmux session t9round-1129-151024
+2026-11-29 15:10:24 UTC round start (watcher: b019 finished (runs/t9_batches/b019/DONE)), log runs/t9loop/rounds/round_1129-151024.log
+2026-11-29 15:19:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 15:19:13 UTC watcher armed: b020 waits for runs/t9_batches/b020/DONE (pid 544718)
+2026-11-29 15:40 UTC round 20:40 IST: b019 read (0/12 at 20 m and 19 m; 3 of 12 landed everyone); two plain end bugs fixed (T9-156 climb step-down, T9-157 leaving relay waits at 49 m) + check gap T9-158, tests 549; open T9-159 (radio leash flies queued drones together), T9-160 (old-plan pad block); b020 started + watcher 544718 alive; r005 95/108 still flying; design unchanged (d34, 28 placed)
+2026-11-29 15:21:27 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-151024.log
+2026-11-29 15:29:19 UTC backstop: ok: work running, no round needed
+2026-11-29 15:39:30 UTC backstop: ok: work running, no round needed
+2026-11-29 15:49:31 UTC backstop: ok: work running, no round needed
+2026-11-29 15:59:38 UTC backstop: ok: work running, no round needed
+2026-11-29 15:59:42 UTC xreview start (new: T9X 4e0c4dc, main 9aa7904), log runs/t9loop/rounds/xreview_1129-155942.log
+2026-11-29 16:00:30 UTC xreview: T9X still 17 placed (d258), 4 new commits to 4e0c4dc (look-ahead order bug T9X-C25; lane 7 round-2 at 23.9 of 24 m), no new Manager review, nothing to take but one check of our design tool's look-ahead; finding T9-160 added; pushed 3e3e473
+2026-11-29 16:00:37 UTC xreview end (rc 0)
+2026-11-29 16:09:40 UTC backstop: ok: work running, no round needed
+2026-11-29 16:19:40 UTC backstop: ok: work running, no round needed
+2026-11-29 16:29:40 UTC backstop: ok: work running, no round needed
+2026-11-29 16:39:41 UTC backstop: ok: work running, no round needed
+2026-11-29 16:50:02 UTC backstop: ok: work running, no round needed
+2026-11-29 16:59:42 UTC xreview start (new: T9X ba237fb, main 9aa7904), log runs/t9loop/rounds/xreview_1129-165942.log
+2026-11-29 17:00:02 UTC backstop: ok: work running, no round needed
+2026-11-29 17:00:29 UTC xreview: T9X still no complete schedule (13 of round 1 + up to 16-17, d704/d258), 4 new commits to ba237fb (pad move 23.9 of 24 m, apron sides no help, seeded tail search 68 seeds failed, lane 7 first in round 2 fails on round-1 landings), no new Manager review, no code to take, two checks for our next design round; nothing new from us; pushed 1c1d4c4
+2026-11-29 17:00:30 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29T17:01Z xreview: nothing new since 1c1d4c4 (T9X newest ba237fb 16:58 UTC, no new Manager review or PR comment); 22:29 IST entry already in T9.md, no duplicate written
+2026-11-29 17:00:59 UTC xreview end (rc 0)
+2026-11-29 17:10:11 UTC backstop: ok: work running, no round needed
+2026-11-29 17:14:13 UTC watcher fired: runs/t9_batches/b020/DONE exists
+2026-11-29 17:14:13 UTC start_round (watcher: b020 finished (runs/t9_batches/b020/DONE)): started tmux session t9round-1129-171413
+2026-11-29 17:14:13 UTC round start (watcher: b020 finished (runs/t9_batches/b020/DONE)), log runs/t9loop/rounds/round_1129-171413.log
+2026-11-29 17:14:15 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 17:20:11 UTC backstop: a round is running (busy=1, unread: b020)
+2026-11-29 17:22:53 UTC watcher armed: b021 waits for runs/t9_batches/b021/DONE (pid 556513)
+2026-11-29 17:24:26 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-171413.log
+2026-11-29 17:30:11 UTC backstop: ok: work running, no round needed
+2026-11-29 17:40:38 UTC backstop: ok: work running, no round needed
+2026-11-29 17:50:40 UTC backstop: ok: work running, no round needed
+2026-11-29 17:51:16 UTC watcher fired: runs/t9_batches/r005/DONE exists
+2026-11-29 17:51:16 UTC start_round (watcher: r005 finished (runs/t9_batches/r005/DONE)): started tmux session t9round-1129-175116
+2026-11-29 17:51:16 UTC round start (watcher: r005 finished (runs/t9_batches/r005/DONE)), log runs/t9loop/rounds/round_1129-175116.log
+2026-11-29 17:51:18 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 17:52:04 UTC watcher armed: r006 waits for runs/t9_batches/r006/DONE (pid 559674)
+2026-11-29 17:52:36 UTC round r005: compare read (0/108 pass, 84 gone, 1 remains, 105 new); r006 started (148 cases, 8 procs), watcher pid 559674 checked
+2026-11-29 17:52:46 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-175116.log
+2026-11-29 17:59:42 UTC xreview start (new: T9X 5407c64, main 9aa7904), log runs/t9loop/rounds/xreview_1129-175942.log
+2026-11-29 17:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 18:00:40 UTC backstop: ok: work running, no round needed
+2026-11-29T18:00Z xreview: T9X placed round-2 S7 (+150 s off the beat, battery slack; d932 16 placed), now blocked at S5 (drones 20/10 meet 1200.2 s); nothing to take; our findings updated (b020 battery T9-147, T9-161, r005 near-miss); no new Manager review; a8466ee pushed
+2026-11-29 18:01:01 UTC xreview end (rc 0)
+2026-11-29 18:10:41 UTC backstop: ok: work running, no round needed
+2026-11-29 18:20:41 UTC backstop: ok: work running, no round needed
+2026-11-29 18:30:41 UTC backstop: ok: work running, no round needed
+2026-11-29 18:33:24 UTC watcher fired: runs/t9_batches/b021/DONE exists
+2026-11-29 18:33:24 UTC start_round (watcher: b021 finished (runs/t9_batches/b021/DONE)): started tmux session t9round-1129-183324
+2026-11-29 18:33:24 UTC round start (watcher: b021 finished (runs/t9_batches/b021/DONE)), log runs/t9loop/rounds/round_1129-183324.log
+2026-11-29 18:33:26 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 18:40:41 UTC backstop: a round is running (busy=1, unread: b021)
+2026-11-29 18:42:29 UTC watcher armed: b022 waits for runs/t9_batches/b022/DONE (pid 566142)
+2026-11-29 18:43:55 UTC round end (rc 0), log runs/t9loop/rounds/round_1129-183324.log
+2026-11-29 18:51:07 UTC backstop: ok: work running, no round needed
+2026-11-29 18:59:42 UTC xreview start (new: T9X e063890, main 9aa7904), log runs/t9loop/rounds/xreview_1129-185942.log
+2026-11-29 18:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29T19:00Z xreview: T9X 4 new design commits read (C33-C36, best 18 placed d1351, stops at round-2 R1 no pad); nothing to take; our findings updated with T9-162 dead end and lane 8 pad clash; no new Manager review; pushed 7f7fdd3
+2026-11-29 19:00:53 UTC xreview end (rc 0)
+2026-11-29 19:01:11 UTC backstop: ok: work running, no round needed
+2026-11-29 19:11:11 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 19:21:37 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 19:31:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 19:41:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 19:51:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 19:54:29 UTC watcher fired: runs/t9_batches/b022/DONE exists
+2026-11-29 19:54:29 UTC start_round (watcher: b022 finished (runs/t9_batches/b022/DONE)): a round is already running
+2026-11-29 19:59:42 UTC xreview start (new: T9X fedaf65, main 9aa7904), log runs/t9loop/rounds/xreview_1129-195942.log
+2026-11-29 19:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29T20:00Z xreview: T9X best 22 placed (d1390), C37 deadline shift via spare choice, blocked on apron pads from ~1380 s; no new review; our findings add T9-164 + tail-patch dead end (0c44a0f)
+2026-11-29 20:00:41 UTC xreview end (rc 0)
+2026-11-29 20:01:40 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:11:41 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:22:00 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:32:01 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:42:02 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:52:02 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 20:59:42 UTC xreview start (new: T9X 66bfc66, main 9aa7904), log runs/t9loop/rounds/xreview_1129-205942.log
+2026-11-29 20:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 21:00:40 UTC xreview: T9X at 24 placed (d1520/d1555, C38-C39), no verify pass, no new Manager review or PR comments; ideas noted for our third round, no code taken (a9071a2)
+2026-11-29 21:00:42 UTC xreview end (rc 0)
+2026-11-29 21:02:11 UTC backstop: a round is running (busy=1, unread: b022)
+2026-11-29 21:12:26 UTC backstop: finished but unread: b022 -> starting a round
+2026-11-29 21:12:26 UTC start_round (backstop: finished but not read yet: b022): started tmux session t9round-1129-211226
+2026-11-29 21:12:26 UTC round start (backstop: finished but not read yet: b022), log runs/t9loop/rounds/round_1129-211226.log
+2026-11-29 21:12:28 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 21:22:28 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 21:32:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 21:42:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 21:52:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 21:59:42 UTC xreview start (new: T9X 7fa35c2, main 9aa7904), log runs/t9loop/rounds/xreview_1129-215942.log
+2026-11-29 21:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29T22:02Z xreview: T9X 25 placed (d1761, only R2 S8 left; apron is one queue, early spare launch), nothing flown; our findings +d42 30/33 launch-slot wall, b022 relay-loss cause; no new Manager review; b92758a
+2026-11-29 22:01:16 UTC xreview end (rc 0)
+2026-11-29 22:02:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:12:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:22:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:32:57 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:43:11 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:53:25 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 22:59:42 UTC xreview start (new: T9X dc6df71, main 9aa7904), log runs/t9loop/rounds/xreview_1129-225942.log
+2026-11-29 22:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-29 23:03 UTC xreview: T9X 857ccbb + dc6df71 read (best still 25, d1761; lanes 8/3/1 in 75 s do not fit; early take-off to the furthest lane), no new Manager review, no code taken
+2026-11-29 23:01 UTC xreview: time correction - the xreview line above was written at 23:00 UTC, not 23:03; commit 63053469 pushed
+2026-11-29 23:00:46 UTC xreview end (rc 0)
+2026-11-29 23:03:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 23:13:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 23:23:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 23:25:08 UTC round end (rc 1), log runs/t9loop/rounds/round_1129-211226.log
+2026-11-29 23:33:40 UTC backstop: ok: work running, no round needed
+2026-11-29 23:43:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 23:54:01 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-29 23:59:42 UTC xreview start (new: T9X 39425fb, main 9aa7904), log runs/t9loop/rounds/xreview_1129-235942.log
+2026-11-29 23:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 00:01 UTC xreview: T9X c7a7526 + 39425fb read (best still 25, d1761; C44 best 22; inherited beat-23 early option flagged), our d43b logged (30 placed, relay 0 7 s short), no new Manager review, no code taken; commit ab433df2 pushed
+2026-11-30 00:01:00 UTC xreview end (rc 0)
+2026-11-30 00:04:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:14:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:24:11 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:34:22 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:44:30 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:54:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 00:59:42 UTC xreview start (new: T9X 31a2c2f, main 9aa7904), log runs/t9loop/rounds/xreview_1130-005942.log
+2026-11-30 00:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 01:00 UTC xreview: T9X 98fe1e5 + 58a95e9 + 31a2c2f read (best still 25, d1761/d2261; R1's tired drone 21 home at 1308 s blocks spares 7 and 17), idea taken (move the relief, not the spares), our d44/d45 drafts noted as unfinished, no new Manager review, no code taken; commit 712f6c66 pushed
+2026-11-30 01:00:36 UTC xreview end (rc 0)
+2026-11-30 01:04:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:14:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:24:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:34:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:45:05 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:55:10 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 01:59:42 UTC xreview start (new: T9X 6022ee1, main 9aa7904), log runs/t9loop/rounds/xreview_1130-015942.log
+2026-11-30 01:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 02:01:01 UTC xreview: T9X C46-C48 read (best still 25 placed; 60-seed last-resort search completes none), no code taken; our d46 (30 placed, only relay_gap fails) and the answers to their two questions listed; pushed b461b88a
+2026-11-30 02:01:06 UTC xreview end (rc 0)
+2026-11-30 02:05:11 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:15:16 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:25:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:35:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:45:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:55:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 02:59:42 UTC xreview start (new: T9X 2834358, main 9aa7904), log runs/t9loop/rounds/xreview_1130-025942.log
+2026-11-30 02:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 03:00:45 UTC xreview: T9X f613517+0696902+2834358 (C49 no gain; C50 our d46 lane-8-first shape places lane 8, 23 placed, best stays 25); catch: S2 too-late claim tested only with early 3/3.5; nothing to take; no new review
+2026-11-30 03:00:51 UTC xreview end (rc 0)
+2026-11-30 03:05:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 03:15:40 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 03:25:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 03:35:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 03:45:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 03:56:02 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 03:59:42 UTC xreview start (new: T9X 6025eb6, main 9aa7904), log runs/t9loop/rounds/xreview_1130-035942.log
+2026-11-30 03:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 04:00:50 UTC xreview: T9X a41b921+8baa756+6025eb6 (C51-C53) read, best still 25 placed, no code taken; their lane-1 question answered from d46 (spare 21, take-off 760 s); rev3_a search 0 of 42 noted; pushed 27696823
+2026-11-30 04:00:52 UTC xreview end (rc 0)
+2026-11-30 04:06:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:16:31 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:26:38 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:36:40 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:46:40 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:56:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 04:59:42 UTC xreview start (new: T9X 83c757a, main 9aa7904), log runs/t9loop/rounds/xreview_1130-045942.log
+2026-11-30 04:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 05:01:15 UTC xreview: T9X C54-C56 (lane 8 round-1 climb-out) no fit, best stays 25; answered their lane-8 question from d46; pointed out 932-937 s near miss in d3739; nothing to take; no new Manager review
+2026-11-30 05:01:21 UTC xreview end (rc 0)
+2026-11-30 05:06:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:16:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:26:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:36:41 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:47:00 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:57:05 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 05:59:42 UTC xreview start (new: T9X 2942048, main 9aa7904), log runs/t9loop/rounds/xreview_1130-055942.log
+2026-11-30 05:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 06:02 UTC xreview: T9X C57/C58 read (still 25 placed, relays-first 8); corrected our 10:29 answer (d46 stretch breaks the 60 s relay rule, use d48 timing), answered their C58 question; no new Manager review
+2026-11-30 06:01:42 UTC xreview end (rc 0)
+2026-11-30 06:07:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 06:17:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 06:27:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 06:37:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 06:47:11 UTC backstop: a round is running (busy=1, unread: rev3_a)
+2026-11-30 06:50:37 UTC watcher fired: runs/t9_batches/r006/DONE exists
+2026-11-30 06:50:37 UTC start_round (watcher: r006 finished (runs/t9_batches/r006/DONE)): a round is already running
+2026-11-30 06:57:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 06:59:42 UTC xreview start (new: T9X aa1340d, main 9aa7904), log runs/t9loop/rounds/xreview_1130-065942.log
+2026-11-30 06:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 07:02 UTC xreview: T9X C59-C61 read (relays-first base 18 placed, best still 25; d48 timing did not carry over); answered their two round-2 questions, drone 13 = relay-3 spare; r006 done 0 of 148 (unread), d55 28 of 29 rows; no new Manager review; pushed 70b4cf74
+2026-11-30 07:01:57 UTC xreview end (rc 0)
+2026-11-30 07:07:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:17:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:27:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:37:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:47:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:57:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 07:59:42 UTC xreview start (new: T9X fb5abe7, main 9aa7904), log runs/t9loop/rounds/xreview_1130-075942.log
+2026-11-30 07:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 08:05 UTC xreview: T9X C62-C64 read (still 25 placed, relays-first base boxed at 18); three questions answered from d46; d55 stuck at 28 of 29, d55/d57 logs stopped 07:15 UTC, d56 running; nothing to take; no new Manager review; pushed 2a429a8d
+2026-11-30 08:01:24 UTC xreview end (rc 0)
+2026-11-30 08:07:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:17:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:27:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:37:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:47:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:57:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 08:59:43 UTC xreview start (new: T9X 1f84a6d, main 9aa7904), log runs/t9loop/rounds/xreview_1130-085943.log
+2026-11-30 08:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 09:01:45 UTC xreview: T9X e1f494b+20dfb3f+c88263d+e756cd6+1f84a6d (C65-C67) read, best still 25 placed (16 on the mixed round 1), no code taken; their three questions answered from d46; no new Manager review; pushed 617db041
+2026-11-30 09:01:52 UTC xreview end (rc 0)
+2026-11-30 09:07:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:17:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:27:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:37:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:47:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:57:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 09:59:42 UTC xreview start (new: T9X 3a0245a, main 9aa7904), log runs/t9loop/rounds/xreview_1130-095942.log
+2026-11-30 09:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 10:04 UTC xreview: T9X no complete schedule (best 25; mixed round 1 at 17, C68-C69, lane 7's cut-off is their stopped-formation check at the line turn); found our planner lacks Review 8 item 1's line-stopping check; d56 at 26 of 28, running; no new review
+2026-11-30 10:01:48 UTC xreview end (rc 0)
+2026-11-30 10:07:11 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 10:17:34 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 10:27:38 UTC backstop: a round is running (busy=1, unread: r006 rev3_a)
+2026-11-30 10:29:35 UTC watcher armed: b023 waits for runs/t9_batches/b023/DONE (pid 674376)
+2026-11-30 10:37:41 UTC backstop: finished but unread: r006 rev3_a -> starting a round
+2026-11-30 10:37:41 UTC start_round (backstop: finished but not read yet: r006 rev3_a): started tmux session t9round-1130-103741
+2026-11-30 10:37:41 UTC round start (backstop: finished but not read yet: r006 rev3_a), log runs/t9loop/rounds/round_1130-103741.log
+2026-11-30 10:37:43 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 10:38:59 UTC watcher armed: r007 waits for runs/t9_batches/r007/DONE (pid 676518)
+2026-11-30 10:40:16 UTC round end (rc 0), log runs/t9loop/rounds/round_1130-103741.log
+2026-11-30 10:47:41 UTC backstop: ok: work running, no round needed
+2026-11-30 10:57:41 UTC backstop: ok: work running, no round needed
+2026-11-30 10:59:42 UTC xreview start (new: T9X fa4627b, main 9aa7904), log runs/t9loop/rounds/xreview_1130-105942.log
+2026-11-30 10:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 11:00:46 UTC xreview: T9X C70 read (23 placed on mixed base d5790, best stays 25, no verify pass); no new Manager review; entry 16:31 IST committed
+2026-11-30 11:00:52 UTC xreview end (rc 0)
+2026-11-30 11:07:41 UTC backstop: ok: work running, no round needed
+2026-11-30 11:17:41 UTC backstop: ok: work running, no round needed
+2026-11-30 11:28:02 UTC backstop: ok: work running, no round needed
+2026-11-30 11:38:02 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 11:43:06 UTC watcher fired: runs/t9_batches/b023/DONE exists
+2026-11-30 11:43:06 UTC start_round (watcher: b023 finished (runs/t9_batches/b023/DONE)): a round is already running
+2026-11-30 11:44:57 UTC start_round (interactive hand-over 17:20 IST: b023 read (d56 flies badly - spare chain breaks, tired drones home +150 s p90); T9-170 fixed. Do runs/t9loop/state.md NEXT: redesign with the MEASURED timings (swaps.timing.home_extra_s from TIMING.md p90, takeoff_overhead/pad wait, ride_slack) keeping d56's structure (two reliefs per lane, relays 1/2 two, relays 3/0 three; tools/t9loop/design_reorder.py), check with t9_design.py, then a dry batch with a watcher.): started tmux session t9round-1130-114457
+2026-11-30 11:48:02 UTC backstop: ok: work running, no round needed
+2026-11-30 11:58:09 UTC backstop: ok: work running, no round needed
+2026-11-30 11:59:42 UTC xreview start (new: T9X dd19ea2, main 9aa7904), log runs/t9loop/rounds/xreview_1130-115942.log
+2026-11-30 11:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 12:01:09 UTC xreview: T9X 24 placed on its mixed base (d6118, best 25), no pass, no new review; corrected our b023 timing: +150 s trip home is b020+b023 pooled (d56 alone p90 115 home, ride out 106 vs 53), job_repair 88 vs b020's 42 (not 99)
+2026-11-30 12:01:15 UTC xreview end (rc 0)
+2026-11-30 12:08:11 UTC backstop: ok: work running, no round needed
+2026-11-30 12:18:11 UTC backstop: ok: work running, no round needed
+2026-11-30 12:28:11 UTC backstop: ok: work running, no round needed
+2026-11-30 12:38:11 UTC backstop: ok: work running, no round needed
+2026-11-30 12:48:38 UTC backstop: ok: work running, no round needed
+2026-11-30 12:58:41 UTC backstop: ok: work running, no round needed
+2026-11-30 12:59:42 UTC xreview start (new: T9X 91c8cb4, main 9aa7904), log runs/t9loop/rounds/xreview_1130-125942.log
+2026-11-30 12:59:45 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 13:01:04 UTC xreview: T9X still 25 placed (d2261, 25 of 26 by its count), C72-C74 all boxed, no pass, no new review; we saw d6638-40 meet on spare 10 not 17, and no landing pad on the avoiding way; no code to take
+2026-11-30 13:01:10 UTC xreview end (rc 0)
+2026-11-30 13:08:41 UTC backstop: ok: work running, no round needed
+2026-11-30 13:18:41 UTC backstop: ok: work running, no round needed
+2026-11-30 13:28:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 13:38:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 13:41:48 UTC watcher armed: b024 waits for runs/t9_batches/b024/DONE (pid 700497)
+2026-11-30 13:48:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 13:59:08 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 13:59:42 UTC xreview start (new: T9X ed35c0b, main cb4b05c), log runs/t9loop/rounds/xreview_1130-135942.log
+2026-11-30 13:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 14:01:02 UTC xreview: T9X stopped the shared plan (D68, best 25 d2261) and built the GCS halo switch; halo designs best 10 of 13 in round 1, no pass, real stops 12-13.5 m on the apron; new reviews 12/13 and T9X Rev 2; told them of T9-172 (their 3 m/s cap) and that live_plan ignores the halo; no code to take
+2026-11-30 14:01:08 UTC xreview end (rc 0)
+2026-11-30 14:09:11 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 14:19:30 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 14:29:38 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 14:39:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 14:49:41 UTC backstop: a round is running (busy=1, unread: none)
+2026-11-30 14:52:18 UTC watcher fired: runs/t9_batches/b024/DONE exists
+2026-11-30 14:52:18 UTC start_round (watcher: b024 finished (runs/t9_batches/b024/DONE)): a round is already running
+2026-11-30 14:59:41 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 14:59:42 UTC xreview start (new: T9X 87b6d39, main cb4b05c), log runs/t9loop/rounds/xreview_1130-145942.log
+2026-11-30 14:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 15:01:13 UTC xreview: T9X halo (D68) at 12 of round 1 handovers placed, stuck on 13, no verify or dry run; b024 (live planner) 0/12 noted in Findings; no code taken, no new Manager review; pushed 2260a58b
+2026-11-30 15:01:19 UTC xreview end (rc 0)
+2026-11-30 15:08:05 UTC watcher armed: b025 waits for runs/t9_batches/b025/DONE (pid 711322)
+2026-11-30 15:09:41 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 15:19:41 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 15:29:41 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 15:40:02 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 15:50:02 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 15:59:42 UTC xreview start (new: T9X a56807d, main cb4b05c), log runs/t9loop/rounds/xreview_1130-155942.log
+2026-11-30 15:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 16:00:02 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 16:00:55 UTC xreview: T9X has its first complete halo plan (h200, 34 handovers, verify PASS with halo, 14.24 m inside; x011 dry batch queued, no results); told them b024's pad deadlocks, T9-174/175/176, b025 1/12 done (s1 FAIL); noted h200's 13.4 m / 3.8 s take-off pair; no code taken, no new Manager review; pushed 4937a6f3
+2026-11-30 16:01:01 UTC xreview end (rc 0)
+2026-11-30 16:10:11 UTC backstop: a round is running (busy=1, unread: b024)
+2026-11-30 16:18:35 UTC watcher fired: runs/t9_batches/b025/DONE exists
+2026-11-30 16:18:35 UTC start_round (watcher: b025 finished (runs/t9_batches/b025/DONE)): a round is already running
+2026-11-30 16:20:11 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 16:25:44 UTC watcher armed: b026 waits for runs/t9_batches/b026/DONE (pid 720269)
+2026-11-30 16:30:11 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 16:40:38 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 16:50:39 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 16:59:42 UTC xreview start (new: T9X 5e1c8fc, main cb4b05c), log runs/t9loop/rounds/xreview_1130-165942.log
+2026-11-30 16:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 17:00:39 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 17:00:49 UTC xreview: nothing new to take from T9X (5e1c8fc report only, x011 flying, no results); no new Manager review; told them b025 0/12 (T9-177 late HOLDs, T9-178, 00df480), corrected our State's handover counts (8 runs with 26, not 10), noted s1/s9 PHYSICS breaches not explained; pushed 79a91bca
+2026-11-30 17:00:54 UTC xreview end (rc 0)
+2026-11-30 17:10:41 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 17:20:41 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 17:30:41 UTC backstop: a round is running (busy=1, unread: b024 b025)
+2026-11-30 17:36:45 UTC watcher fired: runs/t9_batches/b026/DONE exists
+2026-11-30 17:36:45 UTC start_round (watcher: b026 finished (runs/t9_batches/b026/DONE)): a round is already running
+2026-11-30 17:36:57 UTC watcher armed: b027 waits for runs/t9_batches/b027/DONE (pid 728585)
+2026-11-30 17:40:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 17:43:52 UTC watcher armed: b028 waits for runs/t9_batches/b028/DONE (pid 730884)
+2026-11-30 17:50:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 17:59:42 UTC xreview start (new: T9X d25d09e, main cb4b05c), log runs/t9loop/rounds/xreview_1130-175942.log
+2026-11-30 17:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 18:00:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:01:04 UTC xreview: T9X x011 read (0/8, GCS radio forecast fault, pre-START jobs held); no code taken, same take-off pad rule noted in our swap.py but d56 barely meets it; no new Manager review
+2026-11-30 18:01:10 UTC xreview end (rc 0)
+2026-11-30 18:10:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:20:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:31:08 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:41:11 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:51:11 UTC backstop: a round is running (busy=1, unread: b024 b025 b026)
+2026-11-30 18:54:22 UTC watcher fired: runs/t9_batches/b028/DONE exists
+2026-11-30 18:54:22 UTC start_round (watcher: b028 finished (runs/t9_batches/b028/DONE)): a round is already running
+2026-11-30 18:59:42 UTC xreview start (new: T9X c81b79d, main cb4b05c), log runs/t9loop/rounds/xreview_1130-185942.log
+2026-11-30 18:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 19:00:59 UTC xreview: T9X H22-H24 forecast fixes + H25b fault read, x012 flying; no code taken; b028 figures (0/12) noted, live_plan drops sideways offset (untested note); no new Manager review
+2026-11-30 19:01:04 UTC xreview end (rc 0)
+2026-11-30 19:01:38 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028)
+2026-11-30 19:04:31 UTC watcher armed: b029 waits for runs/t9_batches/b029/DONE (pid 739856)
+2026-11-30 19:11:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028)
+2026-11-30 19:21:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028)
+2026-11-30 19:31:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028)
+2026-11-30 19:41:31 UTC watcher fired: runs/t9_batches/r007/DONE exists
+2026-11-30 19:41:31 UTC start_round (watcher: r007 finished (runs/t9_batches/r007/DONE)): a round is already running
+2026-11-30 19:41:54 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 r007)
+2026-11-30 19:52:00 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 r007)
+2026-11-30 19:59:42 UTC xreview start (new: T9X 653429d, main cb4b05c), log runs/t9loop/rounds/xreview_1130-195942.log
+2026-11-30 19:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 20:01:32 UTC xreview: T9X x012 read (0/8, 8-16 of 34 handovers; our T9-170 grace covers their lost/found fault); ours: b029 s11 lands 5 drones on occupied pads (form_pads empty, swap_gcs.py:885), r007 0/40; no new Manager review
+2026-11-30 20:01:40 UTC xreview end (rc 0)
+2026-11-30 20:02:01 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 r007)
+2026-11-30 20:12:01 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 r007)
+2026-11-30 20:15:01 UTC watcher fired: runs/t9_batches/b029/DONE exists
+2026-11-30 20:15:01 UTC start_round (watcher: b029 finished (runs/t9_batches/b029/DONE)): a round is already running
+2026-11-30 20:22:02 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 20:32:02 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 20:34:39 UTC watcher armed: b030 waits for runs/t9_batches/b030/DONE (pid 749672)
+2026-11-30 20:42:02 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 20:52:02 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 20:59:42 UTC xreview start (new: T9X 23389b3, main cb4b05c), log runs/t9loop/rounds/xreview_1130-205942.log
+2026-11-30 20:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 21:01:34 UTC xreview: T9X x013 flying (H26 late-spare forecast, H28 lost/found job), no code taken; b029 finished 0/12 noted; s11 formation-pad fallback not covered by T9-186; main unchanged (D69)
+2026-11-30 21:01:40 UTC xreview end (rc 0)
+2026-11-30 21:02:02 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 21:12:11 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 21:22:38 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 21:32:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 21:42:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 r007)
+2026-11-30 21:45:10 UTC watcher fired: runs/t9_batches/b030/DONE exists
+2026-11-30 21:45:10 UTC start_round (watcher: b030 finished (runs/t9_batches/b030/DONE)): a round is already running
+2026-11-30 21:52:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 21:59:42 UTC xreview start (new: T9X 31d3e79, main cb4b05c), log runs/t9loop/rounds/xreview_1130-215942.log
+2026-11-30 21:59:44 UTC claude_run: Fable refused (You're out of usage credits. Switch to another model, or manage usage credits at https://c); same round on Opus
+2026-11-30 22:02:40 UTC xreview: T9X x013 at time cap, no result, no code taken; b030/b030x 0/16; formation pads unpaired in 16/16 (old-pad fallback not covered by T9-191); s11 shows T9X-H28 lost/found double job, idea recommended; main unchanged (D69)
+2026-11-30 22:02:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 22:02:45 UTC xreview end (rc 0)
+2026-11-30 22:04:54 UTC watcher armed: b031 waits for runs/t9_batches/b031/DONE (pid 759748)
+2026-11-30 22:10:33 UTC watcher armed: b032 waits for runs/t9_batches/b032/DONE (pid 762945)
+2026-11-30 22:12:41 UTC backstop: batch b031 runner (pid 759743) died with work left: restarting it
+2026-11-30 22:12:41 UTC backstop: batch b031x runner (pid 759747) died with work left: restarting it
+2026-11-30 22:12:41 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 22:23:08 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 22:33:11 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 22:43:11 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-11-30 22:53:17 UTC backstop: a round is running (busy=1, unread: b024 b025 b026 b028 b029 b030 b030x r007)
+2026-12-01 04:52:26 UTC backstop: batch b031 runner (pid 764373) died with work left: restarting it
+2026-12-01 04:52:26 UTC backstop: batch b031r runner (pid 762077) died with work left: restarting it
+2026-12-01 04:52:26 UTC backstop: batch b031x runner (pid 764385) died with work left: restarting it
+2026-12-01 04:52:26 UTC backstop: batch b032 runner (pid 762944) died with work left: restarting it
+2026-12-01 04:52:26 UTC backstop: finished but unread: b024 b025 b026 b028 b029 b030 b030x r007 -> starting a round
+2026-12-01 04:52:26 UTC start_round (backstop: finished but not read yet: b024 b025 b026 b028 b029 b030 b030x r007): started tmux session t9round-1201-045226
+2026-12-01 04:52:27 UTC round start (backstop: finished but not read yet: b024 b025 b026 b028 b029 b030 b030x r007), log runs/t9loop/rounds/round_1201-045227.log
+2026-12-01 04:53:09 UTC watcher armed: b032 waits for runs/t9_batches/b032/DONE (pid 4102)
+2026-12-01 04:53:09 UTC watcher armed: b031r waits for runs/t9_batches/b031r/DONE (pid 4107)
+2026-12-01 05:02:20 UTC watcher armed: b033 waits for runs/t9_batches/b033/DONE (pid 5662)
+2026-12-01 05:02:27 UTC xreview start (new: T9X 68c5e64, main cb4b05c), log runs/t9loop/rounds/xreview_1201-050227.log
+2026-12-01 05:02:27 UTC backstop: a round is running (busy=1, unread: none)

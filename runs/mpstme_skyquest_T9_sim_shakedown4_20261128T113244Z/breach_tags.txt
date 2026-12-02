@@ -1,0 +1,5 @@
+mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z: 4 breaches, COMMAND 4 (closest 1.82), PHYSICS 0 (closest None)
+  COMMAND  lab_iris_gimbal_nocam_22 - lab_iris_gimbal_nocam_4 17.21 m @ 684.0 s; setpoints 17.38 m then, min 17.38 m @ 683.1; ['riding_out', 'relieved']
+  COMMAND  lab_iris_gimbal_nocam_18 - lab_iris_gimbal_nocam_6 17.61 m @ 753.0 s; setpoints 12.23 m then, min 12.23 m @ 752.1; ['in_place', 'on_station']
+  COMMAND  lab_iris_gimbal_nocam_1 - lab_iris_gimbal_nocam_9 4.57 m @ 1475.4 s; setpoints 4.37 m then, min 4.37 m @ 1475.1; ['ready', 'landing']
+  COMMAND  lab_iris_gimbal_nocam_1 - lab_iris_gimbal_nocam_9 1.82 m @ 1485.3 s; setpoints 0.89 m then, min 0.89 m @ 1477.1; ['failed', 'landing']

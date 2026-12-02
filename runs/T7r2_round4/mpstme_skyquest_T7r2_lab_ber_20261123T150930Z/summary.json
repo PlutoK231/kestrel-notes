@@ -1,0 +1,1631 @@
+{
+ "packet_delivery": {
+  "fragments_per_hop": {
+   "overall_delivery_ratio": 0.9011,
+   "by_type": {
+    "COMMAND": {
+     "sent": 7228,
+     "delivered": 6584,
+     "lost": {
+      "ber": 550,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 94
+     },
+     "delivery_ratio": 0.9109
+    },
+    "HEARTBEAT": {
+     "sent": 22764768,
+     "delivered": 20509548,
+     "lost": {
+      "ber": 2065773,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 189447
+     },
+     "delivery_ratio": 0.9009
+    },
+    "REPORTED_LIST": {
+     "sent": 153355,
+     "delivered": 142680,
+     "lost": {
+      "ber": 9369,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 1306
+     },
+     "delivery_ratio": 0.9304
+    }
+   }
+  },
+  "unicast_messages": {},
+  "floods": {
+   "COMMAND": {
+    "floods": 104,
+    "mean_share_of_nodes_reached": 0.8365
+   },
+   "HEARTBEAT": {
+    "floods": 183144,
+    "mean_share_of_nodes_reached": 0.9308
+   },
+   "REPORTED_LIST": {
+    "floods": 1218,
+    "mean_share_of_nodes_reached": 0.9609
+   }
+  },
+  "params_at_end": {
+   "ber": 0.0001,
+   "extra_loss": 0.0,
+   "r_comm": 100.0,
+   "rate_bps": 2000000.0,
+   "hop_latency_s": 0.005,
+   "dist_loss_start": 0.85,
+   "dist_loss_edge": 0.95,
+   "dist_loss_p_edge": 0.3
+  }
+ },
+ "report_latency_s": null,
+ "markers_reported": 0,
+ "connectivity_availability": {
+  "lab_iris_gimbal_nocam_0": {
+   "samples": 1588,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "samples": 1152,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_10": {
+   "samples": 1893,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_11": {
+   "samples": 1540,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_12": {
+   "samples": 1978,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_13": {
+   "samples": 1420,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_3": {
+   "samples": 815,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_4": {
+   "samples": 1707,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_5": {
+   "samples": 1371,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_6": {
+   "samples": 1760,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_7": {
+   "samples": 1253,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_8": {
+   "samples": 1033,
+   "share_with_path": 1.0
+  },
+  "lab_iris_gimbal_nocam_9": {
+   "samples": 944,
+   "share_with_path": 1.0
+  }
+ },
+ "min_airborne_separation_our_telemetry": {
+  "metres": 23.043,
+  "t_common_s": "1611.2399",
+  "pair": [
+   "lab_iris_gimbal_nocam_7",
+   "lab_iris_gimbal_nocam_1"
+  ]
+ },
+ "longest_delivered_hop_m": 99.966,
+ "battery": null,
+ "reliefs": null,
+ "packs": {
+  "lab_iris_gimbal_nocam_12": [
+   "12-1",
+   "12-2",
+   "12-3"
+  ],
+  "lab_iris_gimbal_nocam_10": [
+   "10-1",
+   "10-2",
+   "10-3"
+  ],
+  "lab_iris_gimbal_nocam_6": [
+   "6-1",
+   "6-2",
+   "6-3"
+  ],
+  "lab_iris_gimbal_nocam_4": [
+   "4-1",
+   "4-2",
+   "4-3"
+  ],
+  "lab_iris_gimbal_nocam_0": [
+   "0-1",
+   "0-2",
+   "0-3"
+  ],
+  "lab_iris_gimbal_nocam_11": [
+   "11-1",
+   "11-2",
+   "11-3"
+  ],
+  "lab_iris_gimbal_nocam_13": [
+   "13-1",
+   "13-2",
+   "13-3"
+  ],
+  "lab_iris_gimbal_nocam_5": [
+   "5-1",
+   "5-2",
+   "5-3"
+  ],
+  "lab_iris_gimbal_nocam_7": [
+   "7-1",
+   "7-2",
+   "7-3"
+  ],
+  "lab_iris_gimbal_nocam_1": [
+   "1-1",
+   "1-2",
+   "1-3"
+  ],
+  "lab_iris_gimbal_nocam_8": [
+   "8-1",
+   "8-2",
+   "8-3"
+  ],
+  "lab_iris_gimbal_nocam_9": [
+   "9-1",
+   "9-2",
+   "9-3"
+  ],
+  "lab_iris_gimbal_nocam_3": [
+   "3-1",
+   "3-2",
+   "3-3"
+  ],
+  "lab_iris_gimbal_nocam_2": [
+   "2-1"
+  ]
+ },
+ "ok": true,
+ "end": "done",
+ "wall_s": 23907.4,
+ "sim_s": 2441.7,
+ "real_time_factor": 0.102,
+ "plan": {
+  "surveyors": 9,
+  "relays": 4,
+  "spares": [
+   "lab_iris_gimbal_nocam_2"
+  ],
+  "flying": 13,
+  "extent": [
+   -250.0,
+   250.0,
+   -250.0,
+   250.0
+  ],
+  "lanes_x": [
+   -221.35,
+   -166.01,
+   -110.68,
+   -55.34,
+   0.0,
+   55.34,
+   110.68,
+   166.01,
+   221.35
+  ],
+  "spacing_m": 55.34,
+  "y_turn_m": 229.14,
+  "pass_s": 53.04,
+  "roles": {
+   "lab_iris_gimbal_nocam_12": [
+    "relay",
+    0
+   ],
+   "lab_iris_gimbal_nocam_10": [
+    "relay",
+    1
+   ],
+   "lab_iris_gimbal_nocam_6": [
+    "relay",
+    2
+   ],
+   "lab_iris_gimbal_nocam_4": [
+    "relay",
+    3
+   ],
+   "lab_iris_gimbal_nocam_0": [
+    "surveyor",
+    0
+   ],
+   "lab_iris_gimbal_nocam_11": [
+    "surveyor",
+    1
+   ],
+   "lab_iris_gimbal_nocam_13": [
+    "surveyor",
+    2
+   ],
+   "lab_iris_gimbal_nocam_5": [
+    "surveyor",
+    3
+   ],
+   "lab_iris_gimbal_nocam_7": [
+    "surveyor",
+    4
+   ],
+   "lab_iris_gimbal_nocam_1": [
+    "surveyor",
+    5
+   ],
+   "lab_iris_gimbal_nocam_8": [
+    "surveyor",
+    6
+   ],
+   "lab_iris_gimbal_nocam_9": [
+    "surveyor",
+    7
+   ],
+   "lab_iris_gimbal_nocam_3": [
+    "surveyor",
+    8
+   ]
+  },
+  "launch_groups": [
+   [
+    "lab_iris_gimbal_nocam_12",
+    "lab_iris_gimbal_nocam_10"
+   ],
+   [
+    "lab_iris_gimbal_nocam_6",
+    "lab_iris_gimbal_nocam_4"
+   ],
+   [
+    "lab_iris_gimbal_nocam_0",
+    "lab_iris_gimbal_nocam_11"
+   ],
+   [
+    "lab_iris_gimbal_nocam_13",
+    "lab_iris_gimbal_nocam_5"
+   ],
+   [
+    "lab_iris_gimbal_nocam_7"
+   ],
+   [
+    "lab_iris_gimbal_nocam_1"
+   ],
+   [
+    "lab_iris_gimbal_nocam_8"
+   ],
+   [
+    "lab_iris_gimbal_nocam_9"
+   ],
+   [
+    "lab_iris_gimbal_nocam_3"
+   ]
+  ],
+  "launch_groups_s2": [
+   [
+    "lab_iris_gimbal_nocam_12",
+    "lab_iris_gimbal_nocam_10"
+   ],
+   [
+    "lab_iris_gimbal_nocam_6",
+    "lab_iris_gimbal_nocam_4"
+   ],
+   [
+    "lab_iris_gimbal_nocam_0",
+    "lab_iris_gimbal_nocam_11"
+   ],
+   [
+    "lab_iris_gimbal_nocam_13",
+    "lab_iris_gimbal_nocam_5"
+   ],
+   [
+    "lab_iris_gimbal_nocam_7",
+    "lab_iris_gimbal_nocam_1"
+   ],
+   [
+    "lab_iris_gimbal_nocam_8",
+    "lab_iris_gimbal_nocam_9"
+   ],
+   [
+    "lab_iris_gimbal_nocam_3"
+   ]
+  ],
+  "chain": [
+   "lab_iris_gimbal_nocam_3",
+   "lab_iris_gimbal_nocam_9",
+   "lab_iris_gimbal_nocam_8",
+   "lab_iris_gimbal_nocam_1",
+   "lab_iris_gimbal_nocam_7",
+   "lab_iris_gimbal_nocam_5",
+   "lab_iris_gimbal_nocam_13",
+   "lab_iris_gimbal_nocam_11",
+   "lab_iris_gimbal_nocam_0",
+   "lab_iris_gimbal_nocam_4",
+   "lab_iris_gimbal_nocam_6",
+   "lab_iris_gimbal_nocam_10",
+   "lab_iris_gimbal_nocam_12",
+   "GCS"
+  ],
+  "trickle_order": [
+   "lab_iris_gimbal_nocam_3",
+   "lab_iris_gimbal_nocam_9",
+   "lab_iris_gimbal_nocam_8",
+   "lab_iris_gimbal_nocam_1",
+   "lab_iris_gimbal_nocam_7",
+   "lab_iris_gimbal_nocam_5",
+   "lab_iris_gimbal_nocam_13",
+   "lab_iris_gimbal_nocam_11",
+   "lab_iris_gimbal_nocam_0",
+   "lab_iris_gimbal_nocam_4",
+   "lab_iris_gimbal_nocam_6",
+   "lab_iris_gimbal_nocam_10",
+   "lab_iris_gimbal_nocam_12"
+  ],
+  "spawn_pads": {
+   "lab_iris_gimbal_nocam_0": [
+    -356.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_1": [
+    -356.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_3": [
+    -356.0,
+    3.0
+   ],
+   "lab_iris_gimbal_nocam_4": [
+    -356.0,
+    9.0
+   ],
+   "lab_iris_gimbal_nocam_5": [
+    -356.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_6": [
+    -362.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_7": [
+    -362.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_8": [
+    -362.0,
+    -3.0
+   ],
+   "lab_iris_gimbal_nocam_9": [
+    -362.0,
+    3.0
+   ],
+   "lab_iris_gimbal_nocam_10": [
+    -362.0,
+    9.0
+   ],
+   "lab_iris_gimbal_nocam_11": [
+    -362.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_12": [
+    -368.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_13": [
+    -368.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_2": [
+    -356.0,
+    -3.0
+   ]
+  },
+  "home_pads": {
+   "lab_iris_gimbal_nocam_3": [
+    -374.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_9": [
+    -374.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_8": [
+    -374.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_1": [
+    -368.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_7": [
+    -368.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_5": [
+    -374.0,
+    9.0
+   ],
+   "lab_iris_gimbal_nocam_13": [
+    -362.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_11": [
+    -368.0,
+    9.0
+   ],
+   "lab_iris_gimbal_nocam_0": [
+    -356.0,
+    -15.0
+   ],
+   "lab_iris_gimbal_nocam_4": [
+    -362.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_6": [
+    -368.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_10": [
+    -356.0,
+    15.0
+   ],
+   "lab_iris_gimbal_nocam_12": [
+    -362.0,
+    -9.0
+   ],
+   "lab_iris_gimbal_nocam_2": [
+    -356.0,
+    -3.0
+   ]
+  },
+  "relay_chain_check": {
+   "n": 4,
+   "max_hop_n": 69.09,
+   "max_hop_n_minus_1": 85.3,
+   "min_sep_m": 26.19,
+   "min_hop_n": 26.19
+  },
+  "relay_chain_problems": [],
+  "two_loss_turn_y_m": 174.63888413017645,
+  "no_gap_at_loss": {
+   "share": 0.61,
+   "within_y_m": 139.47584251402043
+  },
+  "route_problems": [],
+  "gate_x": -326.0,
+  "sortie_cap_s": 1080.0,
+  "sweep_end_after_first_takeoff_s": 517.7,
+  "timeline": {
+   "pass_s": 53.04,
+   "cycle_s": 106.08,
+   "cap_s": 1080.0,
+   "swap_s": 120,
+   "t_start": 15.0,
+   "s1": {
+    "start_rel": 381.1,
+    "sweep_end_rel": 517.7,
+    "takeoff_rel": {
+     "lab_iris_gimbal_nocam_12": 0.0,
+     "lab_iris_gimbal_nocam_10": 0.0,
+     "lab_iris_gimbal_nocam_6": 31.8,
+     "lab_iris_gimbal_nocam_4": 31.8,
+     "lab_iris_gimbal_nocam_0": 63.6,
+     "lab_iris_gimbal_nocam_11": 63.6,
+     "lab_iris_gimbal_nocam_13": 95.4,
+     "lab_iris_gimbal_nocam_5": 95.4,
+     "lab_iris_gimbal_nocam_7": 127.2,
+     "lab_iris_gimbal_nocam_1": 159.1,
+     "lab_iris_gimbal_nocam_8": 190.9,
+     "lab_iris_gimbal_nocam_9": 222.7,
+     "lab_iris_gimbal_nocam_3": 254.5
+    },
+    "on_station_rel": {
+     "lab_iris_gimbal_nocam_12": 64.4,
+     "lab_iris_gimbal_nocam_10": 66.5,
+     "lab_iris_gimbal_nocam_6": 101.1,
+     "lab_iris_gimbal_nocam_4": 103.2,
+     "lab_iris_gimbal_nocam_0": 137.8,
+     "lab_iris_gimbal_nocam_11": 144.2,
+     "lab_iris_gimbal_nocam_13": 182.5,
+     "lab_iris_gimbal_nocam_5": 187.1,
+     "lab_iris_gimbal_nocam_7": 225.3,
+     "lab_iris_gimbal_nocam_1": 262.3,
+     "lab_iris_gimbal_nocam_8": 302.5,
+     "lab_iris_gimbal_nocam_9": 340.1,
+     "lab_iris_gimbal_nocam_3": 377.1
+    },
+    "landing_rel": {
+     "lab_iris_gimbal_nocam_3": 727.2,
+     "lab_iris_gimbal_nocam_9": 754.2,
+     "lab_iris_gimbal_nocam_8": 780.9,
+     "lab_iris_gimbal_nocam_1": 807.5,
+     "lab_iris_gimbal_nocam_7": 834.5,
+     "lab_iris_gimbal_nocam_5": 861.8,
+     "lab_iris_gimbal_nocam_13": 887.8,
+     "lab_iris_gimbal_nocam_11": 915.1,
+     "lab_iris_gimbal_nocam_0": 941.1,
+     "lab_iris_gimbal_nocam_4": 968.4,
+     "lab_iris_gimbal_nocam_6": 995.4,
+     "lab_iris_gimbal_nocam_10": 1022.0,
+     "lab_iris_gimbal_nocam_12": 1050.0
+    },
+    "sortie_s": {
+     "lab_iris_gimbal_nocam_3": 472.8,
+     "lab_iris_gimbal_nocam_9": 531.6,
+     "lab_iris_gimbal_nocam_8": 590.0,
+     "lab_iris_gimbal_nocam_1": 648.5,
+     "lab_iris_gimbal_nocam_7": 707.3,
+     "lab_iris_gimbal_nocam_5": 766.4,
+     "lab_iris_gimbal_nocam_13": 792.3,
+     "lab_iris_gimbal_nocam_11": 851.5,
+     "lab_iris_gimbal_nocam_0": 877.4,
+     "lab_iris_gimbal_nocam_4": 936.6,
+     "lab_iris_gimbal_nocam_6": 963.6,
+     "lab_iris_gimbal_nocam_10": 1022.0,
+     "lab_iris_gimbal_nocam_12": 1050.0
+    }
+   },
+   "s2": {
+    "launch_abs": 1442.5,
+    "t0_target_abs": 1790.0,
+    "start_rel": 317.5,
+    "sweep_end_rel_limit": 517.7,
+    "sweep_until_abs_limit": 1960.2,
+    "need_until_abs": 1906.1,
+    "takeoff_rel": {
+     "lab_iris_gimbal_nocam_12": 0.0,
+     "lab_iris_gimbal_nocam_10": 0.0,
+     "lab_iris_gimbal_nocam_6": 31.8,
+     "lab_iris_gimbal_nocam_4": 31.8,
+     "lab_iris_gimbal_nocam_0": 63.6,
+     "lab_iris_gimbal_nocam_11": 63.6,
+     "lab_iris_gimbal_nocam_13": 95.4,
+     "lab_iris_gimbal_nocam_5": 95.4,
+     "lab_iris_gimbal_nocam_7": 127.2,
+     "lab_iris_gimbal_nocam_1": 127.2,
+     "lab_iris_gimbal_nocam_8": 159.1,
+     "lab_iris_gimbal_nocam_9": 159.1,
+     "lab_iris_gimbal_nocam_3": 190.9
+    },
+    "on_station_rel": {
+     "lab_iris_gimbal_nocam_12": 63.7,
+     "lab_iris_gimbal_nocam_10": 65.9,
+     "lab_iris_gimbal_nocam_6": 101.7,
+     "lab_iris_gimbal_nocam_4": 103.8,
+     "lab_iris_gimbal_nocam_0": 137.8,
+     "lab_iris_gimbal_nocam_11": 144.9,
+     "lab_iris_gimbal_nocam_13": 181.9,
+     "lab_iris_gimbal_nocam_5": 189.0,
+     "lab_iris_gimbal_nocam_7": 226.0,
+     "lab_iris_gimbal_nocam_1": 231.8,
+     "lab_iris_gimbal_nocam_8": 270.1,
+     "lab_iris_gimbal_nocam_9": 275.9,
+     "lab_iris_gimbal_nocam_3": 313.5
+    },
+    "landing_rel_at_limit": {
+     "lab_iris_gimbal_nocam_3": 727.2,
+     "lab_iris_gimbal_nocam_9": 754.2,
+     "lab_iris_gimbal_nocam_8": 780.9,
+     "lab_iris_gimbal_nocam_1": 807.5,
+     "lab_iris_gimbal_nocam_7": 834.5,
+     "lab_iris_gimbal_nocam_5": 861.8,
+     "lab_iris_gimbal_nocam_13": 887.8,
+     "lab_iris_gimbal_nocam_11": 915.1,
+     "lab_iris_gimbal_nocam_0": 941.1,
+     "lab_iris_gimbal_nocam_4": 968.4,
+     "lab_iris_gimbal_nocam_6": 995.4,
+     "lab_iris_gimbal_nocam_10": 1022.0,
+     "lab_iris_gimbal_nocam_12": 1050.0
+    },
+    "sortie_s_at_limit": {
+     "lab_iris_gimbal_nocam_3": 536.4,
+     "lab_iris_gimbal_nocam_9": 595.2,
+     "lab_iris_gimbal_nocam_8": 621.8,
+     "lab_iris_gimbal_nocam_1": 680.3,
+     "lab_iris_gimbal_nocam_7": 707.3,
+     "lab_iris_gimbal_nocam_5": 766.4,
+     "lab_iris_gimbal_nocam_13": 792.3,
+     "lab_iris_gimbal_nocam_11": 851.5,
+     "lab_iris_gimbal_nocam_0": 877.4,
+     "lab_iris_gimbal_nocam_4": 936.6,
+     "lab_iris_gimbal_nocam_6": 963.6,
+     "lab_iris_gimbal_nocam_10": 1022.0,
+     "lab_iris_gimbal_nocam_12": 1050.0
+    }
+   },
+   "problems": []
+  },
+  "expected": {
+   "start_t": 381.1,
+   "takeoff": {
+    "lab_iris_gimbal_nocam_12": 0.0,
+    "lab_iris_gimbal_nocam_10": 0.0,
+    "lab_iris_gimbal_nocam_6": 31.8,
+    "lab_iris_gimbal_nocam_4": 31.8,
+    "lab_iris_gimbal_nocam_0": 63.6,
+    "lab_iris_gimbal_nocam_11": 63.6,
+    "lab_iris_gimbal_nocam_13": 95.4,
+    "lab_iris_gimbal_nocam_5": 95.4,
+    "lab_iris_gimbal_nocam_7": 127.2,
+    "lab_iris_gimbal_nocam_1": 159.1,
+    "lab_iris_gimbal_nocam_8": 190.9,
+    "lab_iris_gimbal_nocam_9": 222.7,
+    "lab_iris_gimbal_nocam_3": 254.5
+   },
+   "on_station": {
+    "lab_iris_gimbal_nocam_12": 64.4,
+    "lab_iris_gimbal_nocam_10": 66.5,
+    "lab_iris_gimbal_nocam_6": 101.1,
+    "lab_iris_gimbal_nocam_4": 103.2,
+    "lab_iris_gimbal_nocam_0": 137.8,
+    "lab_iris_gimbal_nocam_11": 144.2,
+    "lab_iris_gimbal_nocam_13": 182.5,
+    "lab_iris_gimbal_nocam_5": 187.1,
+    "lab_iris_gimbal_nocam_7": 225.3,
+    "lab_iris_gimbal_nocam_1": 262.3,
+    "lab_iris_gimbal_nocam_8": 302.5,
+    "lab_iris_gimbal_nocam_9": 340.1,
+    "lab_iris_gimbal_nocam_3": 377.1
+   },
+   "landing": {
+    "lab_iris_gimbal_nocam_3": 727.2,
+    "lab_iris_gimbal_nocam_9": 754.2,
+    "lab_iris_gimbal_nocam_8": 780.9,
+    "lab_iris_gimbal_nocam_1": 807.5,
+    "lab_iris_gimbal_nocam_7": 834.5,
+    "lab_iris_gimbal_nocam_5": 861.8,
+    "lab_iris_gimbal_nocam_13": 887.8,
+    "lab_iris_gimbal_nocam_11": 915.1,
+    "lab_iris_gimbal_nocam_0": 941.1,
+    "lab_iris_gimbal_nocam_4": 968.4,
+    "lab_iris_gimbal_nocam_6": 995.4,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   },
+   "sortie_s": {
+    "lab_iris_gimbal_nocam_3": 472.8,
+    "lab_iris_gimbal_nocam_9": 531.6,
+    "lab_iris_gimbal_nocam_8": 590.0,
+    "lab_iris_gimbal_nocam_1": 648.5,
+    "lab_iris_gimbal_nocam_7": 707.3,
+    "lab_iris_gimbal_nocam_5": 766.4,
+    "lab_iris_gimbal_nocam_13": 792.3,
+    "lab_iris_gimbal_nocam_11": 851.5,
+    "lab_iris_gimbal_nocam_0": 877.4,
+    "lab_iris_gimbal_nocam_4": 936.6,
+    "lab_iris_gimbal_nocam_6": 963.6,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   }
+  },
+  "timeline_text": "Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 53.0 s.\nSortie 1: first take-off 15, line sweeping from 396, sweep ends 533.\nSortie 2: first take-off 1442, line sweeping from 1760 (target 1790), sweep may last until 1960 (needed 1906).\ndrone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*\nlab_iris_gimbal_nocam_12  relay 0           15      79    1065    1050    1442    1506     2492    1050\nlab_iris_gimbal_nocam_10  relay 1           15      82    1037    1022    1442    1508     2464    1022\nlab_iris_gimbal_nocam_6   relay 2           47     116    1010     964    1474    1544     2438     964\nlab_iris_gimbal_nocam_4   relay 3           47     118     983     937    1474    1546     2411     937\nlab_iris_gimbal_nocam_0   surveyor 0        79     153     956     877    1506    1580     2384     877\nlab_iris_gimbal_nocam_11  surveyor 1        79     159     930     852    1506    1587     2358     852\nlab_iris_gimbal_nocam_13  surveyor 2       110     198     903     792    1538    1624     2330     792\nlab_iris_gimbal_nocam_5   surveyor 3       110     202     877     766    1538    1632     2304     766\nlab_iris_gimbal_nocam_7   surveyor 4       142     240     850     707    1570    1668     2277     707\nlab_iris_gimbal_nocam_1   surveyor 5       174     277     822     648    1570    1674     2250     680\nlab_iris_gimbal_nocam_8   surveyor 6       206     318     796     590    1602    1713     2223     622\nlab_iris_gimbal_nocam_9   surveyor 7       238     355     769     532    1602    1718     2197     595\nlab_iris_gimbal_nocam_3   surveyor 8       270     392     742     473    1633    1756     2170     536\nlab_iris_gimbal_nocam_2   spare         parked on its pad (column 3/4) unless a relay is lost\n(* sortie 2 at its battery limit; it ends earlier when all markers are reported)"
+ },
+ "profile": null,
+ "end_reason": "lab_end_time",
+ "gcs_times": {
+  "first_takeoff": 7.34499695110929,
+  "s1_form": 349.942863214235,
+  "s1_start": 437.63817086768944,
+  "s1_sweep": 446.34399695110926,
+  "s1_recall": 525.1439969511093,
+  "s1_land": 531.9439969511093,
+  "s1_swap": 1038.7439969511092,
+  "s1_wait_launch": 1158.7439969511092,
+  "s2_launch": 1442.539943985737,
+  "s2_form": 1693.939943985737,
+  "s2_start": 1783.1439969511093,
+  "s2_sweep": 1791.9439969511093,
+  "s2_recall": 1906.1389815439677,
+  "s2_land": 1930.3439969511094,
+  "s2_done": 2448.6448184228134
+ },
+ "t0_start": 1791.1439969511093,
+ "landed": {
+  "lab_iris_gimbal_nocam_12": {
+   "assigned_pad": [
+    -362.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.017,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_10": {
+   "assigned_pad": [
+    -356.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_6": {
+   "assigned_pad": [
+    -368.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.008,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_4": {
+   "assigned_pad": [
+    -362.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.017,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_0": {
+   "assigned_pad": [
+    -356.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_11": {
+   "assigned_pad": [
+    -368.0,
+    9.0
+   ],
+   "distance_from_pad_m": 0.018,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_13": {
+   "assigned_pad": [
+    -362.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.017,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_5": {
+   "assigned_pad": [
+    -374.0,
+    9.0
+   ],
+   "distance_from_pad_m": 0.007,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_7": {
+   "assigned_pad": [
+    -368.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.008,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "assigned_pad": [
+    -368.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.008,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_8": {
+   "assigned_pad": [
+    -374.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.017,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_9": {
+   "assigned_pad": [
+    -374.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.007,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_3": {
+   "assigned_pad": [
+    -374.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.007,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "lab_iris_gimbal_nocam_2": {
+   "assigned_pad": [
+    -356.0,
+    -3.0
+   ],
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  }
+ },
+ "breaches": [],
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ },
+ "safety_holds": {
+  "lab_iris_gimbal_nocam_12": 1,
+  "lab_iris_gimbal_nocam_10": 0,
+  "lab_iris_gimbal_nocam_6": 3,
+  "lab_iris_gimbal_nocam_4": 2,
+  "lab_iris_gimbal_nocam_0": 5,
+  "lab_iris_gimbal_nocam_11": 2,
+  "lab_iris_gimbal_nocam_13": 1,
+  "lab_iris_gimbal_nocam_5": 1,
+  "lab_iris_gimbal_nocam_7": 4,
+  "lab_iris_gimbal_nocam_1": 4,
+  "lab_iris_gimbal_nocam_8": 2,
+  "lab_iris_gimbal_nocam_9": 1,
+  "lab_iris_gimbal_nocam_3": 1,
+  "lab_iris_gimbal_nocam_2": 0
+ },
+ "monitor_mode": "test",
+ "breaches_logged": 0,
+ "breach_stop_s": null,
+ "governor": {
+  "lab_iris_gimbal_nocam_12": {
+   "sends": 4802,
+   "limited": 137,
+   "brakes": 3,
+   "max_cmd_h_mps": 7.577754879267678,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 4.758557113702993,
+   "leash": 10,
+   "max_gap_m": 2.1801624379716094,
+   "max_dv_mps": 2.9493632497735427,
+   "max_cmd_3d_mps": 7.577754879295226,
+   "leash_skipped_braking": 10,
+   "fence_guard": 2,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_10": {
+   "sends": 5058,
+   "limited": 211,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.215344151320423,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 4.743908169816048,
+   "leash": 10,
+   "max_gap_m": 2.0871140960845413,
+   "max_dv_mps": 2.9160540235326264,
+   "max_cmd_3d_mps": 9.215344151321286,
+   "leash_skipped_braking": 11,
+   "fence_guard": 2,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_6": {
+   "sends": 4884,
+   "limited": 221,
+   "brakes": 13,
+   "max_cmd_h_mps": 9.459722993843217,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 28.711448488376558,
+   "leash": 33,
+   "max_gap_m": 13.887157482452187,
+   "max_dv_mps": 6.8594115474852115,
+   "max_cmd_3d_mps": 9.459722993843217,
+   "leash_skipped_braking": 95,
+   "fence_guard": 37,
+   "fence_clamped": 3,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_4": {
+   "sends": 4941,
+   "limited": 263,
+   "brakes": 3,
+   "max_cmd_h_mps": 9.502659185989048,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 8.010011487559037,
+   "leash": 7,
+   "max_gap_m": 2.169222178652519,
+   "max_dv_mps": 3.3856546424247695,
+   "max_cmd_3d_mps": 9.502659185989048,
+   "fence_guard": 5,
+   "leash_skipped_braking": 22,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_0": {
+   "sends": 2512,
+   "limited": 348,
+   "brakes": 18,
+   "max_cmd_h_mps": 9.577030271187791,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 4.772624847339413,
+   "leash": 12,
+   "max_gap_m": 2.807171528720957,
+   "max_dv_mps": 2.34798937352899,
+   "max_cmd_3d_mps": 9.577030271187791,
+   "leash_skipped_braking": 22,
+   "fence_guard": 2,
+   "fence_clamped": 1,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_11": {
+   "sends": 2637,
+   "limited": 429,
+   "brakes": 12,
+   "max_cmd_h_mps": 9.566881686859473,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "leash": 10,
+   "max_gap_m": 2.796510910370795,
+   "max_dv_mps": 2.6622376180014067,
+   "max_cmd_3d_mps": 9.566881686859473,
+   "leash_skipped_braking": 35,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_13": {
+   "sends": 2746,
+   "limited": 411,
+   "brakes": 6,
+   "max_cmd_h_mps": 9.560933983374388,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 10.301050408901752,
+   "leash": 12,
+   "max_gap_m": 3.2103191234632575,
+   "max_dv_mps": 2.4205919890594436,
+   "max_cmd_3d_mps": 9.560933983374388,
+   "leash_skipped_braking": 23,
+   "fence_guard": 2,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_5": {
+   "sends": 2832,
+   "limited": 501,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.561058457754323,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 8.70245378404562,
+   "leash": 17,
+   "max_gap_m": 1.8433323526115288,
+   "max_dv_mps": 2.3086587207733382,
+   "max_cmd_3d_mps": 9.56105845775432,
+   "leash_skipped_braking": 16,
+   "fence_guard": 4,
+   "fence_clamped": 1,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_7": {
+   "sends": 2928,
+   "limited": 522,
+   "brakes": 13,
+   "max_cmd_h_mps": 9.56648625628119,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000036,
+   "leash": 10,
+   "max_gap_m": 1.4463247658315146,
+   "max_dv_mps": 2.223412533027832,
+   "max_cmd_3d_mps": 9.56648625628119,
+   "leash_skipped_braking": 22,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "sends": 2954,
+   "limited": 545,
+   "brakes": 11,
+   "max_cmd_h_mps": 9.576746954232277,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 4.890639475022547,
+   "leash": 9,
+   "max_gap_m": 1.8541990827403294,
+   "max_dv_mps": 2.7581761783216443,
+   "max_cmd_3d_mps": 9.576746954232277,
+   "leash_skipped_braking": 25,
+   "fence_guard": 1,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_8": {
+   "sends": 3063,
+   "limited": 600,
+   "brakes": 11,
+   "max_cmd_h_mps": 9.561159330030366,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 11.165857274212808,
+   "leash": 9,
+   "max_gap_m": 1.742240735944699,
+   "max_dv_mps": 3.194316542791068,
+   "max_cmd_3d_mps": 9.561159330030366,
+   "leash_skipped_braking": 24,
+   "fence_guard": 3,
+   "fence_clamped": 1,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_9": {
+   "sends": 3137,
+   "limited": 636,
+   "brakes": 8,
+   "max_cmd_h_mps": 9.561024571446133,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 9.472579262440526,
+   "leash": 6,
+   "max_gap_m": 1.6431156769734248,
+   "max_dv_mps": 3.1230943820823422,
+   "max_cmd_3d_mps": 9.561024571446133,
+   "leash_skipped_braking": 18,
+   "fence_guard": 1,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_3": {
+   "sends": 3201,
+   "limited": 697,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.561256299055833,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 9.387845578976952,
+   "leash": 13,
+   "max_gap_m": 1.7246962756384465,
+   "max_dv_mps": 3.1326457020947043,
+   "max_cmd_3d_mps": 9.561256299055835,
+   "leash_skipped_braking": 17,
+   "fence_guard": 5,
+   "fence_clamped": 6,
+   "ceiling_mps": 10.0
+  },
+  "lab_iris_gimbal_nocam_2": {
+   "sends": 0,
+   "limited": 0,
+   "brakes": 0,
+   "max_cmd_h_mps": 0.0,
+   "max_cmd_v_mps": 0.0,
+   "max_cmd_accel_mps2": 0.0,
+   "leash": 0,
+   "max_gap_m": 0.0,
+   "max_dv_mps": 0.0,
+   "ceiling_mps": 10.0
+  }
+ },
+ "follow_slowed_ticks": {
+  "lab_iris_gimbal_nocam_12": 0,
+  "lab_iris_gimbal_nocam_10": 92,
+  "lab_iris_gimbal_nocam_6": 101,
+  "lab_iris_gimbal_nocam_4": 94,
+  "lab_iris_gimbal_nocam_0": 80,
+  "lab_iris_gimbal_nocam_11": 64,
+  "lab_iris_gimbal_nocam_13": 52,
+  "lab_iris_gimbal_nocam_5": 46,
+  "lab_iris_gimbal_nocam_7": 54,
+  "lab_iris_gimbal_nocam_1": 54,
+  "lab_iris_gimbal_nocam_8": 21,
+  "lab_iris_gimbal_nocam_9": 12,
+  "lab_iris_gimbal_nocam_3": 0,
+  "lab_iris_gimbal_nocam_2": 0
+ },
+ "queue_waits": {
+  "lab_iris_gimbal_nocam_12": 0,
+  "lab_iris_gimbal_nocam_10": 0,
+  "lab_iris_gimbal_nocam_6": 0,
+  "lab_iris_gimbal_nocam_4": 0,
+  "lab_iris_gimbal_nocam_0": 0,
+  "lab_iris_gimbal_nocam_11": 0,
+  "lab_iris_gimbal_nocam_13": 0,
+  "lab_iris_gimbal_nocam_5": 0,
+  "lab_iris_gimbal_nocam_7": 0,
+  "lab_iris_gimbal_nocam_1": 0,
+  "lab_iris_gimbal_nocam_8": 0,
+  "lab_iris_gimbal_nocam_9": 0,
+  "lab_iris_gimbal_nocam_3": 0,
+  "lab_iris_gimbal_nocam_2": 0
+ },
+ "calm_landing": true,
+ "recall_mode": "trickle",
+ "trickle_order": [
+  "lab_iris_gimbal_nocam_3",
+  "lab_iris_gimbal_nocam_9",
+  "lab_iris_gimbal_nocam_8",
+  "lab_iris_gimbal_nocam_1",
+  "lab_iris_gimbal_nocam_7",
+  "lab_iris_gimbal_nocam_5",
+  "lab_iris_gimbal_nocam_13",
+  "lab_iris_gimbal_nocam_11",
+  "lab_iris_gimbal_nocam_0",
+  "lab_iris_gimbal_nocam_4",
+  "lab_iris_gimbal_nocam_6",
+  "lab_iris_gimbal_nocam_10",
+  "lab_iris_gimbal_nocam_12"
+ ],
+ "give_ways": {
+  "lab_iris_gimbal_nocam_12": 0,
+  "lab_iris_gimbal_nocam_10": 0,
+  "lab_iris_gimbal_nocam_6": 0,
+  "lab_iris_gimbal_nocam_4": 0,
+  "lab_iris_gimbal_nocam_0": 0,
+  "lab_iris_gimbal_nocam_11": 0,
+  "lab_iris_gimbal_nocam_13": 0,
+  "lab_iris_gimbal_nocam_5": 0,
+  "lab_iris_gimbal_nocam_7": 0,
+  "lab_iris_gimbal_nocam_1": 0,
+  "lab_iris_gimbal_nocam_8": 0,
+  "lab_iris_gimbal_nocam_9": 0,
+  "lab_iris_gimbal_nocam_3": 0,
+  "lab_iris_gimbal_nocam_2": 0
+ },
+ "speed_loop": false,
+ "turn_lags_m": {
+  "lab_iris_gimbal_nocam_0": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    -0.067
+   ],
+   [
+    1,
+    -0.88
+   ],
+   [
+    2,
+    -0.891
+   ]
+  ],
+  "lab_iris_gimbal_nocam_11": [
+   [
+    0,
+    0.022
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    0.067
+   ],
+   [
+    1,
+    -0.868
+   ],
+   [
+    2,
+    -0.846
+   ]
+  ],
+  "lab_iris_gimbal_nocam_13": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    -0.067
+   ],
+   [
+    1,
+    -0.88
+   ],
+   [
+    2,
+    -0.868
+   ]
+  ],
+  "lab_iris_gimbal_nocam_5": [
+   [
+    0,
+    0.022
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    0.067
+   ],
+   [
+    1,
+    -0.868
+   ],
+   [
+    2,
+    -0.891
+   ]
+  ],
+  "lab_iris_gimbal_nocam_7": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    -0.067
+   ],
+   [
+    1,
+    -0.88
+   ],
+   [
+    2,
+    -0.891
+   ]
+  ],
+  "lab_iris_gimbal_nocam_1": [
+   [
+    0,
+    0.022
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    0.067
+   ],
+   [
+    1,
+    -0.935
+   ],
+   [
+    2,
+    -0.958
+   ]
+  ],
+  "lab_iris_gimbal_nocam_8": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    -0.067
+   ],
+   [
+    1,
+    -0.891
+   ],
+   [
+    2,
+    -0.88
+   ]
+  ],
+  "lab_iris_gimbal_nocam_9": [
+   [
+    0,
+    0.022
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    0.067
+   ],
+   [
+    1,
+    -0.88
+   ],
+   [
+    2,
+    -0.88
+   ]
+  ],
+  "lab_iris_gimbal_nocam_3": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.724
+   ],
+   [
+    0,
+    -0.067
+   ],
+   [
+    1,
+    -0.88
+   ],
+   [
+    2,
+    -0.891
+   ]
+  ]
+ },
+ "speed_loop_history": [],
+ "cameras": {},
+ "reports_received": [],
+ "clock_offsets_at_start_s": {
+  "lab_iris_gimbal_nocam_0": 0.0,
+  "lab_iris_gimbal_nocam_1": 0.00013678576499653872,
+  "lab_iris_gimbal_nocam_2": -0.00017086768946050768,
+  "lab_iris_gimbal_nocam_3": -5.939547187416849e-06,
+  "lab_iris_gimbal_nocam_4": 0.00018157718660560818,
+  "lab_iris_gimbal_nocam_5": -1.4224838268184214e-05,
+  "lab_iris_gimbal_nocam_6": 5.601426308654567e-05,
+  "lab_iris_gimbal_nocam_7": 1.8456032104374742e-05,
+  "lab_iris_gimbal_nocam_8": -2.4964593780651967e-05,
+  "lab_iris_gimbal_nocam_9": 0.00014568434471406988,
+  "lab_iris_gimbal_nocam_10": 0.00015355361599311834,
+  "lab_iris_gimbal_nocam_11": 3.048890709678176e-06,
+  "lab_iris_gimbal_nocam_12": 4.634809015957586e-05,
+  "lab_iris_gimbal_nocam_13": 0.00017425413779914578
+ },
+ "relay_position_sources": {
+  "lab_iris_gimbal_nocam_12": {
+   "schedule": 1022,
+   "plan": 2795
+  },
+  "lab_iris_gimbal_nocam_10": {
+   "schedule": 1033,
+   "plan": 2755
+  },
+  "lab_iris_gimbal_nocam_6": {
+   "schedule": 1035,
+   "plan": 2445
+  },
+  "lab_iris_gimbal_nocam_4": {
+   "schedule": 1036,
+   "plan": 2425
+  },
+  "lab_iris_gimbal_nocam_2": {
+   "schedule": 0,
+   "plan": 0
+  }
+ },
+ "sorties": {
+  "1": {
+   "form": 349.942863214235,
+   "start": 437.63817086768944,
+   "sweep": 446.34399695110926,
+   "recall": 525.1439969511093,
+   "land": 531.9439969511093,
+   "swap": 1038.7439969511092,
+   "wait_launch": 1158.7439969511092
+  },
+  "2": {
+   "launch": 1442.539943985737,
+   "form": 1693.939943985737,
+   "start": 1783.1439969511093,
+   "sweep": 1791.9439969511093,
+   "recall": 1906.1389815439677,
+   "land": 1930.3439969511094,
+   "done": 2448.6448184228134
+  }
+ },
+ "first_takeoffs": {
+  "1": 7.34499695110929,
+  "2": 1442.7439969511092
+ },
+ "t0s": {
+  "1": 445.63817086768944,
+  "2": 1791.1439969511093
+ },
+ "mission_over": true,
+ "lost": {},
+ "replaced": {},
+ "killed": {},
+ "gate_waits": {
+  "lab_iris_gimbal_nocam_12": 0,
+  "lab_iris_gimbal_nocam_10": 1,
+  "lab_iris_gimbal_nocam_6": 1,
+  "lab_iris_gimbal_nocam_4": 1,
+  "lab_iris_gimbal_nocam_0": 1,
+  "lab_iris_gimbal_nocam_11": 1,
+  "lab_iris_gimbal_nocam_13": 1,
+  "lab_iris_gimbal_nocam_5": 1,
+  "lab_iris_gimbal_nocam_7": 1,
+  "lab_iris_gimbal_nocam_1": 0,
+  "lab_iris_gimbal_nocam_8": 0,
+  "lab_iris_gimbal_nocam_9": 0,
+  "lab_iris_gimbal_nocam_3": 0,
+  "lab_iris_gimbal_nocam_2": 0
+ },
+ "relay_respace": {
+  "lab_iris_gimbal_nocam_12": [],
+  "lab_iris_gimbal_nocam_10": [],
+  "lab_iris_gimbal_nocam_6": [],
+  "lab_iris_gimbal_nocam_4": [],
+  "lab_iris_gimbal_nocam_2": []
+ },
+ "reports_meta": {},
+ "team_log_counts": {
+  "mission": 2,
+  "report": 0,
+  "detection": 0,
+  "state": 352,
+  "command": 9691,
+  "comms": 47
+ },
+ "plan_timeline": {
+  "pass_s": 53.04,
+  "cycle_s": 106.08,
+  "cap_s": 1080.0,
+  "swap_s": 120,
+  "t_start": 15.0,
+  "s1": {
+   "start_rel": 381.1,
+   "sweep_end_rel": 517.7,
+   "takeoff_rel": {
+    "lab_iris_gimbal_nocam_12": 0.0,
+    "lab_iris_gimbal_nocam_10": 0.0,
+    "lab_iris_gimbal_nocam_6": 31.8,
+    "lab_iris_gimbal_nocam_4": 31.8,
+    "lab_iris_gimbal_nocam_0": 63.6,
+    "lab_iris_gimbal_nocam_11": 63.6,
+    "lab_iris_gimbal_nocam_13": 95.4,
+    "lab_iris_gimbal_nocam_5": 95.4,
+    "lab_iris_gimbal_nocam_7": 127.2,
+    "lab_iris_gimbal_nocam_1": 159.1,
+    "lab_iris_gimbal_nocam_8": 190.9,
+    "lab_iris_gimbal_nocam_9": 222.7,
+    "lab_iris_gimbal_nocam_3": 254.5
+   },
+   "on_station_rel": {
+    "lab_iris_gimbal_nocam_12": 64.4,
+    "lab_iris_gimbal_nocam_10": 66.5,
+    "lab_iris_gimbal_nocam_6": 101.1,
+    "lab_iris_gimbal_nocam_4": 103.2,
+    "lab_iris_gimbal_nocam_0": 137.8,
+    "lab_iris_gimbal_nocam_11": 144.2,
+    "lab_iris_gimbal_nocam_13": 182.5,
+    "lab_iris_gimbal_nocam_5": 187.1,
+    "lab_iris_gimbal_nocam_7": 225.3,
+    "lab_iris_gimbal_nocam_1": 262.3,
+    "lab_iris_gimbal_nocam_8": 302.5,
+    "lab_iris_gimbal_nocam_9": 340.1,
+    "lab_iris_gimbal_nocam_3": 377.1
+   },
+   "landing_rel": {
+    "lab_iris_gimbal_nocam_3": 727.2,
+    "lab_iris_gimbal_nocam_9": 754.2,
+    "lab_iris_gimbal_nocam_8": 780.9,
+    "lab_iris_gimbal_nocam_1": 807.5,
+    "lab_iris_gimbal_nocam_7": 834.5,
+    "lab_iris_gimbal_nocam_5": 861.8,
+    "lab_iris_gimbal_nocam_13": 887.8,
+    "lab_iris_gimbal_nocam_11": 915.1,
+    "lab_iris_gimbal_nocam_0": 941.1,
+    "lab_iris_gimbal_nocam_4": 968.4,
+    "lab_iris_gimbal_nocam_6": 995.4,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   },
+   "sortie_s": {
+    "lab_iris_gimbal_nocam_3": 472.8,
+    "lab_iris_gimbal_nocam_9": 531.6,
+    "lab_iris_gimbal_nocam_8": 590.0,
+    "lab_iris_gimbal_nocam_1": 648.5,
+    "lab_iris_gimbal_nocam_7": 707.3,
+    "lab_iris_gimbal_nocam_5": 766.4,
+    "lab_iris_gimbal_nocam_13": 792.3,
+    "lab_iris_gimbal_nocam_11": 851.5,
+    "lab_iris_gimbal_nocam_0": 877.4,
+    "lab_iris_gimbal_nocam_4": 936.6,
+    "lab_iris_gimbal_nocam_6": 963.6,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   }
+  },
+  "s2": {
+   "launch_abs": 1442.5,
+   "t0_target_abs": 1790.0,
+   "start_rel": 317.5,
+   "sweep_end_rel_limit": 517.7,
+   "sweep_until_abs_limit": 1960.2,
+   "need_until_abs": 1906.1,
+   "takeoff_rel": {
+    "lab_iris_gimbal_nocam_12": 0.0,
+    "lab_iris_gimbal_nocam_10": 0.0,
+    "lab_iris_gimbal_nocam_6": 31.8,
+    "lab_iris_gimbal_nocam_4": 31.8,
+    "lab_iris_gimbal_nocam_0": 63.6,
+    "lab_iris_gimbal_nocam_11": 63.6,
+    "lab_iris_gimbal_nocam_13": 95.4,
+    "lab_iris_gimbal_nocam_5": 95.4,
+    "lab_iris_gimbal_nocam_7": 127.2,
+    "lab_iris_gimbal_nocam_1": 127.2,
+    "lab_iris_gimbal_nocam_8": 159.1,
+    "lab_iris_gimbal_nocam_9": 159.1,
+    "lab_iris_gimbal_nocam_3": 190.9
+   },
+   "on_station_rel": {
+    "lab_iris_gimbal_nocam_12": 63.7,
+    "lab_iris_gimbal_nocam_10": 65.9,
+    "lab_iris_gimbal_nocam_6": 101.7,
+    "lab_iris_gimbal_nocam_4": 103.8,
+    "lab_iris_gimbal_nocam_0": 137.8,
+    "lab_iris_gimbal_nocam_11": 144.9,
+    "lab_iris_gimbal_nocam_13": 181.9,
+    "lab_iris_gimbal_nocam_5": 189.0,
+    "lab_iris_gimbal_nocam_7": 226.0,
+    "lab_iris_gimbal_nocam_1": 231.8,
+    "lab_iris_gimbal_nocam_8": 270.1,
+    "lab_iris_gimbal_nocam_9": 275.9,
+    "lab_iris_gimbal_nocam_3": 313.5
+   },
+   "landing_rel_at_limit": {
+    "lab_iris_gimbal_nocam_3": 727.2,
+    "lab_iris_gimbal_nocam_9": 754.2,
+    "lab_iris_gimbal_nocam_8": 780.9,
+    "lab_iris_gimbal_nocam_1": 807.5,
+    "lab_iris_gimbal_nocam_7": 834.5,
+    "lab_iris_gimbal_nocam_5": 861.8,
+    "lab_iris_gimbal_nocam_13": 887.8,
+    "lab_iris_gimbal_nocam_11": 915.1,
+    "lab_iris_gimbal_nocam_0": 941.1,
+    "lab_iris_gimbal_nocam_4": 968.4,
+    "lab_iris_gimbal_nocam_6": 995.4,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   },
+   "sortie_s_at_limit": {
+    "lab_iris_gimbal_nocam_3": 536.4,
+    "lab_iris_gimbal_nocam_9": 595.2,
+    "lab_iris_gimbal_nocam_8": 621.8,
+    "lab_iris_gimbal_nocam_1": 680.3,
+    "lab_iris_gimbal_nocam_7": 707.3,
+    "lab_iris_gimbal_nocam_5": 766.4,
+    "lab_iris_gimbal_nocam_13": 792.3,
+    "lab_iris_gimbal_nocam_11": 851.5,
+    "lab_iris_gimbal_nocam_0": 877.4,
+    "lab_iris_gimbal_nocam_4": 936.6,
+    "lab_iris_gimbal_nocam_6": 963.6,
+    "lab_iris_gimbal_nocam_10": 1022.0,
+    "lab_iris_gimbal_nocam_12": 1050.0
+   }
+  },
+  "problems": []
+ }
+}

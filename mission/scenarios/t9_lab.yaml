@@ -1,0 +1,36 @@
+# T9 full-size scenario, camera-off (the T7r2 lab drone, D44): mission.mode inflight (in-flight swaps, D53) uses every
+# pad of the kit: 24 drones = 13 working + 11 spares. Copied from t7r2_lab.yaml; only the
+# name and the fleet count differ (world, targets, spawn spacing unchanged; we never edit the kit's).
+
+name: t9_lab
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 24
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

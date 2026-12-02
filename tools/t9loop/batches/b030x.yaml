@@ -1,0 +1,24 @@
+name: b030x
+note: 'b030 on 4 new seeds (13-16), never tuned against. b029 + T9-183 (end: a drone low near the pads goes home first) + T9-185 (a lander climbs back to its approach height
+  when a spare departs near its pad: b029 s7) + T9-186 (end wave pads run out: a fresh free pad, b029 s5/s6/s8) + T9-187 (a
+  finishing spare out of radio gives up by itself after the GCS limit: b029 s1/s2/s3/s12). Regression check: analysis/t9_jams.py
+  b024 b025 b026 b028 b029 b030 (every earlier jam kind, batch by batch).'
+procs: 4
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.live.hold_extra_m=1.0
+- swaps.accel_ahead_s=1.0
+- swaps.accel_ahead_only=[[relay,on_station]]
+runs:
+- label: s13
+  seed: 13
+- label: s14
+  seed: 14
+- label: s15
+  seed: 15
+- label: s16
+  seed: 16

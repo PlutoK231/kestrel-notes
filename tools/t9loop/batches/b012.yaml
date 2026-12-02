@@ -1,0 +1,31 @@
+# b012 - b011 again (same plan rev2_ne ok_11_47_2, V +-120 m, gap 47 s, same 12 seeds) on the code
+# with the plain deadlock fix of round 06:17 IST 29 Nov:
+#   T9-123: a lander checks its descent again right after its pad claim. b011: in 9 of 12 runs a
+#           lander (drone 2, 17, ...) waited in its claim for a neighbour's take-off 12 m away and
+#           then descended at once onto that climber, now leaving at 47 m under it; each held for the
+#           other for the rest of the run, the spares behind queued, lanes went empty, the relay
+#           chain broke (relay 3 + surveyor 7 lost at ~1,860 s) and the landing trickle never began.
+# D57: plain seeds only, buffer 1.0 m, runs fly on past breaches. 12 at once (search rev2_ng uses
+# 8 cores, replay r004 6). max_min 90 (a full run ~45-70 min wall).
+name: b012
+note: "b011 rerun on T9-123 (plan rev2_ne ok_11_47_2, V +-120, gap 47); D57 plain seeds; buffer 1.0 m"
+procs: 12
+speedup: 1.0
+max_min: 90
+set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: s11, seed: 11}
+  - {label: s12, seed: 12}

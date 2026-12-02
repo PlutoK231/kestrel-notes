@@ -1,0 +1,12 @@
+2026-11-10 21:40:17 queue '2026-11-10-t6h-check' starting: 1 runs, 0 already finished; results -> batch/2026-11-10-t6h-check
+2026-11-10 21:40:20 pushed to batch/2026-11-10-t6h-check
+2026-11-10 21:40:20 [full_s12] run 1 of 1: health checks
+2026-11-10 21:40:25 [full_s12] uavsim up, seed 12
+2026-11-10 21:41:25 [full_s12] renderer: GL_VENDOR = NVIDIA Corporation | GL_RENDERER = Tesla T4/PCIe/SSE2
+2026-11-10 21:41:25 mission: python3 -m mission.run
+2026-11-10 23:26:30 WATCHDOG: past 105 min, stopping the mission
+2026-11-10 23:26:30 [full_s12] mission ended: exit None, timeout True, 105.1 min, folder None
+2026-11-10 23:26:43 [full_s12] RESULT TIMEOUT
+2026-11-10 23:26:45 pushed to batch/2026-11-10-t6h-check
+2026-11-10 23:26:45 QUEUE DONE
+2026-11-10 23:26:47 pushed to batch/2026-11-10-t6h-check

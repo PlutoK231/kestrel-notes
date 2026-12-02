@@ -1,0 +1,11 @@
+report_id,detect_time_s,receive_time_s,latency_s,gps_time_s,gps_source,detect_gps_s,est_x,est_y,drone,msg_id,image_bytes,image_file,fake,confirm_time_s,latency_from_confirm_s,n_images
+2,325.0370,325.6447,0.6077,1796170657.5464,lab_iris_gimbal_nocam_6,1796170624.3393,6.3620,-35.4997,iris_gimbal_4k_2,iris_gimbal_4k_2:1592,13731,report_2_crop.jpg;report_2_frame.jpg,0,325.2370,0.4077,2
+1,325.0370,325.6950,0.6581,1796170657.5464,lab_iris_gimbal_nocam_6,1796170624.3393,-36.2454,-35.5374,iris_gimbal_4k_2,iris_gimbal_4k_2:1593,13434,report_1_crop.jpg;report_1_frame.jpg,0,325.2370,0.4581,2
+4,475.2875,476.1447,0.8572,1796170765.9513,lab_iris_gimbal_nocam_1,1796170768.6423,488.4700,-484.9866,iris_gimbal_4k_1,iris_gimbal_4k_1:2344,13619,report_4_crop.jpg;report_4_frame.jpg,0,475.7875,0.3572,2
+9,1778.3383,1779.5950,1.2567,1796172099.3444,lab_iris_gimbal_nocam_5,1796172102.2444,-433.0402,17.8250,iris_gimbal_4k_7,iris_gimbal_4k_7:8862,13374,report_9_crop.jpg;report_9_frame.jpg,0,1778.5383,1.0567,2
+5,1796.7507,1797.6507,0.9000,1796172087.4513,lab_iris_gimbal_nocam_1,1796172084.2533,-85.4216,171.9062,iris_gimbal_4k_0,iris_gimbal_4k_0:8953,12934,report_5_crop.jpg;report_5_frame.jpg,0,1797.3507,0.3000,2
+3,1804.5809,1805.7950,1.2141,1796172095.6513,lab_iris_gimbal_nocam_1,1796172131.2564,83.0148,265.1930,iris_gimbal_4k_8,iris_gimbal_4k_8:8992,13431,report_3_crop.jpg;report_3_frame.jpg,0,1805.1809,0.6141,2
+7,1805.1507,1805.9950,0.8443,1796172095.8513,lab_iris_gimbal_nocam_1,1796172092.5533,-140.5124,270.4644,iris_gimbal_4k_0,iris_gimbal_4k_0:8995,13175,report_7_crop.jpg;report_7_frame.jpg,0,1805.3507,0.6443,2
+0,1809.2950,1811.1950,1.9000,1796172101.0513,lab_iris_gimbal_nocam_1,1796172114.6443,-219.9850,306.5336,iris_gimbal_4k_3,iris_gimbal_4k_3:9014,13082,report_0_crop.jpg;report_0_frame.jpg,0,1809.4950,1.7000,2
+6,1812.9507,1813.9554,1.0047,1796172103.7513,lab_iris_gimbal_nocam_1,1796172100.4533,-112.0403,344.2857,iris_gimbal_4k_0,iris_gimbal_4k_0:9037,13350,report_6_crop.jpg;report_6_frame.jpg,0,1813.6507,0.3047,2
+8,1817.0128,1817.8554,0.8427,1796172107.6513,lab_iris_gimbal_nocam_1,1796172125.2444,175.2703,382.0925,iris_gimbal_4k_4,iris_gimbal_4k_4:9053,13420,report_8_crop.jpg;report_8_frame.jpg,0,1817.2128,0.6427,2

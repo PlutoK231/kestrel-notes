@@ -1,0 +1,7 @@
+report_id,detect_time_s,receive_time_s,latency_s,gps_time_s,gps_source,detect_gps_s,est_x,est_y,drone,msg_id,image_bytes,image_file,fake,confirm_time_s,latency_from_confirm_s,n_images
+0,369.7772,370.3840,0.6068,1794129449.3444,ardupilot_iris_gimbal_6,1794129446.0624,-19.7171,2.1929,ardupilot_iris_gimbal_5,ardupilot_iris_gimbal_5:1817,13193,report_0_crop.jpg;report_0_frame.jpg,0,369.9772,0.4068,2
+4,377.5772,378.1840,0.6068,1794129457.1444,ardupilot_iris_gimbal_6,1794129453.8624,4.2522,68.4465,ardupilot_iris_gimbal_5,ardupilot_iris_gimbal_5:1857,13489,report_4_crop.jpg;report_4_frame.jpg,0,377.8772,0.3068,2
+3,431.3772,431.9840,0.6068,1794129510.9444,ardupilot_iris_gimbal_6,1794129507.5624,-15.8092,-31.6644,ardupilot_iris_gimbal_5,ardupilot_iris_gimbal_5:2127,13585,report_3_crop.jpg;report_3_frame.jpg,0,431.5772,0.4068,2
+9,443.5801,444.1830,0.6029,1794129523.1444,ardupilot_iris_gimbal_6,1794129537.7165,-135.9356,-114.0036,ardupilot_iris_gimbal_11,ardupilot_iris_gimbal_11:2185,15041,report_9_crop.jpg;report_9_frame.jpg,0,443.7801,0.4029,2
+8,449.6959,450.2930,0.5971,1794129529.2444,ardupilot_iris_gimbal_6,1794129534.8044,67.3270,-185.9000,ardupilot_iris_gimbal_8,ardupilot_iris_gimbal_8:2217,13749,report_8_crop.jpg;report_8_frame.jpg,0,449.8959,0.3971,2
+5,452.8801,453.5840,0.7039,1794129532.5444,ardupilot_iris_gimbal_6,1794129547.0165,-103.0248,-214.2152,ardupilot_iris_gimbal_11,ardupilot_iris_gimbal_11:2234,13347,report_5_crop.jpg;report_5_frame.jpg,0,453.0801,0.5039,2

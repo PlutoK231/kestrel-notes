@@ -1,0 +1,14 @@
+$ python3 -m analysis.breach_tag runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+(exit 1)
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/analysis/breach_tag.py", line 244, in <module>
+    main()
+  File "/workspace/analysis/breach_tag.py", line 233, in main
+    res = tag_run(r)
+  File "/workspace/analysis/breach_tag.py", line 152, in tag_run
+    mon.setdefault(tuple(sorted((e["a"], e["b"]))), []).append((float(e["at"]), float(e["min_m"])))
+KeyError: 'min_m'

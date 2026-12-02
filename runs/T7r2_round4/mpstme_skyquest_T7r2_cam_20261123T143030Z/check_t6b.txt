@@ -1,0 +1,30 @@
+$ python3 -m analysis.t6b_score runs/mpstme_skyquest_T7r2_cam_20261123T143030Z uavsim/uavsim_runs/mpstme_skyquest_20261123T142828Z
+(exit 0)
+kit time = our common time + 0.01 s (fit rms 0.04 m); sweep [443.7, 1875.7]
+| id | appear (common s) | during sweep | covered | reported | by | error m | appear->reported s | miss reason |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 1485.1 | yes | yes | yes | ardupilot_iris_gimbal_9 | 0.3 | 374.6 |  |
+| 1 | 1020.5 | yes | yes | yes | ardupilot_iris_gimbal_11 | 0.37 | 787.6 |  |
+| 2 | 531.1 | yes | yes | yes | ardupilot_iris_gimbal_8 | 0.22 | 1261.0 |  |
+| 3 | -0.0 | yes | yes | yes | ardupilot_iris_gimbal_9 | 0.06 | 463.7 |  |
+| 4 | 112.2 | yes | yes | yes | ardupilot_iris_gimbal_13 | 0.29 | 349.3 |  |
+| 5 | 1387.4 | yes | yes | yes | ardupilot_iris_gimbal_1 | 0.73 | 419.2 |  |
+| 6 | 293.2 | yes | yes | yes | ardupilot_iris_gimbal_0 | 0.1 | 223.8 |  |
+| 7 | 240.9 | yes | yes | yes | ardupilot_iris_gimbal_3 | 0.32 | 211.8 |  |
+| 8 | 1800.0 | yes | yes | yes | ardupilot_iris_gimbal_3 | 0.45 | 0.7 |  |
+| 9 | 564.7 | yes | yes | yes | ardupilot_iris_gimbal_3 | 0.48 | 1290.7 |  |
+{
+ "during_sweep": {
+  "appeared": 10,
+  "covered": 10,
+  "reported": 10,
+  "missed": 0
+ },
+ "reported_total": 10,
+ "of": 10,
+ "false_reports": [],
+ "all_within_10s_of_confirmation": true,
+ "all_with_both_images": true
+}
+reports: [{"id": 7, "drone": "ardupilot_iris_gimbal_3", "latency_from_confirm_s": 0.301, "latency_from_first_frame_s": 0.601, "n_images": 2, "image_bytes": 13307}, {"id": 4, "drone": "ardupilot_iris_gimbal_13", "latency_from_confirm_s": 1.05, "latency_from_first_frame_s": 1.25, "n_images": 2, "image_bytes": 13290}, {"id": 3, "drone": "ardupilot_iris_gimbal_9", "latency_from_confirm_s": 0.275, "latency_from_first_frame_s": 0.475, "n_images": 2, "image_bytes": 14208}, {"id": 6, "drone": "ardupilot_iris_gimbal_0", "latency_from_confirm_s": 0.349, "latency_from_first_frame_s": 0.549, "n_images": 2, "image_bytes": 13776}, {"id": 2, "drone": "ardupilot_iris_gimbal_8", "latency_from_confirm_s": 0.493, "latency_from_first_frame_s": 0.693, "n_images": 2, "image_bytes": 14343}, {"id": 8, "drone": "ardupilot_iris_gimbal_3", "latency_from_confirm_s": 0.494, "latency_from_first_frame_s": 0.695, "n_images": 2, "image_bytes": 13409}, {"id": 5, "drone": "ardupilot_iris_gimbal_1", "latency_from_confirm_s": 0.581, "latency_from_first_frame_s": 0.881, "n_images": 2, "image_bytes": 14375}, {"id": 1, "drone": "ardupilot_iris_gimbal_11", "latency_from_confirm_s": 0.639, "latency_from_first_frame_s": 0.94, "n_images": 2, "image_bytes": 13500}, {"id": 9, "drone": "ardupilot_iris_gimbal_3", "latency_from_confirm_s": 0.395, "latency_from_first_frame_s": 0.695, "n_images": 2, "image_bytes": 13425}, {"id": 0, "drone": "ardupilot_iris_gimbal_9", "latency_from_confirm_s": 0.326, "latency_from_first_frame_s": 0.726, "n_images": 2, "image_bytes": 12989}]
+[INFO] [1795487876.680891908] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261123T142828Z/bag/bag_0.db3' for READ_ONLY.

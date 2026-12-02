@@ -1,0 +1,40 @@
+# T7r2 full-size scenario (GPU node): python3 -m mission.run; the planner picks 14 drones
+# (9 surveyors + 4 relays, D50, + 1 failure spare on a column 3/4 pad, D51).
+# We never edit the kit's scenarios; our runs use copies in mission/scenarios/.
+# Changes from the kit's original: the name, headless Gazebo (no window on the cloud node)
+# and the 'subprocess' supervisor (no tmux / MAVProxy). World, targets (10 markers) and
+# spawn spacing are unchanged; the fleet count is the planner's 14 (13 + spare). The kit spawns
+# drone i on pad i (row x -356 first), so drone 2 (column 3) becomes the spare.
+
+name: t7r2_full
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: ardupilot_iris_gimbal
+    count: 14
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

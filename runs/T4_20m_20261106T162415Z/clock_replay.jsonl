@@ -1,0 +1,5 @@
+{"offset_s": 0.0, "sightings": 15, "error_mean_m": 0.577, "error_max_m": 0.667, "along_track_northbound_mean_m": 0.631, "along_track_southbound_mean_m": -0.515}
+{"offset_s": 0.045, "sightings": 15, "error_mean_m": 0.182, "error_max_m": 0.267, "along_track_northbound_mean_m": 0.181, "along_track_southbound_mean_m": -0.064}
+{"offset_s": 0.057, "sightings": 15, "error_mean_m": 0.144, "error_max_m": 0.219, "along_track_northbound_mean_m": 0.061, "along_track_southbound_mean_m": 0.056}
+{"offset_s": 0.065, "sightings": 15, "error_mean_m": 0.169, "error_max_m": 0.291, "along_track_northbound_mean_m": -0.019, "along_track_southbound_mean_m": 0.136}
+{"offset_s": 0.073, "sightings": 15, "error_mean_m": 0.221, "error_max_m": 0.37, "along_track_northbound_mean_m": -0.1, "along_track_southbound_mean_m": 0.216}

@@ -1,0 +1,33 @@
+# T11 part A (tools/t11/make_scenario.py): the kit's forest_rescue.yaml with 18 x ardupilot_iris_gimbal,
+# headless, supervisor subprocess. Made at run time; do not edit.
+name: t12_two_sortie
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose:
+  - -615
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+targets:
+  rois:
+    count: 10
+fleet:
+- type: ardupilot_iris_gimbal
+  count: 18
+spawn:
+  spacing_m: 6
+backends:
+  ardupilot:
+    extra_out:
+    - 127.0.0.1:{extra_port}
+ros2:
+  bridge: true
+  clock: true
+supervisor: subprocess
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

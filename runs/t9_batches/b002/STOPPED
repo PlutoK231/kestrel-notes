@@ -1,0 +1,1 @@
+stopped 2026-11-28 06:35 IST: INVALID - the radio model fell behind (25 full-size dry runs at once at speed 1.5: neighbour heartbeats ~1.5 s old instead of ~0.2 s in a single run). The failures are machine artefacts, not mission failures. See T9-82.

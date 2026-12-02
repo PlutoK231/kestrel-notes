@@ -1,0 +1,30 @@
+{
+ "limit_mps": 9.9,
+ "kit_pose_log": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 5432,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 9.341,
+     "at_sim_s": 92.83
+    },
+    "3d": {
+     "max_mps": 9.341,
+     "at_sim_s": 92.83
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.196,
+     "at_sim_s": 123.38
+    },
+    "3d": {
+     "max_mps": 9.197,
+     "at_sim_s": 123.38
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 9.341,
+ "within_limit": true
+}

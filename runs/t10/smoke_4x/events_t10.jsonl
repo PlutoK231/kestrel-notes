@@ -1,0 +1,220 @@
+{"t_common_s": 426.9939, "gps_time_s": 1000000429.996, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "form", "sortie": 1}
+{"t_common_s": 516.9924, "gps_time_s": 1000000520.0893, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "start", "sortie": 1}
+{"t_common_s": 525.0093, "gps_time_s": 1000000526.03, "gps_source": "ardupilot_iris_gimbal_0", "kind": "t10_started", "node": "ardupilot_iris_gimbal_0", "t0": 524.99}
+{"t_common_s": 525.035, "gps_time_s": 1000000530.0351, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 525.0357, "gps_time_s": 1000000536.0357, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 525.0361, "gps_time_s": 1000000532.0361, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 525.0392, "gps_time_s": 1000000534.0838, "gps_source": "ardupilot_iris_gimbal_8", "kind": "t10_started", "node": "ardupilot_iris_gimbal_8", "t0": 524.99}
+{"t_common_s": 525.0314, "gps_time_s": 1000000527.076, "gps_source": "ardupilot_iris_gimbal_1", "kind": "t10_started", "node": "ardupilot_iris_gimbal_1", "t0": 524.99}
+{"t_common_s": 525.0322, "gps_time_s": 1000000539.0776, "gps_source": "ardupilot_iris_gimbal_13", "kind": "t10_started", "node": "ardupilot_iris_gimbal_13", "t0": 524.99}
+{"t_common_s": 525.0328, "gps_time_s": 1000000535.0784, "gps_source": "ardupilot_iris_gimbal_9", "kind": "t10_started", "node": "ardupilot_iris_gimbal_9", "t0": 524.99}
+{"t_common_s": 525.0345, "gps_time_s": 1000000533.0788, "gps_source": "ardupilot_iris_gimbal_7", "kind": "t10_started", "node": "ardupilot_iris_gimbal_7", "t0": 524.99}
+{"t_common_s": 525.0388, "gps_time_s": 1000000529.0835, "gps_source": "ardupilot_iris_gimbal_3", "kind": "t10_started", "node": "ardupilot_iris_gimbal_3", "t0": 524.99}
+{"t_common_s": 525.0751, "gps_time_s": 1000000537.0848, "gps_source": "ardupilot_iris_gimbal_11", "kind": "t10_started", "node": "ardupilot_iris_gimbal_11", "t0": 524.99}
+{"t_common_s": 525.1321, "gps_time_s": 1000000531.1324, "gps_source": "ardupilot_iris_gimbal_5", "kind": "t10_started", "node": "ardupilot_iris_gimbal_5", "t0": 524.99}
+{"t_common_s": 525.133, "gps_time_s": 1000000538.1331, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 525.255, "gps_time_s": 1000000530.2551, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 525.2557, "gps_time_s": 1000000536.2557, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 525.2561, "gps_time_s": 1000000532.2561, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 525.3142, "gps_time_s": 1000000538.3143, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 525.4454, "gps_time_s": 1000000536.4454, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 525.4413, "gps_time_s": 1000000530.4413, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 525.4449, "gps_time_s": 1000000532.4449, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 525.6902, "gps_time_s": 1000000530.6903, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 525.6927, "gps_time_s": 1000000538.6927, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 525.7038, "gps_time_s": 1000000536.7038, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 525.7042, "gps_time_s": 1000000532.7042, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 525.893, "gps_time_s": 1000000538.893, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 525.8923, "gps_time_s": 1000000536.8923, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 525.9032, "gps_time_s": 1000000532.9033, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 525.9435, "gps_time_s": 1000000530.9435, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 526.0008, "gps_time_s": 1000000529.0013, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "sweep", "sortie": 1}
+{"t_common_s": 526.131, "gps_time_s": 1000000539.1311, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 526.135, "gps_time_s": 1000000537.135, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 526.1353, "gps_time_s": 1000000533.1353, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 526.1358, "gps_time_s": 1000000531.1358, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 526.3151, "gps_time_s": 1000000539.3151, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 526.3165, "gps_time_s": 1000000531.3165, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 526.3173, "gps_time_s": 1000000537.3173, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 526.3157, "gps_time_s": 1000000533.3158, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 526.7283, "gps_time_s": 1000000531.7283, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 526.7656, "gps_time_s": 1000000537.7657, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 526.9545, "gps_time_s": 1000000533.9545, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 526.6628, "gps_time_s": 1000000539.6629, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 527.1021, "gps_time_s": 1000000532.1022, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 527.1034, "gps_time_s": 1000000538.1035, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 527.3968, "gps_time_s": 1000000534.3969, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 527.3918, "gps_time_s": 1000000532.3919, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 527.3961, "gps_time_s": 1000000540.3962, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 527.6723, "gps_time_s": 1000000540.6723, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 527.6107, "gps_time_s": 1000000534.6107, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 527.6341, "gps_time_s": 1000000532.6342, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 527.5315, "gps_time_s": 1000000538.5316, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 528.0195, "gps_time_s": 1000000535.0196, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 527.9571, "gps_time_s": 1000000540.9572, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 528.0205, "gps_time_s": 1000000533.0206, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 528.2226, "gps_time_s": 1000000535.2227, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 528.1469, "gps_time_s": 1000000539.147, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 528.3473, "gps_time_s": 1000000533.3474, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 528.6184, "gps_time_s": 1000000535.6185, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 528.4397, "gps_time_s": 1000000541.4398, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 528.8099, "gps_time_s": 1000000533.81, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 528.8422, "gps_time_s": 1000000535.8423, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 528.6774, "gps_time_s": 1000000539.6774, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 529.156, "gps_time_s": 1000000536.1561, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 529.2012, "gps_time_s": 1000000540.2013, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 529.2764, "gps_time_s": 1000000534.2765, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 528.9443, "gps_time_s": 1000000541.9444, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 529.4068, "gps_time_s": 1000000540.4069, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 529.535, "gps_time_s": 1000000542.5351, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 529.5569, "gps_time_s": 1000000534.557, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 529.4521, "gps_time_s": 1000000536.4522, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 529.8389, "gps_time_s": 1000000534.839, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 529.8379, "gps_time_s": 1000000542.838, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 529.7364, "gps_time_s": 1000000540.7364, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 530.0403, "gps_time_s": 1000000537.0404, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 530.1635, "gps_time_s": 1000000535.1635, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 530.2892, "gps_time_s": 1000000543.2893, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 530.6987, "gps_time_s": 1000000537.6987, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 530.6446, "gps_time_s": 1000000541.6447, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 530.8745, "gps_time_s": 1000000535.8746, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 530.7738, "gps_time_s": 1000000543.7738, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 531.0397, "gps_time_s": 1000000542.0397, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 530.8963, "gps_time_s": 1000000537.8963, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 531.2499, "gps_time_s": 1000000536.25, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 531.3132, "gps_time_s": 1000000542.3133, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 531.3757, "gps_time_s": 1000000544.3757, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 531.3969, "gps_time_s": 1000000538.3969, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 531.442, "gps_time_s": 1000000536.442, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 531.5924, "gps_time_s": 1000000544.5925, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 531.593, "gps_time_s": 1000000536.593, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 531.5976, "gps_time_s": 1000000538.5977, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 531.602, "gps_time_s": 1000000542.602, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 531.9247, "gps_time_s": 1000000536.9248, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 531.8682, "gps_time_s": 1000000544.8682, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 532.1463, "gps_time_s": 1000000543.1463, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 532.1451, "gps_time_s": 1000000539.1451, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 532.2013, "gps_time_s": 1000000537.2014, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 532.1611, "gps_time_s": 1000000545.1612, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 532.3691, "gps_time_s": 1000000543.3692, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 532.357, "gps_time_s": 1000000539.357, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 532.5562, "gps_time_s": 1000000545.5563, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 532.5545, "gps_time_s": 1000000537.5546, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 532.7429, "gps_time_s": 1000000543.743, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 532.7435, "gps_time_s": 1000000539.7435, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 533.0244, "gps_time_s": 1000000546.0245, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 533.1001, "gps_time_s": 1000000540.1002, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 533.1021, "gps_time_s": 1000000544.1021, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 533.1347, "gps_time_s": 1000000538.1348, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 533.3969, "gps_time_s": 1000000544.397, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 533.4252, "gps_time_s": 1000000540.4253, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 533.606, "gps_time_s": 1000000538.6061, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 533.4616, "gps_time_s": 1000000546.4617, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 533.563, "gps_time_s": 1000000544.563, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 533.7048, "gps_time_s": 1000000540.7048, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 533.8632, "gps_time_s": 1000000538.8632, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 534.0446, "gps_time_s": 1000000547.0447, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 534.0971, "gps_time_s": 1000000541.0971, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 534.0712, "gps_time_s": 1000000539.0712, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 534.0706, "gps_time_s": 1000000545.0706, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 534.1988, "gps_time_s": 1000000547.1989, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 534.3586, "gps_time_s": 1000000541.3586, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 534.5401, "gps_time_s": 1000000545.5402, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 534.724, "gps_time_s": 1000000547.7241, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 534.4382, "gps_time_s": 1000000539.4383, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 534.7766, "gps_time_s": 1000000541.7767, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 526.232, "gps_time_s": 1000000537.8929, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor_start", "node": "GCS", "t0": 525.0, "end_t": 2042.1, "drones": 24}
+{"t_common_s": 535.1945, "gps_time_s": 1000000542.1946, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 535.1976, "gps_time_s": 1000000546.1976, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 535.201, "gps_time_s": 1000000548.2011, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 535.204, "gps_time_s": 1000000540.2041, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 535.3688, "gps_time_s": 1000000542.3689, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 535.3929, "gps_time_s": 1000000546.393, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 535.4746, "gps_time_s": 1000000548.4747, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.4969, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _0 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.4985, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _1 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.4993, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! 10 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.4999, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! 11 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.502, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! 12 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5023, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! 13 silent for 8.2 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5027, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _3 silent for 8.1 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5031, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _4 silent for 8.2 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5036, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _5 silent for 8.2 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5117, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _6 silent for 8.2 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5123, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _7 silent for 7.9 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5129, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _8 silent for 8.1 s: its track is now a keep-out tube"}
+{"t_common_s": 534.0, "gps_time_s": 1000000538.5136, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "!! _9 silent for 8.2 s: its track is now a keep-out tube"}
+{"t_common_s": 535.5348, "gps_time_s": 1000000540.5349, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 535.6615, "gps_time_s": 1000000542.6616, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 535.7473, "gps_time_s": 1000000546.7473, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 535.7866, "gps_time_s": 1000000548.7866, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 535.9683, "gps_time_s": 1000000540.9684, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 536.1707, "gps_time_s": 1000000543.1708, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 536.299, "gps_time_s": 1000000547.2991, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 536.4114, "gps_time_s": 1000000541.4115, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 536.2984, "gps_time_s": 1000000549.2985, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 536.6547, "gps_time_s": 1000000541.6548, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 536.5903, "gps_time_s": 1000000547.5904, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 536.859, "gps_time_s": 1000000541.859, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 536.8866, "gps_time_s": 1000000549.8866, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 536.4079, "gps_time_s": 1000000543.4079, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 537.0085, "gps_time_s": 1000000548.0086, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 537.3017, "gps_time_s": 1000000544.3018, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 537.3011, "gps_time_s": 1000000542.3012, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 537.3595, "gps_time_s": 1000000548.3595, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 537.2219, "gps_time_s": 1000000550.222, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 537.6475, "gps_time_s": 1000000542.6475, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 537.6486, "gps_time_s": 1000000544.6487, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 537.8018, "gps_time_s": 1000000550.8019, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 537.8265, "gps_time_s": 1000000548.8266, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 537.8285, "gps_time_s": 1000000542.8285, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 537.8583, "gps_time_s": 1000000544.8583, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 538.0828, "gps_time_s": 1000000551.0829, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 538.0835, "gps_time_s": 1000000549.0836, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 538.0841, "gps_time_s": 1000000543.0841, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 538.0846, "gps_time_s": 1000000545.0846, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 538.3914, "gps_time_s": 1000000549.3915, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 538.3921, "gps_time_s": 1000000543.3922, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 538.3927, "gps_time_s": 1000000551.3927, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 538.4115, "gps_time_s": 1000000545.4115, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 538.5183, "gps_time_s": 1000000549.5184, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_started", "node": "ardupilot_iris_gimbal_10", "t0": 524.99}
+{"t_common_s": 538.5195, "gps_time_s": 1000000543.5195, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_started", "node": "ardupilot_iris_gimbal_4", "t0": 524.99}
+{"t_common_s": 538.5201, "gps_time_s": 1000000551.5201, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_started", "node": "ardupilot_iris_gimbal_12", "t0": 524.99}
+{"t_common_s": 538.567, "gps_time_s": 1000000553.5829, "gps_source": "ardupilot_iris_gimbal_14", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_14", "seq": 1}
+{"t_common_s": 538.5968, "gps_time_s": 1000000545.5968, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_started", "node": "ardupilot_iris_gimbal_6", "t0": 524.99}
+{"t_common_s": 538.666, "gps_time_s": 1000000540.666, "gps_source": "ardupilot_iris_gimbal_1", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_1", "seq": 1}
+{"t_common_s": 538.6994, "gps_time_s": 1000000545.6994, "gps_source": "ardupilot_iris_gimbal_6", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_6", "seq": 1}
+{"t_common_s": 538.7027, "gps_time_s": 1000000547.7027, "gps_source": "ardupilot_iris_gimbal_8", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_8", "seq": 1}
+{"t_common_s": 538.7223, "gps_time_s": 1000000549.7223, "gps_source": "ardupilot_iris_gimbal_10", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_10", "seq": 1}
+{"t_common_s": 538.7232, "gps_time_s": 1000000543.7232, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_4", "seq": 1}
+{"t_common_s": 538.7236, "gps_time_s": 1000000551.7236, "gps_source": "ardupilot_iris_gimbal_12", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_12", "seq": 1}
+{"t_common_s": 538.7242, "gps_time_s": 1000000539.7242, "gps_source": "ardupilot_iris_gimbal_0", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_0", "seq": 1}
+{"t_common_s": 538.7689, "gps_time_s": 1000000546.7689, "gps_source": "ardupilot_iris_gimbal_7", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_7", "seq": 1}
+{"t_common_s": 538.7604, "gps_time_s": 1000000554.7695, "gps_source": "ardupilot_iris_gimbal_15", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_15", "seq": 1}
+{"t_common_s": 538.773, "gps_time_s": 1000000550.7731, "gps_source": "ardupilot_iris_gimbal_11", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_11", "seq": 1}
+{"t_common_s": 538.8461, "gps_time_s": 1000000544.8462, "gps_source": "ardupilot_iris_gimbal_5", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_5", "seq": 1}
+{"t_common_s": 538.861, "gps_time_s": 1000000552.861, "gps_source": "ardupilot_iris_gimbal_13", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_13", "seq": 1}
+{"t_common_s": 538.9623, "gps_time_s": 1000000548.9623, "gps_source": "ardupilot_iris_gimbal_9", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_9", "seq": 1}
+{"t_common_s": 538.9628, "gps_time_s": 1000000542.9628, "gps_source": "ardupilot_iris_gimbal_3", "kind": "t10_follow", "node": "ardupilot_iris_gimbal_3", "seq": 1}
+{"t_common_s": 541.4008, "gps_time_s": 1000000558.4312, "gps_source": "ardupilot_iris_gimbal_16", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_16", "seq": 1}
+{"t_common_s": 541.8203, "gps_time_s": 1000000546.839, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_cpa_brake", "node": "ardupilot_iris_gimbal_4", "other": "ardupilot_iris_gimbal_0", "d_min_m": 19.8, "t_cpa_s": 3.0, "conductor_bug": true}
+{"t_common_s": 541.8444, "gps_time_s": 1000000542.8537, "gps_source": "ardupilot_iris_gimbal_0", "kind": "t10_cpa_brake", "node": "ardupilot_iris_gimbal_0", "other": "ardupilot_iris_gimbal_4", "d_min_m": 19.7, "t_cpa_s": 3.0, "conductor_bug": true}
+{"t_common_s": 544.1331, "gps_time_s": 1000000549.1341, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_cpa_brake", "node": "ardupilot_iris_gimbal_4", "other": "ardupilot_iris_gimbal_0", "d_min_m": 19.4, "t_cpa_s": 3.0, "conductor_bug": true}
+{"t_common_s": 544.0, "gps_time_s": 1000000559.2701, "gps_source": "ardupilot_iris_gimbal_12", "kind": "conductor", "node": "GCS", "text": "LIFT 14 for R0 side (1, 35.0) H 608"}
+{"t_common_s": 546.3818, "gps_time_s": 1000000564.4071, "gps_source": "ardupilot_iris_gimbal_17", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_17", "seq": 1}
+{"t_common_s": 544.0, "gps_time_s": 1000000550.0705, "gps_source": "ardupilot_iris_gimbal_2", "kind": "conductor", "node": "GCS", "text": "LATE 12: 11.5 s behind, future re-timed (caught up over 46 s)"}
+{"t_common_s": 547.9507, "gps_time_s": 1000000566.9604, "gps_source": "ardupilot_iris_gimbal_18", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_18", "seq": 1}
+{"t_common_s": 548.4823, "gps_time_s": 1000000568.4851, "gps_source": "ardupilot_iris_gimbal_19", "kind": "t10_ready", "node": "ardupilot_iris_gimbal_19", "seq": 1}
+{"t_common_s": 556.349, "gps_time_s": 1000000561.3501, "gps_source": "ardupilot_iris_gimbal_4", "kind": "t10_cpa_brake", "node": "ardupilot_iris_gimbal_4", "other": "ardupilot_iris_gimbal_0", "d_min_m": 16.5, "t_cpa_s": 3.0, "conductor_bug": true}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9788, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _0 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9791, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _1 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9791, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! 11 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9792, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! 13 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9793, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _3 silent for 6.2 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9794, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _4 silent for 6.1 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9794, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _5 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9795, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _7 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9796, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _8 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 557.0, "gps_time_s": 1000000569.9797, "gps_source": "ardupilot_iris_gimbal_10", "kind": "conductor", "node": "GCS", "text": "!! _9 silent for 6.0 s: its track is now a keep-out tube"}
+{"t_common_s": 561.7812, "gps_time_s": 1000000580.603, "gps_source": "ardupilot_iris_gimbal_17", "kind": "breach_brake", "drones": ["ardupilot_iris_gimbal_12", "ardupilot_iris_gimbal_10", "ardupilot_iris_gimbal_6", "ardupilot_iris_gimbal_4", "ardupilot_iris_gimbal_0", "ardupilot_iris_gimbal_11", "ardupilot_iris_gimbal_13", "ardupilot_iris_gimbal_5", "ardupilot_iris_gimbal_7", "ardupilot_iris_gimbal_1", "ardupilot_iris_gimbal_8", "ardupilot_iris_gimbal_9", "ardupilot_iris_gimbal_3", "ardupilot_iris_gimbal_14"]}
+{"t_common_s": 567.7189, "gps_time_s": 1000000578.719, "gps_source": "ardupilot_iris_gimbal_10", "kind": "breach_hold", "stop_s": {"ardupilot_iris_gimbal_12": 1.79, "ardupilot_iris_gimbal_4": 2.01, "ardupilot_iris_gimbal_14": 2.43, "ardupilot_iris_gimbal_6": 2.63, "ardupilot_iris_gimbal_9": 4.1, "ardupilot_iris_gimbal_11": 4.3, "ardupilot_iris_gimbal_13": 4.3, "ardupilot_iris_gimbal_5": 4.3, "ardupilot_iris_gimbal_7": 4.3, "ardupilot_iris_gimbal_1": 4.3, "ardupilot_iris_gimbal_8": 4.3, "ardupilot_iris_gimbal_3": 4.3, "ardupilot_iris_gimbal_0": 5.33, "ardupilot_iris_gimbal_10": 5.94}}

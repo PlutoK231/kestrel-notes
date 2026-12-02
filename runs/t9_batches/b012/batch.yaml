@@ -1,0 +1,35 @@
+name: b012
+note: b011 rerun on T9-123 (plan rev2_ne ok_11_47_2, V +-120, gap 47); D57 plain seeds;
+  buffer 1.0 m
+procs: 12
+speedup: 1.0
+max_min: 90
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8
+- label: s9
+  seed: 9
+- label: s10
+  seed: 10
+- label: s11
+  seed: 11
+- label: s12
+  seed: 12

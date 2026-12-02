@@ -1,0 +1,1309 @@
+{
+ "jobs": [
+  {
+   "num": 1,
+   "kind": "relay",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_19",
+   "tired": "ardupilot_iris_gimbal_10",
+   "pad_from": [
+    -374.0,
+    -9.0
+   ],
+   "launch_t": 325.74511564132837,
+   "handover_t": 411.54841186120956,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": 0.0,
+   "arrive_t": 368.5,
+   "down_t": 394.54841186120956,
+   "leave_t": 420.34841186120957,
+   "close_t": 431.6484118612095,
+   "land_pad": [
+    -356.0,
+    -9.0
+   ],
+   "gate_t": 445.059114706329,
+   "land_t": 487.759114706329,
+   "ready_t": 607.759114706329,
+   "tired_takeoff_t": 0.0,
+   "tired_deadline_t": 966.3286285702982,
+   "spare_deadline_t": 1292.0737442116265,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 454.3924480396623,
+    "low_t": 468.10277667815996
+   }
+  },
+  {
+   "num": 2,
+   "kind": "relay",
+   "pos": 0,
+   "spare": "ardupilot_iris_gimbal_23",
+   "tired": "ardupilot_iris_gimbal_12",
+   "pad_from": [
+    -374.0,
+    15.0
+   ],
+   "launch_t": 388.6931252106017,
+   "handover_t": 473.21825956996145,
+   "delay_s": 0.0,
+   "side_m": 28.0,
+   "side_deg": 0.0,
+   "arrive_t": 442.0,
+   "down_t": 456.21825956996145,
+   "leave_t": 482.01825956996146,
+   "close_t": 493.3182595699614,
+   "land_pad": [
+    -356.0,
+    9.0
+   ],
+   "gate_t": 501.2274696001395,
+   "land_t": 543.9274696001395,
+   "ready_t": 663.9274696001395,
+   "tired_takeoff_t": 0.0,
+   "tired_deadline_t": 971.5736661955266,
+   "spare_deadline_t": 1360.2667914061283,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 510.5608029334728,
+    "low_t": 524.2711315719705
+   }
+  },
+  {
+   "num": 3,
+   "kind": "surveyor",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_18",
+   "tired": "ardupilot_iris_gimbal_11",
+   "pad_from": [
+    -374.0,
+    -15.0
+   ],
+   "launch_t": 388.03438817444686,
+   "handover_t": 555.1515756744469,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362737,
+   "side_deg": 0.0,
+   "arrive_t": 499.4000000000001,
+   "down_t": 538.1515756744469,
+   "leave_t": 555.1515756744469,
+   "close_t": 571.719167949792,
+   "land_pad": [
+    -374.0,
+    -9.0
+   ],
+   "gate_t": 632.6960853265115,
+   "land_t": 708.9960853265114,
+   "ready_t": 828.9960853265114,
+   "tired_takeoff_t": 65.2,
+   "tired_deadline_t": 984.4058355347454,
+   "spare_deadline_t": 1307.2402237091922,
+   "info": {
+    "gate_wait_s": 30.0,
+    "down_t": 675.6294186598448,
+    "low_t": 689.3397472983424
+   }
+  },
+  {
+   "num": 4,
+   "kind": "relay",
+   "pos": 3,
+   "spare": "ardupilot_iris_gimbal_17",
+   "tired": "ardupilot_iris_gimbal_4",
+   "pad_from": [
+    -368.0,
+    15.0
+   ],
+   "launch_t": 470.7554061795389,
+   "handover_t": 576.6872218530636,
+   "delay_s": 0.0,
+   "side_m": 28.0,
+   "side_deg": 35.0,
+   "arrive_t": 574.5,
+   "down_t": 559.6872218530636,
+   "leave_t": 585.4872218530636,
+   "close_t": 596.7872218530637,
+   "land_pad": [
+    -356.0,
+    -15.0
+   ],
+   "gate_t": 616.5060224109116,
+   "land_t": 659.2359477835842,
+   "ready_t": 779.2359477835842,
+   "tired_takeoff_t": 32.6,
+   "tired_deadline_t": 975.4321044234603,
+   "spare_deadline_t": 1413.5875106029994,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 625.8692811169175,
+    "low_t": 639.5796097554152
+   }
+  },
+  {
+   "num": 5,
+   "kind": "surveyor",
+   "pos": 3,
+   "spare": "ardupilot_iris_gimbal_22",
+   "tired": "ardupilot_iris_gimbal_5",
+   "pad_from": [
+    -374.0,
+    9.0
+   ],
+   "launch_t": 453.32378686766936,
+   "handover_t": 615.7394118676693,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 552.4000000000001,
+   "down_t": 598.7394118676693,
+   "leave_t": 615.7394118676693,
+   "close_t": 632.3070041430144,
+   "land_pad": [
+    -362.0,
+    -9.0
+   ],
+   "gate_t": 716.272037669131,
+   "land_t": 760.172037669131,
+   "ready_t": 880.172037669131,
+   "tired_takeoff_t": 97.8,
+   "tired_deadline_t": 992.395477209126,
+   "spare_deadline_t": 1347.9192640767953,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 726.8053710024643,
+    "low_t": 740.515699640962
+   }
+  },
+  {
+   "num": 6,
+   "kind": "relay",
+   "pos": 2,
+   "spare": "ardupilot_iris_gimbal_16",
+   "tired": "ardupilot_iris_gimbal_6",
+   "pad_from": [
+    -368.0,
+    9.0
+   ],
+   "launch_t": 543.0020881288352,
+   "handover_t": 637.9908412331584,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": 0.0,
+   "arrive_t": 598.0,
+   "down_t": 620.9908412331584,
+   "leave_t": 646.7908412331584,
+   "close_t": 658.0908412331585,
+   "land_pad": [
+    -356.0,
+    15.0
+   ],
+   "gate_t": 671.3872986723751,
+   "land_t": 714.1172240450477,
+   "ready_t": 834.1172240450477,
+   "tired_takeoff_t": 32.6,
+   "tired_deadline_t": 981.3969846651412,
+   "spare_deadline_t": 1491.7990727939764,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 680.750557378381,
+    "low_t": 694.4608860168787
+   }
+  },
+  {
+   "num": 7,
+   "kind": "surveyor",
+   "pos": 0,
+   "spare": "ardupilot_iris_gimbal_21",
+   "tired": "ardupilot_iris_gimbal_0",
+   "pad_from": [
+    -374.0,
+    3.0
+   ],
+   "launch_t": 617.719441942965,
+   "handover_t": 776.099910692965,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 725.1,
+   "down_t": 759.099910692965,
+   "leave_t": 776.099910692965,
+   "close_t": 792.66750296831,
+   "land_pad": [
+    -362.0,
+    9.0
+   ],
+   "gate_t": 837.5521994294525,
+   "land_t": 881.4521994294524,
+   "ready_t": 1001.4521994294524,
+   "tired_takeoff_t": 65.2,
+   "tired_deadline_t": 998.2761860483643,
+   "spare_deadline_t": 1550.7956279913292,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 848.0855327627858,
+    "low_t": 861.7958614012834
+   }
+  },
+  {
+   "num": 8,
+   "kind": "surveyor",
+   "pos": 2,
+   "spare": "ardupilot_iris_gimbal_15",
+   "tired": "ardupilot_iris_gimbal_13",
+   "pad_from": [
+    -368.0,
+    3.0
+   ],
+   "launch_t": 771.2330361360976,
+   "handover_t": 904.5955361360975,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362737,
+   "side_deg": 0.0,
+   "arrive_t": 870.6,
+   "down_t": 887.5955361360975,
+   "leave_t": 904.5955361360975,
+   "close_t": 921.1631284114426,
+   "land_pad": [
+    -362.0,
+    -15.0
+   ],
+   "gate_t": 984.6806091506965,
+   "land_t": 1028.6055658979717,
+   "ready_t": 1148.6055658979717,
+   "tired_takeoff_t": 97.8,
+   "tired_deadline_t": 1005.2117205155805,
+   "spare_deadline_t": 1678.644756651678,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 995.2388992313051,
+    "low_t": 1008.9492278698028
+   }
+  },
+  {
+   "num": 9,
+   "kind": "surveyor",
+   "pos": 4,
+   "spare": "ardupilot_iris_gimbal_10",
+   "tired": "ardupilot_iris_gimbal_7",
+   "pad_from": [
+    -356.0,
+    -9.0
+   ],
+   "launch_t": 761.7519215710461,
+   "handover_t": 925.711296571046,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 870.6,
+   "down_t": 908.711296571046,
+   "leave_t": 925.711296571046,
+   "close_t": 942.278888846391,
+   "land_pad": [
+    -362.0,
+    15.0
+   ],
+   "gate_t": 1037.6743258743713,
+   "land_t": 1081.5992826216466,
+   "ready_t": 1201.5992826216466,
+   "tired_takeoff_t": 130.4,
+   "tired_deadline_t": 1019.0067964144464,
+   "spare_deadline_t": 1650.3587179854924,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1048.23261595498,
+    "low_t": 1061.9429445934777
+   }
+  },
+  {
+   "num": 10,
+   "kind": "surveyor",
+   "pos": 5,
+   "spare": "ardupilot_iris_gimbal_2",
+   "tired": "ardupilot_iris_gimbal_1",
+   "pad_from": [
+    -356.0,
+    -3.0
+   ],
+   "launch_t": 805.2701866487196,
+   "handover_t": 956.3873741487193,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362723,
+   "side_deg": 0.0,
+   "arrive_t": 922.2,
+   "down_t": 939.3873741487193,
+   "leave_t": 956.3873741487193,
+   "close_t": 972.9549664240644,
+   "land_pad": [
+    -356.0,
+    -9.0
+   ],
+   "gate_t": 1043.8097454176968,
+   "land_t": 1086.5097454176966,
+   "ready_t": 1206.5097454176966,
+   "tired_takeoff_t": 163.1,
+   "tired_deadline_t": 1050.1888634521556,
+   "spare_deadline_t": 1692.3590501008753,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1053.14307875103,
+    "low_t": 1066.8534073895278
+   }
+  },
+  {
+   "num": 11,
+   "kind": "surveyor",
+   "pos": 6,
+   "spare": "ardupilot_iris_gimbal_4",
+   "tired": "ardupilot_iris_gimbal_8",
+   "pad_from": [
+    -356.0,
+    -15.0
+   ],
+   "launch_t": 849.3558024815388,
+   "handover_t": 1009.3503337315389,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 976.4000000000001,
+   "down_t": 992.3503337315389,
+   "leave_t": 1009.3503337315389,
+   "close_t": 1025.917926006884,
+   "land_pad": [
+    -368.0,
+    -9.0
+   ],
+   "gate_t": 1105.589816287934,
+   "land_t": 1150.6898162879338,
+   "ready_t": 1270.6898162879338,
+   "tired_takeoff_t": 195.7,
+   "tired_deadline_t": 1079.2336329047139,
+   "spare_deadline_t": 1732.8894353862524,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1117.3231496212672,
+    "low_t": 1131.033478259765
+   }
+  },
+  {
+   "num": 12,
+   "kind": "surveyor",
+   "pos": 7,
+   "spare": "ardupilot_iris_gimbal_20",
+   "tired": "ardupilot_iris_gimbal_9",
+   "pad_from": [
+    -374.0,
+    -3.0
+   ],
+   "launch_t": 884.8464022784384,
+   "handover_t": 1077.1221835284384,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1043.699999999982,
+   "down_t": 1060.1221835284384,
+   "leave_t": 1077.1221835284384,
+   "close_t": 1093.6897758037835,
+   "land_pad": [
+    -356.0,
+    -15.0
+   ],
+   "gate_t": 1197.1536182243997,
+   "land_t": 1239.883543597072,
+   "ready_t": 1359.883543597072,
+   "tired_takeoff_t": 228.3,
+   "tired_deadline_t": 1107.3943672748387,
+   "spare_deadline_t": 1763.940769553277,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1206.5168769304055,
+    "low_t": 1220.2272055689032
+   }
+  },
+  {
+   "num": 13,
+   "kind": "surveyor",
+   "pos": 8,
+   "spare": "ardupilot_iris_gimbal_14",
+   "tired": "ardupilot_iris_gimbal_3",
+   "pad_from": [
+    -368.0,
+    -3.0
+   ],
+   "launch_t": 937.2465177206055,
+   "handover_t": 1114.9957364706054,
+   "delay_s": 0.0,
+   "side_m": -27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1081.7999999999474,
+   "down_t": 1097.9957364706054,
+   "leave_t": 1114.9957364706054,
+   "close_t": 1131.5633287459505,
+   "land_pad": [
+    -368.0,
+    9.0
+   ],
+   "gate_t": 1242.47238007954,
+   "land_t": 1287.57238007954,
+   "ready_t": 1407.57238007954,
+   "tired_takeoff_t": 260.9,
+   "tired_deadline_t": 1122.6074991990574,
+   "spare_deadline_t": 1798.9540169196628,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1254.2057134128734,
+    "low_t": 1267.916042051371
+   }
+  },
+  {
+   "num": 14,
+   "kind": "relay",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_12",
+   "tired": "ardupilot_iris_gimbal_19",
+   "pad_from": [
+    -356.0,
+    9.0
+   ],
+   "launch_t": 1084.2542684421692,
+   "handover_t": 1173.9957364706054,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": 0.0,
+   "arrive_t": 1129.5,
+   "down_t": 1156.9957364706054,
+   "leave_t": 1182.7957364706053,
+   "close_t": 1194.0957364706055,
+   "land_pad": [
+    -368.0,
+    15.0
+   ],
+   "gate_t": 1206.823910663254,
+   "land_t": 1251.9453119718248,
+   "ready_t": 1371.9453119718248,
+   "tired_takeoff_t": 325.74511564132837,
+   "tired_deadline_t": 1292.0737442116265,
+   "spare_deadline_t": 2050.582897012467,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1218.5786453051583,
+    "low_t": 1232.288973943656
+   }
+  },
+  {
+   "num": 15,
+   "kind": "surveyor",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_6",
+   "tired": "ardupilot_iris_gimbal_18",
+   "pad_from": [
+    -356.0,
+    15.0
+   ],
+   "launch_t": 1012.1238614706053,
+   "handover_t": 1208.9957364706054,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362737,
+   "side_deg": 0.0,
+   "arrive_t": 1135.7999999999283,
+   "down_t": 1191.9957364706054,
+   "leave_t": 1208.9957364706054,
+   "close_t": 1225.5633287459505,
+   "land_pad": [
+    -356.0,
+    9.0
+   ],
+   "gate_t": 1280.5852939027566,
+   "land_t": 1323.2852939027564,
+   "ready_t": 1443.2852939027564,
+   "tired_takeoff_t": 388.03438817444686,
+   "tired_deadline_t": 1307.2402237091922,
+   "spare_deadline_t": 1931.3296970053507,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1289.9186272360898,
+    "low_t": 1303.6289558745875
+   }
+  },
+  {
+   "num": 16,
+   "kind": "relay",
+   "pos": 2,
+   "spare": "ardupilot_iris_gimbal_11",
+   "tired": "ardupilot_iris_gimbal_16",
+   "pad_from": [
+    -374.0,
+    -9.0
+   ],
+   "launch_t": 1169.8791463458015,
+   "handover_t": 1258.9957364706054,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": 0.0,
+   "arrive_t": 1234.5,
+   "down_t": 1241.9957364706054,
+   "leave_t": 1267.7957364706053,
+   "close_t": 1279.0957364706055,
+   "land_pad": [
+    -368.0,
+    -15.0
+   ],
+   "gate_t": 1296.5415842850466,
+   "land_t": 1341.6629855936173,
+   "ready_t": 1461.6629855936173,
+   "tired_takeoff_t": 543.0020881288352,
+   "tired_deadline_t": 1491.7990727939764,
+   "spare_deadline_t": 2118.6761310109428,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1308.2963189269508,
+    "low_t": 1322.0066475654485
+   }
+  },
+  {
+   "num": 17,
+   "kind": "surveyor",
+   "pos": 3,
+   "spare": "ardupilot_iris_gimbal_5",
+   "tired": "ardupilot_iris_gimbal_22",
+   "pad_from": [
+    -362.0,
+    -9.0
+   ],
+   "launch_t": 1144.2902289061283,
+   "handover_t": 1279.2667914061283,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1241.8999999999528,
+   "down_t": 1262.2667914061283,
+   "leave_t": 1279.2667914061283,
+   "close_t": 1295.8343836814734,
+   "land_pad": [
+    -356.0,
+    15.0
+   ],
+   "gate_t": 1358.6560971229937,
+   "land_t": 1401.386022495666,
+   "ready_t": 1521.386022495666,
+   "tired_takeoff_t": 453.32378686766936,
+   "tired_deadline_t": 1347.9192640767953,
+   "spare_deadline_t": 2038.8857061152548,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1368.0193558289996,
+    "low_t": 1381.7296844674972
+   }
+  },
+  {
+   "num": 18,
+   "kind": "relay",
+   "pos": 0,
+   "spare": "ardupilot_iris_gimbal_13",
+   "tired": "ardupilot_iris_gimbal_23",
+   "pad_from": [
+    -362.0,
+    -15.0
+   ],
+   "launch_t": 1270.7531591934865,
+   "handover_t": 1362.2667914061283,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": -60.0,
+   "arrive_t": 1338.0,
+   "down_t": 1345.2667914061283,
+   "leave_t": 1371.0667914061282,
+   "close_t": 1382.3667914061284,
+   "land_pad": [
+    -362.0,
+    -9.0
+   ],
+   "gate_t": 1393.5125610022283,
+   "land_t": 1437.4125610022281,
+   "ready_t": 1557.4125610022281,
+   "tired_takeoff_t": 388.6931252106017,
+   "tired_deadline_t": 1360.2667914061283,
+   "spare_deadline_t": 2242.3268253890133,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1404.0458943355616,
+    "low_t": 1417.7562229740593
+   }
+  },
+  {
+   "num": 19,
+   "kind": "relay",
+   "pos": 3,
+   "spare": "ardupilot_iris_gimbal_0",
+   "tired": "ardupilot_iris_gimbal_17",
+   "pad_from": [
+    -362.0,
+    9.0
+   ],
+   "launch_t": 1323.8155990190328,
+   "handover_t": 1424.5875106029994,
+   "delay_s": 0.0,
+   "side_m": 28.0,
+   "side_deg": 35.0,
+   "arrive_t": 1395.5,
+   "down_t": 1407.5875106029994,
+   "leave_t": 1433.3875106029993,
+   "close_t": 1444.6875106029995,
+   "land_pad": [
+    -362.0,
+    -15.0
+   ],
+   "gate_t": 1464.4012625040066,
+   "land_t": 1508.3262192512818,
+   "ready_t": 1628.3262192512818,
+   "tired_takeoff_t": 470.7554061795389,
+   "tired_deadline_t": 1413.5875106029994,
+   "spare_deadline_t": 2266.647703442493,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1474.9595525846153,
+    "low_t": 1488.669881223113
+   }
+  },
+  {
+   "num": 20,
+   "kind": "surveyor",
+   "pos": 4,
+   "spare": "ardupilot_iris_gimbal_1",
+   "tired": "ardupilot_iris_gimbal_10",
+   "pad_from": [
+    -356.0,
+    -9.0
+   ],
+   "launch_t": 1357.2601668529996,
+   "handover_t": 1486.5875106029994,
+   "delay_s": 0.0,
+   "side_m": -27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1453.3999999999533,
+   "down_t": 1469.5875106029994,
+   "leave_t": 1486.5875106029994,
+   "close_t": 1503.1551028783445,
+   "land_pad": [
+    -362.0,
+    9.0
+   ],
+   "gate_t": 1571.567761643533,
+   "land_t": 1615.4677616435329,
+   "ready_t": 1735.4677616435329,
+   "tired_takeoff_t": 761.7519215710461,
+   "tired_deadline_t": 1650.3587179854924,
+   "spare_deadline_t": 2245.866963267446,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1582.1010949768663,
+    "low_t": 1595.811423615364
+   }
+  },
+  {
+   "num": 21,
+   "kind": "surveyor",
+   "pos": 0,
+   "spare": "ardupilot_iris_gimbal_7",
+   "tired": "ardupilot_iris_gimbal_21",
+   "pad_from": [
+    -362.0,
+    15.0
+   ],
+   "launch_t": 1415.9093856029995,
+   "handover_t": 1539.5875106029994,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1506.0999999999594,
+   "down_t": 1522.5875106029994,
+   "leave_t": 1539.5875106029994,
+   "close_t": 1556.1551028783445,
+   "land_pad": [
+    -356.0,
+    -9.0
+   ],
+   "gate_t": 1600.3254582853647,
+   "land_t": 1643.0254582853645,
+   "ready_t": 1763.0254582853645,
+   "tired_takeoff_t": 617.719441942965,
+   "tired_deadline_t": 1550.7956279913292,
+   "spare_deadline_t": 2348.9855716513634,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1609.658791618698,
+    "low_t": 1623.3691202571956
+   }
+  },
+  {
+   "num": 22,
+   "kind": "surveyor",
+   "pos": 2,
+   "spare": "ardupilot_iris_gimbal_3",
+   "tired": "ardupilot_iris_gimbal_15",
+   "pad_from": [
+    -368.0,
+    9.0
+   ],
+   "launch_t": 1459.9774544196628,
+   "handover_t": 1594.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362737,
+   "side_deg": 0.0,
+   "arrive_t": 1560.1999999999507,
+   "down_t": 1577.9540169196628,
+   "leave_t": 1594.9540169196628,
+   "close_t": 1611.5216091950078,
+   "land_pad": [
+    -362.0,
+    15.0
+   ],
+   "gate_t": 1674.180570806616,
+   "land_t": 1718.1055275538913,
+   "ready_t": 1838.1055275538913,
+   "tired_takeoff_t": 771.2330361360976,
+   "tired_deadline_t": 1678.644756651678,
+   "spare_deadline_t": 2367.3891749352433,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1684.7388608872247,
+    "low_t": 1698.4491895257224
+   }
+  },
+  {
+   "num": 23,
+   "kind": "surveyor",
+   "pos": 5,
+   "spare": "ardupilot_iris_gimbal_8",
+   "tired": "ardupilot_iris_gimbal_2",
+   "pad_from": [
+    -368.0,
+    -9.0
+   ],
+   "launch_t": 1507.3282356696627,
+   "handover_t": 1647.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362723,
+   "side_deg": 0.0,
+   "arrive_t": 1613.1999999999457,
+   "down_t": 1630.9540169196628,
+   "leave_t": 1647.9540169196628,
+   "close_t": 1664.5216091950078,
+   "land_pad": [
+    -368.0,
+    9.0
+   ],
+   "gate_t": 1736.5229807965065,
+   "land_t": 1781.6229807965065,
+   "ready_t": 1901.6229807965065,
+   "tired_takeoff_t": 805.2701866487196,
+   "tired_deadline_t": 1692.3590501008753,
+   "spare_deadline_t": 2394.4170991218184,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1748.25631412984,
+    "low_t": 1761.9666427683376
+   }
+  },
+  {
+   "num": 24,
+   "kind": "surveyor",
+   "pos": 6,
+   "spare": "ardupilot_iris_gimbal_9",
+   "tired": "ardupilot_iris_gimbal_4",
+   "pad_from": [
+    -356.0,
+    -15.0
+   ],
+   "launch_t": 1536.1172981696627,
+   "handover_t": 1700.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1664.9999999999236,
+   "down_t": 1683.9540169196628,
+   "leave_t": 1700.9540169196628,
+   "close_t": 1717.5216091950078,
+   "land_pad": [
+    -368.0,
+    -9.0
+   ],
+   "gate_t": 1800.8445679870529,
+   "land_t": 1845.9445679870528,
+   "ready_t": 1965.9445679870528,
+   "tired_takeoff_t": 849.3558024815388,
+   "tired_deadline_t": 1732.8894353862524,
+   "spare_deadline_t": 2419.6509310743763,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1812.5779013203862,
+    "low_t": 1826.288229958884
+   }
+  },
+  {
+   "num": 25,
+   "kind": "surveyor",
+   "pos": 7,
+   "spare": "ardupilot_iris_gimbal_16",
+   "tired": "ardupilot_iris_gimbal_20",
+   "pad_from": [
+    -368.0,
+    -15.0
+   ],
+   "launch_t": 1575.397766919663,
+   "handover_t": 1753.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1718.4999999999118,
+   "down_t": 1736.9540169196628,
+   "leave_t": 1753.9540169196628,
+   "close_t": 1770.5216091950078,
+   "land_pad": [
+    -356.0,
+    -15.0
+   ],
+   "gate_t": 1870.1197335024092,
+   "land_t": 1912.8496588750816,
+   "ready_t": 2032.8496588750816,
+   "tired_takeoff_t": 884.8464022784384,
+   "tired_deadline_t": 1763.940769553277,
+   "spare_deadline_t": 2454.492134194502,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1879.482992208415,
+    "low_t": 1893.1933208469127
+   }
+  },
+  {
+   "num": 26,
+   "kind": "surveyor",
+   "pos": 8,
+   "spare": "ardupilot_iris_gimbal_19",
+   "tired": "ardupilot_iris_gimbal_14",
+   "pad_from": [
+    -368.0,
+    15.0
+   ],
+   "launch_t": 1625.2047981696628,
+   "handover_t": 1806.9540169196628,
+   "delay_s": 0.0,
+   "side_m": -27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1772.2999999999083,
+   "down_t": 1789.9540169196628,
+   "leave_t": 1806.9540169196628,
+   "close_t": 1823.5216091950078,
+   "land_pad": [
+    -368.0,
+    -15.0
+   ],
+   "gate_t": 1937.1828813578582,
+   "land_t": 1982.304282666429,
+   "ready_t": 2102.3042826664287,
+   "tired_takeoff_t": 937.2465177206055,
+   "tired_deadline_t": 1798.9540169196628,
+   "spare_deadline_t": 2486.9122973687204,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1948.9376159997623,
+    "low_t": 1962.64794463826
+   }
+  },
+  {
+   "num": 27,
+   "kind": "relay",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_17",
+   "tired": "ardupilot_iris_gimbal_12",
+   "pad_from": [
+    -362.0,
+    -15.0
+   ],
+   "launch_t": 1762.2229875148766,
+   "handover_t": 1849.5828970124671,
+   "delay_s": 0.0,
+   "side_m": 28.0,
+   "side_deg": 35.0,
+   "arrive_t": 1817.5,
+   "down_t": 1832.5828970124671,
+   "leave_t": 1858.382897012467,
+   "close_t": 1869.6828970124673,
+   "land_pad": [
+    -374.0,
+    -9.0
+   ],
+   "gate_t": 1879.5040294382122,
+   "land_t": 1933.8040294382122,
+   "ready_t": 2053.804029438212,
+   "tired_takeoff_t": 1084.2542684421692,
+   "tired_deadline_t": 2050.582897012467,
+   "spare_deadline_t": 2728.551616085175,
+   "info": {
+    "gate_wait_s": 8.0,
+    "down_t": 1900.4373627715456,
+    "low_t": 1914.1476914100433
+   }
+  },
+  {
+   "num": 28,
+   "kind": "surveyor",
+   "pos": 1,
+   "spare": "ardupilot_iris_gimbal_23",
+   "tired": "ardupilot_iris_gimbal_6",
+   "pad_from": [
+    -362.0,
+    -9.0
+   ],
+   "launch_t": 1700.9243294196629,
+   "handover_t": 1892.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.668980688362737,
+   "side_deg": 0.0,
+   "arrive_t": 1825.3999999999282,
+   "down_t": 1875.9540169196628,
+   "leave_t": 1892.9540169196628,
+   "close_t": 1909.5216091950078,
+   "land_pad": [
+    -368.0,
+    15.0
+   ],
+   "gate_t": 1970.5538684096878,
+   "land_t": 2015.6752697182585,
+   "ready_t": 2135.6752697182583,
+   "tired_takeoff_t": 1012.1238614706053,
+   "tired_deadline_t": 1931.3296970053507,
+   "spare_deadline_t": 2620.1301649544084,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 1982.308603051592,
+    "low_t": 1996.0189316900896
+   }
+  },
+  {
+   "num": 29,
+   "kind": "surveyor",
+   "pos": 3,
+   "spare": "ardupilot_iris_gimbal_18",
+   "tired": "ardupilot_iris_gimbal_5",
+   "pad_from": [
+    -356.0,
+    9.0
+   ],
+   "launch_t": 1779.1696419196628,
+   "handover_t": 1960.9540169196628,
+   "delay_s": 0.0,
+   "side_m": 27.66898068836275,
+   "side_deg": 0.0,
+   "arrive_t": 1877.799999999951,
+   "down_t": 1943.9540169196628,
+   "leave_t": 1960.9540169196628,
+   "close_t": 1977.5216091950078,
+   "land_pad": [
+    -362.0,
+    -9.0
+   ],
+   "gate_t": 2044.9388529080425,
+   "land_t": 2088.8388529080426,
+   "ready_t": 2208.8388529080426,
+   "tired_takeoff_t": 1144.2902289061283,
+   "tired_deadline_t": 2038.8857061152548,
+   "spare_deadline_t": 2673.7651191287887,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 2055.4721862413758,
+    "low_t": 2069.1825148798735
+   }
+  },
+  {
+   "num": 30,
+   "kind": "relay",
+   "pos": 2,
+   "spare": "ardupilot_iris_gimbal_22",
+   "tired": "ardupilot_iris_gimbal_11",
+   "pad_from": [
+    -356.0,
+    15.0
+   ],
+   "launch_t": 1895.7411885915537,
+   "handover_t": 2019.9540169196628,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": 0.0,
+   "arrive_t": 1977.0,
+   "down_t": 2002.9540169196628,
+   "leave_t": 2028.7540169196627,
+   "close_t": 2040.054016919663,
+   "land_pad": [
+    -374.0,
+    15.0
+   ],
+   "gate_t": 2054.4994785900203,
+   "land_t": 2100.8182103151494,
+   "ready_t": 2220.8182103151494,
+   "tired_takeoff_t": 1169.8791463458015,
+   "tired_deadline_t": 2118.6761310109428,
+   "spare_deadline_t": 2844.538173256695,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 2067.4515436484826,
+    "low_t": 2081.1618722869803
+   }
+  },
+  {
+   "num": 31,
+   "kind": "relay",
+   "pos": 0,
+   "spare": "ardupilot_iris_gimbal_21",
+   "tired": "ardupilot_iris_gimbal_13",
+   "pad_from": [
+    -356.0,
+    -9.0
+   ],
+   "launch_t": 2085.9556940498533,
+   "handover_t": 2208.9540169196625,
+   "delay_s": 0.0,
+   "side_m": -28.0,
+   "side_deg": -60.0,
+   "arrive_t": 2125.5,
+   "down_t": 2191.9540169196625,
+   "leave_t": 2217.7540169196627,
+   "close_t": 2229.0540169196624,
+   "land_pad": [
+    -356.0,
+    9.0
+   ],
+   "gate_t": 2237.5704150404354,
+   "land_t": 2280.2704150404356,
+   "ready_t": 2400.2704150404356,
+   "tired_takeoff_t": 1270.7531591934865,
+   "tired_deadline_t": 2242.3268253890133,
+   "spare_deadline_t": 3057.52936024538,
+   "info": {
+    "gate_wait_s": 0.0,
+    "down_t": 2246.903748373769,
+    "low_t": 2260.6140770122665
+   }
+  }
+ ],
+ "spares": {
+  "ardupilot_iris_gimbal_2": [
+   -356.0,
+   -3.0
+  ],
+  "ardupilot_iris_gimbal_14": [
+   -368.0,
+   -3.0
+  ],
+  "ardupilot_iris_gimbal_15": [
+   -368.0,
+   3.0
+  ],
+  "ardupilot_iris_gimbal_16": [
+   -368.0,
+   9.0
+  ],
+  "ardupilot_iris_gimbal_17": [
+   -368.0,
+   15.0
+  ],
+  "ardupilot_iris_gimbal_18": [
+   -374.0,
+   -15.0
+  ],
+  "ardupilot_iris_gimbal_19": [
+   -374.0,
+   -9.0
+  ],
+  "ardupilot_iris_gimbal_20": [
+   -374.0,
+   -3.0
+  ],
+  "ardupilot_iris_gimbal_21": [
+   -374.0,
+   3.0
+  ],
+  "ardupilot_iris_gimbal_22": [
+   -374.0,
+   9.0
+  ],
+  "ardupilot_iris_gimbal_23": [
+   -374.0,
+   15.0
+  ]
+ },
+ "checks": {
+  "separation": {
+   "pass": true,
+   "min_m": 24.0,
+   "where": [
+    "ardupilot_iris_gimbal_23:tired",
+    "ardupilot_iris_gimbal_7:spare",
+    1425.0
+   ],
+   "planned_margin_ok": true
+  },
+  "radio": {
+   "pass": true,
+   "cut_off": [],
+   "hop_limit_m": 95.0
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "operations": 75
+  },
+  "pad_use": {
+   "pass": true,
+   "max": 0.56,
+   "window_from": 1225.7,
+   "limit": 0.7
+  },
+  "battery": {
+   "pass": true,
+   "too_long": [],
+   "longest_s": 1048.7,
+   "cap_s": 1080.0
+  },
+  "geofence": {
+   "pass": true,
+   "min_depth_m": 3.4,
+   "where": [
+    "ardupilot_iris_gimbal_21",
+    2152.0
+   ]
+  },
+  "relay_air": {
+   "pass": true,
+   "overlaps": [
+    [
+     420.3,
+     388.7
+    ],
+    [
+     482.0,
+     470.8
+    ],
+    [
+     585.5,
+     543.0
+    ],
+    [
+     1182.8,
+     1169.9
+    ],
+    [
+     1371.1,
+     1323.8
+    ]
+   ],
+   "rule": "off (beside, T9-65)"
+  },
+  "relay_gap": {
+   "pass": true,
+   "min_s": 61.3
+  }
+ },
+ "t0": 389.0,
+ "end_t": 1906.08,
+ "takeoff": {
+  "ardupilot_iris_gimbal_12": 0.0,
+  "ardupilot_iris_gimbal_10": 0.0,
+  "ardupilot_iris_gimbal_6": 32.6,
+  "ardupilot_iris_gimbal_4": 32.6,
+  "ardupilot_iris_gimbal_0": 65.2,
+  "ardupilot_iris_gimbal_11": 65.2,
+  "ardupilot_iris_gimbal_13": 97.8,
+  "ardupilot_iris_gimbal_5": 97.8,
+  "ardupilot_iris_gimbal_7": 130.4,
+  "ardupilot_iris_gimbal_1": 163.1,
+  "ardupilot_iris_gimbal_8": 195.7,
+  "ardupilot_iris_gimbal_9": 228.3,
+  "ardupilot_iris_gimbal_3": 260.9
+ },
+ "n_spares": 11,
+ "gap_s": 50.0,
+ "seed": 42,
+ "tried": [],
+ "sep_margin_m": 4.0,
+ "verify": {
+  "separation": {
+   "pass": true,
+   "min_m": 24.0,
+   "where": [
+    "ardupilot_iris_gimbal_23:tired",
+    "ardupilot_iris_gimbal_7:spare",
+    1425.0
+   ],
+   "planned_margin_ok": true
+  },
+  "radio": {
+   "pass": true,
+   "cut_off": [],
+   "hop_limit_m": 95.0
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "operations": 75
+  },
+  "pad_use": {
+   "pass": true,
+   "max": 0.56,
+   "window_from": 1225.7,
+   "limit": 0.7
+  },
+  "battery": {
+   "pass": true,
+   "too_long": [],
+   "longest_s": 1048.7,
+   "cap_s": 1080.0
+  },
+  "geofence": {
+   "pass": true,
+   "min_depth_m": 3.4,
+   "where": [
+    "ardupilot_iris_gimbal_21",
+    2152.0
+   ]
+  },
+  "relay_air": {
+   "pass": true,
+   "overlaps": [
+    [
+     420.3,
+     388.7
+    ],
+    [
+     482.0,
+     470.8
+    ],
+    [
+     585.5,
+     543.0
+    ],
+    [
+     1182.8,
+     1169.9
+    ],
+    [
+     1371.1,
+     1323.8
+    ]
+   ],
+   "rule": "off (beside, T9-65)"
+  },
+  "relay_gap": {
+   "pass": true,
+   "min_s": 61.3
+  },
+  "deadlines": {
+   "pass": true,
+   "late": []
+  },
+  "coverage": {
+   "pass": true,
+   "wrong_holder": []
+  }
+ }
+}

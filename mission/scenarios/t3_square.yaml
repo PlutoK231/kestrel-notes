@@ -1,0 +1,38 @@
+# T3 demo scenario: a copy of the organisers' uavsim/scenarios/forest_rescue.yaml.
+# We never edit the kit's scenarios; our runs use copies in mission/scenarios/.
+# Changes from the original: the name, headless Gazebo (no window: faster on the
+# laptop) and the 'subprocess' supervisor (no tmux / MAVProxy). The world, the
+# targets, the fleet type and count (4) and the spawn spacing are unchanged.
+
+name: t3_square
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: ardupilot_iris_gimbal
+    count: 4
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

@@ -1,0 +1,45 @@
+name: d34
+spares: 11
+margin: 4
+set: [geofence.v.edge_half_width_m=120, 'swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]', swaps.land_options=12, 'swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]',
+  swaps.timing.column_ops=true, swaps.max_early_launch_s=60]
+note: 28 placed. d32 with lane 0's second relief earlier (1663, drone 15) so that lane 8's third spare (drone 21) can launch after it; lane 5's
+  tired drone pinned to pad (-356, -15) (built after lane 4, whose spare, drone 1, leaves that pad) to free drone 15's take-off; then relay 3
+  (1785), lane 8 (1765).
+rows:
+- [S8, 590]
+- [S7, 632]
+- - S6
+  - 674
+  - null
+  - null
+  - [-362.0, 15.0]
+- [S5, 716]
+- [S4, 758]
+- [S3, 800]
+- [R3, 420]
+- [R1, 462]
+- [R0, 516]
+- [R2, 549]
+- [S2, 900]
+- [S1, 952]
+- [S0, 978]
+- [R3, 1146]
+- [S8, 1165]
+- [S7, 1228]
+- [S6, 1347]
+- [S4, 1431, ardupilot_iris_gimbal_1]
+- - S5
+  - 1392
+  - ardupilot_iris_gimbal_9
+  - null
+  - [-356.0, -15.0]
+- [S3, 1473]
+- [R1, 1134]
+- [R0, 1324]
+- [R2, 1366]
+- [S2, 1573]
+- [S1, 1625]
+- [S0, 1663, ardupilot_iris_gimbal_15]
+- [R3, 1785]
+- [S8, 1765, ardupilot_iris_gimbal_21]

@@ -1,0 +1,238 @@
+{
+ "packet_delivery": {
+  "fragments_per_hop": {
+   "overall_delivery_ratio": 0.9876,
+   "by_type": {
+    "ACK": {
+     "sent": 462,
+     "delivered": 405,
+     "lost": {
+      "ber": 1,
+      "extra": 56,
+      "no_link": 0
+     },
+     "delivery_ratio": 0.8766
+    },
+    "COMMAND": {
+     "sent": 112,
+     "delivered": 112,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0
+     },
+     "delivery_ratio": 1.0
+    },
+    "HEARTBEAT": {
+     "sent": 95948,
+     "delivered": 94902,
+     "lost": {
+      "ber": 302,
+      "extra": 744,
+      "no_link": 0
+     },
+     "delivery_ratio": 0.9891
+    },
+    "POI_REPORT": {
+     "sent": 574,
+     "delivered": 462,
+     "lost": {
+      "ber": 43,
+      "extra": 69,
+      "no_link": 0
+     },
+     "delivery_ratio": 0.8049
+    },
+    "REPORTED_LIST": {
+     "sent": 2407,
+     "delivered": 2388,
+     "lost": {
+      "ber": 3,
+      "extra": 16,
+      "no_link": 0
+     },
+     "delivery_ratio": 0.9921
+    }
+   }
+  },
+  "unicast_messages": {
+   "POI_REPORT": {
+    "created": 9,
+    "delivered": 9,
+    "late": 0,
+    "delivery_ratio": 1.0,
+    "latency_s": {
+     "min": 0.0861,
+     "mean": 0.1936,
+     "max": 0.5634
+    }
+   }
+  },
+  "floods": {
+   "COMMAND": {
+    "floods": 13,
+    "mean_share_of_nodes_reached": 0.9744
+   },
+   "HEARTBEAT": {
+    "floods": 10960,
+    "mean_share_of_nodes_reached": 0.9445
+   },
+   "REPORTED_LIST": {
+    "floods": 275,
+    "mean_share_of_nodes_reached": 0.9467
+   }
+  },
+  "params_at_end": {
+   "ber": 0.0,
+   "extra_loss": 0.0,
+   "r_comm": 100.0,
+   "rate_bps": 2000000.0,
+   "hop_latency_s": 0.005
+  }
+ },
+ "report_latency_s": {
+  "min": 0.102,
+  "mean": 0.2163,
+  "max": 0.602,
+  "n": 7
+ },
+ "markers_reported": 7,
+ "connectivity_availability": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 144,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 200,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 279,
+   "share_with_path": 1.0
+  }
+ },
+ "min_airborne_separation_our_telemetry": {
+  "metres": 51.605,
+  "t_common_s": "372.4230",
+  "pair": [
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_2"
+  ]
+ },
+ "longest_delivered_hop_m": 99.983,
+ "battery": null,
+ "reliefs": null,
+ "packs": null,
+ "ok": true,
+ "end": "done",
+ "wall_s": 1403.4,
+ "sim_s": 562.4,
+ "real_time_factor": 0.401,
+ "t0_start": 136.62104271731766,
+ "recall_stop_after": 278.22304271731764,
+ "plan": {
+  "lanes_x_full_plan": [
+   -221.35,
+   -166.01,
+   -110.68,
+   -55.34,
+   0.0,
+   55.34,
+   110.68,
+   166.01,
+   221.35
+  ],
+  "lanes_used_x": [
+   -221.35,
+   -166.01
+  ],
+  "y_turn_m": 40.0,
+  "planner_extent_y_m": 60.861,
+  "relays_used": 1,
+  "relays_planner_would_choose": 1,
+  "relay_rest_points": [
+   [
+    -293.18,
+    0.0,
+    20
+   ]
+  ],
+  "hops_at_turn_m": [
+   76.7,
+   74.56
+  ],
+  "hops_at_rest_m": [
+   74.05,
+   71.82
+  ],
+  "roles": {
+   "ardupilot_iris_gimbal_0": [
+    "surveyor",
+    1
+   ],
+   "ardupilot_iris_gimbal_1": [
+    "surveyor",
+    0
+   ],
+   "ardupilot_iris_gimbal_2": [
+    "relay",
+    0
+   ]
+  },
+  "chain": [
+   "ardupilot_iris_gimbal_0",
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_2",
+   "GCS"
+  ],
+  "pass_s": 13.81,
+  "speed_mps": 8.5
+ },
+ "clock_offsets_at_start_s": {
+  "ardupilot_iris_gimbal_0": 0.0,
+  "ardupilot_iris_gimbal_1": -4.2717317649376696e-05,
+  "ardupilot_iris_gimbal_2": 4.7331754243096213e-05
+ },
+ "landed": {
+  "ardupilot_iris_gimbal_0": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_1": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_2": {
+   "distance_from_pad_m": 0.237,
+   "armed": false,
+   "z": 0.19
+  }
+ },
+ "reports_received": 7,
+ "report_repeats_at_gcs": 2,
+ "relay_position_sources": {
+  "ardupilot_iris_gimbal_2": {
+   "heartbeat": 753,
+   "schedule": 0,
+   "plan": 0
+  }
+ },
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ },
+ "radio_schedule": [],
+ "breaches": [],
+ "profile": "t5b",
+ "panel_requests": {
+  "status": 890,
+  "page": 2,
+  "image": 3,
+  "radio": 4,
+  "start": 0,
+  "recall": 1
+ }
+}

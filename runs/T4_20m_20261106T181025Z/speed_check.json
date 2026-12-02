@@ -1,0 +1,55 @@
+{
+ "limit_mps": 9.9,
+ "kit_pose_log": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 5007,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.045,
+     "at_sim_s": 430.3
+    },
+    "3d": {
+     "max_mps": 10.045,
+     "at_sim_s": 430.3
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.041,
+     "at_sim_s": 430.75
+    },
+    "3d": {
+     "max_mps": 10.041,
+     "at_sim_s": 430.75
+    }
+   }
+  }
+ },
+ "our_telemetry": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 2647,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 15.115,
+     "at_sim_s": 75.07
+    },
+    "3d": {
+     "max_mps": 15.115,
+     "at_sim_s": 75.07
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 11.002,
+     "at_sim_s": 444.87
+    },
+    "3d": {
+     "max_mps": 11.002,
+     "at_sim_s": 444.87
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 10.045,
+ "within_limit": false
+}

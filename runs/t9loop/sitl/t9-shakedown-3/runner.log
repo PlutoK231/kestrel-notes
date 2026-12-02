@@ -1,0 +1,11 @@
+2026-11-28 06:53:08 queue 't9-shakedown-3' starting: 1 runs, 0 already finished; results -> batch/t9-shakedown-3
+2026-11-28 06:53:10 pushed to batch/t9-shakedown-3
+2026-11-28 06:53:10 [shakedown1] run 1 of 1: health checks
+2026-11-28 06:53:13 [shakedown1] uavsim up, seed 1
+2026-11-28 06:55:03 [shakedown1] cpu-only: nothing drawn (no new render log)
+2026-11-28 06:55:03 mission: python3 -m mission.run --no-cameras --set mission.mode=inflight --set mission.run_tag=T9_sim_shakedown1 --set swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json --set geofence.v.edge_half_width_m=100 --set 'swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]'
+2026-11-28 11:29:48 [shakedown1] mission ended: exit 130, timeout False, 274.7 min, folder None
+2026-11-28 11:30:00 [shakedown1] RESULT CRASH (exit 130, no summary.json)
+2026-11-28 11:30:01 pushed to batch/t9-shakedown-3
+2026-11-28 11:30:01 QUEUE DONE
+2026-11-28 11:30:03 pushed to batch/t9-shakedown-3

@@ -1,0 +1,108 @@
+{"t_common_s": 8.327, "gps_time_s": null, "gps_source": "", "kind": "run_start", "plan": {"lanes_x_full_plan": [-221.35, -166.01, -110.68, -55.34, 0.0, 55.34, 110.68, 166.01, 221.35], "lanes_used_x": [-221.35, -166.01], "y_turn_m": 40.0, "planner_extent_y_m": 60.861, "relays_used": 1, "relays_planner_would_choose": 1, "relay_rest_points": [[-293.18, 0.0, 20]], "hops_at_turn_m": [76.7, 74.56], "hops_at_rest_m": [74.05, 71.82], "roles": {"ardupilot_iris_gimbal_0": ["surveyor", 1], "ardupilot_iris_gimbal_1": ["surveyor", 0], "ardupilot_iris_gimbal_2": ["relay", 0]}, "chain": ["ardupilot_iris_gimbal_0", "ardupilot_iris_gimbal_1", "ardupilot_iris_gimbal_2", "GCS"], "pass_s": 13.81, "speed_mps": 8.5}, "clock_offsets_s": {"ardupilot_iris_gimbal_0": 0.0, "ardupilot_iris_gimbal_1": -5.4133817371848636e-05, "ardupilot_iris_gimbal_2": -3.937997784753122e-05}, "sim_rate": 0.2489623758097816, "params": {"R_SAFE": 20.0, "R_COMM": 100.0, "T_MAX_BATTERY": 20.0}}
+{"t_common_s": 8.327, "gps_time_s": null, "gps_source": "ardupilot_iris_gimbal_0", "kind": "clock_offset", "node": "ardupilot_iris_gimbal_0", "offset_s": 0.0}
+{"t_common_s": 8.327, "gps_time_s": null, "gps_source": "ardupilot_iris_gimbal_1", "kind": "clock_offset", "node": "ardupilot_iris_gimbal_1", "offset_s": -5.4133817371848636e-05}
+{"t_common_s": 8.327, "gps_time_s": null, "gps_source": "ardupilot_iris_gimbal_2", "kind": "clock_offset", "node": "ardupilot_iris_gimbal_2", "offset_s": -3.937997784753122e-05}
+{"t_common_s": 8.327, "gps_time_s": null, "gps_source": "", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "launch", "to": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 8.424, "gps_time_s": null, "gps_source": "ardupilot_iris_gimbal_0", "kind": "grant_received", "node": "ardupilot_iris_gimbal_0", "what": "launch"}
+{"t_common_s": 8.424, "gps_time_s": null, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "taking_off"}
+{"t_common_s": 28.723, "gps_time_s": 1794037099.7156, "gps_source": "ardupilot_iris_gimbal_0", "kind": "takeoff", "node": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 51.023, "gps_time_s": 1794037122.0155, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "outbound"}
+{"t_common_s": 56.327, "gps_time_s": 1794037127.3155, "gps_source": "ardupilot_iris_gimbal_0", "kind": "apron_released", "node": "GCS", "drone": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 56.327, "gps_time_s": 1794037127.3155, "gps_source": "ardupilot_iris_gimbal_0", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "launch", "to": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 56.4231, "gps_time_s": 1794037130.3885, "gps_source": "ardupilot_iris_gimbal_1", "kind": "grant_received", "node": "ardupilot_iris_gimbal_1", "what": "launch"}
+{"t_common_s": 56.4231, "gps_time_s": 1794037130.3885, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "taking_off"}
+{"t_common_s": 56.7231, "gps_time_s": 1794037130.6885, "gps_source": "ardupilot_iris_gimbal_1", "kind": "takeoff", "node": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 77.924, "gps_time_s": 1794037148.9158, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "descending"}
+{"t_common_s": 78.7231, "gps_time_s": 1794037152.6885, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "outbound"}
+{"t_common_s": 84.126, "gps_time_s": 1794037158.0877, "gps_source": "ardupilot_iris_gimbal_1", "kind": "apron_released", "node": "GCS", "drone": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 84.126, "gps_time_s": 1794037158.0877, "gps_source": "ardupilot_iris_gimbal_1", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "launch", "to": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 84.226, "gps_time_s": 1794037161.1627, "gps_source": "ardupilot_iris_gimbal_2", "kind": "grant_received", "node": "ardupilot_iris_gimbal_2", "what": "launch"}
+{"t_common_s": 84.226, "gps_time_s": 1794037161.1627, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "taking_off"}
+{"t_common_s": 84.827, "gps_time_s": 1794037161.7635, "gps_source": "ardupilot_iris_gimbal_2", "kind": "takeoff", "node": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 95.824, "gps_time_s": 1794037166.8158, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "on_station"}
+{"t_common_s": 99.0221, "gps_time_s": 1794037172.9877, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "descending"}
+{"t_common_s": 106.527, "gps_time_s": 1794037183.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "outbound"}
+{"t_common_s": 111.927, "gps_time_s": 1794037188.8634, "gps_source": "ardupilot_iris_gimbal_2", "kind": "apron_released", "node": "GCS", "drone": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 111.927, "gps_time_s": 1794037188.8634, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "form"}
+{"t_common_s": 116.9221, "gps_time_s": 1794037190.8877, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "on_station"}
+{"t_common_s": 118.327, "gps_time_s": 1794037195.2632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "descending"}
+{"t_common_s": 136.226, "gps_time_s": 1794037213.1626, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "on_station"}
+{"t_common_s": 136.527, "gps_time_s": 1794037213.4636, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "start"}
+{"t_common_s": 136.527, "gps_time_s": 1794037213.4636, "gps_source": "ardupilot_iris_gimbal_2", "kind": "command_sent", "node": "GCS", "cmd": "START", "t0": 138.52703937997782}
+{"t_common_s": 136.6231, "gps_time_s": 1794037210.5885, "gps_source": "ardupilot_iris_gimbal_1", "kind": "start_received", "node": "ardupilot_iris_gimbal_1", "t0": 138.52703937997782}
+{"t_common_s": 136.623, "gps_time_s": 1794037207.6155, "gps_source": "ardupilot_iris_gimbal_0", "kind": "start_received", "node": "ardupilot_iris_gimbal_0", "t0": 138.52703937997782}
+{"t_common_s": 136.627, "gps_time_s": 1794037213.5635, "gps_source": "ardupilot_iris_gimbal_2", "kind": "start_received", "node": "ardupilot_iris_gimbal_2", "t0": 138.52703937997782}
+{"t_common_s": 138.527, "gps_time_s": 1794037215.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "sweeping"}
+{"t_common_s": 138.6231, "gps_time_s": 1794037212.5882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "sweeping"}
+{"t_common_s": 138.623, "gps_time_s": 1794037209.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "sweeping"}
+{"t_common_s": 138.6231, "gps_time_s": 1794037215.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_param", "param": "ber", "old": 0.0, "new": 0.0}
+{"t_common_s": 138.727, "gps_time_s": 1794037215.6632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "sweep"}
+{"t_common_s": 158.624, "gps_time_s": 1794037229.6158, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 1, "msg_id": "ardupilot_iris_gimbal_0:753", "send": 1}
+{"t_common_s": 158.712, "gps_time_s": 1794037235.5609, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:753", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.0869, "late": false}
+{"t_common_s": 178.623, "gps_time_s": 1794037249.6154, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 2, "msg_id": "ardupilot_iris_gimbal_0:854", "send": 1}
+{"t_common_s": 178.7138, "gps_time_s": 1794037255.5635, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:854", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.0867, "late": false}
+{"t_common_s": 198.623, "gps_time_s": 1794037269.6151, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 3, "msg_id": "ardupilot_iris_gimbal_0:955", "send": 1}
+{"t_common_s": 198.7138, "gps_time_s": 1794037275.5631, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:955", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.0867, "late": false}
+{"t_common_s": 203.6231, "gps_time_s": 1794037280.4633, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_param", "param": "ber", "old": 0.0, "new": 1e-05}
+{"t_common_s": 218.623, "gps_time_s": 1794037289.6157, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 4, "msg_id": "ardupilot_iris_gimbal_0:1056", "send": 1}
+{"t_common_s": 218.7652, "gps_time_s": 1794037295.6628, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1056", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.1402, "late": false}
+{"t_common_s": 238.623, "gps_time_s": 1794037309.6154, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 5, "msg_id": "ardupilot_iris_gimbal_0:1157", "send": 1}
+{"t_common_s": 238.757, "gps_time_s": 1794037315.6634, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1157", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.13, "late": false}
+{"t_common_s": 258.624, "gps_time_s": 1794037329.6159, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 6, "msg_id": "ardupilot_iris_gimbal_0:1258", "send": 1}
+{"t_common_s": 258.7539, "gps_time_s": 1794037335.6609, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1258", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.1288, "late": false}
+{"t_common_s": 268.6231, "gps_time_s": 1794037345.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_param", "param": "ber", "old": 1e-05, "new": 0.0001}
+{"t_common_s": 278.623, "gps_time_s": 1794037349.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 7, "msg_id": "ardupilot_iris_gimbal_0:1359", "send": 1}
+{"t_common_s": 279.2484, "gps_time_s": 1794037356.1632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1359", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.6214, "late": false}
+{"t_common_s": 298.623, "gps_time_s": 1794037369.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 8, "msg_id": "ardupilot_iris_gimbal_0:1460", "send": 1}
+{"t_common_s": 299.2696, "gps_time_s": 1794037376.1632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1460", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.6425, "late": false}
+{"t_common_s": 301.623, "gps_time_s": 1794037372.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 8, "msg_id": "ardupilot_iris_gimbal_0:1476", "send": 2}
+{"t_common_s": 302.4318, "gps_time_s": 1794037379.3632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1476", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.8048, "late": false}
+{"t_common_s": 302.527, "gps_time_s": 1794037379.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "report_repeat", "node": "GCS", "report_id": 8, "msg_id": "ardupilot_iris_gimbal_0:1476"}
+{"t_common_s": 318.623, "gps_time_s": 1794037389.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "report_sent", "node": "ardupilot_iris_gimbal_0", "report_id": 9, "msg_id": "ardupilot_iris_gimbal_0:1562", "send": 1}
+{"t_common_s": 319.0899, "gps_time_s": 1794037395.9632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "radio_delivered", "msg_id": "ardupilot_iris_gimbal_0:1562", "type": "POI_REPORT", "src": "ardupilot_iris_gimbal_0", "dst": "GCS", "latency_s": 0.4629, "late": false}
+{"t_common_s": 338.527, "gps_time_s": 1794037415.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "recall"}
+{"t_common_s": 338.527, "gps_time_s": 1794037415.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "command_sent", "node": "GCS", "cmd": "RECALL", "stop_after_t": 339.52703937997785}
+{"t_common_s": 338.527, "gps_time_s": 1794037415.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "recall_received", "node": "ardupilot_iris_gimbal_2", "stop_after_t": 339.52703937997785}
+{"t_common_s": 338.527, "gps_time_s": 1794037415.4632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "stopping"}
+{"t_common_s": 338.6231, "gps_time_s": 1794037412.5882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "recall_received", "node": "ardupilot_iris_gimbal_1", "stop_after_t": 339.52703937997785}
+{"t_common_s": 338.623, "gps_time_s": 1794037409.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "recall_received", "node": "ardupilot_iris_gimbal_0", "stop_after_t": 339.52703937997785}
+{"t_common_s": 338.6231, "gps_time_s": 1794037412.5882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "stopping", "stop_tau": 202.471}
+{"t_common_s": 338.623, "gps_time_s": 1794037409.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "stopping", "stop_tau": 202.471}
+{"t_common_s": 338.927, "gps_time_s": 1794037415.8632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "gcs_phase", "node": "GCS", "phase": "home"}
+{"t_common_s": 341.0231, "gps_time_s": 1794037414.9882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "waiting_home", "x": -221.35, "y": 40.0}
+{"t_common_s": 341.023, "gps_time_s": 1794037412.0152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "waiting_home", "x": -166.01, "y": 40.0}
+{"t_common_s": 341.327, "gps_time_s": 1794037418.2632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "home", "to": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 341.423, "gps_time_s": 1794037412.4152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "grant_received", "node": "ardupilot_iris_gimbal_0", "what": "home"}
+{"t_common_s": 341.423, "gps_time_s": 1794037412.4152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "climbing"}
+{"t_common_s": 342.027, "gps_time_s": 1794037418.9632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "waiting_home", "sources": {"heartbeat": 1029, "schedule": 0, "plan": 0}}
+{"t_common_s": 363.623, "gps_time_s": 1794037434.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "returning"}
+{"t_common_s": 387.923, "gps_time_s": 1794037458.9152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "holding"}
+{"t_common_s": 388.127, "gps_time_s": 1794037459.1152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "land", "to": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 388.223, "gps_time_s": 1794037459.2152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "grant_received", "node": "ardupilot_iris_gimbal_0", "what": "land"}
+{"t_common_s": 388.223, "gps_time_s": 1794037459.2152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "to_pad"}
+{"t_common_s": 396.223, "gps_time_s": 1794037467.2152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "landing"}
+{"t_common_s": 396.527, "gps_time_s": 1794037467.5152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "home", "to": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 397.6231, "gps_time_s": 1794037471.5882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "grant_received", "node": "ardupilot_iris_gimbal_1", "what": "home"}
+{"t_common_s": 397.6231, "gps_time_s": 1794037471.5882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "climbing"}
+{"t_common_s": 419.8231, "gps_time_s": 1794037493.7882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "returning"}
+{"t_common_s": 437.8231, "gps_time_s": 1794037511.7882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "holding"}
+{"t_common_s": 466.823, "gps_time_s": 1794037537.8152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "landed", "node": "ardupilot_iris_gimbal_0"}
+{"t_common_s": 466.823, "gps_time_s": 1794037537.8152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "state", "node": "ardupilot_iris_gimbal_0", "state": "landed"}
+{"t_common_s": 467.127, "gps_time_s": 1794037541.0882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "land", "to": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 467.2231, "gps_time_s": 1794037541.1882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "grant_received", "node": "ardupilot_iris_gimbal_1", "what": "land"}
+{"t_common_s": 467.2231, "gps_time_s": 1794037541.1882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "to_pad"}
+{"t_common_s": 475.4231, "gps_time_s": 1794037549.3882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "landing"}
+{"t_common_s": 475.627, "gps_time_s": 1794037546.6152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "home", "to": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 475.727, "gps_time_s": 1794037552.6632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "grant_received", "node": "ardupilot_iris_gimbal_2", "what": "home"}
+{"t_common_s": 475.727, "gps_time_s": 1794037552.6632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "climbing"}
+{"t_common_s": 497.927, "gps_time_s": 1794037574.8632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "returning"}
+{"t_common_s": 507.127, "gps_time_s": 1794037584.0632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "holding"}
+{"t_common_s": 545.8231, "gps_time_s": 1794037619.7882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "landed", "node": "ardupilot_iris_gimbal_1"}
+{"t_common_s": 545.8231, "gps_time_s": 1794037619.7882, "gps_source": "ardupilot_iris_gimbal_1", "kind": "state", "node": "ardupilot_iris_gimbal_1", "state": "landed"}
+{"t_common_s": 546.027, "gps_time_s": 1794037617.0152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "command_sent", "node": "GCS", "cmd": "GRANT", "what": "land", "to": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 546.127, "gps_time_s": 1794037623.0632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "grant_received", "node": "ardupilot_iris_gimbal_2", "what": "land"}
+{"t_common_s": 546.127, "gps_time_s": 1794037623.0632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "to_pad"}
+{"t_common_s": 554.227, "gps_time_s": 1794037631.1632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "landing"}
+{"t_common_s": 624.727, "gps_time_s": 1794037701.6632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "landed", "node": "ardupilot_iris_gimbal_2"}
+{"t_common_s": 624.727, "gps_time_s": 1794037701.6632, "gps_source": "ardupilot_iris_gimbal_2", "kind": "state", "node": "ardupilot_iris_gimbal_2", "state": "landed"}
+{"t_common_s": 624.927, "gps_time_s": 1794037695.9152, "gps_source": "ardupilot_iris_gimbal_0", "kind": "gcs_phase", "node": "GCS", "phase": "done"}

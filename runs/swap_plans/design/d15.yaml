@@ -1,0 +1,25 @@
+name: d15
+spares: 11
+margin: 4
+set:
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.land_options=12
+- swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]
+- swaps.timing.column_ops=true
+note: 'Lanes are the rigid part (d14: all nine fit alone, far to near, 590-984 s). Relay 3 goes right after START (420 s, its only early slot),
+  its tired drone comes back as a lane spare. Relays 1, 0, 2 take the pad gaps the lanes leave (scan on d14): 807, 846, 963 s.'
+rows:
+- [S8, 590]
+- [S7, 632]
+- [S6, 674]
+- [S5, 716]
+- [S4, 758]
+- [S3, 800]
+- [S2, 900]
+- [S1, 952]
+- [S0, 984, null, 6]
+- [R3, 420]
+- [R1, 807]
+- [R0, 846]
+- [R2, 963, null, 12]

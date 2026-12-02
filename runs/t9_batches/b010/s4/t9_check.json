@@ -1,0 +1,33 @@
+{
+ "pass": false,
+ "failures": [
+  {
+   "checker": " \"/root/uavx-stage2/analysis/t9_check.py\", line 229, in <module>\n    res = check_run(sys.argv[1])\n  File \"/root/uavx-stage2/analysis/t9_check.py\", line 39, in check_run\n    out = t7r2_check_run(run_dir, write=False)\n  File \"/root/uavx-stage2/analysis/t7r2_check.py\", line 59, in check_run\n    summ = json.load(open(os.path.join(run_dir, \"summary.json\")))\nFileNotFoundError: [Errno 2] No such file or directory: '/root/uavx-stage2/runs/mpstme_skyquest_T9_dry_s4_b010_s4_20261128T223500Z/summary.json'\n"
+  }
+ ],
+ "checks": {},
+ "batch_result": {
+  "label": "s4",
+  "rc": -2,
+  "wall_min": 58.1,
+  "run_dir": "/root/uavx-stage2/runs/mpstme_skyquest_T9_dry_s4_b010_s4_20261128T223500Z",
+  "passed": false,
+  "failures": [
+   "checker"
+  ],
+  "sep": null,
+  "handovers": null,
+  "exposure": null,
+  "breach_command": null,
+  "breach_physics": null,
+  "end": "None",
+  "sim_s": null,
+  "health": {
+   "valid": true,
+   "why": [],
+   "median_table_age_s": 0.201,
+   "median_radio_ticks_per_sim_s": 20.0,
+   "table_rows": 400000
+  }
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "run": "runs/T4_20m_20261106T162415Z",
+ "kit_run": "uavsim/uavsim_runs/meitychallenge_20261106T162402Z",
+ "altitude_m": 20.0,
+ "margin_m": 0.0,
+ "passes": {
+  "total": 16,
+  "detected": 15,
+  "rate": 0.938,
+  "by_kind": {
+   "pass": {
+    "total": 16,
+    "detected": 15
+   }
+  }
+ },
+ "across_track_bands": {
+  "0-5 m": {
+   "passes": 7,
+   "detected": 7,
+   "rate": 1.0
+  },
+  "10-15 m": {
+   "passes": 2,
+   "detected": 2,
+   "rate": 1.0
+  },
+  "15-20 m": {
+   "passes": 1,
+   "detected": 1,
+   "rate": 1.0
+  },
+  "20-25 m": {
+   "passes": 2,
+   "detected": 2,
+   "rate": 1.0
+  },
+  "25-30 m": {
+   "passes": 4,
+   "detected": 3,
+   "rate": 0.75
+  }
+ },
+ "pass_list": [
+  {
+   "marker_id": 4,
+   "t0": 177.01,
+   "t1": 181.61,
+   "kind": "pass",
+   "across_track_m": 1.87,
+   "closest_t": 179.21,
+   "closest_m": 1.87,
+   "detected": true,
+   "seen_frames": 36,
+   "number": 1
+  },
+  {
+   "marker_id": 2,
+   "t0": 604.01,
+   "t1": 608.61,
+   "kind": "pass",
+   "across_track_m": 21.41,
+   "closest_t": 606.21,
+   "closest_m": 21.41,
+   "detected": true,
+   "seen_frames": 35,
+   "number": 2
+  },
+  {
+   "marker_id": 0,
+   "t0": 926.81,
+   "t1": 931.41,
+   "kind": "pass",
+   "across_track_m": 2.84,
+   "closest_t": 929.01,
+   "closest_m": 2.84,
+   "detected": true,
+   "seen_frames": 30,
+   "number": 3
+  },
+  {
+   "marker_id": 4,
+   "t0": 1036.01,
+   "t1": 1040.61,
+   "kind": "pass",
+   "across_track_m": 1.87,
+   "closest_t": 1038.21,
+   "closest_m": 1.91,
+   "detected": true,
+   "seen_frames": 36,
+   "number": 4
+  },
+  {
+   "marker_id": 4,
+   "t0": 1158.81,
+   "t1": 1163.41,
+   "kind": "pass",
+   "across_track_m": 1.87,
+   "closest_t": 1161.01,
+   "closest_m": 1.88,
+   "detected": true,
+   "seen_frames": 33,
+   "number": 5
+  },
+  {
+   "marker_id": 0,
+   "t0": 1295.01,
+   "t1": 1299.61,
+   "kind": "pass",
+   "across_track_m": 2.84,
+   "closest_t": 1297.21,
+   "closest_m": 2.84,
+   "detected": true,
+   "seen_frames": 23,
+   "number": 6
+  },
+  {
+   "marker_id": 1,
+   "t0": 1400.41,
+   "t1": 1405.01,
+   "kind": "pass",
+   "across_track_m": 14.88,
+   "closest_t": 1402.61,
+   "closest_m": 14.87,
+   "detected": true,
+   "seen_frames": 41,
+   "number": 7
+  },
+  {
+   "marker_id": 7,
+   "t0": 1410.41,
+   "t1": 1415.01,
+   "kind": "pass",
+   "across_track_m": 26.67,
+   "closest_t": 1412.61,
+   "closest_m": 26.67,
+   "detected": true,
+   "seen_frames": 40,
+   "number": 8
+  },
+  {
+   "marker_id": 7,
+   "t0": 1469.41,
+   "t1": 1474.21,
+   "kind": "pass",
+   "across_track_m": 28.67,
+   "closest_t": 1471.61,
+   "closest_m": 28.67,
+   "detected": true,
+   "seen_frames": 11,
+   "number": 9
+  },
+  {
+   "marker_id": 8,
+   "t0": 1472.21,
+   "t1": 1476.81,
+   "kind": "pass",
+   "across_track_m": 2.66,
+   "closest_t": 1474.41,
+   "closest_m": 2.66,
+   "detected": true,
+   "seen_frames": 38,
+   "number": 10
+  },
+  {
+   "marker_id": 2,
+   "t0": 1585.81,
+   "t1": 1590.41,
+   "kind": "pass",
+   "across_track_m": 21.41,
+   "closest_t": 1588.01,
+   "closest_m": 21.41,
+   "detected": true,
+   "seen_frames": 36,
+   "number": 11
+  },
+  {
+   "marker_id": 5,
+   "t0": 1592.21,
+   "t1": 1596.81,
+   "kind": "pass",
+   "across_track_m": 17.27,
+   "closest_t": 1594.41,
+   "closest_m": 17.27,
+   "detected": true,
+   "seen_frames": 35,
+   "number": 12
+  },
+  {
+   "marker_id": 7,
+   "t0": 1714.81,
+   "t1": 1719.61,
+   "kind": "pass",
+   "across_track_m": 28.67,
+   "closest_t": 1717.21,
+   "closest_m": 28.68,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 13,
+   "missed_frame": "pass013_id7_t1717.2.jpg",
+   "missed_frame_dt": -0.01
+  },
+  {
+   "marker_id": 8,
+   "t0": 1717.61,
+   "t1": 1722.21,
+   "kind": "pass",
+   "across_track_m": 2.66,
+   "closest_t": 1719.81,
+   "closest_m": 2.67,
+   "detected": true,
+   "seen_frames": 39,
+   "number": 14
+  },
+  {
+   "marker_id": 1,
+   "t0": 1768.61,
+   "t1": 1773.21,
+   "kind": "pass",
+   "across_track_m": 14.88,
+   "closest_t": 1770.81,
+   "closest_m": 14.89,
+   "detected": true,
+   "seen_frames": 42,
+   "number": 15
+  },
+  {
+   "marker_id": 7,
+   "t0": 1778.41,
+   "t1": 1783.21,
+   "kind": "pass",
+   "across_track_m": 26.67,
+   "closest_t": 1780.81,
+   "closest_m": 26.68,
+   "detected": true,
+   "seen_frames": 41,
+   "number": 16
+  }
+ ],
+ "markers_found": {
+  "reported": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "count": 7,
+  "of": 10
+ },
+ "position_error_reports_m": {
+  "n": 7,
+  "mean": 0.635,
+  "max": 0.816,
+  "min": 0.531
+ },
+ "false_reports": [],
+ "position_error_detections_m": {
+  "n": 15,
+  "mean": 0.667,
+  "max": 0.868,
+  "min": 0.531
+ },
+ "along_track_error_by_direction_m": {
+  "north": {
+   "n": 6,
+   "mean": 0.702,
+   "max": 0.813,
+   "min": 0.569
+  },
+  "south": {
+   "n": 9,
+   "mean": -0.622,
+   "max": -0.529,
+   "min": -0.731
+  }
+ },
+ "position_error_sightings_all_frames_m": {
+  "n": 15,
+  "mean": 0.582,
+  "max": 0.694,
+  "min": 0.366
+ },
+ "pose_gap_s": {
+  "n": 15,
+  "mean": 0.009,
+  "max": 0.009,
+  "min": 0.009
+ },
+ "report_images_kb": {
+  "crop": {
+   "n": 7,
+   "mean": 3.056,
+   "max": 3.546,
+   "min": 2.826
+  },
+  "frame_320x240": {
+   "n": 7,
+   "mean": 11.047,
+   "max": 11.713,
+   "min": 10.344
+  }
+ },
+ "latency_s": {
+  "n": 7,
+  "mean": 0.223,
+  "max": 0.309,
+  "min": 0.209
+ },
+ "flight": {
+  "cruise_speed_mps": {
+   "n": 5861,
+   "mean": 9.994,
+   "max": 10.621,
+   "min": 9.372
+  },
+  "cruise_rows_within_10_pm_0.5": 0.9985,
+  "max_speed_sweep_mps": 10.732,
+  "max_speed_whole_run_mps": 10.732,
+  "cross_track_m_cruise": {
+   "n": 5861,
+   "mean": 0.004,
+   "max": 0.018,
+   "min": 0.0
+  },
+  "cross_track_m_all_lane_rows": {
+   "n": 7286,
+   "mean": 0.012,
+   "max": 0.293,
+   "min": 0.0
+  },
+  "along_track_lag_m_cruise": {
+   "n": 5861,
+   "mean": 0.935,
+   "max": 2.128,
+   "min": 0.003
+  },
+  "altitude_m_sweep": {
+   "n": 8763,
+   "mean": 19.999,
+   "max": 20.13,
+   "min": 19.94
+  }
+ },
+ "geofence_exit_rows": 0,
+ "times": {
+  "wall_s": 2585.7,
+  "sim_s": 1977.8,
+  "rtf": 0.765,
+  "sweep_start_s": 97.609,
+  "sweep_end_s": 1850.009
+ },
+ "landing": {
+  "distance_m": 0.005,
+  "armed_at_end": false,
+  "ok": true,
+  "failure": null
+ }
+}

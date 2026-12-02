@@ -1,0 +1,319 @@
+{
+ "min_sep_m": 18.23,
+ "min_sep_where": [
+  "11",
+  "17",
+  1825.8
+ ],
+ "breach_samples": 43342,
+ "radio_cut_s": 365,
+ "radio_first_cut": [
+  1104.0,
+  [
+   "_0",
+   "16"
+  ]
+ ],
+ "fence_out_s": 0,
+ "fence_worst_m": 0.0,
+ "longest_sortie_s": 2939,
+ "sortie_limit_s": 1050,
+ "over_limit": [
+  [
+   "_1",
+   2096,
+   1310
+  ],
+  [
+   "11",
+   1721,
+   1225
+  ],
+  [
+   "12",
+   2036,
+   1370
+  ],
+  [
+   "14",
+   1888,
+   1518
+  ],
+  [
+   "15",
+   1913,
+   1493
+  ],
+  [
+   "17",
+   1338,
+   1754
+  ],
+  [
+   "18",
+   2901,
+   505
+  ],
+  [
+   "19",
+   2939,
+   467
+  ],
+  [
+   "_2",
+   2787,
+   619
+  ],
+  [
+   "20",
+   1610,
+   1796
+  ],
+  [
+   "_3",
+   1622,
+   1784
+  ],
+  [
+   "_6",
+   1249,
+   33
+  ],
+  [
+   "_6",
+   1829,
+   1577
+  ],
+  [
+   "_7",
+   1711,
+   1299
+  ],
+  [
+   "_8",
+   2260,
+   1146
+  ],
+  [
+   "_9",
+   2034,
+   1372
+  ]
+ ],
+ "open_sorties": [
+  "_1",
+  "12",
+  "14",
+  "15",
+  "18",
+  "19",
+  "_2",
+  "20",
+  "_3",
+  "_6",
+  "_8",
+  "_9"
+ ],
+ "vmax_mps": 10.74,
+ "trk_p99_m": 330.97,
+ "trk_p999_m": 369.81,
+ "trk_max_m": 369.81,
+ "cpa_brakes": 64894,
+ "cpa_events": [
+  [
+   541.2,
+   "10",
+   "15",
+   19.9,
+   0.1,
+   3.9,
+   false
+  ],
+  [
+   541.2,
+   "15",
+   "10",
+   19.9,
+   3.9,
+   0.1,
+   true
+  ],
+  [
+   541.3,
+   "10",
+   "15",
+   19.6,
+   0.1,
+   3.9,
+   false
+  ],
+  [
+   541.3,
+   "15",
+   "10",
+   19.6,
+   3.6,
+   0.1,
+   true
+  ],
+  [
+   541.4,
+   "10",
+   "15",
+   19.2,
+   0.1,
+   3.4,
+   false
+  ],
+  [
+   541.4,
+   "15",
+   "10",
+   19.3,
+   3.4,
+   0.1,
+   true
+  ],
+  [
+   541.5,
+   "10",
+   "15",
+   19.0,
+   0.0,
+   3.4,
+   false
+  ],
+  [
+   541.5,
+   "15",
+   "10",
+   19.0,
+   3.2,
+   0.1,
+   true
+  ]
+ ],
+ "holds": 0,
+ "hold_events": [],
+ "forced_brakes": 0,
+ "cpa_straight_predictions": 302790,
+ "cmd_max_3d_mps": 10.0,
+ "real_max_3d_mps": 10.77,
+ "gov_fence_clamped": 21,
+ "gov_leash": 196,
+ "trk_by_phase": {
+  "climb": {
+   "n": 2590,
+   "p50": 5.61,
+   "p99": 6.3,
+   "max": 8.91,
+   "over_4m_pct": 99.57,
+   "holding_pct": 0.0,
+   "braking_pct": 0.6
+  },
+  "corridor": {
+   "n": 6091,
+   "p50": 0.21,
+   "p99": 16.76,
+   "max": 33.17,
+   "over_4m_pct": 10.78,
+   "holding_pct": 0.0,
+   "braking_pct": 0.4
+  },
+  "ride": {
+   "n": 61461,
+   "p50": 0.21,
+   "p99": 57.34,
+   "max": 368.6,
+   "over_4m_pct": 15.99,
+   "holding_pct": 0.0,
+   "braking_pct": 76.5
+  },
+  "beside": {
+   "n": 4454,
+   "p50": 0.13,
+   "p99": 369.39,
+   "max": 369.81,
+   "over_4m_pct": 38.47,
+   "holding_pct": 0.0,
+   "braking_pct": 84.4
+  },
+  "slide": {
+   "n": 1219,
+   "p50": 0.17,
+   "p99": 7.56,
+   "max": 8.64,
+   "over_4m_pct": 3.45,
+   "holding_pct": 0.0,
+   "braking_pct": 43.0
+  },
+  "place": {
+   "n": 357597,
+   "p50": 0.17,
+   "p99": 0.86,
+   "max": 89.27,
+   "over_4m_pct": 0.48,
+   "holding_pct": 0.0,
+   "braking_pct": 2.7
+  },
+  "climb-out": {
+   "n": 3757,
+   "p50": 4.67,
+   "p99": 8.5,
+   "max": 8.64,
+   "over_4m_pct": 89.13,
+   "holding_pct": 0.0,
+   "braking_pct": 12.4
+  },
+  "home": {
+   "n": 26618,
+   "p50": 0.18,
+   "p99": 13.39,
+   "max": 198.49,
+   "over_4m_pct": 6.76,
+   "holding_pct": 0.0,
+   "braking_pct": 9.0
+  },
+  "descent": {
+   "n": 10930,
+   "p50": 0.08,
+   "p99": 2.49,
+   "max": 3.0,
+   "over_4m_pct": 0.0,
+   "holding_pct": 0.0,
+   "braking_pct": 9.3
+  },
+  "LAND": {
+   "n": 1221,
+   "p50": 0.0,
+   "p99": 0.0,
+   "max": 0.0,
+   "over_4m_pct": 0.0,
+   "holding_pct": 0.0,
+   "braking_pct": 0.0
+  }
+ },
+ "track_rewrites": 0,
+ "track_rewrite_max_m": 0.0,
+ "rewrite_events": [],
+ "tracks_sent": 50845,
+ "tracks_lost": 1011,
+ "tick_ms_mean": 24.9,
+ "tick_ms_p99": 108.7,
+ "tick_ms_max": 164.0,
+ "all_down": false,
+ "end_s": 3406,
+ "cert_lost": 0,
+ "handovers": 24,
+ "jobs": 28,
+ "top_refusals": {
+  "lift:sep": 1658,
+  "handover:new": 1422,
+  "recall:radio": 1224,
+  "handover:sep": 728
+ },
+ "seed": 1,
+ "loss": 0.02,
+ "ber": 1e-05,
+ "wall_s": 290.9
+}

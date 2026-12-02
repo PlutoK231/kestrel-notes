@@ -1,0 +1,24 @@
+# verdict.yaml - settings of analysis/verdict.py (T12, owner's work list of 2 Dec).
+# The ABSOLUTE limits (A1-A6) are the organisers': R_SAFE, R_COMM and T_MAX_BATTERY come from the run's own
+# summary.json "params" (else test/params.yaml), never from here. This file holds only what the organisers
+# did not give a number for, and our own stricter checks, which are WARNINGS (they never fail a run).
+
+absolute:
+  speed_cap_mps: 15.0          # A6: the declared command cap (D74). Nothing COMMANDED above it; the kit-log overshoot is reported
+  report_limit_s: 10.0         # A5: each report at the GCS within this of its detection (FAQ Q23-Q24)
+  markers: 10                  # A5: every site of the world reported, with an image
+  # A2: who may carry a message. The kit gives no radio; our radio model forwards through every powered drone,
+  # parked ones included (they keep their radio on). false = only airborne drones and the GCS relay.
+  relay_through_parked: true
+  gcs_antenna_m: 2.0           # the GCS antenna height (SPEC 4.4, assumption), from the GCS pose in the manifest
+  airborne_above_m: 2.0        # a drone above this height counts as airborne (SPEC 11; mission.yaml fleet.airborne_above_m)
+  sample_dt_s: 0.1             # the kit's pose log is 10 Hz; samples are matched in bins of this size
+
+warnings:
+  margin_m: 4.0                # W1: an airborne pair under R_SAFE + this (our planning margin, 24 m at R_SAFE 20)
+  parked_min_m: 5.5            # W2: a landing or taking-off drone this close to one parked on a pad (D25, D48 a)
+  plan_battery_frac: 0.9       # W3: a flight longer than this x T_MAX_BATTERY (our plan limit, 1,080 s at 20 min)
+  pad_tolerance_m: 1.0         # W4: a landing further than this from the drone's own home pad
+  kit_speed_flag_mps: 15.0     # W5: the kit log's 1 s speed peak above this (the autopilot's overshoot of a <= 15 m/s command)
+  sweep_check: true            # W6: our check that the line swept the whole forest after the last marker (t7r2_check.json)
+  last_marker_s: 1800          # (the kit's last site appears by then; only used to describe W6)

@@ -1,0 +1,14 @@
+# Kept out of the Docker image (T8 item 4): run outputs, local caches, git data.
+.git
+runs/*
+# ... except the committed evidence the unit tests read (T12-49; without it 8 tests failed in the image)
+!runs/swap_plans
+!runs/mpstme_skyquest_T6b_20261108T091150Z
+!runs/mpstme_skyquest_T6d_20261109T182144Z
+uavsim/uavsim_runs/
+uavsim/build/
+bench/results/logs/
+**/__pycache__
+*.pyc
+.venv/
+dist/

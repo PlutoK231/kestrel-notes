@@ -1,0 +1,1968 @@
+{
+ "packet_delivery": {
+  "fragments_per_hop": {
+   "overall_delivery_ratio": 0.9793,
+   "by_type": {
+    "COMMAND": {
+     "sent": 24186,
+     "delivered": 23637,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 549
+     },
+     "delivery_ratio": 0.9773
+    },
+    "HEARTBEAT": {
+     "sent": 42827590,
+     "delivered": 41942403,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 885187
+     },
+     "delivery_ratio": 0.9793
+    },
+    "REPORTED_LIST": {
+     "sent": 268754,
+     "delivered": 263564,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0,
+      "distance": 5190
+     },
+     "delivery_ratio": 0.9807
+    }
+   }
+  },
+  "unicast_messages": {},
+  "floods": {
+   "COMMAND": {
+    "floods": 207,
+    "mean_share_of_nodes_reached": 0.9992
+   },
+   "HEARTBEAT": {
+    "floods": 262980,
+    "mean_share_of_nodes_reached": 0.9915
+   },
+   "REPORTED_LIST": {
+    "floods": 1456,
+    "mean_share_of_nodes_reached": 0.9958
+   }
+  },
+  "params_at_end": {
+   "ber": 0.0,
+   "extra_loss": 0.0,
+   "r_comm": 100.0,
+   "rate_bps": 2000000.0,
+   "hop_latency_s": 0.005,
+   "dist_loss_start": 0.85,
+   "dist_loss_edge": 0.95,
+   "dist_loss_p_edge": 0.3
+  }
+ },
+ "report_latency_s": null,
+ "markers_reported": 0,
+ "connectivity_availability": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 9819,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 7076,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_10": {
+   "samples": 10572,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_11": {
+   "samples": 7750,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_12": {
+   "samples": 12399,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_13": {
+   "samples": 8906,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_14": {
+   "samples": 6164,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_15": {
+   "samples": 5020,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_16": {
+   "samples": 11856,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_17": {
+   "samples": 8659,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_18": {
+   "samples": 13102,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_3": {
+   "samples": 13095,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_4": {
+   "samples": 9556,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_5": {
+   "samples": 6843,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_6": {
+   "samples": 11097,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_7": {
+   "samples": 7970,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_8": {
+   "samples": 5730,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_9": {
+   "samples": 4595,
+   "share_with_path": 1.0
+  }
+ },
+ "min_airborne_separation_our_telemetry": {
+  "metres": 21.06,
+  "t_common_s": "3049.9604",
+  "pair": [
+   "ardupilot_iris_gimbal_3",
+   "ardupilot_iris_gimbal_12"
+  ]
+ },
+ "longest_delivered_hop_m": 99.814,
+ "battery": null,
+ "reliefs": null,
+ "packs": {
+  "ardupilot_iris_gimbal_18": [
+   "18-1",
+   "18-2",
+   "18-3"
+  ],
+  "ardupilot_iris_gimbal_3": [
+   "3-1",
+   "3-2",
+   "3-3"
+  ],
+  "ardupilot_iris_gimbal_12": [
+   "12-1",
+   "12-2",
+   "12-3"
+  ],
+  "ardupilot_iris_gimbal_16": [
+   "16-1",
+   "16-2",
+   "16-3"
+  ],
+  "ardupilot_iris_gimbal_6": [
+   "6-1",
+   "6-2",
+   "6-3"
+  ],
+  "ardupilot_iris_gimbal_10": [
+   "10-1",
+   "10-2",
+   "10-3"
+  ],
+  "ardupilot_iris_gimbal_0": [
+   "0-1",
+   "0-2",
+   "0-3"
+  ],
+  "ardupilot_iris_gimbal_4": [
+   "4-1",
+   "4-2",
+   "4-3"
+  ],
+  "ardupilot_iris_gimbal_13": [
+   "13-1",
+   "13-2",
+   "13-3"
+  ],
+  "ardupilot_iris_gimbal_17": [
+   "17-1",
+   "17-2",
+   "17-3"
+  ],
+  "ardupilot_iris_gimbal_7": [
+   "7-1",
+   "7-2",
+   "7-3"
+  ],
+  "ardupilot_iris_gimbal_11": [
+   "11-1",
+   "11-2",
+   "11-3"
+  ],
+  "ardupilot_iris_gimbal_1": [
+   "1-1",
+   "1-2",
+   "1-3"
+  ],
+  "ardupilot_iris_gimbal_5": [
+   "5-1",
+   "5-2",
+   "5-3"
+  ],
+  "ardupilot_iris_gimbal_14": [
+   "14-1",
+   "14-2",
+   "14-3"
+  ],
+  "ardupilot_iris_gimbal_8": [
+   "8-1",
+   "8-2",
+   "8-3"
+  ],
+  "ardupilot_iris_gimbal_15": [
+   "15-1",
+   "15-2",
+   "15-3"
+  ],
+  "ardupilot_iris_gimbal_9": [
+   "9-1",
+   "9-2",
+   "9-3"
+  ],
+  "ardupilot_iris_gimbal_2": [
+   "2-1"
+  ]
+ },
+ "ok": true,
+ "end": "done",
+ "wall_s": 761.8,
+ "sim_s": 3047.3,
+ "real_time_factor": 4.0,
+ "plan": {
+  "surveyors": 12,
+  "relays": 6,
+  "spares": [
+   "ardupilot_iris_gimbal_2"
+  ],
+  "flying": 18,
+  "extent": [
+   -500.0,
+   500.0,
+   -500.0,
+   500.0
+  ],
+  "lanes_x": [
+   -455.78,
+   -372.91,
+   -290.04,
+   -207.17,
+   -124.3,
+   -41.43,
+   41.43,
+   124.3,
+   207.17,
+   290.04,
+   372.91,
+   455.78
+  ],
+  "spacing_m": 82.87,
+  "y_turn_m": 467.46,
+  "pass_s": 103.21,
+  "roles": {
+   "ardupilot_iris_gimbal_18": [
+    "relay",
+    0
+   ],
+   "ardupilot_iris_gimbal_3": [
+    "relay",
+    1
+   ],
+   "ardupilot_iris_gimbal_12": [
+    "relay",
+    2
+   ],
+   "ardupilot_iris_gimbal_16": [
+    "relay",
+    3
+   ],
+   "ardupilot_iris_gimbal_6": [
+    "relay",
+    4
+   ],
+   "ardupilot_iris_gimbal_10": [
+    "relay",
+    5
+   ],
+   "ardupilot_iris_gimbal_0": [
+    "surveyor",
+    0
+   ],
+   "ardupilot_iris_gimbal_4": [
+    "surveyor",
+    1
+   ],
+   "ardupilot_iris_gimbal_13": [
+    "surveyor",
+    2
+   ],
+   "ardupilot_iris_gimbal_17": [
+    "surveyor",
+    3
+   ],
+   "ardupilot_iris_gimbal_7": [
+    "surveyor",
+    4
+   ],
+   "ardupilot_iris_gimbal_11": [
+    "surveyor",
+    5
+   ],
+   "ardupilot_iris_gimbal_1": [
+    "surveyor",
+    6
+   ],
+   "ardupilot_iris_gimbal_5": [
+    "surveyor",
+    7
+   ],
+   "ardupilot_iris_gimbal_14": [
+    "surveyor",
+    8
+   ],
+   "ardupilot_iris_gimbal_8": [
+    "surveyor",
+    9
+   ],
+   "ardupilot_iris_gimbal_15": [
+    "surveyor",
+    10
+   ],
+   "ardupilot_iris_gimbal_9": [
+    "surveyor",
+    11
+   ]
+  },
+  "launch_groups": [
+   [
+    "ardupilot_iris_gimbal_18",
+    "ardupilot_iris_gimbal_3"
+   ],
+   [
+    "ardupilot_iris_gimbal_12",
+    "ardupilot_iris_gimbal_16"
+   ],
+   [
+    "ardupilot_iris_gimbal_6",
+    "ardupilot_iris_gimbal_10"
+   ],
+   [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_4"
+   ],
+   [
+    "ardupilot_iris_gimbal_13",
+    "ardupilot_iris_gimbal_17"
+   ],
+   [
+    "ardupilot_iris_gimbal_7",
+    "ardupilot_iris_gimbal_11"
+   ],
+   [
+    "ardupilot_iris_gimbal_1",
+    "ardupilot_iris_gimbal_5"
+   ],
+   [
+    "ardupilot_iris_gimbal_14"
+   ],
+   [
+    "ardupilot_iris_gimbal_8"
+   ],
+   [
+    "ardupilot_iris_gimbal_15"
+   ],
+   [
+    "ardupilot_iris_gimbal_9"
+   ]
+  ],
+  "launch_groups_s2": [
+   [
+    "ardupilot_iris_gimbal_18",
+    "ardupilot_iris_gimbal_3"
+   ],
+   [
+    "ardupilot_iris_gimbal_12"
+   ],
+   [
+    "ardupilot_iris_gimbal_16"
+   ],
+   [
+    "ardupilot_iris_gimbal_6"
+   ],
+   [
+    "ardupilot_iris_gimbal_10"
+   ],
+   [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_4"
+   ],
+   [
+    "ardupilot_iris_gimbal_13",
+    "ardupilot_iris_gimbal_17"
+   ],
+   [
+    "ardupilot_iris_gimbal_7",
+    "ardupilot_iris_gimbal_11"
+   ],
+   [
+    "ardupilot_iris_gimbal_1",
+    "ardupilot_iris_gimbal_5"
+   ],
+   [
+    "ardupilot_iris_gimbal_14",
+    "ardupilot_iris_gimbal_8"
+   ],
+   [
+    "ardupilot_iris_gimbal_15",
+    "ardupilot_iris_gimbal_9"
+   ]
+  ],
+  "chain": [
+   "ardupilot_iris_gimbal_9",
+   "ardupilot_iris_gimbal_15",
+   "ardupilot_iris_gimbal_8",
+   "ardupilot_iris_gimbal_14",
+   "ardupilot_iris_gimbal_5",
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_11",
+   "ardupilot_iris_gimbal_7",
+   "ardupilot_iris_gimbal_17",
+   "ardupilot_iris_gimbal_13",
+   "ardupilot_iris_gimbal_4",
+   "ardupilot_iris_gimbal_0",
+   "ardupilot_iris_gimbal_10",
+   "ardupilot_iris_gimbal_6",
+   "ardupilot_iris_gimbal_16",
+   "ardupilot_iris_gimbal_12",
+   "ardupilot_iris_gimbal_3",
+   "ardupilot_iris_gimbal_18",
+   "GCS"
+  ],
+  "trickle_order": [
+   "ardupilot_iris_gimbal_9",
+   "ardupilot_iris_gimbal_15",
+   "ardupilot_iris_gimbal_8",
+   "ardupilot_iris_gimbal_14",
+   "ardupilot_iris_gimbal_5",
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_11",
+   "ardupilot_iris_gimbal_7",
+   "ardupilot_iris_gimbal_17",
+   "ardupilot_iris_gimbal_13",
+   "ardupilot_iris_gimbal_4",
+   "ardupilot_iris_gimbal_0",
+   "ardupilot_iris_gimbal_10",
+   "ardupilot_iris_gimbal_6",
+   "ardupilot_iris_gimbal_16",
+   "ardupilot_iris_gimbal_12",
+   "ardupilot_iris_gimbal_3",
+   "ardupilot_iris_gimbal_18"
+  ],
+  "fence_polygon": [
+   [
+    -630.0,
+    -500.0
+   ],
+   [
+    500.0,
+    -500.0
+   ],
+   [
+    500.0,
+    500.0
+   ],
+   [
+    -630.0,
+    500.0
+   ]
+  ],
+  "spawn_pads": {
+   "ardupilot_iris_gimbal_0": [
+    -606.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_1": [
+    -606.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_3": [
+    -606.0,
+    3.0
+   ],
+   "ardupilot_iris_gimbal_4": [
+    -606.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_5": [
+    -606.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_6": [
+    -612.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_7": [
+    -612.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_8": [
+    -612.0,
+    -3.0
+   ],
+   "ardupilot_iris_gimbal_9": [
+    -612.0,
+    3.0
+   ],
+   "ardupilot_iris_gimbal_10": [
+    -612.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_11": [
+    -612.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_12": [
+    -618.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_13": [
+    -618.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_14": [
+    -618.0,
+    -3.0
+   ],
+   "ardupilot_iris_gimbal_15": [
+    -618.0,
+    3.0
+   ],
+   "ardupilot_iris_gimbal_16": [
+    -618.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_17": [
+    -618.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_18": [
+    -624.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_2": [
+    -606.0,
+    -3.0
+   ]
+  },
+  "home_pads": {
+   "ardupilot_iris_gimbal_9": [
+    -624.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_15": [
+    -624.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_8": [
+    -618.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_14": [
+    -624.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_5": [
+    -624.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_1": [
+    -618.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_11": [
+    -618.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_7": [
+    -612.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_17": [
+    -612.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_13": [
+    -618.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_4": [
+    -606.0,
+    -15.0
+   ],
+   "ardupilot_iris_gimbal_0": [
+    -612.0,
+    9.0
+   ],
+   "ardupilot_iris_gimbal_10": [
+    -624.0,
+    -3.0
+   ],
+   "ardupilot_iris_gimbal_6": [
+    -624.0,
+    3.0
+   ],
+   "ardupilot_iris_gimbal_16": [
+    -618.0,
+    -3.0
+   ],
+   "ardupilot_iris_gimbal_12": [
+    -618.0,
+    3.0
+   ],
+   "ardupilot_iris_gimbal_3": [
+    -612.0,
+    -9.0
+   ],
+   "ardupilot_iris_gimbal_18": [
+    -606.0,
+    15.0
+   ],
+   "ardupilot_iris_gimbal_2": [
+    -606.0,
+    -3.0
+   ]
+  },
+  "relay_chain_check": {
+   "n": 6,
+   "max_hop_n": 80.89,
+   "max_hop_n_minus_1": 88.94,
+   "min_sep_m": 28.14,
+   "min_hop_n": 28.14
+  },
+  "relay_chain_problems": [],
+  "two_loss_turn_y_m": 424.9583261952647,
+  "no_gap_at_loss": {
+   "share": 0.514,
+   "within_y_m": 239.72221856167425
+  },
+  "route_problems": [],
+  "gate_x": -576.0,
+  "sortie_cap_s": 1080.0,
+  "sweep_end_after_first_takeoff_s": -30.0,
+  "timeline": {
+   "pass_s": 103.21,
+   "cycle_s": 206.42,
+   "cap_s": 1080.0,
+   "swap_s": 120,
+   "t_start": 109.0,
+   "s1": {
+    "start_rel": 650.9,
+    "sweep_end_rel": -30.0,
+    "takeoff_rel": {
+     "ardupilot_iris_gimbal_18": 0.0,
+     "ardupilot_iris_gimbal_3": 0.0,
+     "ardupilot_iris_gimbal_12": 45.0,
+     "ardupilot_iris_gimbal_16": 45.0,
+     "ardupilot_iris_gimbal_6": 90.0,
+     "ardupilot_iris_gimbal_10": 90.0,
+     "ardupilot_iris_gimbal_0": 135.0,
+     "ardupilot_iris_gimbal_4": 135.0,
+     "ardupilot_iris_gimbal_13": 180.0,
+     "ardupilot_iris_gimbal_17": 180.0,
+     "ardupilot_iris_gimbal_7": 225.1,
+     "ardupilot_iris_gimbal_11": 225.1,
+     "ardupilot_iris_gimbal_1": 270.1,
+     "ardupilot_iris_gimbal_5": 270.1,
+     "ardupilot_iris_gimbal_14": 315.1,
+     "ardupilot_iris_gimbal_8": 360.1,
+     "ardupilot_iris_gimbal_15": 405.1,
+     "ardupilot_iris_gimbal_9": 450.1
+    },
+    "on_station_rel": {
+     "ardupilot_iris_gimbal_18": 86.1,
+     "ardupilot_iris_gimbal_3": 89.6,
+     "ardupilot_iris_gimbal_12": 134.1,
+     "ardupilot_iris_gimbal_16": 138.5,
+     "ardupilot_iris_gimbal_6": 182.5,
+     "ardupilot_iris_gimbal_10": 186.9,
+     "ardupilot_iris_gimbal_0": 231.4,
+     "ardupilot_iris_gimbal_4": 242.5,
+     "ardupilot_iris_gimbal_13": 297.5,
+     "ardupilot_iris_gimbal_17": 303.9,
+     "ardupilot_iris_gimbal_7": 359.4,
+     "ardupilot_iris_gimbal_11": 365.7,
+     "ardupilot_iris_gimbal_1": 421.2,
+     "ardupilot_iris_gimbal_5": 427.5,
+     "ardupilot_iris_gimbal_14": 486.3,
+     "ardupilot_iris_gimbal_8": 539.4,
+     "ardupilot_iris_gimbal_15": 593.8,
+     "ardupilot_iris_gimbal_9": 646.9
+    },
+    "landing_rel": {
+     "ardupilot_iris_gimbal_9": 323.0,
+     "ardupilot_iris_gimbal_15": 358.0,
+     "ardupilot_iris_gimbal_8": 393.8,
+     "ardupilot_iris_gimbal_14": 430.2,
+     "ardupilot_iris_gimbal_5": 465.3,
+     "ardupilot_iris_gimbal_1": 501.0,
+     "ardupilot_iris_gimbal_11": 536.1,
+     "ardupilot_iris_gimbal_7": 571.8,
+     "ardupilot_iris_gimbal_17": 607.6,
+     "ardupilot_iris_gimbal_13": 643.3,
+     "ardupilot_iris_gimbal_4": 678.4,
+     "ardupilot_iris_gimbal_0": 714.1,
+     "ardupilot_iris_gimbal_10": 752.9,
+     "ardupilot_iris_gimbal_6": 791.6,
+     "ardupilot_iris_gimbal_16": 830.4,
+     "ardupilot_iris_gimbal_12": 869.1,
+     "ardupilot_iris_gimbal_3": 907.9,
+     "ardupilot_iris_gimbal_18": 929.7
+    },
+    "sortie_s": {
+     "ardupilot_iris_gimbal_9": -127.1,
+     "ardupilot_iris_gimbal_15": -47.1,
+     "ardupilot_iris_gimbal_8": 33.7,
+     "ardupilot_iris_gimbal_14": 115.1,
+     "ardupilot_iris_gimbal_5": 195.2,
+     "ardupilot_iris_gimbal_1": 230.9,
+     "ardupilot_iris_gimbal_11": 311.0,
+     "ardupilot_iris_gimbal_7": 346.8,
+     "ardupilot_iris_gimbal_17": 427.5,
+     "ardupilot_iris_gimbal_13": 463.3,
+     "ardupilot_iris_gimbal_4": 543.3,
+     "ardupilot_iris_gimbal_0": 579.1,
+     "ardupilot_iris_gimbal_10": 662.8,
+     "ardupilot_iris_gimbal_6": 701.6,
+     "ardupilot_iris_gimbal_16": 785.4,
+     "ardupilot_iris_gimbal_12": 824.1,
+     "ardupilot_iris_gimbal_3": 907.9,
+     "ardupilot_iris_gimbal_18": 929.7
+    }
+   },
+   "s2": {
+    "launch_abs": 1111.6,
+    "t0_target_abs": 1790.0,
+    "start_rel": 648.4,
+    "sweep_end_rel_limit": 90.3,
+    "sweep_until_abs_limit": 1202.0,
+    "need_until_abs": 2006.4,
+    "takeoff_rel": {
+     "ardupilot_iris_gimbal_18": 0.0,
+     "ardupilot_iris_gimbal_3": 0.0,
+     "ardupilot_iris_gimbal_12": 45.0,
+     "ardupilot_iris_gimbal_16": 90.0,
+     "ardupilot_iris_gimbal_6": 135.0,
+     "ardupilot_iris_gimbal_10": 180.0,
+     "ardupilot_iris_gimbal_0": 225.1,
+     "ardupilot_iris_gimbal_4": 225.1,
+     "ardupilot_iris_gimbal_13": 270.1,
+     "ardupilot_iris_gimbal_17": 270.1,
+     "ardupilot_iris_gimbal_7": 315.1,
+     "ardupilot_iris_gimbal_11": 315.1,
+     "ardupilot_iris_gimbal_1": 360.1,
+     "ardupilot_iris_gimbal_5": 360.1,
+     "ardupilot_iris_gimbal_14": 405.1,
+     "ardupilot_iris_gimbal_8": 405.1,
+     "ardupilot_iris_gimbal_15": 450.1,
+     "ardupilot_iris_gimbal_9": 450.1
+    },
+    "on_station_rel": {
+     "ardupilot_iris_gimbal_18": 84.1,
+     "ardupilot_iris_gimbal_3": 88.8,
+     "ardupilot_iris_gimbal_12": 137.9,
+     "ardupilot_iris_gimbal_16": 184.9,
+     "ardupilot_iris_gimbal_6": 232.6,
+     "ardupilot_iris_gimbal_10": 279.6,
+     "ardupilot_iris_gimbal_0": 324.5,
+     "ardupilot_iris_gimbal_4": 330.2,
+     "ardupilot_iris_gimbal_13": 387.6,
+     "ardupilot_iris_gimbal_17": 393.3,
+     "ardupilot_iris_gimbal_7": 447.0,
+     "ardupilot_iris_gimbal_11": 458.7,
+     "ardupilot_iris_gimbal_1": 510.1,
+     "ardupilot_iris_gimbal_5": 521.8,
+     "ardupilot_iris_gimbal_14": 573.2,
+     "ardupilot_iris_gimbal_8": 581.3,
+     "ardupilot_iris_gimbal_15": 638.0,
+     "ardupilot_iris_gimbal_9": 644.4
+    },
+    "landing_rel_at_limit": {
+     "ardupilot_iris_gimbal_9": 443.3,
+     "ardupilot_iris_gimbal_15": 478.3,
+     "ardupilot_iris_gimbal_8": 514.1,
+     "ardupilot_iris_gimbal_14": 550.5,
+     "ardupilot_iris_gimbal_5": 585.6,
+     "ardupilot_iris_gimbal_1": 621.3,
+     "ardupilot_iris_gimbal_11": 656.4,
+     "ardupilot_iris_gimbal_7": 692.1,
+     "ardupilot_iris_gimbal_17": 727.9,
+     "ardupilot_iris_gimbal_13": 763.6,
+     "ardupilot_iris_gimbal_4": 798.7,
+     "ardupilot_iris_gimbal_0": 834.4,
+     "ardupilot_iris_gimbal_10": 873.2,
+     "ardupilot_iris_gimbal_6": 911.9,
+     "ardupilot_iris_gimbal_16": 950.7,
+     "ardupilot_iris_gimbal_12": 989.4,
+     "ardupilot_iris_gimbal_3": 1028.2,
+     "ardupilot_iris_gimbal_18": 1050.0
+    },
+    "sortie_s_at_limit": {
+     "ardupilot_iris_gimbal_9": -6.8,
+     "ardupilot_iris_gimbal_15": 28.2,
+     "ardupilot_iris_gimbal_8": 109.0,
+     "ardupilot_iris_gimbal_14": 145.4,
+     "ardupilot_iris_gimbal_5": 225.5,
+     "ardupilot_iris_gimbal_1": 261.2,
+     "ardupilot_iris_gimbal_11": 341.3,
+     "ardupilot_iris_gimbal_7": 377.0,
+     "ardupilot_iris_gimbal_17": 457.8,
+     "ardupilot_iris_gimbal_13": 493.6,
+     "ardupilot_iris_gimbal_4": 573.6,
+     "ardupilot_iris_gimbal_0": 609.4,
+     "ardupilot_iris_gimbal_10": 693.1,
+     "ardupilot_iris_gimbal_6": 776.9,
+     "ardupilot_iris_gimbal_16": 860.6,
+     "ardupilot_iris_gimbal_12": 944.4,
+     "ardupilot_iris_gimbal_3": 1028.2,
+     "ardupilot_iris_gimbal_18": 1050.0
+    }
+   },
+   "problems": [
+    "sortie 2 can sweep only until 1202 s, but must sweep until 2006 s (last marker 1800 s + one cycle 206 s) within 1080 s of battery",
+    "sortie 1 has no time to sweep (sweep end -30 s after take-off, line formed at 651 s)"
+   ]
+  },
+  "expected": {
+   "start_t": 650.9,
+   "takeoff": {
+    "ardupilot_iris_gimbal_18": 0.0,
+    "ardupilot_iris_gimbal_3": 0.0,
+    "ardupilot_iris_gimbal_12": 45.0,
+    "ardupilot_iris_gimbal_16": 45.0,
+    "ardupilot_iris_gimbal_6": 90.0,
+    "ardupilot_iris_gimbal_10": 90.0,
+    "ardupilot_iris_gimbal_0": 135.0,
+    "ardupilot_iris_gimbal_4": 135.0,
+    "ardupilot_iris_gimbal_13": 180.0,
+    "ardupilot_iris_gimbal_17": 180.0,
+    "ardupilot_iris_gimbal_7": 225.1,
+    "ardupilot_iris_gimbal_11": 225.1,
+    "ardupilot_iris_gimbal_1": 270.1,
+    "ardupilot_iris_gimbal_5": 270.1,
+    "ardupilot_iris_gimbal_14": 315.1,
+    "ardupilot_iris_gimbal_8": 360.1,
+    "ardupilot_iris_gimbal_15": 405.1,
+    "ardupilot_iris_gimbal_9": 450.1
+   },
+   "on_station": {
+    "ardupilot_iris_gimbal_18": 86.1,
+    "ardupilot_iris_gimbal_3": 89.6,
+    "ardupilot_iris_gimbal_12": 134.1,
+    "ardupilot_iris_gimbal_16": 138.5,
+    "ardupilot_iris_gimbal_6": 182.5,
+    "ardupilot_iris_gimbal_10": 186.9,
+    "ardupilot_iris_gimbal_0": 231.4,
+    "ardupilot_iris_gimbal_4": 242.5,
+    "ardupilot_iris_gimbal_13": 297.5,
+    "ardupilot_iris_gimbal_17": 303.9,
+    "ardupilot_iris_gimbal_7": 359.4,
+    "ardupilot_iris_gimbal_11": 365.7,
+    "ardupilot_iris_gimbal_1": 421.2,
+    "ardupilot_iris_gimbal_5": 427.5,
+    "ardupilot_iris_gimbal_14": 486.3,
+    "ardupilot_iris_gimbal_8": 539.4,
+    "ardupilot_iris_gimbal_15": 593.8,
+    "ardupilot_iris_gimbal_9": 646.9
+   },
+   "landing": {
+    "ardupilot_iris_gimbal_9": 323.0,
+    "ardupilot_iris_gimbal_15": 358.0,
+    "ardupilot_iris_gimbal_8": 393.8,
+    "ardupilot_iris_gimbal_14": 430.2,
+    "ardupilot_iris_gimbal_5": 465.3,
+    "ardupilot_iris_gimbal_1": 501.0,
+    "ardupilot_iris_gimbal_11": 536.1,
+    "ardupilot_iris_gimbal_7": 571.8,
+    "ardupilot_iris_gimbal_17": 607.6,
+    "ardupilot_iris_gimbal_13": 643.3,
+    "ardupilot_iris_gimbal_4": 678.4,
+    "ardupilot_iris_gimbal_0": 714.1,
+    "ardupilot_iris_gimbal_10": 752.9,
+    "ardupilot_iris_gimbal_6": 791.6,
+    "ardupilot_iris_gimbal_16": 830.4,
+    "ardupilot_iris_gimbal_12": 869.1,
+    "ardupilot_iris_gimbal_3": 907.9,
+    "ardupilot_iris_gimbal_18": 929.7
+   },
+   "sortie_s": {
+    "ardupilot_iris_gimbal_9": -127.1,
+    "ardupilot_iris_gimbal_15": -47.1,
+    "ardupilot_iris_gimbal_8": 33.7,
+    "ardupilot_iris_gimbal_14": 115.1,
+    "ardupilot_iris_gimbal_5": 195.2,
+    "ardupilot_iris_gimbal_1": 230.9,
+    "ardupilot_iris_gimbal_11": 311.0,
+    "ardupilot_iris_gimbal_7": 346.8,
+    "ardupilot_iris_gimbal_17": 427.5,
+    "ardupilot_iris_gimbal_13": 463.3,
+    "ardupilot_iris_gimbal_4": 543.3,
+    "ardupilot_iris_gimbal_0": 579.1,
+    "ardupilot_iris_gimbal_10": 662.8,
+    "ardupilot_iris_gimbal_6": 701.6,
+    "ardupilot_iris_gimbal_16": 785.4,
+    "ardupilot_iris_gimbal_12": 824.1,
+    "ardupilot_iris_gimbal_3": 907.9,
+    "ardupilot_iris_gimbal_18": 929.7
+   }
+  },
+  "timeline_text": "Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 103.2 s.\nSortie 1: first take-off 109, line sweeping from 760, sweep ends 79.\nSortie 2: first take-off 1112, line sweeping from 1760 (target 1790), sweep may last until 1202 (needed 2006).\ndrone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*\nardupilot_iris_gimbal_18  relay 0          109     195    1039     930    1112    1196     2162    1050\nardupilot_iris_gimbal_3   relay 1          109     199    1017     908    1112    1200     2140    1028\nardupilot_iris_gimbal_12  relay 2          154     243     978     824    1157    1250     2101     944\nardupilot_iris_gimbal_16  relay 3          154     248     939     785    1202    1296     2062     861\nardupilot_iris_gimbal_6   relay 4          199     292     901     702    1247    1344     2024     777\nardupilot_iris_gimbal_10  relay 5          199     296     862     663    1292    1391     1985     693\nardupilot_iris_gimbal_0   surveyor 0       244     340     823     579    1337    1436     1946     609\nardupilot_iris_gimbal_4   surveyor 1       244     352     787     543    1337    1442     1910     574\nardupilot_iris_gimbal_13  surveyor 2       289     406     752     463    1382    1499     1875     494\nardupilot_iris_gimbal_17  surveyor 3       289     413     717     428    1382    1505     1840     458\nardupilot_iris_gimbal_7   surveyor 4       334     468     681     347    1427    1559     1804     377\nardupilot_iris_gimbal_11  surveyor 5       334     475     645     311    1427    1570     1768     341\nardupilot_iris_gimbal_1   surveyor 6       379     530     610     231    1472    1622     1733     261\nardupilot_iris_gimbal_5   surveyor 7       379     536     574     195    1472    1633     1697     226\nardupilot_iris_gimbal_14  surveyor 8       424     595     539     115    1517    1685     1662     145\nardupilot_iris_gimbal_8   surveyor 9       469     648     503      34    1517    1693     1626     109\nardupilot_iris_gimbal_15  surveyor 10      514     703     467     -47    1562    1750     1590      28\nardupilot_iris_gimbal_9   surveyor 11      559     756     432    -127    1562    1756     1555      -7\nardupilot_iris_gimbal_2   spare         parked on its pad (column 3/4) unless a relay is lost\n(* sortie 2 at its battery limit; it ends earlier when all markers are reported)\nPROBLEM: sortie 2 can sweep only until 1202 s, but must sweep until 2006 s (last marker 1800 s + one cycle 206 s) within 1080 s of battery\nPROBLEM: sortie 1 has no time to sweep (sweep end -30 s after take-off, line formed at 651 s)",
+  "two_sortie_problems": [
+   "sortie 2 can sweep only until 1202 s, but must sweep until 2006 s (last marker 1800 s + one cycle 206 s) within 1080 s of battery",
+   "sortie 1 has no time to sweep (sweep end -30 s after take-off, line formed at 651 s)"
+  ],
+  "chain_problems_not_flown": []
+ },
+ "profile": null,
+ "end_reason": "lab_end_time",
+ "gcs_times": {
+  "first_takeoff": 102.92596340179443,
+  "s1_form": 541.9948682785034,
+  "s1_start": 688.8511257171631,
+  "s1_sweep": 697.3099613189697,
+  "s1_recall": 697.5183620452881,
+  "s1_land": 755.1143531799316,
+  "s1_swap": 1546.1649160385132,
+  "s1_wait_launch": 1666.5747165679932,
+  "s2_launch": 1666.9708938598633,
+  "s2_form": 2131.189422607422,
+  "s2_start": 2280.40385723114,
+  "s2_sweep": 2288.790506362915,
+  "s2_recall": 2288.992461204529,
+  "s2_land": 2346.627094268799,
+  "s2_done": 3140.2557229995728
+ },
+ "t0_start": 2288.40385723114,
+ "landed": {
+  "ardupilot_iris_gimbal_18": {
+   "assigned_pad": [
+    -606.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.011,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_3": {
+   "assigned_pad": [
+    -612.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.095,
+   "armed": false,
+   "z": 0.192,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_12": {
+   "assigned_pad": [
+    -618.0,
+    3.0
+   ],
+   "distance_from_pad_m": 0.082,
+   "armed": false,
+   "z": 0.197,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_16": {
+   "assigned_pad": [
+    -618.0,
+    -3.0
+   ],
+   "distance_from_pad_m": 0.004,
+   "armed": false,
+   "z": 0.196,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_6": {
+   "assigned_pad": [
+    -624.0,
+    3.0
+   ],
+   "distance_from_pad_m": 0.154,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_10": {
+   "assigned_pad": [
+    -624.0,
+    -3.0
+   ],
+   "distance_from_pad_m": 0.035,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_0": {
+   "assigned_pad": [
+    -612.0,
+    9.0
+   ],
+   "distance_from_pad_m": 0.009,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_4": {
+   "assigned_pad": [
+    -606.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.007,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_13": {
+   "assigned_pad": [
+    -618.0,
+    9.0
+   ],
+   "distance_from_pad_m": 0.004,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_17": {
+   "assigned_pad": [
+    -612.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.0,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_7": {
+   "assigned_pad": [
+    -612.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.003,
+   "armed": false,
+   "z": 0.2,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_11": {
+   "assigned_pad": [
+    -618.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.003,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_1": {
+   "assigned_pad": [
+    -618.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.002,
+   "armed": false,
+   "z": 0.196,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_5": {
+   "assigned_pad": [
+    -624.0,
+    -9.0
+   ],
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.2,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_14": {
+   "assigned_pad": [
+    -624.0,
+    15.0
+   ],
+   "distance_from_pad_m": 0.002,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_8": {
+   "assigned_pad": [
+    -618.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.004,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_15": {
+   "assigned_pad": [
+    -624.0,
+    9.0
+   ],
+   "distance_from_pad_m": 0.003,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_9": {
+   "assigned_pad": [
+    -624.0,
+    -15.0
+   ],
+   "distance_from_pad_m": 0.002,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  },
+  "ardupilot_iris_gimbal_2": {
+   "assigned_pad": [
+    -606.0,
+    -3.0
+   ],
+   "distance_from_pad_m": 0.0,
+   "armed": false,
+   "z": 0.19,
+   "killed": false
+  }
+ },
+ "breaches": [],
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ },
+ "safety_holds": {
+  "ardupilot_iris_gimbal_18": 0,
+  "ardupilot_iris_gimbal_3": 5,
+  "ardupilot_iris_gimbal_12": 3,
+  "ardupilot_iris_gimbal_16": 3,
+  "ardupilot_iris_gimbal_6": 0,
+  "ardupilot_iris_gimbal_10": 0,
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_4": 1,
+  "ardupilot_iris_gimbal_13": 0,
+  "ardupilot_iris_gimbal_17": 0,
+  "ardupilot_iris_gimbal_7": 0,
+  "ardupilot_iris_gimbal_11": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_5": 0,
+  "ardupilot_iris_gimbal_14": 0,
+  "ardupilot_iris_gimbal_8": 0,
+  "ardupilot_iris_gimbal_15": 0,
+  "ardupilot_iris_gimbal_9": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "monitor_mode": "test",
+ "breaches_logged": 0,
+ "breach_episodes": [],
+ "runtime_buffer_m": 0.0,
+ "breach_stop_s": null,
+ "governor": {
+  "ardupilot_iris_gimbal_18": {
+   "sends": 5927,
+   "limited": 301,
+   "brakes": 0,
+   "max_cmd_h_mps": 8.565986854563521,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000018,
+   "leash": 3,
+   "max_gap_m": 2.0026855756026603,
+   "max_dv_mps": 1.6163685677496928,
+   "max_cmd_3d_mps": 8.565986854563961,
+   "leash_skipped_braking": 1,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_3": {
+   "sends": 6337,
+   "limited": 192,
+   "brakes": 120,
+   "max_cmd_h_mps": 9.134254312901042,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "leash": 5,
+   "max_gap_m": 2.2812630484214345,
+   "max_dv_mps": 2.0557426013606954,
+   "max_cmd_3d_mps": 9.134254312901044,
+   "leash_skipped_braking": 1,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_12": {
+   "sends": 6063,
+   "limited": 352,
+   "brakes": 138,
+   "max_cmd_h_mps": 9.411307579803793,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000018,
+   "leash": 3,
+   "max_gap_m": 1.6097173221386938,
+   "max_dv_mps": 1.9126333024579154,
+   "max_cmd_3d_mps": 9.411307579803793,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_16": {
+   "sends": 5878,
+   "limited": 303,
+   "brakes": 102,
+   "max_cmd_h_mps": 9.478132823342476,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000004,
+   "leash": 5,
+   "max_gap_m": 1.8974042008526435,
+   "max_dv_mps": 1.887510814023498,
+   "max_cmd_3d_mps": 9.478132823342476,
+   "leash_skipped_braking": 5,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_6": {
+   "sends": 5612,
+   "limited": 511,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.501412022094833,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 14.71360987738206,
+   "leash": 5,
+   "max_gap_m": 3.8412607845974187,
+   "max_dv_mps": 4.525358000793646,
+   "max_cmd_3d_mps": 9.501412022094835,
+   "fence_guard": 5,
+   "leash_skipped_braking": 13,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_10": {
+   "sends": 5437,
+   "limited": 479,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.504763001334455,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 21.136219879142804,
+   "leash": 6,
+   "max_gap_m": 5.723295068334615,
+   "max_dv_mps": 4.984441212525183,
+   "max_cmd_3d_mps": 9.504763001334455,
+   "fence_guard": 13,
+   "leash_skipped_braking": 21,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_0": {
+   "sends": 2110,
+   "limited": 665,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.550570218087865,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000013,
+   "leash": 1,
+   "max_gap_m": 1.469714561243576,
+   "max_dv_mps": 1.5692577735608093,
+   "max_cmd_3d_mps": 9.550570218087865,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_4": {
+   "sends": 2298,
+   "limited": 781,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.537551611046966,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "leash": 0,
+   "max_gap_m": 1.0619754221583309,
+   "max_dv_mps": 1.118623107008913,
+   "max_cmd_3d_mps": 9.537551611046966,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_13": {
+   "sends": 2540,
+   "limited": 841,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.549355411577151,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000027,
+   "leash": 0,
+   "max_gap_m": 1.3822454808094617,
+   "max_dv_mps": 1.2868839983218554,
+   "max_cmd_3d_mps": 9.549355411577151,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_17": {
+   "sends": 2773,
+   "limited": 978,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.540189989559165,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000003,
+   "leash": 0,
+   "max_gap_m": 1.4135913521024561,
+   "max_dv_mps": 1.1508844068815516,
+   "max_cmd_3d_mps": 9.540189989559165,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_7": {
+   "sends": 2931,
+   "limited": 1072,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.539317705279988,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000013,
+   "leash": 0,
+   "max_gap_m": 1.2269802232711766,
+   "max_dv_mps": 1.2201362606738049,
+   "max_cmd_3d_mps": 9.539317705279988,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_11": {
+   "sends": 3178,
+   "limited": 1183,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.538953135344864,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000013,
+   "leash": 0,
+   "max_gap_m": 1.2224587010984267,
+   "max_dv_mps": 1.1520994552091515,
+   "max_cmd_3d_mps": 9.538953135344864,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "sends": 3371,
+   "limited": 1263,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.553051124278014,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000001,
+   "leash": 0,
+   "max_gap_m": 1.0546188621335777,
+   "max_dv_mps": 1.051071608360693,
+   "max_cmd_3d_mps": 9.553051124278014,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_5": {
+   "sends": 3566,
+   "limited": 1398,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.539796214637065,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5,
+   "leash": 0,
+   "max_gap_m": 1.2904524137066817,
+   "max_dv_mps": 1.1329066186689647,
+   "max_cmd_3d_mps": 9.539796214637065,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_14": {
+   "sends": 3772,
+   "limited": 1494,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.540255940082472,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000013,
+   "leash": 0,
+   "max_gap_m": 0.9392798396687727,
+   "max_dv_mps": 0.9912638849659313,
+   "max_cmd_3d_mps": 9.540255940082472,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_8": {
+   "sends": 3984,
+   "limited": 1600,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.554111730438533,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "leash": 0,
+   "max_gap_m": 0.9933660004051245,
+   "max_dv_mps": 1.3104213036057795,
+   "max_cmd_3d_mps": 9.554111730438533,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_15": {
+   "sends": 4149,
+   "limited": 1673,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.538520060209915,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5000000000000004,
+   "leash": 0,
+   "max_gap_m": 0.9018171666485489,
+   "max_dv_mps": 0.9582468256249806,
+   "max_cmd_3d_mps": 9.538520060209915,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_9": {
+   "sends": 4394,
+   "limited": 1814,
+   "brakes": 0,
+   "max_cmd_h_mps": 9.539486918533916,
+   "max_cmd_v_mps": 5.0,
+   "max_cmd_accel_mps2": 2.5,
+   "leash": 0,
+   "max_gap_m": 1.1428452066360042,
+   "max_dv_mps": 1.1196358537318347,
+   "max_cmd_3d_mps": 9.539486918533916,
+   "ceiling_mps": 10.0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "sends": 0,
+   "limited": 0,
+   "brakes": 0,
+   "max_cmd_h_mps": 0.0,
+   "max_cmd_v_mps": 0.0,
+   "max_cmd_accel_mps2": 0.0,
+   "leash": 0,
+   "max_gap_m": 0.0,
+   "max_dv_mps": 0.0,
+   "ceiling_mps": 10.0
+  }
+ },
+ "follow_slowed_ticks": {
+  "ardupilot_iris_gimbal_18": 0,
+  "ardupilot_iris_gimbal_3": 150,
+  "ardupilot_iris_gimbal_12": 28,
+  "ardupilot_iris_gimbal_16": 10,
+  "ardupilot_iris_gimbal_6": 0,
+  "ardupilot_iris_gimbal_10": 23,
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_4": 0,
+  "ardupilot_iris_gimbal_13": 0,
+  "ardupilot_iris_gimbal_17": 0,
+  "ardupilot_iris_gimbal_7": 0,
+  "ardupilot_iris_gimbal_11": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_5": 0,
+  "ardupilot_iris_gimbal_14": 0,
+  "ardupilot_iris_gimbal_8": 0,
+  "ardupilot_iris_gimbal_15": 0,
+  "ardupilot_iris_gimbal_9": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "queue_waits": {
+  "ardupilot_iris_gimbal_18": 0,
+  "ardupilot_iris_gimbal_3": 0,
+  "ardupilot_iris_gimbal_12": 0,
+  "ardupilot_iris_gimbal_16": 0,
+  "ardupilot_iris_gimbal_6": 0,
+  "ardupilot_iris_gimbal_10": 0,
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_4": 0,
+  "ardupilot_iris_gimbal_13": 0,
+  "ardupilot_iris_gimbal_17": 0,
+  "ardupilot_iris_gimbal_7": 0,
+  "ardupilot_iris_gimbal_11": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_5": 0,
+  "ardupilot_iris_gimbal_14": 0,
+  "ardupilot_iris_gimbal_8": 0,
+  "ardupilot_iris_gimbal_15": 0,
+  "ardupilot_iris_gimbal_9": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "calm_landing": true,
+ "recall_mode": "trickle",
+ "trickle_order": [
+  "ardupilot_iris_gimbal_9",
+  "ardupilot_iris_gimbal_15",
+  "ardupilot_iris_gimbal_8",
+  "ardupilot_iris_gimbal_14",
+  "ardupilot_iris_gimbal_5",
+  "ardupilot_iris_gimbal_1",
+  "ardupilot_iris_gimbal_11",
+  "ardupilot_iris_gimbal_7",
+  "ardupilot_iris_gimbal_17",
+  "ardupilot_iris_gimbal_13",
+  "ardupilot_iris_gimbal_4",
+  "ardupilot_iris_gimbal_0",
+  "ardupilot_iris_gimbal_10",
+  "ardupilot_iris_gimbal_6",
+  "ardupilot_iris_gimbal_16",
+  "ardupilot_iris_gimbal_12",
+  "ardupilot_iris_gimbal_3",
+  "ardupilot_iris_gimbal_18"
+ ],
+ "give_ways": {
+  "ardupilot_iris_gimbal_18": 0,
+  "ardupilot_iris_gimbal_3": 0,
+  "ardupilot_iris_gimbal_12": 0,
+  "ardupilot_iris_gimbal_16": 0,
+  "ardupilot_iris_gimbal_6": 0,
+  "ardupilot_iris_gimbal_10": 0,
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_4": 0,
+  "ardupilot_iris_gimbal_13": 0,
+  "ardupilot_iris_gimbal_17": 0,
+  "ardupilot_iris_gimbal_7": 0,
+  "ardupilot_iris_gimbal_11": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_5": 0,
+  "ardupilot_iris_gimbal_14": 0,
+  "ardupilot_iris_gimbal_8": 0,
+  "ardupilot_iris_gimbal_15": 0,
+  "ardupilot_iris_gimbal_9": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "speed_loop": false,
+ "turn_lags_m": {
+  "ardupilot_iris_gimbal_0": [
+   [
+    0,
+    -0.008
+   ],
+   [
+    0,
+    0.011
+   ]
+  ],
+  "ardupilot_iris_gimbal_4": [
+   [
+    0,
+    0.011
+   ],
+   [
+    0,
+    -0.009
+   ]
+  ],
+  "ardupilot_iris_gimbal_13": [
+   [
+    0,
+    -0.011
+   ],
+   [
+    0,
+    0.01
+   ]
+  ],
+  "ardupilot_iris_gimbal_17": [
+   [
+    0,
+    0.01
+   ],
+   [
+    0,
+    -0.008
+   ]
+  ],
+  "ardupilot_iris_gimbal_7": [
+   [
+    0,
+    -0.013
+   ],
+   [
+    0,
+    0.012
+   ]
+  ],
+  "ardupilot_iris_gimbal_11": [
+   [
+    0,
+    0.01
+   ],
+   [
+    0,
+    -0.007
+   ]
+  ],
+  "ardupilot_iris_gimbal_1": [
+   [
+    0,
+    -0.011
+   ],
+   [
+    0,
+    0.01
+   ]
+  ],
+  "ardupilot_iris_gimbal_5": [
+   [
+    0,
+    0.011
+   ],
+   [
+    0,
+    -0.011
+   ]
+  ],
+  "ardupilot_iris_gimbal_14": [
+   [
+    0,
+    -0.011
+   ],
+   [
+    0,
+    0.011
+   ]
+  ],
+  "ardupilot_iris_gimbal_8": [
+   [
+    0,
+    -0.011
+   ],
+   [
+    0,
+    -0.01
+   ]
+  ],
+  "ardupilot_iris_gimbal_15": [
+   [
+    0,
+    0.012
+   ],
+   [
+    0,
+    0.008
+   ]
+  ],
+  "ardupilot_iris_gimbal_9": [
+   [
+    0,
+    0.011
+   ],
+   [
+    0,
+    -0.012
+   ]
+  ]
+ },
+ "speed_loop_history": [],
+ "cameras": {},
+ "reports_received": [],
+ "clock_offsets_at_start_s": {
+  "ardupilot_iris_gimbal_0": 0.0,
+  "ardupilot_iris_gimbal_1": 0.0,
+  "ardupilot_iris_gimbal_2": 0.0,
+  "ardupilot_iris_gimbal_3": 0.0,
+  "ardupilot_iris_gimbal_4": 0.0,
+  "ardupilot_iris_gimbal_5": 0.0,
+  "ardupilot_iris_gimbal_6": 0.0,
+  "ardupilot_iris_gimbal_7": 0.0,
+  "ardupilot_iris_gimbal_8": 0.0,
+  "ardupilot_iris_gimbal_9": 0.0,
+  "ardupilot_iris_gimbal_10": 0.0,
+  "ardupilot_iris_gimbal_11": 0.0,
+  "ardupilot_iris_gimbal_12": 0.0,
+  "ardupilot_iris_gimbal_13": 0.0,
+  "ardupilot_iris_gimbal_14": 0.0,
+  "ardupilot_iris_gimbal_15": 0.0,
+  "ardupilot_iris_gimbal_16": 0.0,
+  "ardupilot_iris_gimbal_17": 0.0,
+  "ardupilot_iris_gimbal_18": 0.0
+ },
+ "relay_position_sources": {
+  "ardupilot_iris_gimbal_18": {
+   "schedule": 558,
+   "plan": 4284
+  },
+  "ardupilot_iris_gimbal_3": {
+   "schedule": 577,
+   "plan": 4305
+  },
+  "ardupilot_iris_gimbal_12": {
+   "schedule": 577,
+   "plan": 3928
+  },
+  "ardupilot_iris_gimbal_16": {
+   "schedule": 581,
+   "plan": 3812
+  },
+  "ardupilot_iris_gimbal_6": {
+   "schedule": 584,
+   "plan": 3448
+  },
+  "ardupilot_iris_gimbal_10": {
+   "schedule": 584,
+   "plan": 3330
+  },
+  "ardupilot_iris_gimbal_2": {
+   "schedule": 0,
+   "plan": 0
+  }
+ },
+ "sorties": {
+  "1": {
+   "form": 541.9948682785034,
+   "start": 688.8511257171631,
+   "sweep": 697.3099613189697,
+   "recall": 697.5183620452881,
+   "land": 755.1143531799316,
+   "swap": 1546.1649160385132,
+   "wait_launch": 1666.5747165679932
+  },
+  "2": {
+   "launch": 1666.9708938598633,
+   "form": 2131.189422607422,
+   "start": 2280.40385723114,
+   "sweep": 2288.790506362915,
+   "recall": 2288.992461204529,
+   "land": 2346.627094268799,
+   "done": 3140.2557229995728
+  }
+ },
+ "first_takeoffs": {
+  "1": 102.92596340179443,
+  "2": 1676.1172323226929
+ },
+ "t0s": {
+  "1": 696.8511257171631,
+  "2": 2288.40385723114
+ },
+ "mission_over": true,
+ "lost": {},
+ "replaced": {},
+ "killed": {},
+ "gate_waits": {
+  "ardupilot_iris_gimbal_18": 2,
+  "ardupilot_iris_gimbal_3": 2,
+  "ardupilot_iris_gimbal_12": 2,
+  "ardupilot_iris_gimbal_16": 2,
+  "ardupilot_iris_gimbal_6": 2,
+  "ardupilot_iris_gimbal_10": 2,
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_4": 0,
+  "ardupilot_iris_gimbal_13": 0,
+  "ardupilot_iris_gimbal_17": 0,
+  "ardupilot_iris_gimbal_7": 0,
+  "ardupilot_iris_gimbal_11": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_5": 0,
+  "ardupilot_iris_gimbal_14": 0,
+  "ardupilot_iris_gimbal_8": 0,
+  "ardupilot_iris_gimbal_15": 0,
+  "ardupilot_iris_gimbal_9": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "relay_respace": {
+  "ardupilot_iris_gimbal_18": [],
+  "ardupilot_iris_gimbal_3": [],
+  "ardupilot_iris_gimbal_12": [],
+  "ardupilot_iris_gimbal_16": [],
+  "ardupilot_iris_gimbal_6": [],
+  "ardupilot_iris_gimbal_10": [],
+  "ardupilot_iris_gimbal_2": []
+ },
+ "reports_meta": {},
+ "team_log_counts": {
+  "mission": 2,
+  "report": 0,
+  "detection": 0,
+  "state": 488,
+  "command": 15971,
+  "comms": 63
+ },
+ "plan_timeline": {
+  "pass_s": 103.21,
+  "cycle_s": 206.42,
+  "cap_s": 1080.0,
+  "swap_s": 120,
+  "t_start": 109.0,
+  "s1": {
+   "start_rel": 650.9,
+   "sweep_end_rel": -30.0,
+   "takeoff_rel": {
+    "ardupilot_iris_gimbal_18": 0.0,
+    "ardupilot_iris_gimbal_3": 0.0,
+    "ardupilot_iris_gimbal_12": 45.0,
+    "ardupilot_iris_gimbal_16": 45.0,
+    "ardupilot_iris_gimbal_6": 90.0,
+    "ardupilot_iris_gimbal_10": 90.0,
+    "ardupilot_iris_gimbal_0": 135.0,
+    "ardupilot_iris_gimbal_4": 135.0,
+    "ardupilot_iris_gimbal_13": 180.0,
+    "ardupilot_iris_gimbal_17": 180.0,
+    "ardupilot_iris_gimbal_7": 225.1,
+    "ardupilot_iris_gimbal_11": 225.1,
+    "ardupilot_iris_gimbal_1": 270.1,
+    "ardupilot_iris_gimbal_5": 270.1,
+    "ardupilot_iris_gimbal_14": 315.1,
+    "ardupilot_iris_gimbal_8": 360.1,
+    "ardupilot_iris_gimbal_15": 405.1,
+    "ardupilot_iris_gimbal_9": 450.1
+   },
+   "on_station_rel": {
+    "ardupilot_iris_gimbal_18": 86.1,
+    "ardupilot_iris_gimbal_3": 89.6,
+    "ardupilot_iris_gimbal_12": 134.1,
+    "ardupilot_iris_gimbal_16": 138.5,
+    "ardupilot_iris_gimbal_6": 182.5,
+    "ardupilot_iris_gimbal_10": 186.9,
+    "ardupilot_iris_gimbal_0": 231.4,
+    "ardupilot_iris_gimbal_4": 242.5,
+    "ardupilot_iris_gimbal_13": 297.5,
+    "ardupilot_iris_gimbal_17": 303.9,
+    "ardupilot_iris_gimbal_7": 359.4,
+    "ardupilot_iris_gimbal_11": 365.7,
+    "ardupilot_iris_gimbal_1": 421.2,
+    "ardupilot_iris_gimbal_5": 427.5,
+    "ardupilot_iris_gimbal_14": 486.3,
+    "ardupilot_iris_gimbal_8": 539.4,
+    "ardupilot_iris_gimbal_15": 593.8,
+    "ardupilot_iris_gimbal_9": 646.9
+   },
+   "landing_rel": {
+    "ardupilot_iris_gimbal_9": 323.0,
+    "ardupilot_iris_gimbal_15": 358.0,
+    "ardupilot_iris_gimbal_8": 393.8,
+    "ardupilot_iris_gimbal_14": 430.2,
+    "ardupilot_iris_gimbal_5": 465.3,
+    "ardupilot_iris_gimbal_1": 501.0,
+    "ardupilot_iris_gimbal_11": 536.1,
+    "ardupilot_iris_gimbal_7": 571.8,
+    "ardupilot_iris_gimbal_17": 607.6,
+    "ardupilot_iris_gimbal_13": 643.3,
+    "ardupilot_iris_gimbal_4": 678.4,
+    "ardupilot_iris_gimbal_0": 714.1,
+    "ardupilot_iris_gimbal_10": 752.9,
+    "ardupilot_iris_gimbal_6": 791.6,
+    "ardupilot_iris_gimbal_16": 830.4,
+    "ardupilot_iris_gimbal_12": 869.1,
+    "ardupilot_iris_gimbal_3": 907.9,
+    "ardupilot_iris_gimbal_18": 929.7
+   },
+   "sortie_s": {
+    "ardupilot_iris_gimbal_9": -127.1,
+    "ardupilot_iris_gimbal_15": -47.1,
+    "ardupilot_iris_gimbal_8": 33.7,
+    "ardupilot_iris_gimbal_14": 115.1,
+    "ardupilot_iris_gimbal_5": 195.2,
+    "ardupilot_iris_gimbal_1": 230.9,
+    "ardupilot_iris_gimbal_11": 311.0,
+    "ardupilot_iris_gimbal_7": 346.8,
+    "ardupilot_iris_gimbal_17": 427.5,
+    "ardupilot_iris_gimbal_13": 463.3,
+    "ardupilot_iris_gimbal_4": 543.3,
+    "ardupilot_iris_gimbal_0": 579.1,
+    "ardupilot_iris_gimbal_10": 662.8,
+    "ardupilot_iris_gimbal_6": 701.6,
+    "ardupilot_iris_gimbal_16": 785.4,
+    "ardupilot_iris_gimbal_12": 824.1,
+    "ardupilot_iris_gimbal_3": 907.9,
+    "ardupilot_iris_gimbal_18": 929.7
+   }
+  },
+  "s2": {
+   "launch_abs": 1111.6,
+   "t0_target_abs": 1790.0,
+   "start_rel": 648.4,
+   "sweep_end_rel_limit": 90.3,
+   "sweep_until_abs_limit": 1202.0,
+   "need_until_abs": 2006.4,
+   "takeoff_rel": {
+    "ardupilot_iris_gimbal_18": 0.0,
+    "ardupilot_iris_gimbal_3": 0.0,
+    "ardupilot_iris_gimbal_12": 45.0,
+    "ardupilot_iris_gimbal_16": 90.0,
+    "ardupilot_iris_gimbal_6": 135.0,
+    "ardupilot_iris_gimbal_10": 180.0,
+    "ardupilot_iris_gimbal_0": 225.1,
+    "ardupilot_iris_gimbal_4": 225.1,
+    "ardupilot_iris_gimbal_13": 270.1,
+    "ardupilot_iris_gimbal_17": 270.1,
+    "ardupilot_iris_gimbal_7": 315.1,
+    "ardupilot_iris_gimbal_11": 315.1,
+    "ardupilot_iris_gimbal_1": 360.1,
+    "ardupilot_iris_gimbal_5": 360.1,
+    "ardupilot_iris_gimbal_14": 405.1,
+    "ardupilot_iris_gimbal_8": 405.1,
+    "ardupilot_iris_gimbal_15": 450.1,
+    "ardupilot_iris_gimbal_9": 450.1
+   },
+   "on_station_rel": {
+    "ardupilot_iris_gimbal_18": 84.1,
+    "ardupilot_iris_gimbal_3": 88.8,
+    "ardupilot_iris_gimbal_12": 137.9,
+    "ardupilot_iris_gimbal_16": 184.9,
+    "ardupilot_iris_gimbal_6": 232.6,
+    "ardupilot_iris_gimbal_10": 279.6,
+    "ardupilot_iris_gimbal_0": 324.5,
+    "ardupilot_iris_gimbal_4": 330.2,
+    "ardupilot_iris_gimbal_13": 387.6,
+    "ardupilot_iris_gimbal_17": 393.3,
+    "ardupilot_iris_gimbal_7": 447.0,
+    "ardupilot_iris_gimbal_11": 458.7,
+    "ardupilot_iris_gimbal_1": 510.1,
+    "ardupilot_iris_gimbal_5": 521.8,
+    "ardupilot_iris_gimbal_14": 573.2,
+    "ardupilot_iris_gimbal_8": 581.3,
+    "ardupilot_iris_gimbal_15": 638.0,
+    "ardupilot_iris_gimbal_9": 644.4
+   },
+   "landing_rel_at_limit": {
+    "ardupilot_iris_gimbal_9": 443.3,
+    "ardupilot_iris_gimbal_15": 478.3,
+    "ardupilot_iris_gimbal_8": 514.1,
+    "ardupilot_iris_gimbal_14": 550.5,
+    "ardupilot_iris_gimbal_5": 585.6,
+    "ardupilot_iris_gimbal_1": 621.3,
+    "ardupilot_iris_gimbal_11": 656.4,
+    "ardupilot_iris_gimbal_7": 692.1,
+    "ardupilot_iris_gimbal_17": 727.9,
+    "ardupilot_iris_gimbal_13": 763.6,
+    "ardupilot_iris_gimbal_4": 798.7,
+    "ardupilot_iris_gimbal_0": 834.4,
+    "ardupilot_iris_gimbal_10": 873.2,
+    "ardupilot_iris_gimbal_6": 911.9,
+    "ardupilot_iris_gimbal_16": 950.7,
+    "ardupilot_iris_gimbal_12": 989.4,
+    "ardupilot_iris_gimbal_3": 1028.2,
+    "ardupilot_iris_gimbal_18": 1050.0
+   },
+   "sortie_s_at_limit": {
+    "ardupilot_iris_gimbal_9": -6.8,
+    "ardupilot_iris_gimbal_15": 28.2,
+    "ardupilot_iris_gimbal_8": 109.0,
+    "ardupilot_iris_gimbal_14": 145.4,
+    "ardupilot_iris_gimbal_5": 225.5,
+    "ardupilot_iris_gimbal_1": 261.2,
+    "ardupilot_iris_gimbal_11": 341.3,
+    "ardupilot_iris_gimbal_7": 377.0,
+    "ardupilot_iris_gimbal_17": 457.8,
+    "ardupilot_iris_gimbal_13": 493.6,
+    "ardupilot_iris_gimbal_4": 573.6,
+    "ardupilot_iris_gimbal_0": 609.4,
+    "ardupilot_iris_gimbal_10": 693.1,
+    "ardupilot_iris_gimbal_6": 776.9,
+    "ardupilot_iris_gimbal_16": 860.6,
+    "ardupilot_iris_gimbal_12": 944.4,
+    "ardupilot_iris_gimbal_3": 1028.2,
+    "ardupilot_iris_gimbal_18": 1050.0
+   }
+  },
+  "problems": [
+   "sortie 2 can sweep only until 1202 s, but must sweep until 2006 s (last marker 1800 s + one cycle 206 s) within 1080 s of battery",
+   "sortie 1 has no time to sweep (sweep end -30 s after take-off, line formed at 651 s)"
+  ]
+ },
+ "fake_clock": {
+  "max_step_wall_s": 0.25,
+  "stalls_absorbed": 2,
+  "stalled_wall_s": 6.09,
+  "speedup": 4.0
+ }
+}

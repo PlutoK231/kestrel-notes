@@ -1,0 +1,38 @@
+name: d03
+spares: 11
+margin: 4
+set: ["geofence.v.edge_half_width_m=120", "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"]
+note: >
+  Lane beat = one line pass (53 s): a lane spare launches a fixed time before its handover, tied to the pass, so
+  lane handovers one pass apart follow each other through the corridor. Relays on the half-beats. Round 1: relays
+  early (their drones are home in time to be the 12th and 13th spares), lanes in the order of their deadlines and as
+  late as each allows (a late first relief keeps the second relief's window wide). Round 2: every handover inside
+  [last drone lasts to its end landing, first relief's battery]; the last tired drone is home before the mission end
+  (1906 s), so Review 8's end has no swap in progress.
+rows:
+  - [R1, 627]
+  - [R0, 680]
+  - [S1, 706]
+  - [R3, 733]
+  - [S3, 759]
+  - [R2, 786]
+  - [S0, 812]
+  - [S2, 865]
+  - [S4, 918]
+  - [S5, 971]
+  - [S6, 1024]
+  - [S7, 1077]
+  - [S8, 1130]
+  - [S8, 1274]
+  - [S7, 1327]
+  - [S3, 1380]
+  - [S1, 1433]
+  - [R3, 1460]
+  - [S0, 1486]
+  - [R1, 1513]
+  - [S2, 1539]
+  - [R0, 1566]
+  - [S4, 1592]
+  - [R2, 1619]
+  - [S5, 1645]
+  - [S6, 1698]

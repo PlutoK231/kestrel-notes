@@ -1,0 +1,25 @@
+name: b024
+note: 'T9 REVIEW 12 (D67): d56 (as b023, same seeds 1-12) WITH THE LIVE PLANNER ON (swaps.live: a drone in transit 5 s
+  late is PACEd - horizontal 10, climbs/descents 7 m/s - until under 1 s, after a 150 s prediction check), plus T9-172 (climbs
+  now at the planned 5 m/s: the governor capped them at 3) and the fake autopilot climbing/descending like the 30 Nov 2-drone
+  test (6.1 / 8.7 m/s caps). Compare with b023: pass counts at 20/19 m, landing everyone, lag before/after, PACEs and refusals.'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+runs:
+- {label: s1, seed: 1}
+- {label: s2, seed: 2}
+- {label: s3, seed: 3}
+- {label: s4, seed: 4}
+- {label: s5, seed: 5}
+- {label: s6, seed: 6}
+- {label: s7, seed: 7}
+- {label: s8, seed: 8}
+- {label: s9, seed: 9}
+- {label: s10, seed: 10}
+- {label: s11, seed: 11}
+- {label: s12, seed: 12}

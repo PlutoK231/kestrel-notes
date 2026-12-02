@@ -1,0 +1,55 @@
+# storyboard.yaml - the T8 demo video (item 5.3), 3-5 minutes, built with
+#   python3 -m analysis.t8_make_video docs/video/storyboard.yaml --out demo.mp4
+# CAM = the final camera mission's run folder; REC = the panel/Gazebo recordings of
+# mission/tools/t8_record.py. Times are sim seconds (topdown) or seconds into a recording (clip).
+# The paths below are filled in when the final runs exist (see docs/results/T8.md).
+
+# 1. Title, team, the problem
+- card: "UAV-X Resilient BVLOS Swarm Challenge - Stage 2\nTeam mpstme_skyquest\n\nThirteen drones search a 500 m x 500 m forest for 10 marked sites,\nreport each to the ground station within 10 s through a radio relay chain,\nand stay connected, 20 m apart and inside the geofence on 20-minute batteries."
+  seconds: 10
+  size: 34
+
+# 2. Launch: relays first, then the line
+- topdown: CAM
+  t0: 100
+  t1: 520
+  speed: 14
+  zoom: whole
+  caption: "Launch: the four relays go first and form the radio chain; then the nine surveyors form the line"
+
+# 3. The sweep with radio links; a detection reported to the GCS
+- topdown: CAM
+  t0: 520
+  t1: 640
+  speed: 8
+  zoom: whole
+  caption: "The line sweeps the forest; green lines are radio links that are up"
+- clip: REC/panel.mp4
+  start: 0
+  seconds: 25
+  caption: "A marker is seen: the report and its two images reach the GCS in under a second (limit 10 s)"
+
+# 4. A relay killed from the panel
+- clip: REC_KILL/panel.mp4
+  start: 0
+  seconds: 30
+  caption: "A relay is killed from the panel: suspected, confirmed lost, the chain re-spaces, the mission carries on"
+
+# 5. Return, battery swap, sortie 2, mission end
+- topdown: CAM
+  t0: 640
+  t1: 1300
+  speed: 30
+  zoom: apron
+  caption: "Before the battery limit the whole fleet flies home in turn and lands; packs are swapped on the pads"
+- topdown: CAM
+  t0: 1430
+  t1: END
+  speed: 30
+  zoom: whole
+  caption: "Sortie 2 is timed to sweep from about 1790 s, when the last site can appear; it ends on all 10 reports"
+
+# 6. Final numbers
+- card: "RESULTS"
+  seconds: 10
+  size: 34

@@ -1,0 +1,13 @@
+# b006 - PROBE (T9-85): one dry run on the same plan as b005, only to see that the GCS's schedule
+# shift before START now follows the real take-offs (the early spares 14 and 23 must not take off
+# ~55 s early any more). It runs next to two searches, so its separation results do not count
+# (T9-82); max_min 16 stops it soon after START.
+name: b006
+procs: 1
+speedup: 1.0
+max_min: 16
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+runs:
+- label: probe_s8
+  seed: 8

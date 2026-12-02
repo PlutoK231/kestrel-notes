@@ -1,0 +1,202 @@
+{
+  "schema_version": 4,
+  "created": "2026-11-06T16:24:14+0000",
+  "world": {
+    "name": "rescue",
+    "sdf": "/workspace/uavsim/build/worlds/rescue.sdf",
+    "origin": {
+      "latitude_deg": -35.389138,
+      "longitude_deg": 149.219188,
+      "elevation_m": 580.0
+    },
+    "note": "world ENU origin is the centre of the region of interest"
+  },
+  "roi": {
+    "id": "roi_forest",
+    "centre_enu": [
+      0.0,
+      0.0
+    ],
+    "centre_geo": [
+      -35.389138,
+      149.219188
+    ],
+    "size_m": [
+      500.0,
+      500.0
+    ],
+    "mission_extent_enu": [
+      -250.0,
+      250.0,
+      -250.0,
+      250.0
+    ],
+    "boundary_geo": [
+      [
+        -35.39138379,
+        149.21643323
+      ],
+      [
+        -35.39138379,
+        149.22194277
+      ],
+      [
+        -35.38689221,
+        149.22194277
+      ],
+      [
+        -35.38689221,
+        149.21643323
+      ]
+    ]
+  },
+  "gcs": {
+    "pose_enu": [
+      -365,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "geo": [
+      -35.389138,
+      149.2151660427355
+    ],
+    "distance_to_roi_m": 365.0,
+    "standoff_m": 100.0,
+    "pads": 24
+  },
+  "targets": {
+    "note": "positions are not published; finding the sites is the task",
+    "roi_count": 10,
+    "marker": {
+      "dictionary": "4x4_50",
+      "size_m": 3.0,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "normal": "+Z (horizontal, faces a nadir camera)"
+    }
+  },
+  "vehicles": [
+    {
+      "name": "ardupilot_iris_gimbal_0",
+      "type": "ardupilot_iris_gimbal",
+      "airframe": "iris",
+      "backend": "ardupilot",
+      "index": 0,
+      "sysid": 1,
+      "spawn": {
+        "enu": [
+          -356.0,
+          -15.0,
+          0.195,
+          0.0,
+          0.0,
+          0.04210992338048885
+        ],
+        "geo": [
+          -35.38927275,
+          149.21526521
+        ]
+      },
+      "capabilities": {
+        "platform": {
+          "class": "multirotor",
+          "hover": true,
+          "cruise_mps": 10.0,
+          "max_mps": 15.0,
+          "endurance_min": 18.0,
+          "mass_kg": 1.5,
+          "max_payload_kg": 0.4,
+          "footprint_radius_m": 0.35
+        },
+        "autopilot": {
+          "backend": "ardupilot",
+          "protocols": [
+            "mavlink2"
+          ],
+          "ros2_native": false,
+          "offboard": [
+            "mavlink_guided",
+            "mavlink_auto"
+          ],
+          "sim_time": "lockstep"
+        },
+        "sensors": [
+          {
+            "id": "camera",
+            "kind": "camera.rgb",
+            "rate_hz": 10,
+            "frame": "pitch_link",
+            "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+            "ros": {
+              "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+              "type": "sensor_msgs/msg/Image",
+              "gz_type": "gz.msgs.Image",
+              "direction": "GZ_TO_ROS"
+            },
+            "payload": "gimbal_cam"
+          },
+          {
+            "id": "imu",
+            "kind": "imu",
+            "payload": null,
+            "gz_topic": null,
+            "ros": null
+          }
+        ],
+        "actuators": [
+          {
+            "id": "gimbal",
+            "kind": "gimbal.3axis",
+            "axes": [
+              "roll",
+              "pitch",
+              "yaw"
+            ],
+            "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+            "ros": {
+              "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+              "type": "std_msgs/msg/Float64",
+              "gz_type": "gz.msgs.Double",
+              "direction": "ROS_TO_GZ"
+            },
+            "payload": "gimbal_cam"
+          }
+        ]
+      },
+      "endpoints": {
+        "protocol": "mavlink2",
+        "sysid": 1,
+        "sitl_instance": 0,
+        "fdm_udp": 9002,
+        "sitl_tcp": "tcp:127.0.0.1:5760",
+        "mavlink": "tcp:127.0.0.1:5760",
+        "mavlink_udp": null,
+        "mavproxy": false,
+        "extra_out": [],
+        "home": "-35.389138,149.219188,580.0,0"
+      },
+      "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+    }
+  ],
+  "ros2": {
+    "bridge_config": "/tmp/uavsim/rescue/bridge.yaml",
+    "clock": "/world/rescue/clock"
+  },
+  "run_dir": "/tmp/uavsim/rescue",
+  "ready": {
+    "ardupilot_iris_gimbal_0": true
+  }
+}

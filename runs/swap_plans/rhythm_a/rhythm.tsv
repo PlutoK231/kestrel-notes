@@ -1,0 +1,765 @@
+7	44.0	420.0	False	4					12	surveyor 1: no handover at slot 5 (596 s +- 10 s; deadline 995 s); most often: separation 11.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+7	44.0	470.0	False	4					16	surveyor 1: no handover at slot 5 (646 s +- 10 s; deadline 995 s); most often: separation 6.7 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_16', 549.0)
+7	44.0	400.0	False	2					21	relay 3: no handover at slot 3 (488 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_16', 'slot12', 495.0)
+7	44.0	430.0	False	4					22	surveyor 1: no handover at slot 5 (606 s +- 10 s; deadline 995 s); most often: separation 22.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 465.0)
+7	44.0	460.0	False	2					22	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+7	44.0	410.0	False	2					24	relay 3: no handover at slot 3 (498 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_18', 'slot12', 495.0)
+7	44.0	440.0	False	2					25	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	44.0	480.0	False	2					26	relay 3: no handover at slot 3 (568 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	44.0	450.0	False	2					26	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	44.0	490.0	False	4					31	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_16', 552.5)
+7	44.0	530.0	False	4					11	surveyor 1: no handover at slot 5 (706 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+7	44.0	500.0	False	2					24	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+7	44.0	510.0	False	2					20	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+7	44.0	520.0	False	4					19	surveyor 1: no handover at slot 5 (696 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 606.5)
+7	46.0	420.0	False	4					10	surveyor 1: no handover at slot 5 (604 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 460.5)
+7	46.0	410.0	False	4					20	surveyor 1: no handover at slot 5 (594 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 500.5)
+7	46.0	400.0	False	2					21	relay 3: no handover at slot 3 (492 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (10.4 m short, ('ardupilot_iris_gimbal_16', 0, 494.0, 25.7, 34.1))
+7	44.0	540.0	False	4					27	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 576.0)
+7	44.0	550.0	False	2					25	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	44.0	560.0	False	2					25	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+7	46.0	470.0	False	4					10	surveyor 1: no handover at slot 5 (654 s +- 10 s; deadline 995 s); most often: separation 7.1 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_16', 549.0)
+7	46.0	440.0	False	2					24	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	46.0	450.0	False	2					24	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+7	46.0	530.0	False	4					9	surveyor 1: no handover at slot 5 (714 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+7	46.0	430.0	False	4					29	surveyor 1: no handover at slot 5 (614 s +- 10 s; deadline 995 s); most often: separation 22.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 465.0)
+7	46.0	460.0	False	4					23	surveyor 1: no handover at slot 5 (644 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 569.0)
+7	46.0	480.0	False	4					19	surveyor 1: no handover at slot 5 (664 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 516.5)
+7	46.0	520.0	False	4					14	surveyor 1: no handover at slot 5 (704 s +- 10 s; deadline 995 s); most often: separation 11.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 617.0)
+7	46.0	490.0	False	2					24	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	46.0	510.0	False	2					23	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+7	46.0	500.0	False	2					23	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+7	48.0	420.0	False	4					11	surveyor 1: no handover at slot 5 (612 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 460.5)
+7	48.0	410.0	False	4					16	surveyor 1: no handover at slot 5 (602 s +- 10 s; deadline 995 s); most often: separation 9.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+7	48.0	470.0	False	4					7	surveyor 1: no handover at slot 5 (662 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 513.5)
+7	46.0	550.0	False	2					23	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	48.0	400.0	False	2					22	relay 3: no handover at slot 3 (496 s +- 10 s; deadline 986 s); most often: separation 20.1 m ('ardupilot_iris_gimbal_18', 'slot11', 502.5)
+7	46.0	540.0	False	2					25	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	46.0	560.0	False	2					26	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	48.0	430.0	False	2					26	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	48.0	440.0	False	2					22	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	48.0	460.0	False	4					22	surveyor 1: no handover at slot 5 (652 s +- 10 s; deadline 995 s); most often: separation 13.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 568.5)
+7	48.0	450.0	False	2					25	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+7	48.0	520.0	False	4					12	surveyor 1: no handover at slot 5 (712 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 564.5)
+7	48.0	480.0	False	4					24	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 22.1 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 515.0)
+7	48.0	500.0	False	2					21	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	48.0	490.0	False	2					24	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	48.0	530.0	False	4					20	surveyor 1: no handover at slot 5 (722 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+7	50.0	410.0	False	4					10	surveyor 1: no handover at slot 5 (610 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 518.0)
+7	48.0	510.0	False	2					24	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+7	48.0	550.0	False	2					23	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	48.0	540.0	False	2					25	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	50.0	470.0	False	4					11	surveyor 1: no handover at slot 5 (670 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 513.5)
+7	48.0	560.0	False	2					25	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	50.0	400.0	False	2					23	relay 3: no handover at slot 3 (500 s +- 10 s; deadline 986 s); most often: separation 10.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_15', 431.5)
+7	50.0	420.0	False	4					19	surveyor 1: no handover at slot 5 (620 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 460.5)
+7	50.0	460.0	False	4					17	surveyor 1: no handover at slot 5 (660 s +- 10 s; deadline 995 s); most often: separation 14.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 570.5)
+7	50.0	440.0	False	2					22	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	50.0	430.0	False	2					23	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	50.0	520.0	False	4					11	surveyor 1: no handover at slot 5 (720 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 565.0)
+7	50.0	450.0	False	2					25	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+7	50.0	510.0	False	4					19	surveyor 1: no handover at slot 5 (710 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+7	52.0	410.0	False	4					7	surveyor 1: no handover at slot 5 (618 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_18', 501.5)
+7	50.0	490.0	False	2					23	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+7	50.0	500.0	False	2					22	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	50.0	480.0	False	2					26	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	50.0	540.0	False	2					24	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	50.0	530.0	False	2					25	relay 3: no handover at slot 3 (630 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	52.0	460.0	False	4					7	surveyor 1: no handover at slot 5 (668 s +- 10 s; deadline 995 s); most often: separation 13.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 550.5)
+7	50.0	550.0	False	2					22	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+7	50.0	560.0	False	4					23	surveyor 1: no handover at slot 5 (760 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+7	52.0	400.0	False	4					25	surveyor 1: no handover at slot 5 (608 s +- 10 s; deadline 995 s); most often: separation 6.2 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_10', 448.0)
+7	52.0	440.0	False	2					21	relay 3: no handover at slot 3 (544 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 478.0)
+7	52.0	430.0	False	2					23	relay 3: no handover at slot 3 (534 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	52.0	510.0	False	4					12	surveyor 1: no handover at slot 5 (718 s +- 10 s; deadline 995 s); most often: separation 14.4 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 602.0)
+7	52.0	450.0	False	4					23	surveyor 1: no handover at slot 5 (658 s +- 10 s; deadline 995 s); most often: separation 12.4 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_16', 549.0)
+7	52.0	420.0	False	4					27	surveyor 1: no handover at slot 5 (628 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 460.5)
+7	52.0	470.0	False	4					21	surveyor 1: no handover at slot 5 (678 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 513.5)
+7	52.0	500.0	False	2					21	relay 3: no handover at slot 3 (604 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+7	52.0	490.0	False	2					22	relay 3: no handover at slot 3 (594 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	52.0	480.0	False	2					25	relay 3: no handover at slot 3 (584 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	52.0	520.0	False	4					20	surveyor 1: no handover at slot 5 (728 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 565.0)
+7	54.0	400.0	False	4					11	surveyor 1: no handover at slot 5 (616 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+7	54.0	460.0	False	4					7	surveyor 1: no handover at slot 5 (676 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+7	52.0	550.0	False	2					22	relay 3: no handover at slot 3 (654 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	52.0	540.0	False	2					22	relay 3: no handover at slot 3 (644 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	52.0	560.0	False	4					22	surveyor 1: no handover at slot 5 (768 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 611.5)
+7	52.0	530.0	False	2					25	relay 3: no handover at slot 3 (634 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	54.0	430.0	False	2					22	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	54.0	510.0	False	4					7	surveyor 1: no handover at slot 5 (726 s +- 10 s; deadline 995 s); most often: separation 16.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 602.5)
+7	54.0	410.0	False	2					25	relay 3: no handover at slot 3 (518 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	54.0	440.0	False	2					22	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+7	54.0	450.0	False	4					20	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+7	54.0	420.0	False	2					25	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	56.0	400.0	False	4					8	surveyor 1: no handover at slot 5 (624 s +- 10 s; deadline 995 s); most often: separation 11.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 451.0)
+7	54.0	490.0	False	2					21	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	54.0	500.0	False	4					22	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 602.5)
+7	54.0	480.0	False	2					24	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+7	54.0	560.0	False	4					15	surveyor 1: no handover at slot 5 (776 s +- 10 s; deadline 995 s); most often: separation 7.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 654.5)
+7	54.0	470.0	False	4					28	surveyor 1: no handover at slot 5 (686 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 513.5)
+7	54.0	540.0	False	2					22	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	54.0	550.0	False	2					21	relay 3: no handover at slot 3 (658 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	54.0	520.0	False	2					25	relay 3: no handover at slot 3 (628 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	54.0	530.0	False	2					25	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	56.0	450.0	False	5					14	surveyor 3: no handover at slot 6 (730 s +- 10 s; deadline 1003 s); most often: separation 5.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 576.0)
+7	56.0	460.0	False	4					15	surveyor 1: no handover at slot 5 (684 s +- 10 s; deadline 995 s); most often: separation 16.7 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+7	56.0	420.0	False	2					22	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	56.0	430.0	False	2					21	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+7	56.0	410.0	False	2					25	relay 3: no handover at slot 3 (522 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	56.0	440.0	False	2					21	relay 3: no handover at slot 3 (552 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+7	56.0	500.0	False	6					16	surveyor 0: no handover at slot 7 (836 s +- 10 s; deadline 1008 s); most often: separation 3.0 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_4', 685.0)
+7	56.0	510.0	False	4					11	surveyor 1: no handover at slot 5 (734 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+7	56.0	490.0	False	2					21	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	56.0	480.0	False	2					22	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_12', 542.0)
+7	56.0	470.0	False	2					24	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	56.0	560.0	False	4					12	surveyor 1: no handover at slot 5 (784 s +- 10 s; deadline 995 s); most often: separation 12.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 676.5)
+7	58.0	400.0	False	4					11	surveyor 1: no handover at slot 5 (632 s +- 10 s; deadline 995 s); most often: separation 16.4 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+7	56.0	530.0	False	2					22	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	56.0	540.0	False	2					21	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	56.0	550.0	False	4					22	surveyor 1: no handover at slot 5 (774 s +- 10 s; deadline 995 s); most often: separation 11.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 657.5)
+7	56.0	520.0	False	2					25	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	58.0	450.0	False	8					13	surveyor 4: no handover at slot 9 (914 s +- 10 s; deadline 1031 s); most often: separation 6.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 773.5)
+7	58.0	420.0	False	2					21	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	58.0	410.0	False	2					24	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	58.0	440.0	False	4					21	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+7	58.0	430.0	False	2					22	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+7	58.0	500.0	False	8					13	surveyor 4: no handover at slot 9 (964 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+7	58.0	550.0	False	4					8	surveyor 1: no handover at slot 5 (782 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 653.5)
+7	58.0	460.0	False	4					24	surveyor 1: no handover at slot 5 (692 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_12', 560.0)
+7	58.0	490.0	False	2					21	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	58.0	480.0	False	2					22	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	58.0	470.0	False	2					23	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	58.0	510.0	False	4					20	surveyor 1: no handover at slot 5 (742 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+7	58.0	560.0	False	4					14	surveyor 1: no handover at slot 5 (792 s +- 10 s; deadline 995 s); most often: separation 12.2 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 654.5)
+7	58.0	540.0	False	2					22	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+7	58.0	530.0	False	2					23	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+7	58.0	520.0	False	2					24	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	60.0	440.0	False	8					12	surveyor 4: no handover at slot 9 (920 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 773.5)
+7	60.0	450.0	False	8					10	surveyor 4: no handover at slot 9 (930 s +- 10 s; deadline 1031 s); most often: separation 6.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 774.5)
+7	60.0	400.0	False	4					20	surveyor 1: no handover at slot 5 (640 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_12', 503.0)
+7	60.0	420.0	False	2					21	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+7	60.0	410.0	False	2					23	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+7	60.0	500.0	False	8					9	surveyor 4: no handover at slot 9 (980 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 825.5)
+7	60.0	430.0	False	2					23	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+7	60.0	550.0	False	8					7	surveyor 4: no handover at slot 9 (1030 s +- 10 s; deadline 1031 s); most often: tired drone would land too late
+7	60.0	460.0	False	2					24	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+7	60.0	470.0	False	2					22	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+7	60.0	490.0	False	8					21	surveyor 4: no handover at slot 9 (970 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+7	60.0	480.0	False	2					23	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+7	60.0	520.0	False	2					24	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+7	60.0	510.0	False	4					29	surveyor 1: no handover at slot 5 (750 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_12', 614.0)
+7	60.0	530.0	False	2					22	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_17', 'slot12', 654.5)
+7	60.0	540.0	False	8					23	surveyor 4: no handover at slot 9 (1020 s +- 10 s; deadline 1031 s); most often: separation 6.3 m ('ardupilot_iris_gimbal_10', 'ardupilot_iris_gimbal_11', 878.0)
+7	60.0	560.0	False	4					23	surveyor 1: no handover at slot 5 (800 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_12', 662.0)
+8	44.0	420.0	False	4					13	surveyor 1: no handover at slot 5 (596 s +- 10 s; deadline 995 s); most often: separation 10.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+8	44.0	400.0	False	2					24	relay 3: no handover at slot 3 (488 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_16', 'slot12', 495.0)
+8	44.0	410.0	False	2					26	relay 3: no handover at slot 3 (498 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_18', 'slot12', 495.0)
+8	44.0	430.0	False	4					23	surveyor 1: no handover at slot 5 (606 s +- 10 s; deadline 995 s); most often: separation 22.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 465.0)
+8	44.0	470.0	False	4					17	surveyor 1: no handover at slot 5 (646 s +- 10 s; deadline 995 s); most often: separation 6.7 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_16', 549.0)
+8	44.0	440.0	False	2					29	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	44.0	460.0	False	2					24	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+8	44.0	450.0	False	2					29	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	44.0	530.0	False	4					13	surveyor 1: no handover at slot 5 (706 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+8	44.0	500.0	False	2					26	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+8	44.0	480.0	False	2					27	relay 3: no handover at slot 3 (568 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	44.0	510.0	False	2					24	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+8	44.0	520.0	False	4					22	surveyor 1: no handover at slot 5 (696 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 606.5)
+8	44.0	490.0	False	4					35	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_16', 552.5)
+8	46.0	420.0	False	4					12	surveyor 1: no handover at slot 5 (604 s +- 10 s; deadline 995 s); most often: separation 18.8 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 460.5)
+8	44.0	540.0	False	4					29	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 576.0)
+8	44.0	550.0	False	2					27	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	46.0	410.0	False	4					22	surveyor 1: no handover at slot 5 (594 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 500.5)
+8	46.0	400.0	False	2					23	relay 3: no handover at slot 3 (492 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (10.4 m short, ('ardupilot_iris_gimbal_16', 0, 494.0, 25.7, 34.1))
+8	44.0	560.0	False	2					27	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+8	46.0	470.0	False	4					12	surveyor 1: no handover at slot 5 (654 s +- 10 s; deadline 995 s); most often: separation 8.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 557.5)
+8	46.0	440.0	False	2					26	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	46.0	430.0	False	4					33	surveyor 1: no handover at slot 5 (614 s +- 10 s; deadline 995 s); most often: separation 22.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 465.0)
+8	46.0	530.0	False	4					10	surveyor 1: no handover at slot 5 (714 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+8	46.0	450.0	False	2					28	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+8	46.0	460.0	False	4					27	surveyor 1: no handover at slot 5 (644 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 569.0)
+8	46.0	520.0	False	4					16	surveyor 1: no handover at slot 5 (704 s +- 10 s; deadline 995 s); most often: separation 11.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 617.0)
+8	46.0	480.0	False	4					22	surveyor 1: no handover at slot 5 (664 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 516.5)
+8	46.0	500.0	False	2					24	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+8	46.0	490.0	False	2					27	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	46.0	510.0	False	2					25	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+8	48.0	420.0	False	4					12	surveyor 1: no handover at slot 5 (612 s +- 10 s; deadline 995 s); most often: separation 18.7 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 460.5)
+8	48.0	410.0	False	4					19	surveyor 1: no handover at slot 5 (602 s +- 10 s; deadline 995 s); most often: separation 9.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+8	48.0	470.0	False	4					8	surveyor 1: no handover at slot 5 (662 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+8	46.0	550.0	False	2					26	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	48.0	400.0	False	2					23	relay 3: no handover at slot 3 (496 s +- 10 s; deadline 986 s); most often: separation 20.1 m ('ardupilot_iris_gimbal_18', 'slot11', 502.5)
+8	46.0	540.0	False	2					28	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	46.0	560.0	False	2					27	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	48.0	430.0	False	2					28	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	48.0	440.0	False	2					25	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	48.0	460.0	False	4					24	surveyor 1: no handover at slot 5 (652 s +- 10 s; deadline 995 s); most often: separation 13.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 568.5)
+8	48.0	450.0	False	2					27	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+8	48.0	520.0	False	4					14	surveyor 1: no handover at slot 5 (712 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+8	48.0	500.0	False	2					23	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	48.0	480.0	False	4					28	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 22.1 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 515.0)
+8	48.0	530.0	False	4					22	surveyor 1: no handover at slot 5 (722 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 568.5)
+8	50.0	410.0	False	4					11	surveyor 1: no handover at slot 5 (610 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 518.0)
+8	48.0	510.0	False	2					26	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+8	48.0	490.0	False	2					27	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	48.0	550.0	False	2					25	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	48.0	540.0	False	2					28	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	50.0	470.0	False	4					12	surveyor 1: no handover at slot 5 (670 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+8	50.0	400.0	False	2					24	relay 3: no handover at slot 3 (500 s +- 10 s; deadline 986 s); most often: separation 10.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_15', 431.5)
+8	48.0	560.0	False	2					27	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	50.0	460.0	False	4					19	surveyor 1: no handover at slot 5 (660 s +- 10 s; deadline 995 s); most often: separation 14.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 570.5)
+8	50.0	420.0	False	4					22	surveyor 1: no handover at slot 5 (620 s +- 10 s; deadline 995 s); most often: separation 18.8 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 460.5)
+8	50.0	440.0	False	2					24	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	50.0	430.0	False	2					27	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	50.0	520.0	False	4					12	surveyor 1: no handover at slot 5 (720 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+8	50.0	450.0	False	2					27	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+8	50.0	510.0	False	4					21	surveyor 1: no handover at slot 5 (710 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+8	52.0	410.0	False	4					8	surveyor 1: no handover at slot 5 (618 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_18', 501.5)
+8	50.0	500.0	False	2					24	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	50.0	490.0	False	2					25	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+8	50.0	480.0	False	2					28	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	50.0	550.0	False	2					23	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+8	52.0	460.0	False	4					8	surveyor 1: no handover at slot 5 (668 s +- 10 s; deadline 995 s); most often: separation 13.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 550.5)
+8	50.0	540.0	False	2					27	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	50.0	530.0	False	2					29	relay 3: no handover at slot 3 (630 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	50.0	560.0	False	4					26	surveyor 1: no handover at slot 5 (760 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+8	52.0	400.0	False	4					28	surveyor 1: no handover at slot 5 (608 s +- 10 s; deadline 995 s); most often: separation 12.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 498.5)
+8	52.0	440.0	False	2					23	relay 3: no handover at slot 3 (544 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 478.0)
+8	52.0	430.0	False	2					25	relay 3: no handover at slot 3 (534 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	52.0	450.0	False	4					26	surveyor 1: no handover at slot 5 (658 s +- 10 s; deadline 995 s); most often: separation 15.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_16', 550.0)
+8	52.0	510.0	False	4					13	surveyor 1: no handover at slot 5 (718 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+8	52.0	420.0	False	4					32	surveyor 1: no handover at slot 5 (628 s +- 10 s; deadline 995 s); most often: separation 18.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 460.5)
+8	52.0	470.0	False	4					23	surveyor 1: no handover at slot 5 (678 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+8	52.0	490.0	False	2					24	relay 3: no handover at slot 3 (594 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	52.0	500.0	False	2					23	relay 3: no handover at slot 3 (604 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+8	52.0	480.0	False	2					27	relay 3: no handover at slot 3 (584 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	52.0	520.0	False	4					23	surveyor 1: no handover at slot 5 (728 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+8	54.0	400.0	False	4					13	surveyor 1: no handover at slot 5 (616 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+8	52.0	540.0	False	2					25	relay 3: no handover at slot 3 (644 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	52.0	550.0	False	2					24	relay 3: no handover at slot 3 (654 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	54.0	460.0	False	4					8	surveyor 1: no handover at slot 5 (676 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 575.5)
+8	52.0	530.0	False	2					28	relay 3: no handover at slot 3 (634 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	52.0	560.0	False	4					25	surveyor 1: no handover at slot 5 (768 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+8	54.0	430.0	False	2					24	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	54.0	410.0	False	2					27	relay 3: no handover at slot 3 (518 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	54.0	440.0	False	2					24	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+8	54.0	510.0	False	4					8	surveyor 1: no handover at slot 5 (726 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+8	54.0	420.0	False	2					28	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	54.0	450.0	False	4					23	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+8	56.0	400.0	False	4					9	surveyor 1: no handover at slot 5 (624 s +- 10 s; deadline 995 s); most often: separation 12.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 498.5)
+8	54.0	490.0	False	2					23	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	54.0	480.0	False	2					27	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+8	54.0	500.0	False	4					27	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 546.5)
+8	54.0	560.0	False	4					17	surveyor 1: no handover at slot 5 (776 s +- 10 s; deadline 995 s); most often: separation 7.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 657.5)
+8	54.0	470.0	False	4					35	surveyor 1: no handover at slot 5 (686 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+8	54.0	550.0	False	2					24	relay 3: no handover at slot 3 (658 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	54.0	540.0	False	2					25	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	54.0	530.0	False	2					28	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	54.0	520.0	False	2					29	relay 3: no handover at slot 3 (628 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	56.0	450.0	False	5					17	surveyor 3: no handover at slot 6 (730 s +- 10 s; deadline 1003 s); most often: separation 5.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 576.0)
+8	56.0	430.0	False	2					24	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+8	56.0	460.0	False	4					18	surveyor 1: no handover at slot 5 (684 s +- 10 s; deadline 995 s); most often: separation 16.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+8	56.0	420.0	False	2					28	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	56.0	440.0	False	2					25	relay 3: no handover at slot 3 (552 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+8	56.0	410.0	False	2					32	relay 3: no handover at slot 3 (522 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	56.0	500.0	False	6					18	surveyor 0: no handover at slot 7 (836 s +- 10 s; deadline 1008 s); most often: separation 9.6 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 687.0)
+8	56.0	510.0	False	4					14	surveyor 1: no handover at slot 5 (734 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+8	56.0	480.0	False	2					26	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 522.0)
+8	56.0	490.0	False	2					26	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	56.0	470.0	False	2					30	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	56.0	560.0	False	4					14	surveyor 1: no handover at slot 5 (784 s +- 10 s; deadline 995 s); most often: separation 12.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 676.5)
+8	58.0	400.0	False	4					13	surveyor 1: no handover at slot 5 (632 s +- 10 s; deadline 995 s); most often: separation 16.4 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+8	56.0	540.0	False	2					25	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	56.0	530.0	False	2					26	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	56.0	520.0	False	2					30	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	56.0	550.0	False	4					28	surveyor 1: no handover at slot 5 (774 s +- 10 s; deadline 995 s); most often: separation 11.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 657.5)
+8	58.0	450.0	False	8					16	surveyor 4: no handover at slot 9 (914 s +- 10 s; deadline 1031 s); most often: separation 8.5 m ('ardupilot_iris_gimbal_10', 'ardupilot_iris_gimbal_11', 772.5)
+8	58.0	420.0	False	2					26	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	58.0	440.0	False	4					24	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+8	58.0	430.0	False	2					25	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+8	58.0	410.0	False	2					30	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	58.0	500.0	False	8					16	surveyor 4: no handover at slot 9 (964 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+8	58.0	460.0	False	4					29	surveyor 1: no handover at slot 5 (692 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_12', 560.0)
+8	58.0	550.0	False	4					9	surveyor 1: no handover at slot 5 (782 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 653.5)
+8	58.0	480.0	False	2					24	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	58.0	470.0	False	2					27	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	58.0	490.0	False	2					26	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	58.0	510.0	False	4					24	surveyor 1: no handover at slot 5 (742 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+8	58.0	560.0	False	4					16	surveyor 1: no handover at slot 5 (792 s +- 10 s; deadline 995 s); most often: separation 12.2 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 654.5)
+8	58.0	530.0	False	2					25	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+8	58.0	540.0	False	2					25	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+8	58.0	520.0	False	2					29	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	60.0	450.0	False	8					12	surveyor 4: no handover at slot 9 (930 s +- 10 s; deadline 1031 s); most often: separation 8.5 m ('ardupilot_iris_gimbal_10', 'ardupilot_iris_gimbal_11', 773.0)
+8	60.0	440.0	False	8					14	surveyor 4: no handover at slot 9 (920 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 773.5)
+8	60.0	400.0	False	4					23	surveyor 1: no handover at slot 5 (640 s +- 10 s; deadline 995 s); most often: separation 13.5 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_12', 503.5)
+8	60.0	420.0	False	2					25	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+8	60.0	410.0	False	2					28	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+8	60.0	500.0	False	8					9	surveyor 4: no handover at slot 9 (980 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 825.5)
+8	60.0	430.0	False	2					26	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+8	60.0	550.0	False	8					8	surveyor 4: no handover at slot 9 (1030 s +- 10 s; deadline 1031 s); most often: tired drone would land too late
+8	60.0	480.0	False	2					25	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+8	60.0	470.0	False	2					26	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+8	60.0	490.0	False	8					26	surveyor 4: no handover at slot 9 (970 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+8	60.0	460.0	False	2					29	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+8	60.0	520.0	False	2					27	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+8	60.0	530.0	False	2					25	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_17', 'slot12', 654.5)
+8	60.0	540.0	False	8					28	surveyor 4: no handover at slot 9 (1020 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 879.5)
+8	60.0	510.0	False	4					34	surveyor 1: no handover at slot 5 (750 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_12', 614.0)
+9	44.0	420.0	False	4					16	surveyor 1: no handover at slot 5 (596 s +- 10 s; deadline 995 s); most often: separation 10.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+8	60.0	560.0	False	4					28	surveyor 1: no handover at slot 5 (800 s +- 10 s; deadline 995 s); most often: separation 15.2 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 655.5)
+9	44.0	400.0	False	2					27	relay 3: no handover at slot 3 (488 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_16', 'slot12', 495.0)
+9	44.0	410.0	False	2					30	relay 3: no handover at slot 3 (498 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_18', 'slot12', 495.0)
+9	44.0	430.0	False	10					28	surveyor 6: no handover at slot 11 (870 s +- 10 s; deadline 1091 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 691.0)
+9	44.0	470.0	False	4					21	surveyor 1: no handover at slot 5 (646 s +- 10 s; deadline 995 s); most often: separation 10.7 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 553.5)
+9	44.0	440.0	False	2					33	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	44.0	460.0	False	2					28	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+9	44.0	450.0	False	2					33	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	44.0	530.0	False	4					16	surveyor 1: no handover at slot 5 (706 s +- 10 s; deadline 995 s); most often: separation 21.9 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_10', 568.0)
+9	44.0	480.0	False	2					32	relay 3: no handover at slot 3 (568 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	44.0	500.0	False	2					31	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+9	44.0	510.0	False	2					27	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+9	44.0	520.0	False	4					27	surveyor 1: no handover at slot 5 (696 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 606.5)
+9	44.0	490.0	False	4					41	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_16', 552.5)
+9	46.0	420.0	False	4					15	surveyor 1: no handover at slot 5 (604 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_10', 461.0)
+9	46.0	400.0	False	2					27	relay 3: no handover at slot 3 (492 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (10.4 m short, ('ardupilot_iris_gimbal_16', 0, 494.0, 25.7, 34.1))
+9	44.0	550.0	False	2					33	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	44.0	540.0	False	4					36	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 22.1 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_10', 574.5)
+9	44.0	560.0	False	2					33	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+9	46.0	410.0	False	4					27	surveyor 1: no handover at slot 5 (594 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 500.5)
+9	46.0	470.0	False	4					15	surveyor 1: no handover at slot 5 (654 s +- 10 s; deadline 995 s); most often: separation 9.4 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 564.0)
+9	46.0	440.0	False	2					32	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	46.0	430.0	False	5					39	surveyor 3: no handover at slot 6 (660 s +- 10 s; deadline 1003 s); most often: separation 21.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 555.0)
+9	46.0	450.0	False	2					32	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+9	46.0	460.0	False	4					32	surveyor 1: no handover at slot 5 (644 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 569.0)
+9	46.0	530.0	False	4					12	surveyor 1: no handover at slot 5 (714 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_4', 630.5)
+9	46.0	520.0	False	4					20	surveyor 1: no handover at slot 5 (704 s +- 10 s; deadline 995 s); most often: separation 11.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 617.0)
+9	46.0	480.0	False	4					27	surveyor 1: no handover at slot 5 (664 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 516.5)
+9	46.0	500.0	False	2					30	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+9	46.0	490.0	False	2					33	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	46.0	510.0	False	2					31	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+9	48.0	420.0	False	4					15	surveyor 1: no handover at slot 5 (612 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+9	48.0	410.0	False	4					23	surveyor 1: no handover at slot 5 (602 s +- 10 s; deadline 995 s); most often: separation 9.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+9	48.0	470.0	False	4					10	surveyor 1: no handover at slot 5 (662 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 571.0)
+9	46.0	540.0	False	2					34	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	48.0	400.0	False	2					29	relay 3: no handover at slot 3 (496 s +- 10 s; deadline 986 s); most often: separation 20.1 m ('ardupilot_iris_gimbal_18', 'slot11', 502.5)
+9	46.0	550.0	False	2					30	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	46.0	560.0	False	2					33	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	48.0	430.0	False	2					33	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	48.0	440.0	False	2					30	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	48.0	460.0	False	4					30	surveyor 1: no handover at slot 5 (652 s +- 10 s; deadline 995 s); most often: separation 13.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 568.5)
+9	48.0	450.0	False	2					32	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+9	48.0	520.0	False	4					17	surveyor 1: no handover at slot 5 (712 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+9	48.0	500.0	False	2					28	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	48.0	480.0	False	5					34	surveyor 3: no handover at slot 6 (720 s +- 10 s; deadline 1003 s); most often: separation 17.3 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 605.0)
+9	48.0	530.0	False	4					27	surveyor 1: no handover at slot 5 (722 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+9	50.0	410.0	False	4					13	surveyor 1: no handover at slot 5 (610 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 518.0)
+9	48.0	490.0	False	2					32	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	48.0	510.0	False	2					32	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+9	48.0	540.0	False	2					33	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	48.0	550.0	False	2					30	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	50.0	470.0	False	4					15	surveyor 1: no handover at slot 5 (670 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+9	48.0	560.0	False	2					32	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	50.0	400.0	False	2					30	relay 3: no handover at slot 3 (500 s +- 10 s; deadline 986 s); most often: separation 10.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_15', 431.5)
+9	50.0	420.0	False	4					27	surveyor 1: no handover at slot 5 (620 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+9	50.0	460.0	False	4					23	surveyor 1: no handover at slot 5 (660 s +- 10 s; deadline 995 s); most often: separation 14.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 570.5)
+9	50.0	440.0	False	2					29	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	50.0	430.0	False	2					31	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	50.0	450.0	False	2					31	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+9	50.0	520.0	False	4					15	surveyor 1: no handover at slot 5 (720 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+9	52.0	410.0	False	4					10	surveyor 1: no handover at slot 5 (618 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_18', 501.5)
+9	50.0	510.0	False	4					26	surveyor 1: no handover at slot 5 (710 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+9	50.0	500.0	False	2					28	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	50.0	490.0	False	2					31	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+9	50.0	480.0	False	2					33	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	52.0	460.0	False	4					9	surveyor 1: no handover at slot 5 (668 s +- 10 s; deadline 995 s); most often: separation 13.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 550.5)
+9	50.0	540.0	False	2					31	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	50.0	550.0	False	2					29	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+9	50.0	530.0	False	2					35	relay 3: no handover at slot 3 (630 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	50.0	560.0	False	4					32	surveyor 1: no handover at slot 5 (760 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+9	52.0	400.0	False	4					34	surveyor 1: no handover at slot 5 (608 s +- 10 s; deadline 995 s); most often: separation 20.8 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 451.0)
+9	52.0	440.0	False	2					27	relay 3: no handover at slot 3 (544 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 478.0)
+9	52.0	430.0	False	2					31	relay 3: no handover at slot 3 (534 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	52.0	450.0	False	4					31	surveyor 1: no handover at slot 5 (658 s +- 10 s; deadline 995 s); most often: separation 15.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_16', 550.0)
+9	52.0	510.0	False	4					16	surveyor 1: no handover at slot 5 (718 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+9	52.0	420.0	False	4					38	surveyor 1: no handover at slot 5 (628 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+9	52.0	470.0	False	4					28	surveyor 1: no handover at slot 5 (678 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+9	52.0	500.0	False	2					27	relay 3: no handover at slot 3 (604 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+9	52.0	490.0	False	2					29	relay 3: no handover at slot 3 (594 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	52.0	480.0	False	2					32	relay 3: no handover at slot 3 (584 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	52.0	520.0	False	4					28	surveyor 1: no handover at slot 5 (728 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+9	54.0	400.0	False	4					16	surveyor 1: no handover at slot 5 (616 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+9	52.0	540.0	False	2					30	relay 3: no handover at slot 3 (644 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	52.0	550.0	False	2					28	relay 3: no handover at slot 3 (654 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	52.0	530.0	False	2					34	relay 3: no handover at slot 3 (634 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	54.0	460.0	False	4					9	surveyor 1: no handover at slot 5 (676 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 575.5)
+9	52.0	560.0	False	4					29	surveyor 1: no handover at slot 5 (768 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+9	54.0	410.0	False	2					32	relay 3: no handover at slot 3 (518 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	54.0	430.0	False	2					29	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	54.0	510.0	False	4					10	surveyor 1: no handover at slot 5 (726 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+9	54.0	440.0	False	2					29	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+9	54.0	420.0	False	2					32	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	54.0	450.0	False	4					27	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+9	56.0	400.0	False	4					10	surveyor 1: no handover at slot 5 (624 s +- 10 s; deadline 995 s); most often: separation 21.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 451.0)
+9	54.0	490.0	False	2					27	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	54.0	480.0	False	2					31	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+9	54.0	500.0	False	4					29	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 546.5)
+9	54.0	560.0	False	4					19	surveyor 1: no handover at slot 5 (776 s +- 10 s; deadline 995 s); most often: separation 7.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 657.5)
+9	54.0	470.0	False	4					38	surveyor 1: no handover at slot 5 (686 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+9	54.0	550.0	False	2					27	relay 3: no handover at slot 3 (658 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	54.0	540.0	False	2					27	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	54.0	530.0	False	2					32	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	54.0	520.0	False	2					35	relay 3: no handover at slot 3 (628 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	56.0	450.0	False	5					17	surveyor 3: no handover at slot 6 (730 s +- 10 s; deadline 1003 s); most often: separation 5.3 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 576.0)
+9	56.0	460.0	False	4					20	surveyor 1: no handover at slot 5 (684 s +- 10 s; deadline 995 s); most often: separation 16.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+9	56.0	440.0	False	2					27	relay 3: no handover at slot 3 (552 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+9	56.0	430.0	False	2					28	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+9	56.0	420.0	False	2					30	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	56.0	410.0	False	2					34	relay 3: no handover at slot 3 (522 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	56.0	510.0	False	4					16	surveyor 1: no handover at slot 5 (734 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+9	56.0	480.0	False	2					28	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 522.0)
+9	56.0	470.0	False	2					32	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	56.0	490.0	False	2					29	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	56.0	500.0	False	11					29	surveyor 7: no handover at slot 12 (1116 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+9	56.0	560.0	False	4					15	surveyor 1: no handover at slot 5 (784 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_18', 658.5)
+9	58.0	400.0	False	4					16	surveyor 1: no handover at slot 5 (632 s +- 10 s; deadline 995 s); most often: separation 16.4 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+9	56.0	540.0	False	2					28	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	56.0	530.0	False	2					29	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	56.0	550.0	False	4					31	surveyor 1: no handover at slot 5 (774 s +- 10 s; deadline 995 s); most often: separation 13.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 680.0)
+9	56.0	520.0	False	2					34	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	58.0	450.0	False	8					17	surveyor 4: no handover at slot 9 (914 s +- 10 s; deadline 1031 s); most often: separation 13.5 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_11', 770.0)
+9	58.0	420.0	False	2					28	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	58.0	410.0	False	2					33	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	58.0	430.0	False	2					29	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+9	58.0	440.0	False	4					27	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+9	58.0	500.0	False	8					20	surveyor 4: no handover at slot 9 (964 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+9	58.0	550.0	False	4					10	surveyor 1: no handover at slot 5 (782 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 653.5)
+9	58.0	460.0	False	4					33	surveyor 1: no handover at slot 5 (692 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+9	58.0	480.0	False	2					27	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	58.0	490.0	False	2					28	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	58.0	470.0	False	2					32	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	58.0	510.0	False	4					27	surveyor 1: no handover at slot 5 (742 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.5)
+9	58.0	530.0	False	2					29	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+9	58.0	540.0	False	2					28	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+9	58.0	560.0	False	4					19	surveyor 1: no handover at slot 5 (792 s +- 10 s; deadline 995 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_16', 658.5)
+9	58.0	520.0	False	2					33	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	60.0	450.0	False	8					13	surveyor 4: no handover at slot 9 (930 s +- 10 s; deadline 1031 s); most often: separation 17.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_11', 772.5)
+9	60.0	440.0	False	8					18	surveyor 4: no handover at slot 9 (920 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 773.5)
+9	60.0	400.0	False	4					26	surveyor 1: no handover at slot 5 (640 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_10', 447.5)
+9	60.0	420.0	False	2					28	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+9	60.0	500.0	False	8					11	surveyor 4: no handover at slot 9 (980 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 825.5)
+9	60.0	410.0	False	2					31	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+9	60.0	430.0	False	2					28	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+9	60.0	550.0	False	8					10	surveyor 4: no handover at slot 9 (1030 s +- 10 s; deadline 1031 s); most often: tired drone would land too late
+9	60.0	470.0	False	2					29	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+9	60.0	480.0	False	2					29	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+9	60.0	490.0	False	8					30	surveyor 4: no handover at slot 9 (970 s +- 10 s; deadline 1031 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+9	60.0	460.0	False	2					33	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+9	60.0	520.0	False	2					29	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+9	60.0	530.0	False	2					29	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_17', 'slot12', 654.5)
+9	60.0	540.0	False	8					31	surveyor 4: no handover at slot 9 (1020 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 879.5)
+9	60.0	510.0	False	4					39	surveyor 1: no handover at slot 5 (750 s +- 10 s; deadline 995 s); most often: separation 12.1 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_12', 614.0)
+9	60.0	560.0	False	4					30	surveyor 1: no handover at slot 5 (800 s +- 10 s; deadline 995 s); most often: separation 15.2 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 655.5)
+10	44.0	420.0	False	4					17	surveyor 1: no handover at slot 5 (596 s +- 10 s; deadline 995 s); most often: separation 10.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+10	44.0	400.0	False	2					30	relay 3: no handover at slot 3 (488 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_16', 'slot12', 495.0)
+10	44.0	410.0	False	2					34	relay 3: no handover at slot 3 (498 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_18', 'slot12', 495.0)
+10	44.0	430.0	False	10					31	surveyor 6: no handover at slot 11 (870 s +- 10 s; deadline 1091 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 691.5)
+10	44.0	440.0	False	2					36	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	44.0	470.0	False	4					24	surveyor 1: no handover at slot 5 (646 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 553.5)
+10	44.0	460.0	False	2					31	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+10	44.0	450.0	False	2					35	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	44.0	480.0	False	2					35	relay 3: no handover at slot 3 (568 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	44.0	530.0	False	7					19	surveyor 2: no handover at slot 8 (838 s +- 10 s; deadline 1015 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_21', 718.0)
+10	44.0	500.0	False	2					35	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+10	44.0	510.0	False	2					30	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+10	44.0	520.0	False	4					28	surveyor 1: no handover at slot 5 (696 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 606.5)
+10	44.0	490.0	False	4					46	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_16', 552.5)
+10	46.0	420.0	False	6					13	surveyor 0: no handover at slot 7 (696 s +- 10 s; deadline 1008 s); most often: separation 2.2 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_21', 577.0)
+10	46.0	400.0	False	2					29	relay 3: no handover at slot 3 (492 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (10.4 m short, ('ardupilot_iris_gimbal_16', 0, 494.0, 25.7, 34.1))
+10	44.0	550.0	False	2					35	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	44.0	540.0	False	8					38	surveyor 4: no handover at slot 9 (892 s +- 10 s; deadline 1031 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_2', 726.5)
+10	44.0	560.0	False	2					35	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+10	46.0	410.0	False	4					29	surveyor 1: no handover at slot 5 (594 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 500.5)
+10	46.0	470.0	False	4					16	surveyor 1: no handover at slot 5 (654 s +- 10 s; deadline 995 s); most often: separation 11.1 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_17', 564.0)
+10	46.0	440.0	False	2					35	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	46.0	530.0	False	4					13	surveyor 1: no handover at slot 5 (714 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_4', 630.5)
+10	46.0	450.0	False	2					35	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+10	46.0	460.0	False	4					34	surveyor 1: no handover at slot 5 (644 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 569.0)
+10	46.0	430.0	False	5					43	surveyor 3: no handover at slot 6 (660 s +- 10 s; deadline 1003 s); most often: separation 21.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 555.0)
+10	46.0	480.0	False	4					28	surveyor 1: no handover at slot 5 (664 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 516.5)
+10	46.0	520.0	False	4					22	surveyor 1: no handover at slot 5 (704 s +- 10 s; deadline 995 s); most often: separation 11.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 617.0)
+10	46.0	500.0	False	2					32	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+10	46.0	490.0	False	2					35	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	46.0	510.0	False	2					32	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+10	48.0	420.0	False	4					16	surveyor 1: no handover at slot 5 (612 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+10	48.0	410.0	False	4					25	surveyor 1: no handover at slot 5 (602 s +- 10 s; deadline 995 s); most often: separation 9.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+10	48.0	400.0	False	2					30	relay 3: no handover at slot 3 (496 s +- 10 s; deadline 986 s); most often: separation 20.1 m ('ardupilot_iris_gimbal_18', 'slot11', 502.5)
+10	46.0	540.0	False	2					36	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	46.0	550.0	False	2					33	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	48.0	470.0	False	4					11	surveyor 1: no handover at slot 5 (662 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 571.0)
+10	46.0	560.0	False	2					35	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	48.0	430.0	False	2					36	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	48.0	440.0	False	2					33	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	48.0	460.0	False	4					32	surveyor 1: no handover at slot 5 (652 s +- 10 s; deadline 995 s); most often: separation 13.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 568.5)
+10	48.0	450.0	False	2					35	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+10	48.0	520.0	False	4					18	surveyor 1: no handover at slot 5 (712 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+10	48.0	500.0	False	2					30	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	48.0	480.0	False	5					36	surveyor 3: no handover at slot 6 (720 s +- 10 s; deadline 1003 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 605.5)
+10	48.0	530.0	False	4					30	surveyor 1: no handover at slot 5 (722 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+10	48.0	490.0	False	2					34	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	48.0	510.0	False	2					33	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+10	50.0	410.0	False	4					15	surveyor 1: no handover at slot 5 (610 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 518.0)
+10	48.0	550.0	False	2					33	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	48.0	540.0	False	2					36	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	48.0	560.0	False	2					34	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	50.0	400.0	False	2					31	relay 3: no handover at slot 3 (500 s +- 10 s; deadline 986 s); most often: separation 10.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_15', 431.5)
+10	50.0	470.0	False	4					16	surveyor 1: no handover at slot 5 (670 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+10	50.0	420.0	False	4					29	surveyor 1: no handover at slot 5 (620 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+10	50.0	460.0	False	4					25	surveyor 1: no handover at slot 5 (660 s +- 10 s; deadline 995 s); most often: separation 14.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 570.5)
+10	50.0	440.0	False	2					32	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	50.0	430.0	False	2					35	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	50.0	520.0	False	4					17	surveyor 1: no handover at slot 5 (720 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+10	50.0	450.0	False	2					33	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+10	50.0	510.0	False	4					28	surveyor 1: no handover at slot 5 (710 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.0)
+10	52.0	410.0	False	4					11	surveyor 1: no handover at slot 5 (618 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_18', 501.5)
+10	50.0	500.0	False	2					30	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	50.0	490.0	False	2					31	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+10	50.0	480.0	False	2					37	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	52.0	460.0	False	4					10	surveyor 1: no handover at slot 5 (668 s +- 10 s; deadline 995 s); most often: separation 13.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 550.5)
+10	50.0	540.0	False	2					35	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	50.0	550.0	False	2					31	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+10	50.0	530.0	False	2					38	relay 3: no handover at slot 3 (630 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	50.0	560.0	False	4					34	surveyor 1: no handover at slot 5 (760 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+10	52.0	400.0	False	5					36	surveyor 3: no handover at slot 6 (660 s +- 10 s; deadline 1003 s); most often: separation 17.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_12', 491.5)
+10	52.0	440.0	False	2					30	relay 3: no handover at slot 3 (544 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 478.0)
+10	52.0	450.0	False	4					31	surveyor 1: no handover at slot 5 (658 s +- 10 s; deadline 995 s); most often: separation 15.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_16', 550.0)
+10	52.0	430.0	False	2					34	relay 3: no handover at slot 3 (534 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	52.0	510.0	False	4					18	surveyor 1: no handover at slot 5 (718 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+10	52.0	420.0	False	4					42	surveyor 1: no handover at slot 5 (628 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+10	52.0	470.0	False	4					30	surveyor 1: no handover at slot 5 (678 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+10	52.0	500.0	False	2					29	relay 3: no handover at slot 3 (604 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+10	52.0	490.0	False	2					32	relay 3: no handover at slot 3 (594 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	52.0	480.0	False	2					35	relay 3: no handover at slot 3 (584 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	52.0	520.0	False	4					30	surveyor 1: no handover at slot 5 (728 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+10	54.0	400.0	False	4					17	surveyor 1: no handover at slot 5 (616 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+10	52.0	550.0	False	2					31	relay 3: no handover at slot 3 (654 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	52.0	540.0	False	2					34	relay 3: no handover at slot 3 (644 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	52.0	530.0	False	2					37	relay 3: no handover at slot 3 (634 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	54.0	460.0	False	4					11	surveyor 1: no handover at slot 5 (676 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 575.5)
+10	52.0	560.0	False	4					32	surveyor 1: no handover at slot 5 (768 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+10	54.0	430.0	False	2					32	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	54.0	510.0	False	4					10	surveyor 1: no handover at slot 5 (726 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+10	54.0	440.0	False	2					30	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+10	54.0	410.0	False	2					37	relay 3: no handover at slot 3 (518 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	54.0	420.0	False	2					37	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	54.0	450.0	False	4					30	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+10	56.0	400.0	False	5					12	surveyor 3: no handover at slot 6 (680 s +- 10 s; deadline 1003 s); most often: separation 17.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 511.0)
+10	54.0	490.0	False	2					30	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	54.0	480.0	False	2					34	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+10	54.0	500.0	False	4					35	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 546.5)
+10	54.0	560.0	False	4					21	surveyor 1: no handover at slot 5 (776 s +- 10 s; deadline 995 s); most often: separation 7.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 657.5)
+10	54.0	470.0	False	4					43	surveyor 1: no handover at slot 5 (686 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+10	54.0	550.0	False	2					29	relay 3: no handover at slot 3 (658 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	54.0	540.0	False	2					31	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	54.0	530.0	False	2					35	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	54.0	520.0	False	2					39	relay 3: no handover at slot 3 (628 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	56.0	430.0	False	2					30	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+10	56.0	460.0	False	4					23	surveyor 1: no handover at slot 5 (684 s +- 10 s; deadline 995 s); most often: separation 16.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+10	56.0	420.0	False	2					35	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	56.0	440.0	False	2					30	relay 3: no handover at slot 3 (552 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+10	56.0	410.0	False	2					38	relay 3: no handover at slot 3 (522 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	56.0	450.0	False	15					36	relay 3: no handover at slot 16 (1290 s +- 10 s; deadline 1393 s); most often: separation 19.8 m ('ardupilot_iris_gimbal_11', 'slot12', 1290.5)
+10	56.0	480.0	False	2					31	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 522.0)
+10	56.0	490.0	False	2					31	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	56.0	470.0	False	2					36	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	56.0	510.0	False	8					24	surveyor 4: no handover at slot 9 (958 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 825.0)
+10	56.0	500.0	False	11					33	surveyor 7: no handover at slot 12 (1116 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+10	58.0	400.0	False	4					11	surveyor 1: no handover at slot 5 (632 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_12', 501.5)
+10	56.0	560.0	False	4					17	surveyor 1: no handover at slot 5 (784 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 658.5)
+10	56.0	540.0	False	2					31	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	56.0	530.0	False	2					33	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	56.0	520.0	False	2					35	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	56.0	550.0	False	4					34	surveyor 1: no handover at slot 5 (774 s +- 10 s; deadline 995 s); most often: separation 13.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 680.0)
+10	58.0	450.0	False	8					19	surveyor 4: no handover at slot 9 (914 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 772.5)
+10	58.0	420.0	False	2					32	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	58.0	410.0	False	2					35	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	58.0	440.0	False	4					30	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+10	58.0	430.0	False	2					31	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+10	58.0	500.0	False	8					21	surveyor 4: no handover at slot 9 (964 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 824.5)
+10	58.0	460.0	False	4					36	surveyor 1: no handover at slot 5 (692 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+10	58.0	550.0	False	4					12	surveyor 1: no handover at slot 5 (782 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 653.5)
+10	58.0	480.0	False	2					30	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	58.0	490.0	False	2					31	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	58.0	470.0	False	2					35	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	58.0	510.0	False	8					29	surveyor 4: no handover at slot 9 (974 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 825.5)
+10	58.0	560.0	False	4					20	surveyor 1: no handover at slot 5 (792 s +- 10 s; deadline 995 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_16', 658.5)
+10	58.0	540.0	False	2					31	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+10	58.0	530.0	False	2					32	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+10	58.0	520.0	False	2					36	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	60.0	450.0	False	8					15	surveyor 4: no handover at slot 9 (930 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 773.5)
+10	60.0	440.0	False	8					18	surveyor 4: no handover at slot 9 (920 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 772.5)
+10	60.0	400.0	False	4					29	surveyor 1: no handover at slot 5 (640 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 501.5)
+10	60.0	420.0	False	2					31	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+10	60.0	430.0	False	2					31	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+10	60.0	500.0	False	8					12	surveyor 4: no handover at slot 9 (980 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 824.0)
+10	60.0	410.0	False	2					34	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+10	60.0	550.0	False	8					11	surveyor 4: no handover at slot 9 (1030 s +- 10 s; deadline 1031 s); most often: tired drone would land too late
+10	60.0	460.0	False	2					36	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+10	60.0	470.0	False	2					32	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+10	60.0	480.0	False	2					32	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+10	60.0	490.0	False	8					34	surveyor 4: no handover at slot 9 (970 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 824.0)
+10	60.0	530.0	False	2					31	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_17', 'slot12', 654.5)
+10	60.0	520.0	False	2					35	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+10	60.0	510.0	False	8					42	surveyor 4: no handover at slot 9 (990 s +- 10 s; deadline 1031 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_12', 'ardupilot_iris_gimbal_11', 826.0)
+10	60.0	540.0	False	8					34	surveyor 4: no handover at slot 9 (1020 s +- 10 s; deadline 1031 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_11', 878.5)
+11	44.0	420.0	False	4					18	surveyor 1: no handover at slot 5 (596 s +- 10 s; deadline 995 s); most often: separation 10.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+10	60.0	560.0	False	4					34	surveyor 1: no handover at slot 5 (800 s +- 10 s; deadline 995 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 658.5)
+11	44.0	400.0	False	2					32	relay 3: no handover at slot 3 (488 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_16', 'slot12', 495.0)
+11	44.0	410.0	False	2					36	relay 3: no handover at slot 3 (498 s +- 10 s; deadline 986 s); most often: separation 19.5 m ('ardupilot_iris_gimbal_18', 'slot12', 495.0)
+11	44.0	470.0	False	4					24	surveyor 1: no handover at slot 5 (646 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 553.5)
+11	44.0	430.0	False	11					40	surveyor 7: no handover at slot 12 (914 s +- 10 s; deadline 1118 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_10', 'ardupilot_iris_gimbal_5', 738.0)
+11	44.0	440.0	False	2					38	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	44.0	460.0	False	2					33	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+11	44.0	450.0	False	2					39	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	44.0	480.0	False	2					37	relay 3: no handover at slot 3 (568 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	44.0	500.0	False	2					37	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+11	44.0	510.0	False	2					31	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+11	44.0	530.0	False	7					21	surveyor 2: no handover at slot 8 (838 s +- 10 s; deadline 1015 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_21', 718.0)
+11	44.0	520.0	False	4					29	surveyor 1: no handover at slot 5 (696 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 606.5)
+11	44.0	490.0	False	4					48	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 15.5 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_16', 552.5)
+11	46.0	420.0	False	6					14	surveyor 0: no handover at slot 7 (696 s +- 10 s; deadline 1008 s); most often: separation 2.2 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_21', 577.0)
+11	44.0	550.0	False	2					37	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	46.0	400.0	False	2					30	relay 3: no handover at slot 3 (492 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (10.4 m short, ('ardupilot_iris_gimbal_16', 0, 494.0, 25.7, 34.1))
+11	46.0	410.0	False	4					30	surveyor 1: no handover at slot 5 (594 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 500.5)
+11	44.0	540.0	False	8					41	surveyor 4: no handover at slot 9 (892 s +- 10 s; deadline 1031 s); most often: separation 16.3 m ('ardupilot_iris_gimbal_23', 'ardupilot_iris_gimbal_2', 725.0)
+11	44.0	560.0	False	2					37	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+11	46.0	470.0	False	4					17	surveyor 1: no handover at slot 5 (654 s +- 10 s; deadline 995 s); most often: separation 11.1 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_17', 564.0)
+11	46.0	440.0	False	2					36	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	46.0	530.0	False	4					13	surveyor 1: no handover at slot 5 (714 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_4', 630.5)
+11	46.0	450.0	False	2					36	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+11	46.0	460.0	False	4					36	surveyor 1: no handover at slot 5 (644 s +- 10 s; deadline 995 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 569.0)
+11	46.0	430.0	False	5					44	surveyor 3: no handover at slot 6 (660 s +- 10 s; deadline 1003 s); most often: separation 21.0 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 555.0)
+11	46.0	520.0	False	4					22	surveyor 1: no handover at slot 5 (704 s +- 10 s; deadline 995 s); most often: separation 11.2 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 617.0)
+11	46.0	480.0	False	4					30	surveyor 1: no handover at slot 5 (664 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 516.5)
+11	46.0	510.0	False	2					32	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+11	46.0	500.0	False	2					34	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 21.6 m ('ardupilot_iris_gimbal_18', 'slot11', 605.0)
+11	46.0	490.0	False	2					36	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	48.0	420.0	False	4					17	surveyor 1: no handover at slot 5 (612 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+11	48.0	410.0	False	4					26	surveyor 1: no handover at slot 5 (602 s +- 10 s; deadline 995 s); most often: separation 9.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_17', 511.0)
+11	48.0	470.0	False	4					11	surveyor 1: no handover at slot 5 (662 s +- 10 s; deadline 995 s); most often: separation 20.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 571.0)
+11	48.0	400.0	False	2					31	relay 3: no handover at slot 3 (496 s +- 10 s; deadline 986 s); most often: separation 20.1 m ('ardupilot_iris_gimbal_18', 'slot11', 502.5)
+11	46.0	540.0	False	2					38	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	46.0	550.0	False	2					34	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	46.0	560.0	False	2					35	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	48.0	430.0	False	2					37	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	48.0	440.0	False	2					33	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	48.0	460.0	False	4					31	surveyor 1: no handover at slot 5 (652 s +- 10 s; deadline 995 s); most often: separation 13.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 568.5)
+11	48.0	450.0	False	2					35	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+11	48.0	520.0	False	4					19	surveyor 1: no handover at slot 5 (712 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 563.5)
+11	48.0	500.0	False	2					30	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	48.0	480.0	False	5					38	surveyor 3: no handover at slot 6 (720 s +- 10 s; deadline 1003 s); most often: separation 16.5 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 605.5)
+11	48.0	530.0	False	4					30	surveyor 1: no handover at slot 5 (722 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+11	48.0	510.0	False	2					34	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+11	50.0	410.0	False	4					15	surveyor 1: no handover at slot 5 (610 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 518.0)
+11	48.0	490.0	False	2					36	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	48.0	550.0	False	2					33	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	50.0	400.0	False	2					32	relay 3: no handover at slot 3 (500 s +- 10 s; deadline 986 s); most often: separation 10.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_15', 431.5)
+11	48.0	560.0	False	2					34	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	48.0	540.0	False	2					37	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	50.0	470.0	False	4					17	surveyor 1: no handover at slot 5 (670 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+11	50.0	420.0	False	4					29	surveyor 1: no handover at slot 5 (620 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+11	50.0	460.0	False	4					25	surveyor 1: no handover at slot 5 (660 s +- 10 s; deadline 995 s); most often: separation 14.8 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 570.5)
+11	50.0	440.0	False	2					32	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	50.0	430.0	False	2					35	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	50.0	450.0	False	2					34	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 550.5)
+11	50.0	520.0	False	4					16	surveyor 1: no handover at slot 5 (720 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+11	50.0	510.0	False	4					28	surveyor 1: no handover at slot 5 (710 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_10', 559.0)
+11	52.0	410.0	False	4					10	surveyor 1: no handover at slot 5 (618 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_18', 501.5)
+11	50.0	500.0	False	2					30	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	50.0	490.0	False	2					35	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+11	50.0	480.0	False	2					38	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	50.0	540.0	False	2					35	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	52.0	460.0	False	4					10	surveyor 1: no handover at slot 5 (668 s +- 10 s; deadline 995 s); most often: separation 13.7 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 550.5)
+11	50.0	530.0	False	2					39	relay 3: no handover at slot 3 (630 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	50.0	550.0	False	2					33	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 654.5)
+11	50.0	560.0	False	4					34	surveyor 1: no handover at slot 5 (760 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+11	52.0	400.0	False	10					40	surveyor 6: no handover at slot 11 (920 s +- 10 s; deadline 1091 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_4', 'ardupilot_iris_gimbal_5', 748.0)
+11	52.0	440.0	False	2					31	relay 3: no handover at slot 3 (544 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_10', 478.0)
+11	52.0	430.0	False	2					35	relay 3: no handover at slot 3 (534 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	52.0	450.0	False	4					34	surveyor 1: no handover at slot 5 (658 s +- 10 s; deadline 995 s); most often: separation 15.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_16', 550.0)
+11	52.0	510.0	False	4					19	surveyor 1: no handover at slot 5 (718 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+11	52.0	420.0	False	4					44	surveyor 1: no handover at slot 5 (628 s +- 10 s; deadline 995 s); most often: separation 20.0 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 518.0)
+11	52.0	470.0	False	4					31	surveyor 1: no handover at slot 5 (678 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+11	52.0	500.0	False	2					30	relay 3: no handover at slot 3 (604 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 603.5)
+11	52.0	490.0	False	2					32	relay 3: no handover at slot 3 (594 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	52.0	480.0	False	2					38	relay 3: no handover at slot 3 (584 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	52.0	520.0	False	4					30	surveyor 1: no handover at slot 5 (728 s +- 10 s; deadline 995 s); most often: separation 20.3 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 624.0)
+11	54.0	400.0	False	4					18	surveyor 1: no handover at slot 5 (616 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_17', 493.0)
+11	52.0	540.0	False	2					35	relay 3: no handover at slot 3 (644 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	52.0	550.0	False	2					32	relay 3: no handover at slot 3 (654 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	54.0	460.0	False	4					10	surveyor 1: no handover at slot 5 (676 s +- 10 s; deadline 995 s); most often: separation 16.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 575.5)
+11	52.0	530.0	False	2					40	relay 3: no handover at slot 3 (634 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	52.0	560.0	False	4					33	surveyor 1: no handover at slot 5 (768 s +- 10 s; deadline 995 s); most often: separation 18.1 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_10', 612.0)
+11	54.0	410.0	False	2					36	relay 3: no handover at slot 3 (518 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	54.0	430.0	False	2					33	relay 3: no handover at slot 3 (538 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	54.0	440.0	False	2					31	relay 3: no handover at slot 3 (548 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+11	54.0	510.0	False	4					10	surveyor 1: no handover at slot 5 (726 s +- 10 s; deadline 995 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 559.0)
+11	54.0	420.0	False	2					37	relay 3: no handover at slot 3 (528 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	54.0	450.0	False	4					30	surveyor 1: no handover at slot 5 (666 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+11	56.0	400.0	False	5					12	surveyor 3: no handover at slot 6 (680 s +- 10 s; deadline 1003 s); most often: separation 17.9 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 511.0)
+11	54.0	490.0	False	2					31	relay 3: no handover at slot 3 (598 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	54.0	500.0	False	4					35	surveyor 1: no handover at slot 5 (716 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 546.5)
+11	54.0	560.0	False	4					21	surveyor 1: no handover at slot 5 (776 s +- 10 s; deadline 995 s); most often: separation 7.9 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_17', 657.5)
+11	54.0	480.0	False	2					36	relay 3: no handover at slot 3 (588 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+11	54.0	470.0	False	4					45	surveyor 1: no handover at slot 5 (686 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 512.0)
+11	54.0	550.0	False	2					30	relay 3: no handover at slot 3 (658 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	54.0	540.0	False	2					31	relay 3: no handover at slot 3 (648 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	54.0	530.0	False	2					38	relay 3: no handover at slot 3 (638 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	54.0	520.0	False	2					39	relay 3: no handover at slot 3 (628 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	56.0	410.0	False	2					37	relay 3: no handover at slot 3 (522 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	56.0	430.0	False	2					31	relay 3: no handover at slot 3 (542 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+11	56.0	420.0	False	2					36	relay 3: no handover at slot 3 (532 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	56.0	460.0	False	4					24	surveyor 1: no handover at slot 5 (684 s +- 10 s; deadline 995 s); most often: separation 16.3 m ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_18', 555.5)
+11	56.0	440.0	False	2					32	relay 3: no handover at slot 3 (552 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+11	56.0	450.0	False	15					39	relay 3: no handover at slot 16 (1290 s +- 10 s; deadline 1393 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_5', 'slot0', 1293.5)
+11	56.0	480.0	False	2					32	relay 3: no handover at slot 3 (592 s +- 10 s; deadline 986 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_10', 522.0)
+11	56.0	470.0	False	2					37	relay 3: no handover at slot 3 (582 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	56.0	500.0	False	11					30	surveyor 7: no handover at slot 12 (1116 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+11	56.0	490.0	False	2					32	relay 3: no handover at slot 3 (602 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	58.0	400.0	False	4					11	surveyor 1: no handover at slot 5 (632 s +- 10 s; deadline 995 s); most often: separation 21.7 m ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_12', 501.5)
+11	56.0	560.0	False	4					17	surveyor 1: no handover at slot 5 (784 s +- 10 s; deadline 995 s); most often: separation 18.0 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 658.5)
+11	56.0	510.0	False	11					27	surveyor 7: no handover at slot 12 (1126 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+11	56.0	540.0	False	2					32	relay 3: no handover at slot 3 (652 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	56.0	550.0	False	4					34	surveyor 1: no handover at slot 5 (774 s +- 10 s; deadline 995 s); most often: separation 13.2 m ('ardupilot_iris_gimbal_21', 'ardupilot_iris_gimbal_17', 680.0)
+11	56.0	530.0	False	2					35	relay 3: no handover at slot 3 (642 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	56.0	520.0	False	2					39	relay 3: no handover at slot 3 (632 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	58.0	450.0	False	11					22	surveyor 7: no handover at slot 12 (1088 s +- 10 s; deadline 1118 s); most often: radio cut-off at 937.0 s ['ardupilot_iris_gimbal_12']
+11	58.0	420.0	False	2					33	relay 3: no handover at slot 3 (536 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	58.0	430.0	False	2					32	relay 3: no handover at slot 3 (546 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.1 m short, ('ardupilot_iris_gimbal_16', 0, 550.0, 19.1, 38.2))
+11	58.0	440.0	False	4					30	surveyor 1: no handover at slot 5 (672 s +- 10 s; deadline 995 s); most often: separation 11.8 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 551.5)
+11	58.0	410.0	False	2					37	relay 3: no handover at slot 3 (526 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	58.0	550.0	False	4					12	surveyor 1: no handover at slot 5 (782 s +- 10 s; deadline 995 s); most often: separation 10.6 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_17', 653.5)
+11	58.0	460.0	False	4					37	surveyor 1: no handover at slot 5 (692 s +- 10 s; deadline 995 s); most often: separation 19.0 m ('ardupilot_iris_gimbal_23', 'ardupilot_iris_gimbal_12', 560.0)
+11	58.0	480.0	False	2					31	relay 3: no handover at slot 3 (596 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	58.0	500.0	False	11					27	surveyor 7: no handover at slot 12 (1138 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+11	58.0	490.0	False	2					31	relay 3: no handover at slot 3 (606 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	58.0	470.0	False	2					37	relay 3: no handover at slot 3 (586 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	58.0	510.0	False	10					31	surveyor 6: no handover at slot 11 (1090 s +- 10 s; deadline 1091 s); most often: tired drone would land too late
+11	58.0	530.0	False	2					33	relay 3: no handover at slot 3 (646 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (21.3 m short, ('ardupilot_iris_gimbal_16', 0, 656.0, 19.1, 38.5))
+11	58.0	540.0	False	2					30	relay 3: no handover at slot 3 (656 s +- 10 s; deadline 986 s); most often: separation 14.1 m ('ardupilot_iris_gimbal_16', 'slot0', 656.5)
+11	58.0	560.0	False	4					20	surveyor 1: no handover at slot 5 (792 s +- 10 s; deadline 995 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_16', 658.5)
+11	58.0	520.0	False	2					38	relay 3: no handover at slot 3 (636 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	60.0	440.0	False	11					21	surveyor 7: no handover at slot 12 (1100 s +- 10 s; deadline 1118 s); most often: tired drone would land too late
+11	60.0	400.0	False	4					30	surveyor 1: no handover at slot 5 (640 s +- 10 s; deadline 995 s); most often: separation 23.9 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 501.5)
+11	60.0	450.0	False	10					17	surveyor 6: no handover at slot 11 (1050 s +- 10 s; deadline 1091 s); most often: separation 22.1 m ('ardupilot_iris_gimbal_10', 'ardupilot_iris_gimbal_21', 967.5)
+11	60.0	430.0	False	2					31	relay 3: no handover at slot 3 (550 s +- 10 s; deadline 986 s); most often: separation 19.6 m ('ardupilot_iris_gimbal_16', 'slot12', 548.0)
+11	60.0	420.0	False	2					32	relay 3: no handover at slot 3 (540 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (11.3 m short, ('ardupilot_iris_gimbal_16', 0, 551.5, 18.1, 27.3))
+11	60.0	410.0	False	2					35	relay 3: no handover at slot 3 (530 s +- 10 s; deadline 986 s); most often: radio cut-off at 554.0 s ['ardupilot_iris_gimbal_4']
+11	60.0	500.0	False	10					17	surveyor 6: no handover at slot 11 (1100 s +- 10 s; deadline 1091 s); most often: tired drone would land too late
+11	60.0	480.0	False	2					31	relay 3: no handover at slot 3 (600 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_16', 'slot12', 601.5)
+11	60.0	550.0	False	9					14	surveyor 5: no handover at slot 10 (1090 s +- 10 s; deadline 1062 s); most often: tired drone would land too late
+11	60.0	470.0	False	2					35	relay 3: no handover at slot 3 (590 s +- 10 s; deadline 986 s); most often: would wake a surveyor's hold (5.3 m short, ('ardupilot_iris_gimbal_16', 0, 596.0, 29.7, 33.0))
+11	60.0	460.0	False	2					37	relay 3: no handover at slot 3 (580 s +- 10 s; deadline 986 s); most often: radio cut-off at 607.0 s ['ardupilot_iris_gimbal_4']
+11	60.0	490.0	False	10					37	surveyor 6: no handover at slot 11 (1090 s +- 10 s; deadline 1091 s); most often: tired drone would land too late
+11	60.0	530.0	False	2					31	relay 3: no handover at slot 3 (650 s +- 10 s; deadline 986 s); most often: separation 19.1 m ('ardupilot_iris_gimbal_17', 'slot12', 654.5)
+11	60.0	520.0	False	2					35	relay 3: no handover at slot 3 (640 s +- 10 s; deadline 986 s); most often: radio cut-off at 660.0 s ['ardupilot_iris_gimbal_4']
+11	60.0	540.0	False	9					35	surveyor 5: no handover at slot 10 (1080 s +- 10 s; deadline 1062 s); most often: tired drone would land too late
+11	60.0	510.0	False	9					42	surveyor 5: no handover at slot 10 (1050 s +- 10 s; deadline 1062 s); most often: tired drone would land too late
+11	60.0	560.0	False	4					34	surveyor 1: no handover at slot 5 (800 s +- 10 s; deadline 995 s); most often: separation 15.3 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_18', 658.5)

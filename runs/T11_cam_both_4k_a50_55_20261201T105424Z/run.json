@@ -1,0 +1,64 @@
+{
+ "ok": true,
+ "failure": null,
+ "step": "both",
+ "camera": "iris_gimbal_4k",
+ "image": [
+  3840,
+  2160
+ ],
+ "image_seen": [
+  2160,
+  3840
+ ],
+ "alts_m": [
+  50.0,
+  55.0
+ ],
+ "passes": 210,
+ "wall_s": 23944.3,
+ "sim_s": 9142.8,
+ "rtf": 0.382,
+ "detector_stats": {
+  "frames": 49643,
+  "no_pose": 1397,
+  "markers_seen": 21091,
+  "invalid_ids": 108,
+  "proc_wall_s": 6197.739149570465
+ },
+ "detect_ms_per_frame": 124.8,
+ "frames_per_sim_s": 5.43,
+ "thresh_windows": [
+  19,
+  139,
+  60
+ ],
+ "blocks": [
+  {
+   "alt_m": 50.0,
+   "sim_s": 2847.2,
+   "across_m": 155.7,
+   "along_m": 87.6,
+   "usable_half_width_m": 75.7
+  },
+  {
+   "alt_m": 55.0,
+   "sim_s": 2924.9,
+   "across_m": 171.3,
+   "along_m": 96.4,
+   "usable_half_width_m": 83.5
+  }
+ ],
+ "offsets_share": [
+  0.0,
+  0.0,
+  0.3,
+  0.5,
+  0.7,
+  0.8,
+  0.9,
+  0.95,
+  1.0,
+  1.0
+ ]
+}

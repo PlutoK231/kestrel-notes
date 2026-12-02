@@ -1,0 +1,66 @@
+# made by tools/t12/make_cam_fleet.py: 4K camera on the surveyors, camera-free relays and spare
+name: t12_two_sortie_cam4k
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose:
+  - -615
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+targets:
+  rois:
+    count: 10
+fleet:
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+- type: lab_iris_gimbal_nocam
+  count: 1
+- type: iris_gimbal_4k
+  count: 1
+spawn:
+  spacing_m: 6
+backends:
+  ardupilot:
+    extra_out:
+    - 127.0.0.1:{extra_port}
+ros2:
+  bridge: true
+  clock: true
+supervisor: subprocess
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

@@ -1,0 +1,14 @@
+$ python3 -m analysis.t7r2_check runs/mpstme_skyquest_T7r2_lab_killtwo_20261124T044622Z
+(exit 0)
+PASS  mpstme_skyquest_T7r2_lab_killtwo_20261124T044622Z
+  ok   separation: {"airborne_min_m": 23.68, "at": 1644.4938, "pair": ["lab_iris_gimbal_nocam_1", "lab_iris_gimbal_nocam_8"], "parked_min_m": 6.26, "parked_pair": ["lab_iris_gimbal_nocam_13", "lab_iris_gimbal_nocam_7"]}
+  ok   geofence: {"outside": []}
+  ok   speed_cmd: {"max_commanded_mps": 10.0, "at": ["lab_iris_gimbal_nocam_13", 1831.5, "sweeping"], "max_flown_mps_our_telemetry": 10.633, "flown_at": ["lab_iris_gimbal_nocam_11", 1821.5, "sweeping"], "flown_flag": false}
+  ok   hops: {"max_hop_no_failure_m": 69.15, "max_hop_with_failure_m": 93.17, "where": {"no_failure": [474.5, 4], "with_failure": [562.5, 2]}, "limits_m": [85.0, 95.0]}
+  ok   pads: {"clashes": [], "pad_uses": 48}
+  ok   landed: {"off_pad": [], "not_home_pad": []}
+  ok   battery: {"longest_sortie_s": 963.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 21.53, "lowest_at": ["lab_iris_gimbal_nocam_12", 992.5]}
+  ok   connectivity: {"gap_times": {"lab_iris_gimbal_nocam_0": [476.1, 477.1], "lab_iris_gimbal_nocam_1": [476.1, 477.1], "lab_iris_gimbal_nocam_11": [476.1, 477.1], "lab_iris_gimbal_nocam_13": [476.1, 477.1], "lab_iris_gimbal_nocam_3": [476.1, 477.1], "lab_iris_gimbal_nocam_4": [476.1, 477.1], "lab_iris_gimbal_nocam_5"
+  ok   sweep_window: {"sweeps": [[446.6, 525.6, 1], [1787.9, 1906.1, 2]], "need": [1800, 1906.1]}
+  ok   ended: {"end": "done", "mission_end": {"t": 1906.0918, "reason": "lab_end_time"}}
+  ok   team_log: {"problems": []}

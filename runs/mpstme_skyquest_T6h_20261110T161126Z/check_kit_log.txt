@@ -1,0 +1,3 @@
+max 3D speed per drone (m/s, at t): {'ardupilot_iris_gimbal_0': (8.91, 879.7), 'ardupilot_iris_gimbal_1': (9.21, 791.2), 'ardupilot_iris_gimbal_10': (8.55, 67.1), 'ardupilot_iris_gimbal_11': (8.61, 415.9), 'ardupilot_iris_gimbal_2': (9.11, 730.8), 'ardupilot_iris_gimbal_3': (9.27, 691.9), 'ardupilot_iris_gimbal_4': (8.64, 415.8), 'ardupilot_iris_gimbal_5': (9.12, 769.9), 'ardupilot_iris_gimbal_6': (7.2, 66.7), 'ardupilot_iris_gimbal_7': (8.62, 415.9), 'ardupilot_iris_gimbal_8': (9.33, 750.8), 'ardupilot_iris_gimbal_9': (9.14, 711.2)}
+closest airborne pair: (21.08, 804.4, 'ardupilot_iris_gimbal_11', 'ardupilot_iris_gimbal_7') samples below 20 m: 0
+kit log ends at t = 1235.079

@@ -1,0 +1,33 @@
+# b005 - T9 Rev 2, rung 1 (D56 a): b004's 16 runs again on the code with T9-83. b004 (all 16
+# FAIL, separation 19.4-19.98 m at 760-1474 s) left its plan at the pads: the run checked
+# landings and take-offs at R_SAFE + 6 m (mission.yaml) while the schedule was planned at + 4 m,
+# and rule T9-45 held a lander while any departure below 50 m was within R_SAFE + 10 m of its pad.
+# Every run's first tired relay hovered 58-162 s over its pad; the later take-offs slipped and two
+# spares riding out in the same lane caught up. T9-83: the run uses the schedule's own margin
+# and T9-45 uses R_SAFE + that margin. Speed 1.0, 16 at once (T9-82 sizing).
+# Schedule: search rev2_t80_106 (+ 4 m planning margin, 11 spares, gap 50 s, seed 106, 33 handovers).
+# Kill times are seconds after START (t0 = 389 s):
+#   spare in transit   = job 6's spare (gimbal_20, launches at +176 s, handover +315 s) at +230 s
+#   mid-handover       = job 10's tired drone (gimbal_8, handover at +516 s) at +516 s
+name: b005
+procs: 16
+speedup: 1.0
+max_min: 120
+set: [swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json]
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: kill_relay_mid, seed: 11, kill: ["relay:1@middle:3"]}
+  - {label: kill_relay_turn, seed: 12, kill: ["relay:2@turn:4"]}
+  - {label: kill_spare_transit, seed: 13, kill: ["ardupilot_iris_gimbal_20@230"]}
+  - {label: kill_mid_handover, seed: 14, kill: ["ardupilot_iris_gimbal_8@516"]}
+  - {label: loss10, seed: 15, radio: ["0:extra_loss:0.1"]}
+  - {label: ber1e-4, seed: 16, radio: ["0:ber:1e-4"]}

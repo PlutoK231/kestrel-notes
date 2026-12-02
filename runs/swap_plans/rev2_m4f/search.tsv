@@ -1,0 +1,18 @@
+11	50.0	109	False	16	None	None			127	relay 1: not relieved by its deadline 1278 s (+60); last: separation 0.1 m ('ardupilot_iris_gimbal_2', 'slot11', 980.5)
+11	50.0	116	False	17	None	None			151	relay 1: not relieved by its deadline 1303 s (+60); last: relay side point outside the fence
+11	50.0	106	False	33	24.28	0.537			161	checks fail: radio
+11	50.0	118	False	20	None	None			163	relay 3: not relieved by its deadline 1417 s (+60); last: relay spare late
+11	50.0	102	False	19	None	None			180	relay 3: not relieved by its deadline 1404 s (+60); last: separation 8.6 m ('ardupilot_iris_gimbal_1', 'ardupilot_iris_gimbal_16', 1289.0)
+11	50.0	117	False	20	None	None			182	relay 3: not relieved by its deadline 1368 s (+60); last: separation 5.5 m ('ardupilot_iris_gimbal_22', 'ardupilot_iris_gimbal_3', 1124.5)
+11	50.0	112	False	19	None	None			184	relay 3: not relieved by its deadline 1403 s (+60); last: separation 3.4 m ('ardupilot_iris_gimbal_23', 'ardupilot_iris_gimbal_19', 1445.0)
+11	50.0	105	False	19	None	None			187	relay 3: not relieved by its deadline 1419 s (+60); last: separation 7.1 m ('ardupilot_iris_gimbal_13', 'ardupilot_iris_gimbal_8', 1124.0)
+11	50.0	107	False	20	None	None			191	relay 3: not relieved by its deadline 1404 s (+60); last: separation 6.5 m ('ardupilot_iris_gimbal_1', 'ardupilot_iris_gimbal_0', 1276.0)
+11	50.0	114	False	19	None	None			201	relay 3: not relieved by its deadline 1369 s (+60); last: tired drone would land too late
+11	50.0	103	False	18	None	None			208	relay 3: not relieved by its deadline 1422 s (+60); last: separation 6.1 m ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_1', 1291.0)
+11	50.0	104	False	19	None	None			219	relay 0: not relieved by its deadline 1398 s (+60); last: separation 0.1 m ('ardupilot_iris_gimbal_14', 'slot10', 1246.0)
+11	50.0	101	False	20	None	None			230	relay 3: not relieved by its deadline 1409 s (+60); last: relay spare late
+11	50.0	110	False	19	None	None			236	relay 3: not relieved by its deadline 1422 s (+60); last: spare ardupilot_iris_gimbal_8 not ready (1197 > 1033)
+11	50.0	111	False	19	None	None			271	relay 3: not relieved by its deadline 1420 s (+60); last: separation 8.6 m ('ardupilot_iris_gimbal_1', 'ardupilot_iris_gimbal_14', 1269.0)
+11	50.0	119	False	19	None	None			279	relay 3: not relieved by its deadline 1421 s (+60); last: relay spare late
+11	50.0	113	False	21	None	None			293	surveyor 2: not relieved by its deadline 1570 s (+60); last: spare ardupilot_iris_gimbal_1 not ready (1191 > 1144)
+11	50.0	108	False	19	None	None			308	relay 3: not relieved by its deadline 1421 s (+60); last: spare ardupilot_iris_gimbal_7 not ready (1206 > 1032)

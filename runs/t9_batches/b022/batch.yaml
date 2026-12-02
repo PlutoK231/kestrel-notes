@@ -1,0 +1,40 @@
+name: b022
+note: 'Seeds 13-24 on the code of 30 Nov 00:40 IST - T9-162 (T9-161''s height keep
+  OFF: b021 landed everyone in 2 of 12, b020 without it 8 of 12). Same plan (rev2_ne
+  ok_11_47_2, V +-120; made before T9-139 column_ops, so the lane 8 relief (job 13,
+  drone 4) still waits behind two landings next to its pad in about 7 of 12 runs).
+  12 at once (replay r006 flies 8). Question: does landing everyone come back to ~8
+  of 12 on fresh seeds, and how often is the 14/16 home-corridor tie seen without
+  the keep?'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+runs:
+- label: s13
+  seed: 13
+- label: s14
+  seed: 14
+- label: s15
+  seed: 15
+- label: s16
+  seed: 16
+- label: s17
+  seed: 17
+- label: s18
+  seed: 18
+- label: s19
+  seed: 19
+- label: s20
+  seed: 20
+- label: s21
+  seed: 21
+- label: s22
+  seed: 22
+- label: s23
+  seed: 23
+- label: s24
+  seed: 24

@@ -1,0 +1,10 @@
+# queue_t7r2_lab_r4b.yaml - round 4 follow-up (23 Nov, 23:50 IST): the relay-killed-at-a-turn case
+# again on the code with decision 99 (follow_reaction_s 2.0). Its round-4 run (lane 3) ended in a
+# separation breach at sortie 1's landing (surveyors 13 and 5, 19.77 m; decision 99). Runs on lane
+# 3's container after lane 3's round-4 runs (tools/batch/t7r2_followup.sh).
+batch: "t7r2-lab-r4b"
+runs:
+  - {label: kill-relay-turn, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 505, lane: 3,
+     overrides: {"mission.run_tag": "T7r2_lab_killturn",
+                 "mission.kills": [{"target": "relay:2", "at": "turn", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}

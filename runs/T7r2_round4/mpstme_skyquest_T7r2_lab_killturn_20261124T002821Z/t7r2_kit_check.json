@@ -1,0 +1,250 @@
+{
+ "run": "runs/mpstme_skyquest_T7r2_lab_killturn_20261124T002821Z",
+ "kit": "uavsim/uavsim_runs/mpstme_skyquest_lab3_20261124T002703Z",
+ "kit_minus_common_s": 0.04,
+ "offset_fit_rms_m": 0.053,
+ "telemetry_rows_without_kit_position": 0,
+ "checks_on_kit_positions": {
+  "separation": {
+   "pass": true,
+   "airborne_min_m": 23.72,
+   "at": 1678.3343,
+   "pair": [
+    "lab_iris_gimbal_nocam_9",
+    "lab_iris_gimbal_nocam_3"
+   ],
+   "parked_min_m": 6.27,
+   "parked_pair": [
+    "lab_iris_gimbal_nocam_13",
+    "lab_iris_gimbal_nocam_7"
+   ]
+  },
+  "geofence": {
+   "pass": true,
+   "outside": []
+  },
+  "speed_cmd": {
+   "pass": true,
+   "max_commanded_mps": 10.0,
+   "at": [
+    "lab_iris_gimbal_nocam_0",
+    1827.3,
+    "sweeping"
+   ],
+   "max_flown_mps_our_telemetry": 11.871,
+   "flown_at": [
+    "lab_iris_gimbal_nocam_7",
+    1819.3,
+    "sweeping"
+   ],
+   "flown_flag": false
+  },
+  "hops": {
+   "pass": true,
+   "max_hop_no_failure_m": 69.05,
+   "max_hop_with_failure_m": 85.46,
+   "where": {
+    "no_failure": [
+     473.3,
+     4
+    ],
+    "with_failure": [
+     528.3,
+     3
+    ]
+   },
+   "limits_m": [
+    85.0,
+    95.0
+   ]
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "pad_uses": 51
+  },
+  "landed": {
+   "pass": true,
+   "off_pad": [],
+   "not_home_pad": []
+  },
+  "battery": {
+   "pass": true,
+   "longest_sortie_s": 982.0,
+   "cap_s": 1080.0,
+   "too_long": [],
+   "lowest_battery_pct": 20.04,
+   "lowest_at": [
+    "lab_iris_gimbal_nocam_12",
+    2424.3
+   ]
+  },
+  "connectivity": {
+   "pass": true,
+   "share": {
+    "lab_iris_gimbal_nocam_0": 0.99681,
+    "lab_iris_gimbal_nocam_1": 0.99546,
+    "lab_iris_gimbal_nocam_10": 1.0,
+    "lab_iris_gimbal_nocam_11": 0.99663,
+    "lab_iris_gimbal_nocam_12": 1.0,
+    "lab_iris_gimbal_nocam_13": 0.99644,
+    "lab_iris_gimbal_nocam_2": 1.0,
+    "lab_iris_gimbal_nocam_3": 0.99383,
+    "lab_iris_gimbal_nocam_4": 0.99698,
+    "lab_iris_gimbal_nocam_5": 0.99616,
+    "lab_iris_gimbal_nocam_6": 1.0,
+    "lab_iris_gimbal_nocam_7": 0.99589,
+    "lab_iris_gimbal_nocam_8": 0.99509,
+    "lab_iris_gimbal_nocam_9": 0.99444
+   },
+   "gap_times": {
+    "lab_iris_gimbal_nocam_0": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_1": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_11": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_13": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_3": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_4": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_5": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_7": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_8": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ],
+    "lab_iris_gimbal_nocam_9": [
+     475.0,
+     476.0,
+     477.0,
+     478.0,
+     479.0
+    ]
+   },
+   "gaps_outside_kill_windows": {},
+   "radio_gap_after_kill_s": {
+    "474.3": 5.0
+   }
+  },
+  "sweep_window": {
+   "pass": true,
+   "sweeps": [
+    [
+     445.8,
+     524.3,
+     1
+    ],
+    [
+     1784.7,
+     1906.1,
+     2
+    ]
+   ],
+   "need": [
+    1800,
+    1906.1
+   ]
+  },
+  "ended": {
+   "pass": true,
+   "end": "done",
+   "mission_end": {
+    "t": 1906.1118,
+    "reason": "lab_end_time"
+   }
+  },
+  "team_log": {
+   "pass": true,
+   "records": {
+    "mission": 2,
+    "comms": 47,
+    "state": 344,
+    "command": 10030
+   },
+   "problems": []
+  }
+ },
+ "kit_10hz": {
+  "separation_10hz": {
+   "pass": true,
+   "airborne_min_m": 23.52,
+   "at_common_s": 1678.54,
+   "pair": [
+    "lab_iris_gimbal_nocam_3",
+    "lab_iris_gimbal_nocam_9"
+   ],
+   "r_safe_m": 20.0,
+   "program_end_common_s": 2424.34,
+   "after_program_end": {
+    "airborne_min_m": null,
+    "at_common_s": null,
+    "pair": null
+   }
+  },
+  "landed_kit": {
+   "pass": true,
+   "landings": 25,
+   "off_pad_over_1m": []
+  },
+  "speed_kit": {
+   "pass": true,
+   "peak_h_0p1s_mps": 12.202,
+   "drone": "lab_iris_gimbal_nocam_7",
+   "at_kit_s": 1819.11,
+   "peak_3d_0p1s_mps": 12.207,
+   "peak_h_1s_mps": 11.932,
+   "flag_above_mps": 12.0,
+   "flagged": true
+  }
+ },
+ "pass": true,
+ "failed": []
+}

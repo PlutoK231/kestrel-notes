@@ -1,0 +1,35 @@
+# D64 / T9 Review 9 item 1: the 2-drone climb test (5 m/s commanded climbs). Copied from t9_lab.yaml (the
+# camera-off lab drone); only the name and the fleet count (2) differ. We never edit the kit's scenarios.
+
+name: t9_climb2
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 2
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

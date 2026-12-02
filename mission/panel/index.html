@@ -1,0 +1,327 @@
+<!doctype html>
+<!--
+  index.html - the control panel page (task T5b, SPEC 12). Plain HTML + JavaScript,
+  no build tools, no internet needed. It asks the mission program for /api/status
+  every poll_ms (1 s) and redraws. Buttons and sliders POST to /api/radio,
+  /api/start and /api/recall; nothing on this page goes to a drone directly.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAV-X Control Panel</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --card: #ffffff; --ink: #1d2330; --muted: #667085; --line: #d9dde5;
+    --accent: #2457c5; --ok: #1f8a4c; --bad: #c4322b; --warn: #b7791f;
+    --surveyor: #2457c5; --relay: #8a3ffc; --gcs: #1d2330; --poi: #d9480f;
+    --fence: #c4322b; --search: #1f8a4c; --apron: #b7791f; --mapbg: #fbfbfc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151b; --card: #1b2029; --ink: #e6e9ef; --muted: #98a2b3; --line: #2f3643;
+      --accent: #6d9bff; --ok: #4cc38a; --bad: #ff6b61; --warn: #f0b453;
+      --surveyor: #6d9bff; --relay: #b98cff; --gcs: #e6e9ef; --poi: #ff8f4d;
+      --fence: #ff6b61; --search: #4cc38a; --apron: #f0b453; --mapbg: #161a21;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center;
+           padding: 10px 16px; background: var(--card); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 17px; margin: 0 12px 0 0; }
+  .stat { display: flex; flex-direction: column; }
+  .stat b { font-size: 18px; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .grow { flex: 1; }
+  button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line);
+           background: var(--card); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.danger { background: var(--bad); border-color: var(--bad); color: #fff; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  main { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 12px; padding: 12px 16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; min-width: 0; }
+  .card h2 { font-size: 14px; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .hint { font-weight: normal; color: var(--muted); font-size: 12px; }
+  #map { width: 100%; height: 470px; display: block; background: var(--mapbg); border-radius: 6px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .legend i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 4px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  .row { display: flex; align-items: center; gap: 8px; margin: 6px 0; flex-wrap: wrap; }
+  .row label { width: 110px; color: var(--muted); }
+  .row input[type=range] { flex: 1; min-width: 120px; }
+  .row input[type=text] { width: 110px; font: inherit; padding: 4px 6px; border-radius: 5px;
+                          border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+  .cur { font-variant-numeric: tabular-nums; min-width: 80px; font-weight: 600; }
+  .quick button { padding: 3px 8px; font-size: 12px; }
+  #msg { min-height: 20px; font-size: 13px; }
+  #msg.err { color: var(--bad); } #msg.ok { color: var(--ok); }
+  .tag { font-size: 11px; padding: 1px 6px; border-radius: 10px; border: 1px solid var(--line); }
+  .stack { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  img.poi { width: 48px; height: 48px; image-rendering: pixelated; border-radius: 4px; border: 1px solid var(--line); }
+  .muted { color: var(--muted); }
+  #changes { font-size: 12px; color: var(--muted); margin-top: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>UAV-X Control Panel <span class="muted" id="team"></span></h1>
+  <div class="stat"><b id="clock">–</b><span>Mission clock (sim s)</span></div>
+  <div class="stat"><b id="since">–</b><span>Since START (s)</span></div>
+  <div class="stat"><b id="rtf">–</b><span>Real-time factor</span></div>
+  <div class="stat"><b id="phase">–</b><span>Mission state</span></div>
+  <div class="stat"><b id="sortieNo">–</b><span>Sortie</span></div>
+  <div class="grow"></div>
+  <button class="primary" id="btnStart" onclick="press('start')">Start mission</button>
+  <button class="danger" id="btnRecall" onclick="press('recall')">Recall</button>
+  <div id="msg" style="flex-basis:100%"></div>
+</header>
+
+<main>
+  <div class="stack">
+    <div class="card">
+      <h2>Live map <span class="hint">positions from each drone's telemetry · x east, y north</span>
+        <span class="grow"></span>
+        <button id="btnZoom" onclick="toggleZoom()">Show whole area</button></h2>
+      <canvas id="map"></canvas>
+      <div class="legend">
+        <span><i style="background:var(--ok)"></i>radio link up</span>
+        <span><i style="background:var(--bad)"></i>link down (within 1.5 × R_COMM)</span>
+        <span><i style="background:var(--search)"></i>search area</span>
+        <span><i style="background:var(--fence)"></i>geofence</span>
+        <span><i style="background:var(--apron)"></i>apron</span>
+        <span>● surveyor ◆ relay ■ GCS ✚ reported marker</span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Drones</h2>
+      <div class="scroll"><table>
+        <thead><tr><th>Name</th><th>Role</th><th>Slot</th><th>State</th><th>Alt m</th><th>Speed m/s</th>
+          <th>Sortie s</th><th>Battery</th><th></th></tr></thead>
+        <tbody id="drones"></tbody>
+      </table></div>
+    </div>
+  </div>
+
+  <div class="stack">
+    <div class="card">
+      <h2>Radio settings <span class="hint">every change is logged with its sim time</span></h2>
+      <div class="row"><label>Bit error rate</label>
+        <input type="range" id="berSlider" min="0" max="80" step="1">
+        <span class="cur" id="berCur">–</span></div>
+      <div class="row quick"><label></label>
+        <button onclick="setParam('ber',0)">0</button><button onclick="setParam('ber',1e-6)">1e-6</button>
+        <button onclick="setParam('ber',1e-5)">1e-5</button><button onclick="setParam('ber',1e-4)">1e-4</button>
+        <button onclick="setParam('ber',1e-3)">1e-3</button>
+        <input type="text" id="berTyped" placeholder="e.g. 2e-5">
+        <button onclick="setTyped('ber','berTyped')">Set</button></div>
+      <div class="row"><label>Extra packet loss</label>
+        <input type="range" id="lossSlider" min="0" max="1" step="0.01">
+        <span class="cur" id="lossCur">–</span></div>
+      <div class="row"><label>R_COMM (m)</label><span class="cur" id="rcommCur">–</span>
+        <input type="text" id="rcommTyped"><button onclick="setTyped('r_comm','rcommTyped')">Set</button></div>
+      <div class="row"><label>Data rate (bit/s)</label><span class="cur" id="rateCur">–</span>
+        <input type="text" id="rateTyped"><button onclick="setTyped('rate_bps','rateTyped')">Set</button></div>
+      <div class="row"><label>Hop latency (s)</label><span class="cur" id="latCur">–</span>
+        <input type="text" id="latTyped"><button onclick="setTyped('hop_latency_s','latTyped')">Set</button></div>
+      <div class="row"><label>Distance loss from</label><span class="cur" id="dlsCur">–</span>
+        <input type="text" id="dlsTyped" placeholder="x R_COMM"><button onclick="setTyped('dist_loss_start','dlsTyped')">Set</button></div>
+      <div class="row"><label>... loss p_edge at</label><span class="cur" id="dleCur">–</span>
+        <input type="text" id="dleTyped" placeholder="x R_COMM"><button onclick="setTyped('dist_loss_edge','dleTyped')">Set</button></div>
+      <div class="row"><label>p_edge</label><span class="cur" id="dlpCur">–</span>
+        <input type="text" id="dlpTyped" placeholder="0..1"><button onclick="setTyped('dist_loss_p_edge','dlpTyped')">Set</button></div>
+      <div class="row"><label>Delivered</label><span class="cur" id="deliv">–</span>
+        <span class="muted" id="delivNote"></span></div>
+    </div>
+    <div class="card">
+      <h2>Live message feed <span class="hint">reports, acknowledgements, commands, losses, joins, recall, end</span></h2>
+      <div class="scroll" style="max-height:260px"><table>
+        <thead><tr><th>Sim s</th><th>Message</th></tr></thead>
+        <tbody id="feed"></tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <h2>Reported markers (POIs) <span class="hint">as received by the GCS</span></h2>
+      <div class="scroll"><table>
+        <thead><tr><th>Id</th><th>Detected</th><th>At GCS</th><th>Latency s</th><th>Est. x, y</th><th>From</th><th>Images</th></tr></thead>
+        <tbody id="pois"></tbody>
+      </table></div>
+      <div class="muted" id="poiNote"></div>
+    </div>
+  </div>
+</main>
+
+<script>
+"use strict";
+let S = /*INITIAL_STATUS*/null;          // the server builds the current status in here
+let zoomAll = false;
+const $ = id => document.getElementById(id);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt = (v, d = 1) => (v === null || v === undefined) ? "–" : Number(v).toFixed(d);
+const fmtG = v => (v === null || v === undefined) ? "–" : (v === 0 ? "0" : Number(v).toPrecision(3).replace(/\.?0+e/, "e"));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+
+// BER slider: position 0 = BER 0; positions 1..80 = 1e-8 ... 1 on a log scale.
+const berFromPos = p => p <= 0 ? 0 : Math.pow(10, -8 + (p - 1) * 8 / 79);
+const posFromBer = b => b <= 0 ? 0 : Math.round(1 + (Math.log10(b) + 8) * 79 / 8);
+
+function say(text, ok) { const m = $("msg"); m.textContent = text; m.className = ok ? "ok" : "err"; }
+
+async function post(path, body) {
+  try {
+    const r = await fetch(path, {method: "POST", headers: {"Content-Type": "application/json"},
+                                 body: body === undefined ? "" : JSON.stringify(body)});
+    const j = await r.json();
+    say(j.ok ? j.message : "Refused: " + j.error, j.ok);
+    poll();
+  } catch (e) { say("Could not reach the mission program: " + e, false); }
+}
+function setParam(name, value) { post("/api/radio", {name, value}); }
+function killDrone(name) {
+  if (!confirm("KILL " + name + "? Its radio goes off and it fails (test only).")) return;
+  post("/api/kill", {drone: name});
+}
+function setTyped(name, id) {
+  const t = $(id).value.trim();
+  if (t === "") { say("Type a value first", false); return; }
+  post("/api/radio", {name, value: t});          // the server checks the number and range
+}
+function press(which) {
+  if (which === "recall" && !confirm("Recall every drone? The GCS floods RECALL through the radio.")) return;
+  post("/api/" + which);
+}
+function toggleZoom() { zoomAll = !zoomAll; $("btnZoom").textContent = zoomAll ? "Follow the drones" : "Show whole area"; draw(); }
+
+$("berSlider").addEventListener("input", e => { $("berCur").textContent = fmtG(berFromPos(+e.target.value)); });
+$("berSlider").addEventListener("change", e => setParam("ber", berFromPos(+e.target.value)));
+$("lossSlider").addEventListener("input", e => { $("lossCur").textContent = (+e.target.value).toFixed(2); });
+$("lossSlider").addEventListener("change", e => setParam("extra_loss", +e.target.value));
+
+// ---- drawing ----------------------------------------------------------------
+function draw() {
+  if (!S) return;
+  const cv = $("map"), dpr = window.devicePixelRatio || 1;
+  const W = cv.clientWidth, H = cv.clientHeight;
+  cv.width = W * dpr; cv.height = H * dpr;
+  const c = cv.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+  const A = S.area;
+  // What to fit in view: the whole geofence, or the drones + GCS + apron with a margin.
+  let bx;
+  if (zoomAll) bx = A.geofence.slice();
+  else {
+    const xs = [A.gcs[0], A.apron[0], A.apron[1]], ys = [A.gcs[1], A.apron[2], A.apron[3]];
+    S.drones.forEach(d => { if (d.x !== null) { xs.push(d.x); ys.push(d.y); } });
+    S.pois.forEach(p => { xs.push(p.x); ys.push(p.y); });
+    bx = [Math.min(...xs) - 40, Math.max(...xs) + 40, Math.min(...ys) - 40, Math.max(...ys) + 40];
+  }
+  const sc = Math.min(W / (bx[1] - bx[0]), H / (bx[3] - bx[2]));
+  const cx = (bx[0] + bx[1]) / 2, cy = (bx[2] + bx[3]) / 2;
+  const X = x => W / 2 + (x - cx) * sc, Y = y => H / 2 - (y - cy) * sc;
+  const rect = (r, col, dash) => { c.save(); c.strokeStyle = col; c.lineWidth = 1.5; c.setLineDash(dash || []);
+    c.strokeRect(X(r[0]), Y(r[3]), (r[1] - r[0]) * sc, (r[3] - r[2]) * sc); c.restore(); };
+  // Grid every 50 m (100 m when zoomed out).
+  const step = sc < 1 ? 100 : 50;
+  c.strokeStyle = css("--line"); c.lineWidth = 0.5; c.fillStyle = css("--muted"); c.font = "10px system-ui";
+  for (let x = Math.ceil(bx[0] / step) * step; x <= bx[1]; x += step) { c.beginPath(); c.moveTo(X(x), 0); c.lineTo(X(x), H); c.stroke(); c.fillText(x, X(x) + 2, H - 3); }
+  for (let y = Math.ceil(bx[2] / step) * step; y <= bx[3]; y += step) { c.beginPath(); c.moveTo(0, Y(y)); c.lineTo(W, Y(y)); c.stroke(); c.fillText(y, 2, Y(y) - 2); }
+  if (A.fence_polygon) {            // T7r2 (D48 c): the corridor geofence polygon
+    c.save(); c.strokeStyle = css("--fence"); c.lineWidth = 1.5; c.setLineDash([6, 4]); c.beginPath();
+    A.fence_polygon.forEach((p, i) => i ? c.lineTo(X(p[0]), Y(p[1])) : c.moveTo(X(p[0]), Y(p[1])));
+    c.closePath(); c.stroke(); c.restore();
+  } else rect(A.geofence, css("--fence"), [6, 4]);
+  rect(A.search, css("--search"));
+  rect(A.apron, css("--apron"), [3, 3]);
+  // Pads.
+  c.strokeStyle = css("--apron");
+  Object.values(A.pads).forEach(p => { c.strokeRect(X(p[0]) - 3, Y(p[1]) - 3, 6, 6); });
+  // Radio links: up = solid green, down = dashed red.
+  S.links.forEach(l => {
+    c.save(); c.strokeStyle = l.up ? css("--ok") : css("--bad"); c.lineWidth = l.up ? 2 : 1.2;
+    c.setLineDash(l.up ? [] : [5, 4]); c.beginPath(); c.moveTo(X(l.pa[0]), Y(l.pa[1])); c.lineTo(X(l.pb[0]), Y(l.pb[1])); c.stroke();
+    if (sc > 1) { c.fillStyle = css("--muted"); c.font = "10px system-ui";
+      c.fillText(Math.round(l.d) + " m", (X(l.pa[0]) + X(l.pb[0])) / 2 - 10, (Y(l.pa[1]) + Y(l.pb[1])) / 2 + 14); }
+    c.restore();
+  });
+  // GCS.
+  c.fillStyle = css("--gcs"); c.fillRect(X(A.gcs[0]) - 6, Y(A.gcs[1]) - 6, 12, 12);
+  c.font = "bold 11px system-ui"; c.fillText("GCS", X(A.gcs[0]) - 10, Y(A.gcs[1]) + 18);
+  // Reported markers.
+  c.strokeStyle = css("--poi"); c.lineWidth = 2.5;
+  S.pois.forEach(p => { const x = X(p.x), y = Y(p.y); c.beginPath(); c.moveTo(x - 6, y); c.lineTo(x + 6, y); c.moveTo(x, y - 6); c.lineTo(x, y + 6); c.stroke();
+    c.fillStyle = css("--poi"); c.font = "10px system-ui"; c.fillText("#" + p.id, x + 7, y + 10); });
+  // Drones.
+  S.drones.forEach(d => {
+    if (d.x === null) return;
+    const x = X(d.x), y = Y(d.y);
+    c.fillStyle = d.role === "relay" ? css("--relay") : css("--surveyor");
+    c.beginPath();
+    if (d.role === "relay") { c.moveTo(x, y - 8); c.lineTo(x + 8, y); c.lineTo(x, y + 8); c.lineTo(x - 8, y); c.closePath(); }
+    else c.arc(x, y, 7, 0, 2 * Math.PI);
+    c.fill();
+    c.fillStyle = css("--ink"); c.font = "11px system-ui";
+    c.fillText(d.name.replace(/^.*_/, "#") + " " + d.state + " · " + fmt(d.z, 0) + " m", x - 20, y - 12);
+  });
+}
+
+function render() {
+  if (!S) return;
+  $("team").textContent = S.team ? "· " + S.team : "";
+  $("clock").textContent = fmt(S.sim_time, 1);
+  $("since").textContent = fmt(S.since_start_s, 1);
+  $("rtf").textContent = S.rtf === null ? "–" : S.rtf.toFixed(2) + "×";
+  $("phase").textContent = S.mission_state;
+  $("btnStart").disabled = !S.can_start;
+  $("btnStart").title = S.wait_for_start ? "" : "This run starts by itself (panel.wait_for_start is false)";
+  $("btnRecall").disabled = !S.can_recall;
+  // Drone table. T7r2: the kill switch (test harness: radio off + motors off, logged).
+  $("drones").innerHTML = S.drones.map(d => `<tr><td>${esc(d.name)}</td><td>${esc(d.role)}</td><td>${esc(d.slot)}</td>
+    <td><span class="tag">${esc(d.state)}</span></td><td>${fmt(d.z, 1)}</td><td>${fmt(d.speed, 1)}</td>
+    <td>${d.sortie_s === null ? "–" : fmt(d.sortie_s, 0)}</td><td class="muted">${d.battery_pct === null ? "–" : fmt(d.battery_pct, 0) + "%"}</td>
+    <td><button class="danger" ${d.killed ? "disabled" : ""} onclick="killDrone('${esc(d.name)}')">${d.killed ? "Killed" : "Kill"}</button></td></tr>`).join("");
+  // Live message feed (newest first).
+  $("feed").innerHTML = (S.feed || []).slice().reverse().map(f =>
+    `<tr><td>${fmt(f.t, 1)}</td><td>${esc(f.text)}</td></tr>`).join("");
+  $("sortieNo").textContent = S.sortie === null || S.sortie === undefined ? "–" : S.sortie;
+  // Radio.
+  const P = S.radio.params;
+  $("berCur").textContent = fmtG(P.ber);
+  if (document.activeElement !== $("berSlider")) $("berSlider").value = posFromBer(P.ber);
+  $("lossCur").textContent = P.extra_loss.toFixed(2);
+  if (document.activeElement !== $("lossSlider")) $("lossSlider").value = P.extra_loss;
+  $("rcommCur").textContent = fmtG(P.r_comm);
+  $("rateCur").textContent = fmtG(P.rate_bps);
+  $("latCur").textContent = fmtG(P.hop_latency_s);
+  $("dlsCur").textContent = fmtG(P.dist_loss_start);
+  $("dleCur").textContent = fmtG(P.dist_loss_edge);
+  $("dlpCur").textContent = fmtG(P.dist_loss_p_edge);
+  const D = S.radio.delivery;
+  $("deliv").textContent = D && D.delivered_share !== null ? (100 * D.delivered_share).toFixed(1) + "%" : "–";
+  $("delivNote").textContent = D ? `of ${D.fragments} fragments in the last ${D.window_s} sim s` : "";
+  // POIs (newest first).
+  const pois = S.pois.slice().reverse();
+  $("pois").innerHTML = pois.map(p => `<tr><td>${p.id}</td><td>${fmt(p.detect_t, 1)}</td><td>${fmt(p.receive_t, 1)}</td>
+    <td>${fmt(p.latency_s, 2)}</td><td>${fmt(p.x, 1)}, ${fmt(p.y, 1)}</td><td>${esc(String(p.drone).replace(/^.*_/, "#"))}</td>
+    <td>${(p.image_urls || [p.image_url]).map(u => `<a href="${esc(u)}" target="_blank"><img class="poi" src="${esc(u)}" alt="report ${p.id}"></a>`).join(" ")}</td></tr>`).join("");
+  $("poiNote").textContent = S.pois.length ? `${S.pois.length} report(s). Times are the common mission clock (sim s).` : "No reports yet.";
+  draw();
+}
+
+async function poll() {
+  try {
+    const r = await fetch("/api/status", {cache: "no-store"});
+    S = await r.json();
+    render();
+  } catch (e) { $("phase").textContent = "no connection"; }
+}
+
+render();
+setInterval(poll, (S && S.poll_ms) || 1000);
+window.addEventListener("resize", draw);
+</script>
+</body>
+</html>

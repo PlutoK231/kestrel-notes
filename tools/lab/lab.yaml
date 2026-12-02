@@ -1,0 +1,6 @@
+# lab.yaml - the recall lab's fixed settings (T6j). The headless rounds do not change these.
+lanes: 12                # CPU-only lanes per round (measured, T6j report: most runs per hour that still fit the watchdog)
+expected_min: 150        # wall minutes of one lab run with 12 lanes (RTF about 0.09-0.12, ~850 sim s)
+max_min: 180             # watchdog per run: past this the run is a TIMEOUT (= freeze or far too slow)
+max_rounds: 10           # T6j: stop after 10 rounds
+batch: recall-lab        # results branch batch/recall-lab

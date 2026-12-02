@@ -1,0 +1,19 @@
+$ python3 -m analysis.t7r2_kit_check runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z uavsim/uavsim_runs/mpstme_skyquest_20261128T113024Z
+(exit 1)
+kit - ours = +0.04 s (fit rms 0.01 m); rows without a kit position: 0
+  [kit positions] separation     FAIL  {"airborne_min_m": 17.34, "at": 683.9863, "pair": ["lab_iris_gimbal_nocam_4", "lab_iris_gimbal_nocam_22"], "parked_min_m": 1.98, "parked_pair": ["lab_iris_gimbal_nocam_1", "lab_iris_gimbal_nocam_9"]}
+  [kit positions] geofence       FAIL  {"outside": [["lab_iris_gimbal_nocam_18", 766.0, "outside geofence: (-262.6, 93.4) is 1.7 m outside the corridor/forest polygon"], ["lab_iris_gimbal_nocam_18", 767.0, "outside geofence: (-258.7, 95.0) is 0.8 m outside th
+  [kit positions] speed_cmd      PASS  {"max_commanded_mps": 10.0, "at": ["lab_iris_gimbal_nocam_16", 1082.0, "riding_out"], "max_flown_mps_our_telemetry": 11.977, "flown_at": ["lab_iris_gimbal_nocam_7", 990.0, "sweeping"], "flown_flag": false}
+  [kit positions] hops           FAIL  {"max_hop_no_failure_m": 60.33, "max_hop_with_failure_m": 116.81, "where": {"no_failure": [665.0, 4], "with_failure": [613.0, 3]}, "limits_m": [85.0, 95.0]}
+  [kit positions] pads           FAIL  {"clashes": [["lab_iris_gimbal_nocam_12", "landing", "lab_iris_gimbal_nocam_10", "landing", 639.4, 18.0], ["lab_iris_gimbal_nocam_12", "take-off", "lab_iris_gimbal_nocam_11", "landing", 950.2, 19.0], ["lab_iris_gimbal_no
+  [kit positions] landed         FAIL  {"off_pad": [], "not_home_pad": [["lab_iris_gimbal_nocam_10", [-356.0, -9.0]], ["lab_iris_gimbal_nocam_12", [-356.0, 9.0]], ["lab_iris_gimbal_nocam_4", [-356.0, -15.0]], ["lab_iris_gimbal_nocam_6", [-356.0, 15.0]], ["lab
+  [kit positions] battery        FAIL  {"longest_sortie_s": 1156.0, "cap_s": 1080.0, "too_long": [["lab_iris_gimbal_nocam_10", 1045.1, "never landed"], ["lab_iris_gimbal_nocam_12", 939.2, "never landed"], ["lab_iris_gimbal_nocam_4", 1187.0, "never landed"], [
+  [kit positions] connectivity   FAIL  {"share": {"lab_iris_gimbal_nocam_0": 1.0, "lab_iris_gimbal_nocam_1": 0.99501, "lab_iris_gimbal_nocam_10": 1.0, "lab_iris_gimbal_nocam_11": 0.99497, "lab_iris_gimbal_nocam_12": 1.0, "lab_iris_gimbal_nocam_13": 0.9946, "l
+  [kit positions] sweep_window   PASS  {"sweeps": [[531.2, null, 1]], "need": [1800, 1906.1]}
+  [kit positions] ended          FAIL  {"end": "SAFETY BREACH: [('separation', 'lab_iris_gimbal_nocam_4', 'lab_iris_gimbal_nocam_22', 19.99, 681.79), ('separation', 'lab_iris_gimbal_nocam_6', 'lab_iris_gimbal_nocam_18', 19.87, 751.29), ('geofence', 'lab_iris_
+  [kit positions] team_log       PASS  {"records": {"mission": 2, "comms": 66, "state": 326, "command": 19567}, "problems": []}
+  [kit 10 Hz]     separation_10hz FAIL  {"airborne_min_m": 17.21, "at_common_s": 684.48, "pair": ["lab_iris_gimbal_nocam_22", "lab_iris_gimbal_nocam_4"], "r_safe_m": 20.0, "program_end_common_s": 1484.99, "after_program_end": {"airborne_min_m": 5.2, "at_common
+  [kit 10 Hz]     landed_kit     PASS  {"landings": 13, "off_pad_over_1m": []}
+  [kit 10 Hz]     speed_kit      PASS  {"peak_h_0p1s_mps": 12.566, "drone": "lab_iris_gimbal_nocam_3", "at_kit_s": 724.48, "peak_3d_0p1s_mps": 12.712, "peak_h_1s_mps": 11.981, "flag_above_mps": 12.0, "flagged": true}
+RESULT: FAIL separation, geofence, hops, pads, landed, battery, connectivity, ended, separation_10hz
+[INFO] [1795882286.324934193] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261128T113024Z/bag/bag_0.db3' for READ_ONLY.

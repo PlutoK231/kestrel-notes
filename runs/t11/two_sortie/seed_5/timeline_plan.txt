@@ -1,0 +1,26 @@
+Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 103.2 s.
+Sortie 1: first take-off 109, line sweeping from 760, sweep ends 79.
+Sortie 2: first take-off 1112, line sweeping from 1760 (target 1790), sweep may last until 1202 (needed 2006).
+drone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*
+ardupilot_iris_gimbal_18  relay 0          109     195    1039     930    1112    1196     2162    1050
+ardupilot_iris_gimbal_3   relay 1          109     199    1017     908    1112    1200     2140    1028
+ardupilot_iris_gimbal_12  relay 2          154     243     978     824    1157    1250     2101     944
+ardupilot_iris_gimbal_16  relay 3          154     248     939     785    1202    1296     2062     861
+ardupilot_iris_gimbal_6   relay 4          199     292     901     702    1247    1344     2024     777
+ardupilot_iris_gimbal_10  relay 5          199     296     862     663    1292    1391     1985     693
+ardupilot_iris_gimbal_0   surveyor 0       244     340     823     579    1337    1436     1946     609
+ardupilot_iris_gimbal_4   surveyor 1       244     352     787     543    1337    1442     1910     574
+ardupilot_iris_gimbal_13  surveyor 2       289     406     752     463    1382    1499     1875     494
+ardupilot_iris_gimbal_17  surveyor 3       289     413     717     428    1382    1505     1840     458
+ardupilot_iris_gimbal_7   surveyor 4       334     468     681     347    1427    1559     1804     377
+ardupilot_iris_gimbal_11  surveyor 5       334     475     645     311    1427    1570     1768     341
+ardupilot_iris_gimbal_1   surveyor 6       379     530     610     231    1472    1622     1733     261
+ardupilot_iris_gimbal_5   surveyor 7       379     536     574     195    1472    1633     1697     226
+ardupilot_iris_gimbal_14  surveyor 8       424     595     539     115    1517    1685     1662     145
+ardupilot_iris_gimbal_8   surveyor 9       469     648     503      34    1517    1693     1626     109
+ardupilot_iris_gimbal_15  surveyor 10      514     703     467     -47    1562    1750     1590      28
+ardupilot_iris_gimbal_9   surveyor 11      559     756     432    -127    1562    1756     1555      -7
+ardupilot_iris_gimbal_2   spare         parked on its pad (column 3/4) unless a relay is lost
+(* sortie 2 at its battery limit; it ends earlier when all markers are reported)
+PROBLEM: sortie 2 can sweep only until 1202 s, but must sweep until 2006 s (last marker 1800 s + one cycle 206 s) within 1080 s of battery
+PROBLEM: sortie 1 has no time to sweep (sweep end -30 s after take-off, line formed at 651 s)

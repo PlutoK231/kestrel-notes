@@ -1,0 +1,54 @@
+[INFO] [1796046119.275935612] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261130T132543Z/bag/bag_0.db3' for READ_ONLY.
+{
+ "limit_mps": 10.0,
+ "kit_pose_log": {
+  "lab_iris_gimbal_nocam_0": {
+   "samples": 4921,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 8.441,
+     "at_sim_s": 191.74
+    },
+    "3d": {
+     "max_mps": 10.924,
+     "at_sim_s": 191.64
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.156,
+     "at_sim_s": 192.17
+    },
+    "3d": {
+     "max_mps": 10.627,
+     "at_sim_s": 192.06
+    }
+   }
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "samples": 4921,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 8.446,
+     "at_sim_s": 463.71
+    },
+    "3d": {
+     "max_mps": 10.934,
+     "at_sim_s": 463.71
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.2,
+     "at_sim_s": 464.13
+    },
+    "3d": {
+     "max_mps": 10.698,
+     "at_sim_s": 464.13
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 10.934,
+ "within_limit": false
+}

@@ -1,0 +1,1 @@
+stopped by hand: the schedule file's drone names (ardupilot_iris_gimbal_N, dry-run fleet) are not the simulator's (lab_iris_gimbal_nocam_N); fixed in T9-98, re-run as t9-shakedown-3

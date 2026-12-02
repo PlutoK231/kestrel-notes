@@ -1,0 +1,11 @@
+# queue_t6h_check.yaml - task T6h: ONE full-size simulator run (seed 12) with the trickle
+# recall (D32 as corrected by D33 and D34: no pad rule, home along the line and the relay
+# chain, the next GO HOME only once the previous drone is 40 m clear, right of way by
+# departure order). The night queue (queue.yaml, seeds 21-25) is started only if this run
+# passes every hard limit in every phase, from the kit log.
+#   tools/batch/start_queue.sh --queue tools/batch/queue_t6h_check.yaml
+# Round 2 (D33) used batch "2026-11-10-t6h-check" (TIMEOUT: deadlock); this is round 3 (D34),
+# a new batch name so the runner does not skip it as already finished.
+batch: "2026-11-11-t6h-check"
+runs:
+  - {label: full_s12, scenario: mission/scenarios/t6b_full.yaml, seed: 12, overrides: {}, expected_min: 100, max_min: 150}

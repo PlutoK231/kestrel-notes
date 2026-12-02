@@ -1,0 +1,41 @@
+# T6j RECALL LAB scenario (D35; a test profile, NOT for the organisers): the T6b full-size
+# scenario with the camera-free lab drone (lab_iris_gimbal_nocam = the shipped Iris and gimbal,
+# camera sensor removed), so many runs can share the CPU. Fly it with
+# python3 -m mission.run --profile recall_lab --no-cameras. Full missions keep t6b_full.yaml.
+# We never edit the kit's scenarios; our runs use copies in mission/scenarios/.
+# Changes from the kit's original: the name, headless Gazebo (no window on the cloud node)
+# and the 'subprocess' supervisor (no tmux / MAVProxy). World, targets (10 markers) and
+# spawn spacing are unchanged; the fleet count is the planner's 12.
+
+name: recall_lab
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 12
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

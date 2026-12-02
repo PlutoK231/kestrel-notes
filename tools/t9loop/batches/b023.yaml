@@ -1,0 +1,27 @@
+name: b023
+note: 'FIRST DRY RUNS OF THE HAND-DESIGNED SCHEDULE (owner 30 Nov: make the whole plan yourself). Plan d56 (runs/swap_plans/design/d56.json,
+  28 handovers, passes full_check and the independent rebuild): every lane relieved twice, relays 1 and 2 twice, relays 3 and 0 three
+  times, relay handovers >= 60 s apart, a clean end (every tired drone home before the mission end, T9-164), D64 timings (5 m/s climbs,
+  90 s swap), column_ops, spare waits back / second lock-on point where planned (T9-166/168). b020 seeds 1-12 for a direct comparison
+  (b020 on rev2_ne: 0 of 12, 8 landed everyone, battery failed in all 12). Questions: battery check (the T9-164 fix), landing everyone,
+  separation, how far the runs follow the designed timetable (timing feedback).'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+runs:
+- {label: s1, seed: 1}
+- {label: s2, seed: 2}
+- {label: s3, seed: 3}
+- {label: s4, seed: 4}
+- {label: s5, seed: 5}
+- {label: s6, seed: 6}
+- {label: s7, seed: 7}
+- {label: s8, seed: 8}
+- {label: s9, seed: 9}
+- {label: s10, seed: 10}
+- {label: s11, seed: 11}
+- {label: s12, seed: 12}

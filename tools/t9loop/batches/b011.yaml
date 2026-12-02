@@ -1,0 +1,32 @@
+# b011 - b010 again (same plan rev2_ne ok_11_47_2, V +-120 m, gap 47 s) on the code with the two
+# plain-bug fixes from round 04:54 IST 29 Nov:
+#   T9-121: a lander / climber no longer waits for a drone its own move never brings closer
+#           (b010: 6 of 10 runs gridlocked at the end - drones 13 and 7 hovering over pads 24.7 m
+#           apart, each waiting for the other, limit R_SAFE + 1 m buffer + 4 m = 25 m).
+#   T9-122: a spare recalled while riding out rides home to the corridor exit and waits there
+#           (b010 s3-s6: spare 14 hovered out of radio range; the landing trickle stalled).
+# D57: plain seeds only, buffer 1.0 m, runs fly on past breaches. 12 seeds (b010's 10 + 2 new),
+# 12 at once (search rev2_ng uses 8 cores). max_min 90: a full run is ~40-45 min wall; a run
+# still going after 90 min is stuck, and the timeout lets t9_check run on it.
+name: b011
+note: "b010 rerun on T9-121 + T9-122 (plan rev2_ne ok_11_47_2, V +-120, gap 47); D57 plain seeds; buffer 1.0 m"
+procs: 12
+speedup: 1.0
+max_min: 90
+set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: s11, seed: 11}
+  - {label: s12, seed: 12}

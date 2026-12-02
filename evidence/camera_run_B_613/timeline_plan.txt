@@ -1,0 +1,24 @@
+PLAN: TWO SORTIES (both fit)
+Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 98.3 s.
+Sortie 1: first take-off 15, line sweeping from 324, sweep ends 503.
+Sortie 2: first take-off 1434, line sweeping from 1741 (target 1751), sweep may last until 1922 (needed 1901).
+drone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*
+lab_iris_gimbal_nocam_5   relay 0           15      81    1065    1050    1434    1500     2484    1050
+lab_iris_gimbal_nocam_6   relay 1           15      84    1038    1022    1450    1520     2456    1006
+lab_iris_gimbal_nocam_3   relay 2           32     101    1010     978    1467    1538     2429     962
+lab_iris_gimbal_nocam_4   relay 3           32     104     983     951    1483    1557     2401     918
+lab_iris_gimbal_nocam_0   relay 4           48     121     956     907    1500    1576     2374     874
+lab_iris_gimbal_nocam_2   relay 5           48     124     928     880    1517    1592     2346     830
+iris_gimbal_4k_7          surveyor 0        65     143     904     839    1517    1592     2322     806
+iris_gimbal_4k_10         surveyor 1        65     148     880     815    1533    1617     2298     765
+iris_gimbal_4k_3          surveyor 2        82     171     856     774    1533    1622     2274     741
+iris_gimbal_4k_6          surveyor 3        82     176     832     750    1550    1644     2250     700
+iris_gimbal_4k_0          surveyor 4        98     200     808     710    1550    1652     2226     676
+iris_gimbal_4k_2          surveyor 5        98     204     784     686    1566    1674     2202     636
+iris_gimbal_4k_8          surveyor 6       115     230     760     645    1566    1681     2178     612
+iris_gimbal_4k_4          surveyor 7       132     252     736     604    1583    1703     2154     571
+iris_gimbal_4k_9          surveyor 8       148     275     712     564    1583    1708     2130     547
+iris_gimbal_4k_5          surveyor 9       165     298     688     523    1600    1732     2106     507
+iris_gimbal_4k_1          surveyor 10      181     320     664     483    1600    1737     2082     483
+lab_iris_gimbal_nocam_1   spare         parked on its pad (column 3/4) unless a relay is lost
+(* sortie 2 at its battery limit; it ends earlier when all markers are reported)

@@ -1,0 +1,51 @@
+name: b004
+procs: 16
+speedup: 1.0
+max_min: 120
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8
+- label: s9
+  seed: 9
+- label: s10
+  seed: 10
+- label: kill_relay_mid
+  seed: 11
+  kill:
+  - relay:1@middle:3
+- label: kill_relay_turn
+  seed: 12
+  kill:
+  - relay:2@turn:4
+- label: kill_spare_transit
+  seed: 13
+  kill:
+  - ardupilot_iris_gimbal_20@230
+- label: kill_mid_handover
+  seed: 14
+  kill:
+  - ardupilot_iris_gimbal_8@516
+- label: loss10
+  seed: 15
+  radio:
+  - 0:extra_loss:0.1
+- label: ber1e-4
+  seed: 16
+  radio:
+  - 0:ber:1e-4

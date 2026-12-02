@@ -1,0 +1,53 @@
+{
+ "limit_mps": 10.0,
+ "kit_pose_log": {
+  "lab_iris_gimbal_nocam_0": {
+   "samples": 3644,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 2.767,
+     "at_sim_s": 100.07
+    },
+    "3d": {
+     "max_mps": 6.405,
+     "at_sim_s": 100.28
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 2.533,
+     "at_sim_s": 100.49
+    },
+    "3d": {
+     "max_mps": 6.282,
+     "at_sim_s": 98.47
+    }
+   }
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "samples": 3644,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 2.168,
+     "at_sim_s": 294.38
+    },
+    "3d": {
+     "max_mps": 6.317,
+     "at_sim_s": 294.48
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 1.953,
+     "at_sim_s": 294.89
+    },
+    "3d": {
+     "max_mps": 6.254,
+     "at_sim_s": 294.68
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 6.405,
+ "within_limit": true
+}

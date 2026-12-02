@@ -1,0 +1,151 @@
+name: d09
+spares: 11
+margin: 4
+set:
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.land_options=12
+- swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]
+note: 'Lanes far-to-near one pass (52 s) apart: round 1 from 590 s, round 2 from 1263 s (no spare ever passes over another one waiting). Relay
+  3 (the only relay whose spare works in the west zone, where every lane spare swings before its ride) gets three reliefs in the quiet spots at
+  its own phase: 461, 1203, 1733 s. Relays 1, 0, 2 go 8 s before a lane beat. swaps.land_options=6: two drones are never side by side on the two
+  home tracks (21 m).'
+rows:
+- - R3
+  - 461
+  - null
+  - 3
+  - null
+- - R1
+  - 582
+  - null
+  - 12
+  - null
+- - S8
+  - 590
+  - null
+  - null
+  - null
+- - S7
+  - 632
+  - null
+  - null
+  - null
+- - S6
+  - 674
+  - null
+  - null
+  - - -362.0
+    - 15.0
+- - R0
+  - 730
+  - 18
+  - 15
+  - null
+- - S5
+  - 716
+  - null
+  - null
+  - - -374.0
+    - -15.0
+- - S4
+  - 758
+  - null
+  - null
+  - - -362.0
+    - -15.0
+- - S3
+  - 800
+  - null
+  - null
+  - null
+- - S2
+  - 900
+  - null
+  - null
+  - null
+- - S1
+  - 952
+  - null
+  - null
+  - null
+- - R2
+  - 940
+  - null
+  - 30
+  - null
+- - S0
+  - 984
+  - null
+  - 4
+  - null
+- - R3
+  - 1203
+  - null
+  - 3
+  - null
+- - S8
+  - 1263
+  - null
+  - 2
+  - null
+- - S7
+  - 1305
+  - null
+  - null
+  - null
+- - S6
+  - 1347
+  - null
+  - null
+  - null
+- - S5
+  - 1389
+  - null
+  - null
+  - null
+- - S4
+  - 1431
+  - null
+  - null
+  - null
+- - R1
+  - 1465
+  - null
+  - 12
+  - null
+- - S3
+  - 1473
+  - null
+  - null
+  - null
+- - R0
+  - 1565
+  - null
+  - 15
+  - null
+- - S2
+  - 1573
+  - null
+  - null
+  - null
+- - R2
+  - 1600
+  - null
+  - 20
+  - null
+- - S1
+  - 1625
+  - null
+  - null
+  - null
+- - S0
+  - 1677
+  - null
+  - null
+  - null
+- - R3
+  - 1733
+  - null
+  - 3
+  - null

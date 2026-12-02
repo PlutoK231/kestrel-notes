@@ -1,0 +1,23 @@
+name: e006
+note: 'e005 fix (a drone relieved by a finished swap never gets a first-wave GO HOME).
+  T9 Review 8 / D63 end-of-mission shakedown: b016''s plan and seeds 1-4, the mission
+  end moved to ~906 s (mission.last_marker_s=800) so the D63 end (spare back / finish,
+  first wave, T7r2 trickle) is flown in half the time. Not a pass candidate (a short
+  mission).'
+procs: 4
+speedup: 1.0
+max_min: 60
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- mission.last_marker_s=800
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4

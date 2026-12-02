@@ -1,0 +1,3102 @@
+[
+ {
+  "case": "T12two_042cd7be_14_s1",
+  "seed": 1,
+  "batch": "T12two_042cd7be_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 551,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 4106.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_042cd7be_14_s5",
+  "seed": 5,
+  "batch": "T12two_042cd7be_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2420,
+    "detail": "_6-_0 5.09 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1926,
+    "detail": "did not end"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_042cd7be_14_s6",
+  "seed": 6,
+  "batch": "T12two_042cd7be_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s1",
+  "seed": 1,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 505,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4073.9 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s2",
+  "seed": 2,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 501,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4073.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s3",
+  "seed": 3,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 502,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4073.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s4",
+  "seed": 4,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 504,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4074.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s5",
+  "seed": 5,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 503,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4075.9 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s6",
+  "seed": 6,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 506,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4075.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s7",
+  "seed": 7,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 504,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4076.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_0664fe23_14_s8",
+  "seed": 8,
+  "batch": "T12two_0664fe23_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 501,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "14 over, longest 4075.9 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s1",
+  "seed": 1,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 161,
+    "detail": "_6-_0 19.62 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s2",
+  "seed": 2,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 162,
+    "detail": "_6-_0 19.88 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s3",
+  "seed": 3,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 161,
+    "detail": "_6-_0 19.73 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s4",
+  "seed": 4,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 164,
+    "detail": "10-_4 19.66 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s5",
+  "seed": 5,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 163,
+    "detail": "10-_4 19.83 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s6",
+  "seed": 6,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 165,
+    "detail": "10-_4 19.91 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s7",
+  "seed": 7,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 164,
+    "detail": "_6-_0 19.74 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_2038b709_a1_s8",
+  "seed": 8,
+  "batch": "T12two_2038b709_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 161,
+    "detail": "_6-_0 19.88 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_25adf3c2_50m_s2",
+  "seed": 2,
+  "batch": "T12two_25adf3c2_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2307,
+    "detail": "_4-13 19.97 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1942,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[90.8, 443.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 1108.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_25adf3c2_50m_s3",
+  "seed": 3,
+  "batch": "T12two_25adf3c2_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 857,
+    "detail": "10-_0 19.99 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 613,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_25adf3c2_50m_s6",
+  "seed": 6,
+  "batch": "T12two_25adf3c2_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 796,
+    "detail": "_9-_3 20.0 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 614,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_25adf3c2_50m_s7",
+  "seed": 7,
+  "batch": "T12two_25adf3c2_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2400,
+    "detail": "12-16 19.95 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1941,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[104.1, 443.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 1108.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_25adf3c2_50m_s8",
+  "seed": 8,
+  "batch": "T12two_25adf3c2_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 937,
+    "detail": "17-_7 19.73 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_46b9f5eb_14_s6",
+  "seed": 6,
+  "batch": "T12two_46b9f5eb_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 1019,
+    "detail": "16-10 5.49 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 503,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s1",
+  "seed": 1,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s3",
+    "t": 3740,
+    "detail": "16-10 5.4 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s3",
+    "t": 3094,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.2, 0.3]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 1094.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s2",
+  "seed": 2,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s3",
+    "t": 2684,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 1091.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s3",
+  "seed": 3,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3902,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.2, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1100.3 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s4",
+  "seed": 4,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3907,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.2, 0.2]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1093.8 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s5",
+  "seed": 5,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "1 over, longest 1090.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s6",
+  "seed": 6,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "1 over, longest 1096.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s7",
+  "seed": 7,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "form s4",
+    "t": 4075,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.1, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1098.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_52333ae3_14_s8",
+  "seed": 8,
+  "batch": "T12two_52333ae3_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "1 over, longest 1088.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s1",
+  "seed": 1,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 839,
+    "detail": "_8-15 19.99 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 613,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s2",
+  "seed": 2,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 1004,
+    "detail": "_4-13 19.95 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s3",
+  "seed": 3,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2331,
+    "detail": "_4-13 20.0 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1945,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[63.8, 443.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "1 over, longest 1096.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s4",
+  "seed": 4,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 836,
+    "detail": "_8-15 19.93 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s5",
+  "seed": 5,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2336,
+    "detail": "_4-13 19.97 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1947,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[48.4, 443.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "1 over, longest 1083.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s6",
+  "seed": 6,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 612,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 4106.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s7",
+  "seed": 7,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 909,
+    "detail": "_6-10 19.99 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 612,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_5f5dff24_50m_s8",
+  "seed": 8,
+  "batch": "T12two_5f5dff24_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "9 over, longest 4106.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_76cbbe0e_50m_s1",
+  "seed": 1,
+  "batch": "T12two_76cbbe0e_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 775,
+    "detail": "15-_9 19.98 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 553,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s1",
+  "seed": 1,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "launch s2",
+    "t": 1629,
+    "detail": "17"
+   },
+   {
+    "what": "lost",
+    "phase": "land s1",
+    "t": 902,
+    "detail": "_7 landing"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s3",
+  "seed": 3,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 550,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 4037.2 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s5",
+  "seed": 5,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "launch s2",
+    "t": 1628,
+    "detail": "17"
+   },
+   {
+    "what": "lost",
+    "phase": "launch s2",
+    "t": 1638,
+    "detail": "17 outbound"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s6",
+  "seed": 6,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 550,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 4107.9 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s7",
+  "seed": 7,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "launch s2",
+    "t": 1629,
+    "detail": "17"
+   },
+   {
+    "what": "lost",
+    "phase": "launch s2",
+    "t": 1640,
+    "detail": "17 outbound"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7b0762d5_14_s8",
+  "seed": 8,
+  "batch": "T12two_7b0762d5_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s1",
+  "seed": 1,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s2",
+  "seed": 2,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.2]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "6 over, longest 1269.0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "start s1",
+    "t": 222,
+    "detail": "17"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s3",
+  "seed": 3,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1941,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.3]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "10 over, longest 2661.7 s"
+   },
+   {
+    "what": "radio",
+    "phase": "launch s2",
+    "t": 1705,
+    "detail": "_7"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s4",
+  "seed": 4,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.1, 0.5]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "7 over, longest 1283.9 s"
+   },
+   {
+    "what": "radio",
+    "phase": "launch s2",
+    "t": 1703,
+    "detail": "_7"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s5",
+  "seed": 5,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s6",
+  "seed": 6,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.1, 0.2]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "7 over, longest 1290.8 s"
+   },
+   {
+    "what": "radio",
+    "phase": "form s2",
+    "t": 1784,
+    "detail": "14"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s7",
+  "seed": 7,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_7bb9fa0a_14_s8",
+  "seed": 8,
+  "batch": "T12two_7bb9fa0a_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2577,
+    "detail": "12-16 19.83 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1942,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.1]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 1282.8 s"
+   },
+   {
+    "what": "radio",
+    "phase": "form s2",
+    "t": 1850,
+    "detail": "_3"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s1",
+  "seed": 1,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "8 over, longest 4088.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s2",
+  "seed": 2,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 613,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 4086.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s4",
+  "seed": 4,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 612,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 4079.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s5",
+  "seed": 5,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "form s1",
+    "t": 296,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s6",
+  "seed": 6,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 611,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 4080.3 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s7",
+  "seed": 7,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2602,
+    "detail": "12-16 20.0 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1965,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.2]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "5 over, longest 1320.3 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_809e8e56_50m_s8",
+  "seed": 8,
+  "batch": "T12two_809e8e56_50m",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 612,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "8 over, longest 4086.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s1",
+  "seed": 1,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3978,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.3, 0.6]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1128.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s2",
+  "seed": 2,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s3",
+    "t": 3165,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.4, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "4 over, longest 1412.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s3",
+  "seed": 3,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3970,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.2, 0.5]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1121.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s4",
+  "seed": 4,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3996,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.5]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "4 over, longest 1136.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s5",
+  "seed": 5,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3979,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.1, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "4 over, longest 1126.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s6",
+  "seed": 6,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3975,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1124.5 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s7",
+  "seed": 7,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3993,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.9]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "4 over, longest 1137.3 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_97fe1087_14_s8",
+  "seed": 8,
+  "batch": "T12two_97fe1087_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s4",
+    "t": 3980,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "[-0.0, 0.4]"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "3 over, longest 1131.2 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s1",
+  "seed": 1,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 191,
+    "detail": "_1-12 19.99 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s2",
+  "seed": 2,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s3",
+  "seed": 3,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 191,
+    "detail": "_1-12 19.77 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s4",
+  "seed": 4,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 190,
+    "detail": "_1-12 19.92 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s5",
+  "seed": 5,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 190,
+    "detail": "_1-12 19.78 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s6",
+  "seed": 6,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 515,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "16 over, longest 4079.7 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s7",
+  "seed": 7,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "form s1",
+    "t": 222,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_a20e699c_w30_s8",
+  "seed": 8,
+  "batch": "T12two_a20e699c_w30",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s1",
+  "seed": 1,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 741,
+    "detail": "_9-_3 19.4 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 620,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "start s1",
+    "t": 257,
+    "detail": "11"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s2",
+  "seed": 2,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 746,
+    "detail": "_9-_3 19.96 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 624,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s3",
+  "seed": 3,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 752,
+    "detail": "_9-_3 19.96 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 628,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "start s1",
+    "t": 259,
+    "detail": "11"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s4",
+  "seed": 4,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 752,
+    "detail": "15-_9 18.33 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 626,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s5",
+  "seed": 5,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 746,
+    "detail": "_9-_3 19.98 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 623,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s7",
+  "seed": 7,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 769,
+    "detail": "11-_1 19.99 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 623,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_c2699636_14_s8",
+  "seed": 8,
+  "batch": "T12two_c2699636_14",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s1",
+    "t": 749,
+    "detail": "15-_9 19.83 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 625,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   },
+   {
+    "what": "radio",
+    "phase": "start s1",
+    "t": 294,
+    "detail": "_5"
+   }
+  ]
+ },
+ {
+  "case": "T12two_d0f09b42_14_s2",
+  "seed": 2,
+  "batch": "T12two_d0f09b42_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_d0f09b42_14_s4",
+  "seed": 4,
+  "batch": "T12two_d0f09b42_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 550,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 4108.1 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_d0f09b42_14_s6",
+  "seed": 6,
+  "batch": "T12two_d0f09b42_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "launch s2",
+    "t": 1472,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_d0f09b42_14_s8",
+  "seed": 8,
+  "batch": "T12two_d0f09b42_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "land s2",
+    "t": 2429,
+    "detail": "_6-_0 5.44 m"
+   },
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1933,
+    "detail": "did not end"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s1",
+  "seed": 1,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 558,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4074.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s2",
+  "seed": 2,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 556,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4071.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s3",
+  "seed": 3,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 553,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4073.4 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s4",
+  "seed": 4,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 555,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4074.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s5",
+  "seed": 5,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 555,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4074.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s6",
+  "seed": 6,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 557,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4071.6 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s7",
+  "seed": 7,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 556,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4071.2 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_de94a685_14_s8",
+  "seed": 8,
+  "batch": "T12two_de94a685_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s1",
+    "t": 553,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "17 over, longest 4074.0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s1",
+  "seed": 1,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 158,
+    "detail": "12-_6 19.8 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s2",
+  "seed": 2,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 156,
+    "detail": "16-10 19.97 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s3",
+  "seed": 3,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 154,
+    "detail": "16-10 19.91 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s4",
+  "seed": 4,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 154,
+    "detail": "16-10 19.96 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s5",
+  "seed": 5,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 154,
+    "detail": "16-10 19.93 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s6",
+  "seed": 6,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 141,
+    "detail": "_3-16 19.94 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s7",
+  "seed": 7,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 140,
+    "detail": "_3-16 19.92 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_f3f1e8ea_a1_s8",
+  "seed": 8,
+  "batch": "T12two_f3f1e8ea_a1",
+  "pre_refit": true,
+  "signature": [
+   {
+    "what": "pair",
+    "phase": "start s1",
+    "t": 160,
+    "detail": "18-12 19.79 m"
+   },
+   {
+    "what": "stall",
+    "phase": "? s0",
+    "t": 0,
+    "detail": "did not end"
+   },
+   {
+    "what": "sweep",
+    "phase": "s2",
+    "t": 1800,
+    "detail": "None"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "0 over, longest 0 s"
+   }
+  ]
+ },
+ {
+  "case": "T12two_fa0ec840_14_s2",
+  "seed": 2,
+  "batch": "T12two_fa0ec840_14",
+  "pre_refit": false,
+  "signature": [
+   {
+    "what": "stall",
+    "phase": "land s2",
+    "t": 1939,
+    "detail": "did not end"
+   },
+   {
+    "what": "battery",
+    "phase": "",
+    "t": 0,
+    "detail": "2 over, longest 2738.0 s"
+   }
+  ]
+ }
+]

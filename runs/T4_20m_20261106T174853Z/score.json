@@ -1,0 +1,149 @@
+{
+ "run": "runs/T4_20m_20261106T174853Z",
+ "kit_run": "uavsim/uavsim_runs/meitychallenge_20261106T174840Z",
+ "altitude_m": 20.0,
+ "passes": {
+  "total": 1,
+  "detected": 1,
+  "rate": 1.0,
+  "by_kind": {
+   "pass": {
+    "total": 1,
+    "detected": 1
+   }
+  }
+ },
+ "across_track_bands": {
+  "0-5 m": {
+   "passes": 1,
+   "detected": 1,
+   "rate": 1.0
+  }
+ },
+ "pass_list": [
+  {
+   "marker_id": 4,
+   "t0": 176.83,
+   "t1": 181.43,
+   "kind": "pass",
+   "across_track_m": 1.87,
+   "closest_t": 179.03,
+   "closest_m": 1.87,
+   "detected": true,
+   "seen_frames": 35,
+   "number": 1
+  }
+ ],
+ "markers_found": {
+  "reported": [
+   4
+  ],
+  "count": 1,
+  "of": 10
+ },
+ "position_error_reports_m": {
+  "n": 1,
+  "mean": 0.368,
+  "max": 0.368,
+  "min": 0.368
+ },
+ "false_reports": [],
+ "position_error_detections_m": {
+  "n": 1,
+  "mean": 0.368,
+  "max": 0.368,
+  "min": 0.368
+ },
+ "along_track_error_by_direction_m": {
+  "north": {
+   "n": 0
+  },
+  "south": {
+   "n": 1,
+   "mean": 0.367,
+   "max": 0.367,
+   "min": 0.367
+  }
+ },
+ "position_error_sightings_all_frames_m": {
+  "n": 1,
+  "mean": 0.389,
+  "max": 0.389,
+  "min": 0.389
+ },
+ "pose_gap_s": {
+  "n": 1,
+  "mean": 0.0,
+  "max": 0.0,
+  "min": 0.0
+ },
+ "report_images_kb": {
+  "crop": {
+   "n": 1,
+   "mean": 3.503,
+   "max": 3.503,
+   "min": 3.503
+  },
+  "frame_320x240": {
+   "n": 1,
+   "mean": 10.523,
+   "max": 10.523,
+   "min": 10.523
+  }
+ },
+ "latency_s": {
+  "n": 1,
+  "mean": 0.127,
+  "max": 0.127,
+  "min": 0.127
+ },
+ "flight": {
+  "cruise_speed_mps": {
+   "n": 434,
+   "mean": 9.991,
+   "max": 10.404,
+   "min": 9.576
+  },
+  "cruise_rows_within_10_pm_0.5": 1.0,
+  "max_speed_sweep_mps": 10.668,
+  "max_speed_whole_run_mps": 10.668,
+  "cross_track_m_cruise": {
+   "n": 434,
+   "mean": 0.003,
+   "max": 0.016,
+   "min": 0.0
+  },
+  "cross_track_m_all_lane_rows": {
+   "n": 560,
+   "mean": 0.011,
+   "max": 0.281,
+   "min": 0.0
+  },
+  "along_track_lag_m_cruise": {
+   "n": 434,
+   "mean": 1.174,
+   "max": 2.054,
+   "min": 0.006
+  },
+  "altitude_m_sweep": {
+   "n": 664,
+   "mean": 19.999,
+   "max": 20.12,
+   "min": 19.94
+  }
+ },
+ "geofence_exit_rows": 0,
+ "times": {
+  "wall_s": 422.0,
+  "sim_s": 349.9,
+  "rtf": 0.829,
+  "sweep_start_s": 97.427,
+  "sweep_end_s": 230.028
+ },
+ "landing": {
+  "distance_m": 0.005,
+  "armed_at_end": false,
+  "ok": true,
+  "failure": null
+ }
+}

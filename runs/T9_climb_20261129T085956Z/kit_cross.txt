@@ -1,0 +1,2 @@
+lab_iris_gimbal_nocam_0 kit clock: 10->40 m in 5.16 s = 5.82 m/s; 30->65 m in 5.75 s = 6.08 m/s
+lab_iris_gimbal_nocam_1 kit clock: 10->40 m in 5.23 s = 5.73 m/s; 30->65 m in 5.86 s = 5.98 m/s

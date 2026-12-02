@@ -1,0 +1,17 @@
+2026-11-28 11:30:18 queue 't9-shakedown-4' starting: 1 runs, 0 already finished; results -> batch/t9-shakedown-4
+2026-11-28 11:30:20 pushed to batch/t9-shakedown-4
+2026-11-28 11:30:20 [shakedown4] run 1 of 1: health checks
+2026-11-28 11:30:23 [shakedown4] uavsim up, seed 1
+2026-11-28 11:32:13 [shakedown4] cpu-only: nothing drawn (no new render log)
+2026-11-28 11:32:13 mission: python3 -m mission.run --no-cameras --set mission.mode=inflight --set mission.run_tag=T9_sim_shakedown4 --set swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json --set geofence.v.edge_half_width_m=100 --set 'swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]'
+2026-11-28 16:10:57 [shakedown4] mission ended: exit 1, timeout False, 278.7 min, folder runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+2026-11-28 16:11:22 check speed: exit 0
+2026-11-28 16:11:23 check t7r2: exit 1
+2026-11-28 16:11:23 check team_log: exit 0
+2026-11-28 16:11:25 check t9: exit 0
+2026-11-28 16:11:25 check breach: exit 1
+2026-11-28 16:12:38 check t7r2_kit: exit 1
+2026-11-28 16:12:38 [shakedown4] RESULT FAIL: ours:separation, ours:geofence, ours:pads, ours:battery, ours:connectivity, ours:ended, ours:coverage, kit:separation
+2026-11-28 16:12:40 pushed to batch/t9-shakedown-4
+2026-11-28 16:12:40 QUEUE DONE
+2026-11-28 16:12:42 pushed to batch/t9-shakedown-4

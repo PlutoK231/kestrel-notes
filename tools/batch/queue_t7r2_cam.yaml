@@ -1,0 +1,28 @@
+# queue_t7r2_cam.yaml - the two T7r2 camera missions, one after the other in the main GPU
+# container (round 3, 23 Nov; replaces queue_t7r2_cam_a/b.yaml of round 2, which ran B in a
+# second GPU container after the lab round).
+#
+#   python3 tools/batch/run_queue.py --queue tools/batch/queue_t7r2_cam.yaml
+#
+# Full-size missions with the SHIPPED camera drone (ardupilot_iris_gimbal, D44: never the lab
+# model). Each ends when the GCS holds all 10 marker reports (then the recall). New seeds (not
+# used before). Checks: t7r2_check (ours), t7r2_kit_check (the kit's true positions), t6b_score
+# (reports against the kit's ground truth, after the run only), team_log_check.
+# Round 4 (23 Nov evening): seed 612 first (round 3 failed it: clock offsets mis-measured,
+# decision 95), then 611 again on the new code.
+batch: t7r2-cam-r4
+runs:
+- label: cam_s612
+  t7r2: true
+  scenario: mission/scenarios/t7r2_full.yaml
+  seed: 612
+  overrides: {mission.run_tag: T7r2_cam, mission.max_sim_s: 4500}
+  expected_min: 900
+  max_min: 2400
+- label: cam_s611
+  t7r2: true
+  scenario: mission/scenarios/t7r2_full.yaml
+  seed: 611
+  overrides: {mission.run_tag: T7r2_cam, mission.max_sim_s: 4500}
+  expected_min: 900
+  max_min: 2400

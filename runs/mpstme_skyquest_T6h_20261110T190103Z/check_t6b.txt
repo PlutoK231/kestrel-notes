@@ -1,0 +1,30 @@
+$ python3 -m analysis.t6b_score runs/mpstme_skyquest_T6h_20261110T190103Z uavsim/uavsim_runs/mpstme_skyquest_20261110T190004Z
+(exit 0)
+kit time = our common time + 0.05 s (fit rms 0.02 m); sweep [409.2, 559.2]
+| id | appear (common s) | during sweep | covered | reported | by | error m | appear->reported s | miss reason |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 1270.0 | no | no | no |  |  |  | appeared after the sweep |
+| 1 | 1799.5 | no | no | no |  |  |  | appeared after the sweep |
+| 2 | 622.1 | no | no | no |  |  |  | appeared after the sweep |
+| 3 | 1463.5 | no | no | no |  |  |  | appeared after the sweep |
+| 4 | 1276.0 | no | no | no |  |  |  | appeared after the sweep |
+| 5 | -0.1 | yes | yes | yes | ardupilot_iris_gimbal_4 | 0.32 | 433.1 |  |
+| 6 | 1371.2 | no | no | no |  |  |  | appeared after the sweep |
+| 7 | 1187.7 | no | no | no |  |  |  | appeared after the sweep |
+| 8 | -0.1 | yes | yes | yes | ardupilot_iris_gimbal_8 | 0.51 | 493.4 |  |
+| 9 | 633.7 | no | no | no |  |  |  | appeared after the sweep |
+{
+ "during_sweep": {
+  "appeared": 2,
+  "covered": 2,
+  "reported": 2,
+  "missed": 0
+ },
+ "reported_total": 2,
+ "of": 10,
+ "false_reports": [],
+ "all_within_10s_of_confirmation": true,
+ "all_with_both_images": true
+}
+reports: [{"id": 5, "drone": "ardupilot_iris_gimbal_4", "latency_from_confirm_s": 0.21, "latency_from_first_frame_s": 0.41, "n_images": 2, "image_bytes": 13400}, {"id": 8, "drone": "ardupilot_iris_gimbal_8", "latency_from_confirm_s": 0.411, "latency_from_first_frame_s": 0.611, "n_images": 2, "image_bytes": 14240}]
+[INFO] [1794341984.340409970] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261110T190004Z/bag/bag_0.db3' for READ_ONLY.

@@ -1,0 +1,181 @@
+{
+ "argv": [
+  "/root/uavx-stage2/mission/tools/t9_search.py",
+  "--out",
+  "runs/swap_plans/probe_lo",
+  "--margin",
+  "6",
+  "--spares",
+  "11",
+  "--gaps",
+  "45",
+  "--seeds",
+  "85",
+  "22",
+  "0",
+  "3",
+  "1",
+  "2",
+  "4",
+  "5",
+  "--procs",
+  "4",
+  "--set",
+  "swaps.round1_backtracks=8",
+  "--set",
+  "swaps.rescue_window_s=300",
+  "--set",
+  "swaps.land_options=6"
+ ],
+ "swaps": {
+  "ride_scale": 0.7,
+  "ride_speed_mps": 9.5,
+  "catch_speed_mps": 9.9,
+  "ride_gain": 0.6,
+  "west_zone_x": -238.0,
+  "corridor_x": -258.0,
+  "exit_y_m": 12.0,
+  "home_exit_y_v_m": 60.0,
+  "trail_m": 30.0,
+  "close_mps": 0.3,
+  "all_beside": true,
+  "lane0_beside": true,
+  "slide_mps": 2.5,
+  "slide_accel_mps2": 1.0,
+  "slide_wait_s": 3.0,
+  "tired_safe_z_m": 40.0,
+  "relay_leave_z_m": 42.0,
+  "layers_m": [
+   47,
+   74
+  ],
+  "relay_handover": "beside",
+  "relay_side_m": 28.0,
+  "relay_slide_after_z_m": 36.0,
+  "relay_side_fence_m": 5.0,
+  "retime_margin_s": 30.0,
+  "relay_window_s": 29.0,
+  "relay_leave_fit_s": 4.0,
+  "hold_cpa_horizon_s": 0,
+  "hold_cpa_margin_m": 2.0,
+  "relay_span_margin_s": 2.0,
+  "relay_join_quiet_s": 15.0,
+  "respace_catchup_mps": 5.0,
+  "degrade_margin_s": 60.0,
+  "column_predict_s": 10.0,
+  "climb_wait_s": 20.0,
+  "queue_battery_s": 0.0,
+  "takeoff_claim_s": 1.5,
+  "yield_margin_m": 2.5,
+  "hold_reaction_s": 1.0,
+  "hold_margin_m": 3.0,
+  "takeoff_guard_z_m": 3.0,
+  "accel_ahead_s": 0.0,
+  "relay_respace_s": 8.0,
+  "relay_room_m": 26.0,
+  "relay_gap_s": 60.0,
+  "min_gap_s": 20.0,
+  "reserve_s": 30.0,
+  "deadline_slack_s": 60.0,
+  "handover_s": 3.0,
+  "launch_slack_s": 15.0,
+  "max_wait_s": 55.0,
+  "max_early_launch_s": 40.0,
+  "gate_waits_s": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   25,
+   30
+  ],
+  "pad_low_extra_m": 1.0,
+  "pad_use_max": 0.7,
+  "pad_window_s": 300,
+  "sep_margin_m": 6.0,
+  "plan_dt_s": 0.5,
+  "plan_step_s": 3.0,
+  "round1_even": true,
+  "round1_end_margin_s": 40.0,
+  "round1_jitter_s": 45.0,
+  "round1_far_first": 0,
+  "round1_backtracks": 8,
+  "round1_backtrack_jump_s": 15.0,
+  "rescue_window_s": 300,
+  "land_options": 6,
+  "early_first": false,
+  "late_lead_s": 40.0,
+  "early_lead_s": 400.0,
+  "plan_candidates": 5,
+  "plan_candidate_window_s": 200.0,
+  "any_kind": true,
+  "plan_end_cycles": 1,
+  "after_launch_s": 30.0,
+  "min_spares": 8,
+  "gaps_s": [
+   40,
+   45,
+   50,
+   55
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "schedule_file": null,
+  "allow_partial": false
+ },
+ "geofence": {
+  "polygon": [
+   [
+    -380,
+    -21
+   ],
+   [
+    -250,
+    -21
+   ],
+   [
+    -250,
+    -250
+   ],
+   [
+    250,
+    -250
+   ],
+   [
+    250,
+    250
+   ],
+   [
+    -250,
+    250
+   ],
+   [
+    -250,
+    21
+   ],
+   [
+    -380,
+    21
+   ]
+  ],
+  "corridor_shape": "auto",
+  "v": {
+   "gcs_x": -365,
+   "gcs_half_width_m": 21,
+   "edge_x": -250,
+   "edge_half_width_m": 80
+  },
+  "z_max": 80,
+  "plan_margin_m": 5,
+  "guard_m": 2.0,
+  "clamp_m": 3.0,
+  "relay_real_decel_mps2": 1.5,
+  "relay_react_s": 1.5
+ }
+}

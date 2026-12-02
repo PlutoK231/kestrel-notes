@@ -1,0 +1,426 @@
+{
+ "run": "mpstme_skyquest_T7r2_lab_killsurv_20261123T215737Z",
+ "pass": true,
+ "two_loss_turns": [],
+ "failures": [],
+ "checks": {
+  "separation": {
+   "pass": true,
+   "airborne_min_m": 20.91,
+   "at": 1836.6042,
+   "pair": [
+    "lab_iris_gimbal_nocam_6",
+    "lab_iris_gimbal_nocam_4"
+   ],
+   "parked_min_m": 6.26,
+   "parked_pair": [
+    "lab_iris_gimbal_nocam_8",
+    "lab_iris_gimbal_nocam_3"
+   ]
+  },
+  "geofence": {
+   "pass": true,
+   "outside": []
+  },
+  "speed_cmd": {
+   "pass": true,
+   "max_commanded_mps": 10.0,
+   "at": [
+    "lab_iris_gimbal_nocam_1",
+    545.6,
+    "stopping"
+   ],
+   "max_flown_mps_our_telemetry": 10.163,
+   "flown_at": [
+    "lab_iris_gimbal_nocam_13",
+    529.6,
+    "stopping"
+   ],
+   "flown_flag": false
+  },
+  "hops": {
+   "pass": true,
+   "max_hop_no_failure_m": 69.2,
+   "max_hop_with_failure_m": 69.21,
+   "where": {
+    "no_failure": [
+     471.6,
+     4
+    ],
+    "with_failure": [
+     578.6,
+     4
+    ]
+   },
+   "limits_m": [
+    85.0,
+    95.0
+   ]
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "pad_uses": 49
+  },
+  "landed": {
+   "pass": true,
+   "off_pad": [],
+   "not_home_pad": []
+  },
+  "battery": {
+   "pass": true,
+   "longest_sortie_s": 1054.0,
+   "cap_s": 1080.0,
+   "too_long": [],
+   "lowest_battery_pct": 14.02,
+   "lowest_at": [
+    "lab_iris_gimbal_nocam_12",
+    1082.6
+   ]
+  },
+  "connectivity": {
+   "pass": true,
+   "share": {
+    "lab_iris_gimbal_nocam_0": 1.0,
+    "lab_iris_gimbal_nocam_1": 0.98678,
+    "lab_iris_gimbal_nocam_10": 1.0,
+    "lab_iris_gimbal_nocam_11": 1.0,
+    "lab_iris_gimbal_nocam_12": 1.0,
+    "lab_iris_gimbal_nocam_13": 1.0,
+    "lab_iris_gimbal_nocam_3": 0.98229,
+    "lab_iris_gimbal_nocam_4": 1.0,
+    "lab_iris_gimbal_nocam_5": 1.0,
+    "lab_iris_gimbal_nocam_6": 1.0,
+    "lab_iris_gimbal_nocam_7": 1.0,
+    "lab_iris_gimbal_nocam_8": 0.9858,
+    "lab_iris_gimbal_nocam_9": 0.98389
+   },
+   "gap_times": {
+    "lab_iris_gimbal_nocam_1": [
+     498.1,
+     499.1,
+     500.1,
+     501.1,
+     502.1,
+     503.1,
+     504.1,
+     505.1,
+     506.1,
+     507.1
+    ],
+    "lab_iris_gimbal_nocam_3": [
+     498.1,
+     499.1,
+     500.1,
+     501.1,
+     502.1,
+     503.1,
+     504.1,
+     505.1,
+     506.1,
+     507.1
+    ],
+    "lab_iris_gimbal_nocam_8": [
+     498.1,
+     499.1,
+     500.1,
+     501.1,
+     502.1,
+     503.1,
+     504.1,
+     505.1,
+     506.1,
+     507.1
+    ],
+    "lab_iris_gimbal_nocam_9": [
+     498.1,
+     499.1,
+     500.1,
+     501.1,
+     502.1,
+     503.1,
+     504.1,
+     505.1,
+     506.1,
+     507.1
+    ]
+   },
+   "gaps_outside_kill_windows": {
+    "lab_iris_gimbal_nocam_1": [
+     508.1062,
+     509.1062,
+     510.1062,
+     511.1062,
+     512.1062
+    ],
+    "lab_iris_gimbal_nocam_3": [
+     508.1062,
+     509.1062,
+     510.1062,
+     511.1062,
+     512.1062
+    ],
+    "lab_iris_gimbal_nocam_8": [
+     508.1062,
+     509.1062,
+     510.1062,
+     511.1062,
+     512.1062
+    ],
+    "lab_iris_gimbal_nocam_9": [
+     508.1062,
+     509.1062,
+     510.1062,
+     511.1062,
+     512.1062
+    ]
+   },
+   "radio_gap_after_kill_s": {
+    "498.1": 15.0
+   },
+   "note": "surveyor kill: gaps reported, not judged (task 3.3)"
+  },
+  "sweep_window": {
+   "pass": true,
+   "sweeps": [
+    [
+     443.0,
+     525.6,
+     1
+    ],
+    [
+     1776.7,
+     1906.1,
+     2
+    ]
+   ],
+   "need": [
+    1800,
+    1906.1
+   ]
+  },
+  "ended": {
+   "pass": true,
+   "end": "done",
+   "mission_end": {
+    "t": 1906.1023,
+    "reason": "lab_end_time"
+   }
+  },
+  "team_log": {
+   "pass": true,
+   "records": {
+    "mission": 2,
+    "comms": 45,
+    "state": 332,
+    "command": 9684
+   },
+   "problems": []
+  }
+ },
+ "kills": {
+  "lab_iris_gimbal_nocam_7": {
+   "t": 498.1042119605555,
+   "why": "scenario {'at': 'middle', 'pass': 1, 'sortie': 1, 'target': 'surveyor:4'}",
+   "mode": "crash",
+   "xyz": [
+    0.0,
+    -0.5,
+    20.0
+   ],
+   "state": "sweeping"
+  }
+ },
+ "losses": [
+  {
+   "t_common_s": 516.8051,
+   "drone": "lab_iris_gimbal_nocam_7",
+   "silent_s": 18.8,
+   "last_state": "sweeping"
+  }
+ ],
+ "replacements": [],
+ "respace_events": [],
+ "timeline": {
+  "drones": {
+   "lab_iris_gimbal_nocam_10#1": {
+    "takeoff": 27.9,
+    "on_station": 95.6,
+    "go_home": 897.7,
+    "landed": 1037.9,
+    "sortie_s": 1010.0
+   },
+   "lab_iris_gimbal_nocam_12#1": {
+    "takeoff": 27.9,
+    "on_station": 92.1,
+    "go_home": 993.5,
+    "landed": 1081.9,
+    "sortie_s": 1054.0
+   },
+   "lab_iris_gimbal_nocam_4#1": {
+    "takeoff": 63.7,
+    "on_station": 136.3,
+    "go_home": 827.9,
+    "landed": 987.7,
+    "sortie_s": 924.0
+   },
+   "lab_iris_gimbal_nocam_6#1": {
+    "takeoff": 63.8,
+    "on_station": 133.0,
+    "go_home": 859.9,
+    "landed": 986.8,
+    "sortie_s": 923.0
+   },
+   "lab_iris_gimbal_nocam_11#1": {
+    "takeoff": 97.9,
+    "on_station": 178.1,
+    "go_home": 766.3,
+    "landed": 935.9,
+    "sortie_s": 838.0
+   },
+   "lab_iris_gimbal_nocam_0#1": {
+    "takeoff": 98.7,
+    "on_station": 170.3,
+    "go_home": 795.9,
+    "landed": 932.7,
+    "sortie_s": 834.0
+   },
+   "lab_iris_gimbal_nocam_5#1": {
+    "takeoff": 131.8,
+    "on_station": 224.0,
+    "go_home": 705.0,
+    "landed": 882.8,
+    "sortie_s": 751.0
+   },
+   "lab_iris_gimbal_nocam_13#1": {
+    "takeoff": 131.9,
+    "on_station": 219.7,
+    "go_home": 735.7,
+    "landed": 881.9,
+    "sortie_s": 750.0
+   },
+   "lab_iris_gimbal_nocam_7#1": {
+    "takeoff": 166.8,
+    "on_station": 264.7,
+    "killed": 498.1
+   },
+   "lab_iris_gimbal_nocam_1#1": {
+    "takeoff": 201.7,
+    "on_station": 304.7,
+    "go_home": 674.4,
+    "landed": 828.7,
+    "sortie_s": 627.0
+   },
+   "lab_iris_gimbal_nocam_8#1": {
+    "takeoff": 235.8,
+    "on_station": 348.9,
+    "go_home": 643.7,
+    "landed": 804.8,
+    "sortie_s": 569.0
+   },
+   "lab_iris_gimbal_nocam_9#1": {
+    "takeoff": 272.8,
+    "on_station": 392.0,
+    "go_home": 612.5,
+    "landed": 776.8,
+    "sortie_s": 504.0
+   },
+   "lab_iris_gimbal_nocam_3#1": {
+    "takeoff": 310.7,
+    "on_station": 434.2,
+    "go_home": 581.6,
+    "landed": 752.7,
+    "sortie_s": 442.0
+   },
+   "lab_iris_gimbal_nocam_10#2": {
+    "takeoff": 1474.9,
+    "on_station": 1543.1,
+    "go_home": 2231.5,
+    "landed": 2365.9,
+    "sortie_s": 891.0
+   },
+   "lab_iris_gimbal_nocam_12#2": {
+    "takeoff": 1474.9,
+    "on_station": 1538.1,
+    "go_home": 2321.5,
+    "landed": 2408.9,
+    "sortie_s": 934.0
+   },
+   "lab_iris_gimbal_nocam_4#2": {
+    "takeoff": 1509.7,
+    "on_station": 1582.8,
+    "go_home": 2162.5,
+    "landed": 2315.7,
+    "sortie_s": 806.0
+   },
+   "lab_iris_gimbal_nocam_6#2": {
+    "takeoff": 1509.8,
+    "on_station": 1580.3,
+    "go_home": 2194.5,
+    "landed": 2318.8,
+    "sortie_s": 809.0
+   },
+   "lab_iris_gimbal_nocam_11#2": {
+    "takeoff": 1543.9,
+    "on_station": 1626.8,
+    "go_home": 2101.3,
+    "landed": 2263.9,
+    "sortie_s": 720.0
+   },
+   "lab_iris_gimbal_nocam_0#2": {
+    "takeoff": 1544.7,
+    "on_station": 1619.8,
+    "go_home": 2130.7,
+    "landed": 2262.7,
+    "sortie_s": 718.0
+   },
+   "lab_iris_gimbal_nocam_5#2": {
+    "takeoff": 1579.8,
+    "on_station": 1675.1,
+    "go_home": 2039.6,
+    "landed": 2211.8,
+    "sortie_s": 632.0
+   },
+   "lab_iris_gimbal_nocam_13#2": {
+    "takeoff": 1579.9,
+    "on_station": 1667.8,
+    "go_home": 2070.3,
+    "landed": 2212.9,
+    "sortie_s": 633.0
+   },
+   "lab_iris_gimbal_nocam_1#2": {
+    "takeoff": 1614.7,
+    "on_station": 1716.0,
+    "go_home": 2008.6,
+    "landed": 2158.7,
+    "sortie_s": 544.0
+   },
+   "lab_iris_gimbal_nocam_8#2": {
+    "takeoff": 1614.8,
+    "on_station": 1722.8,
+    "go_home": 1977.9,
+    "landed": 2136.8,
+    "sortie_s": 522.0
+   },
+   "lab_iris_gimbal_nocam_3#2": {
+    "takeoff": 1650.7,
+    "on_station": 1768.1,
+    "go_home": 1915.5,
+    "landed": 2085.7,
+    "sortie_s": 435.0
+   },
+   "lab_iris_gimbal_nocam_9#2": {
+    "takeoff": 1650.8,
+    "on_station": 1763.1,
+    "go_home": 1946.7,
+    "landed": 2108.8,
+    "sortie_s": 458.0
+   }
+  },
+  "recall": {
+   "1": 525.6051,
+   "2": 1906.1051
+  },
+  "reports": []
+ }
+}

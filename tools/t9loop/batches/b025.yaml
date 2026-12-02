@@ -1,0 +1,27 @@
+name: b025
+note: 'T9 REVIEW 13 step 1 (D69): d56 on b024''s seeds 1-12 with the live planner''s HOLD family on (swaps.live.holds:
+  the GCS predicts 90 s ahead and holds a spare on its pad before take-off, or a drone coming home over its pad before its
+  descent, when a pair would come within R_SAFE + the plan margin - b024 s2/s10/s11 deadlocked at ~970 s between spare 12
+  leaving pad (-368, 15) and drone 1 coming down onto (-356, -9)), plus T9-174 (at the mission end a first-wave drone
+  low near the pads lands on the nearest free pad from its height, no climb into the landers at 74 m - b024 s1/s5/s6/s7/s8).
+  Compare with b024: pass counts at 20/19 m, landing everyone, stuck pairs, holds, lag.'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+runs:
+- {label: s1, seed: 1}
+- {label: s2, seed: 2}
+- {label: s3, seed: 3}
+- {label: s4, seed: 4}
+- {label: s5, seed: 5}
+- {label: s6, seed: 6}
+- {label: s7, seed: 7}
+- {label: s8, seed: 8}
+- {label: s9, seed: 9}
+- {label: s10, seed: 10}
+- {label: s11, seed: 11}
+- {label: s12, seed: 12}

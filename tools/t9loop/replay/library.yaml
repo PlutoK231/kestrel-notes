@@ -1,0 +1,5840 @@
+# T9 replay library (Review 6 item 1), written by tools/t9loop/replay.py build. Do not edit by hand:
+# add cases by re-running build after a batch has been read.
+match_s: 60.0
+cases:
+- name: b004_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b004_s1_20261128T005639Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_22
+  - 791.7
+  - 19.87
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_22
+    - 791.7
+    - 19.87
+  failed:
+  - battery
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b004_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b004_s10_20261128T005638Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_20
+  - 893.3
+  - 19.6
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_20
+    - 893.3
+    - 19.6
+  failed:
+  - battery
+  - ended
+  - separation
+  same_as: 1
+- name: b004_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b004_s2_20261128T005638Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_2
+  - ardupilot_iris_gimbal_6
+  - 1322.5
+  - 19.84
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_6
+    - 1322.5
+    - 19.84
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 1
+- name: b004_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b004_s3_20261128T005639Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_20
+  - 892.8
+  - 19.96
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_20
+    - 892.8
+    - 19.96
+  failed:
+  - battery
+  - ended
+  same_as: 2
+- name: b004_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b004_s4_20261128T005638Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_23
+  - ardupilot_iris_gimbal_5
+  - 1474.1
+  - 19.76
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_23
+    - ardupilot_iris_gimbal_5
+    - 1474.1
+    - 19.76
+  failed:
+  - battery
+  - ended
+  - hops
+  same_as: 1
+- name: b004_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b004_s6_20261128T005638Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_18
+  - 933.8
+  - 19.9
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 933.8
+    - 19.9
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b004_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b004_s9_20261128T005638Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_20
+  - 948.2
+  - 19.76
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_20
+    - 948.2
+    - 19.76
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b005_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b005_s1_20261128T012946Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_23
+  - ''
+  - 657.5
+  - 'outside geofence: (-331.6, 38.1) is 0.0 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_23
+    - ''
+    - 657.5
+    - 'outside geofence: (-331.6, 38.1) is 0.0 m outside the corrid'
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b005_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b005_s10_20261128T012946Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_0
+  - ''
+  - 1348.1
+  - 'outside geofence: (-306.6, -51.0) is 0.1 m outside the corri'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_0
+    - ''
+    - 1348.1
+    - 'outside geofence: (-306.6, -51.0) is 0.1 m outside the corri'
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  same_as: 1
+- name: b005_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b005_s2_20261128T012946Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_23
+  - ''
+  - 653.2
+  - 'outside geofence: (-332.3, 37.9) is 0.1 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_23
+    - ''
+    - 653.2
+    - 'outside geofence: (-332.3, 37.9) is 0.1 m outside the corrid'
+  failed:
+  - battery
+  - ended
+  same_as: 2
+- name: b005_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b005_s3_20261128T012946Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_2
+  - 1590.4
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_2
+    - 1590.4
+    - 20.0
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b005_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b005_s5_20261128T012946Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_15
+  - ardupilot_iris_gimbal_4
+  - 1109.1
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_4
+    - 1109.1
+    - 19.99
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 1
+- name: b005_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b005_s7_20261128T012946Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 1
+- name: b005_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b005_s8_20261128T012946Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_15
+  - ardupilot_iris_gimbal_4
+  - 1076.0
+  - 19.96
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_4
+    - 1076.0
+    - 19.96
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b005_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b005_s9_20261128T012946Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_19
+  - 1765.0
+  - 5.42
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_19
+    - 1765.0
+    - 5.42
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b006_probe_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b006_probe_s8_20261128T024455Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  plan: runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  first: null
+  breaches: []
+  failed:
+  - checker
+  same_as: 1
+- name: b007_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b007_s1_20261128T050001Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_23
+  - 683.7
+  - 19.89
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_23
+    - 683.7
+    - 19.89
+  failed:
+  - battery
+  - ended
+  - separation
+  same_as: 1
+- name: b007_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b007_s10_20261128T050001Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_4
+  - 683.4
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_4
+    - 683.4
+    - 19.97
+  failed:
+  - battery
+  - ended
+  same_as: 1
+- name: b007_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b007_s2_20261128T050001Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_16
+  - 1071.3
+  - 19.88
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1071.3
+    - 19.88
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 1
+- name: b007_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b007_s3_20261128T050001Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_23
+  - 690.2
+  - 19.78
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_23
+    - 690.2
+    - 19.78
+  failed:
+  - battery
+  - ended
+  - separation
+  same_as: 2
+- name: b007_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b007_s5_20261128T050001Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_4
+  - 691.2
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_4
+    - 691.2
+    - 19.99
+  failed:
+  - battery
+  - ended
+  same_as: 2
+- name: b008_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b008_s1_20261128T052634Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_16
+  - 839.8
+  - 19.84
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_16
+    - 839.8
+    - 19.84
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 1
+- name: b008_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b008_s10_20261128T052634Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_23
+  - 729.8
+  - 19.91
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_23
+    - 729.8
+    - 19.91
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 1
+- name: b008_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b008_s2_20261128T052634Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_23
+  - 732.3
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_23
+    - 732.3
+    - 19.94
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 2
+- name: b008_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b008_s3_20261128T052634Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_23
+  - 737.1
+  - 19.72
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_23
+    - 737.1
+    - 19.72
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 1
+- name: b008_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b008_s6_20261128T052634Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_18
+  - ''
+  - 763.5
+  - 'outside geofence: (-262.2, 91.8) is 0.2 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 763.5
+    - 'outside geofence: (-262.2, 91.8) is 0.2 m outside the corrid'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  same_as: 1
+- name: b008_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b008_s8_20261128T052634Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_6
+  - 777.1
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_6
+    - 777.1
+    - 19.94
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 1
+- name: b008_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b008_s9_20261128T052634Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_6
+  - 779.0
+  - 19.82
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_6
+    - 779.0
+    - 19.82
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 2
+- name: b009_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b009_s10_20261128T061134Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_21
+  - 822.3
+  - 19.62
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_21
+    - 822.3
+    - 19.62
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_5
+    - 1435.1
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_13
+    - 1483.2
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_9
+    - 1502.4
+    - 5.33
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 1540.3
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_13
+    - 1695.7
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_4
+    - 1695.7
+    - 19.78
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_6
+    - 1696.0
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_8
+    - 4102.9
+    - 18.97
+  - - separation
+    - ardupilot_iris_gimbal_23
+    - ardupilot_iris_gimbal_8
+    - 4102.9
+    - 6.0
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 4119.2
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_8
+    - 4119.5
+    - 19.8
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 4119.5
+    - 19.81
+  failed:
+  - checker
+  same_as: 1
+- name: b009_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b009_s11_20261128T061134Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_6
+  - 761.7
+  - 19.61
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 761.7
+    - 19.61
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_5
+    - 1442.7
+    - 19.98
+  - - geofence
+    - ardupilot_iris_gimbal_0
+    - ''
+    - 1446.8
+    - 'outside geofence: (-303.2, -63.6) is 0.2 m outside the corri'
+  - - geofence
+    - ardupilot_iris_gimbal_0
+    - ''
+    - 1447.5
+    - 'outside geofence: (-302.5, -64.7) is 0.6 m outside the corri'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - hops
+  - separation
+  same_as: 1
+- name: b009_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b009_s12_20261128T061134Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_15
+  - ardupilot_iris_gimbal_5
+  - 1429.0
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_5
+    - 1429.0
+    - 20.0
+  - - geofence
+    - ardupilot_iris_gimbal_0
+    - ''
+    - 1449.7
+    - 'outside geofence: (-296.1, -68.4) is 0.1 m outside the corri'
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_5
+    - 1450.2
+    - 17.46
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - hops
+  - separation
+  same_as: 1
+- name: b009_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b009_s2_20261128T061134Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_3
+  - ardupilot_iris_gimbal_8
+  - 1325.5
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_8
+    - 1325.5
+    - 20.0
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b009_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b009_s4_20261128T061134Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_19
+  - 879.8
+  - 19.86
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_19
+    - 879.8
+    - 19.86
+  - - geofence
+    - ardupilot_iris_gimbal_20
+    - ''
+    - 1320.8
+    - 'outside geofence: (166.0, 250.2) is 0.2 m outside the corrid'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - separation
+  same_as: 1
+- name: b009_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b009_s5_20261128T061134Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_15
+  - ardupilot_iris_gimbal_5
+  - 1467.8
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_5
+    - 1467.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_15
+    - 1554.5
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_5
+    - 1555.0
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_7
+    - ardupilot_iris_gimbal_8
+    - 4165.6
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b009_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b009_s6_20261128T061134Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_3
+  - ardupilot_iris_gimbal_7
+  - 1190.4
+  - 19.89
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 1190.4
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 1199.6
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_8
+    - ardupilot_iris_gimbal_9
+    - 1489.4
+    - 5.33
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 4118.5
+    - 19.73
+  failed:
+  - checker
+  same_as: 1
+- name: b009_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b009_s7_20261128T061134Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_18
+  - ''
+  - 772.1
+  - 'outside geofence: (-282.5, 77.7) is 0.0 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 772.1
+    - 'outside geofence: (-282.5, 77.7) is 0.0 m outside the corrid'
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 772.6
+    - 'outside geofence: (-282.0, 78.8) is 0.6 m outside the corrid'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  same_as: 1
+- name: b009_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b009_s8_20261128T061134Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_7
+  - 1121.5
+  - 19.86
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_7
+    - 1121.5
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1121.8
+    - 19.82
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_9
+    - 1388.7
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 4165.3
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b009_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b009_s9_20261128T061134Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_18
+  - 762.4
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_18
+    - 762.4
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_23
+    - 838.1
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_18
+    - 843.6
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_23
+    - 944.3
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_23
+    - 1050.7
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_7
+    - 1104.7
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1105.3
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_8
+    - 1211.2
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 1798.5
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 2757.3
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 3263.7
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 3339.9
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 3538.0
+    - 19.93
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 4101.3
+    - 5.53
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b010_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b010_s1_20261128T223500Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1548.7
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1548.7
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1569.3
+    - 19.99
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b010_s10_20261128T223500Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1441.9
+  - 19.98
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1441.9
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1550.8
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_18
+    - 1807.3
+    - 19.95
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b010_s2_20261128T223500Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_21
+  - ardupilot_iris_gimbal_6
+  - 1535.7
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_6
+    - 1535.7
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_5
+    - 1591.5
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_21
+    - 1594.7
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_6
+    - 1839.3
+    - 19.65
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_22
+    - 1845.8
+    - 19.85
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1852.7
+    - 19.7
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1890.4
+    - 19.9
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b010_s3_20261128T223500Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_14
+  - 1444.3
+  - 19.72
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_14
+    - 1444.3
+    - 19.72
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b010_s4_20261128T223500Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b010_s5_20261128T223500Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_18
+  - 939.7
+  - 19.92
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 939.7
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_19
+    - ardupilot_iris_gimbal_23
+    - 1064.5
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_23
+    - 1172.3
+    - 19.72
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_21
+    - 1220.9
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_4
+    - 1282.3
+    - 19.84
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_4
+    - 1309.0
+    - 19.52
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b010_s6_20261128T223500Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_3
+  - ardupilot_iris_gimbal_8
+  - 1885.7
+  - 19.92
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_8
+    - 1885.7
+    - 19.92
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b010_s7_20261128T223500Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1460.0
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1460.0
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_20
+    - 2284.5
+    - 19.89
+  failed:
+  - checker
+  same_as: 1
+- name: b010_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b010_s8_20261128T223500Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1449.2
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1449.2
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1557.8
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1661.7
+    - 19.96
+  failed:
+  - checker
+  same_as: 2
+- name: b010_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b010_s9_20261128T223500Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1486.2
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1486.2
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1571.3
+    - 20.0
+  failed:
+  - checker
+  same_as: 1
+- name: b011_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b011_s1_20261128T233441Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_1
+  - ardupilot_iris_gimbal_3
+  - 4163.0
+  - 5.48
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_3
+    - 4163.0
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b011_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b011_s10_20261128T233441Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_7
+  - 1620.2
+  - 19.96
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1620.2
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_7
+    - 1646.1
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_3
+    - 4164.9
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b011_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b011_s11_20261128T233441Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  same_as: 1
+- name: b011_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b011_s12_20261128T233441Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_1
+  - ardupilot_iris_gimbal_3
+  - 4162.6
+  - 5.5
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_3
+    - 4162.6
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+- name: b011_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b011_s2_20261128T233441Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_21
+  - ardupilot_iris_gimbal_23
+  - 1237.4
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_23
+    - 1237.4
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1349.7
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_2
+    - 1825.5
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_2
+    - 1830.0
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_2
+    - 1933.6
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_22
+    - 4195.4
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_11
+    - 4200.1
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b011_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b011_s3_20261128T233441Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  same_as: 1
+- name: b011_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b011_s4_20261128T233441Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_8
+  - 1781.1
+  - 19.68
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1781.1
+    - 19.68
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b011_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b011_s5_20261128T233441Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  same_as: 2
+- name: b011_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b011_s6_20261128T233441Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_19
+  - 936.9
+  - 19.98
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_19
+    - 936.9
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_12
+    - 1078.2
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_7
+    - 1565.5
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_7
+    - 4101.4
+    - 13.71
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_2
+    - 4123.2
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_7
+    - ardupilot_iris_gimbal_8
+    - 4179.9
+    - 5.46
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b011_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b011_s7_20261128T233441Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_2
+  - ardupilot_iris_gimbal_3
+  - 1843.7
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1843.7
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_6
+    - 1944.8
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_6
+    - 4101.5
+    - 16.74
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b011_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b011_s8_20261128T233441Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 1
+- name: b012_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b012_s1_20261129T005420Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_14
+  - 1453.7
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_14
+    - 1453.7
+    - 20.0
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - separation
+  same_as: 2
+- name: b012_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b012_s10_20261129T005421Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_3
+  - ardupilot_iris_gimbal_8
+  - 1754.5
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_8
+    - 1754.5
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1785.9
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1822.6
+    - 19.87
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - separation
+  same_as: 1
+- name: b012_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b012_s11_20261129T005420Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  same_as: 2
+- name: b012_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b012_s12_20261129T005420Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1016.0
+  - 19.6
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1016.0
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_12
+    - 1121.3
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 4199.1
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b012_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b012_s2_20261129T005420Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_15
+  - 4199.1
+  - 5.45
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_15
+    - 4199.1
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b012_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b012_s3_20261129T005420Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_7
+  - 1626.3
+  - 19.9
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1626.3
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 2092.4
+    - 5.22
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 2135.0
+    - 5.48
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2240.9
+    - 4.99
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2243.4
+    - 1.85
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_5
+    - 4160.7
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 4162.8
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+- name: b012_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b012_s4_20261129T005420Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_14
+  - 2114.8
+  - 5.44
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 2114.8
+    - 5.44
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 2174.5
+    - 5.22
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2287.1
+    - 5.45
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2290.4
+    - 2.0
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_5
+    - 4161.2
+    - 5.45
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_21
+    - 4163.8
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b012_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b012_s7_20261129T005420Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_14
+  - 1484.2
+  - 19.92
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_14
+    - 1484.2
+    - 19.92
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b012_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b012_s8_20261129T005420Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  same_as: 1
+- name: b012_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b012_s9_20261129T005420Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_12
+  - ardupilot_iris_gimbal_2
+  - 2168.4
+  - 19.69
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_2
+    - 2168.4
+    - 19.69
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_4
+    - 2181.2
+    - 5.4
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b014_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b014_s1_20261129T022118Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_7
+  - 1597.8
+  - 19.81
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1597.8
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_8
+    - 1956.3
+    - 19.75
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 1
+- name: b014_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b014_s11_20261129T022118Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_18
+  - 917.4
+  - 19.9
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 917.4
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 944.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1100.4
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1106.0
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_20
+    - 1896.0
+    - 19.85
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_4
+    - 1976.8
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_4
+    - 4100.9
+    - 17.3
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 2
+- name: b014_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b014_s12_20261129T022118Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_2
+  - 1917.7
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_2
+    - 1917.7
+    - 19.99
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b014_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b014_s2_20261129T022118Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_7
+  - 1598.8
+  - 19.54
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1598.8
+    - 19.54
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 2
+- name: b014_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b014_s3_20261129T022118Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_11
+  - ''
+  - 1662.4
+  - 'outside geofence: (-287.7, 87.6) is 0.0 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_11
+    - ''
+    - 1662.4
+    - 'outside geofence: (-287.7, 87.6) is 0.0 m outside the corrid'
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_8
+    - 1813.3
+    - 19.84
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_8
+    - 1863.0
+    - 19.97
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - landed
+  - separation
+  same_as: 1
+- name: b014_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b014_s4_20261129T022118Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_1
+  - ardupilot_iris_gimbal_11
+  - 4162.4
+  - 5.5
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_11
+    - 4162.4
+    - 5.5
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 4199.3
+    - 5.46
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b014_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b014_s5_20261129T022118Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_13
+  - 4163.0
+  - 5.49
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4163.0
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 4198.9
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b014_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b014_s6_20261129T022118Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  same_as: 1
+- name: b014_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b014_s8_20261129T022118Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_3
+  - ardupilot_iris_gimbal_5
+  - 4160.2
+  - 5.49
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 4160.2
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_7
+    - 4162.4
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b014_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b014_s9_20261129T022118Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_2
+  - ardupilot_iris_gimbal_8
+  - 1956.3
+  - 19.74
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_8
+    - 1956.3
+    - 19.74
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2177.7
+    - 5.4
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_16
+    - 2258.8
+    - 5.27
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_20
+    - 2297.9
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_23
+    - 2300.8
+    - 5.4
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_21
+    - 2344.6
+    - 5.26
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  - speed_cmd
+  same_as: 1
+- name: b015_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b015_s1_20261129T034431Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_17
+  - 1479.3
+  - 19.86
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_17
+    - 1479.3
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 1935.6
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 1947.7
+    - 19.59
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1951.9
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 4101.2
+    - 13.71
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b015_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b015_s10_20261129T034431Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - speed_cmd
+  same_as: 1
+- name: b015_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b015_s11_20261129T034431Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1790.0
+  - 19.74
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1790.0
+    - 19.74
+  failed:
+  - battery
+  - coverage
+  - ended
+  - separation
+  same_as: 1
+- name: b015_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b015_s2_20261129T034431Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1777.8
+  - 19.95
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1777.8
+    - 19.95
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b015_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b015_s3_20261129T034431Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1796.6
+  - 19.83
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1796.6
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1853.3
+    - 19.94
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  - speed_cmd
+  same_as: 2
+- name: b015_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b015_s4_20261129T034431Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  same_as: 1
+- name: b015_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b015_s7_20261129T034431Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_1
+  - ardupilot_iris_gimbal_14
+  - 1822.7
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_14
+    - 1822.7
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_2
+    - 1964.4
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_2
+    - 4101.6
+    - 18.33
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b015_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b015_s8_20261129T034431Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_19
+  - 940.3
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_19
+    - 940.3
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_20
+    - 1096.4
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_20
+    - 1116.1
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_21
+    - 1140.5
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_11
+    - 1156.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_6
+    - ardupilot_iris_gimbal_9
+    - 1174.2
+    - 19.84
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1201.2
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1207.0
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1209.1
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_19
+    - ardupilot_iris_gimbal_2
+    - 1254.3
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_23
+    - ardupilot_iris_gimbal_3
+    - 1255.7
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_13
+    - 1264.9
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_5
+    - ardupilot_iris_gimbal_8
+    - 1300.7
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_5
+    - 1315.5
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_13
+    - 1321.1
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1359.7
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1412.9
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1465.3
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1465.5
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1518.1
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1518.3
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_3
+    - 1552.4
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1571.4
+    - 19.77
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1571.4
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_5
+    - 1616.2
+    - 19.93
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1625.0
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1625.3
+    - 19.69
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1676.8
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1677.4
+    - 19.75
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1730.2
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1730.3
+    - 19.65
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1783.4
+    - 19.8
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1783.5
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1836.4
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1836.5
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_3
+    - 1877.0
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 1889.4
+    - 19.8
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_16
+    - 1889.4
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_19
+    - ardupilot_iris_gimbal_23
+    - 1948.3
+    - 19.59
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_23
+    - 1950.6
+    - 19.59
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 1951.9
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 2540.8
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_5
+    - 2543.7
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 2607.4
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_5
+    - ardupilot_iris_gimbal_8
+    - 2673.7
+    - 19.84
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_23
+    - 4100.9
+    - 15.65
+  - - separation
+    - ardupilot_iris_gimbal_19
+    - ardupilot_iris_gimbal_23
+    - 4100.9
+    - 17.98
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_22
+    - 4198.7
+    - 5.45
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 4198.8
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_18
+    - 4202.1
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b015_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b015_s9_20261129T034431Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_17
+  - ardupilot_iris_gimbal_2
+  - 2245.8
+  - 5.28
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_2
+    - 2245.8
+    - 5.28
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2338.2
+    - 5.3
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_5
+    - 4160.6
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 4163.0
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_7
+    - 4198.7
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b016_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b016_s1_20261129T055714Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_19
+  - 931.3
+  - 19.91
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_19
+    - 931.3
+    - 19.91
+  - - geofence
+    - ardupilot_iris_gimbal_11
+    - ''
+    - 1662.7
+    - 'outside geofence: (-263.5, 108.5) is 0.1 m outside the corri'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - landed
+  - separation
+  same_as: 2
+- name: b016_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b016_s10_20261129T055714Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  same_as: 1
+- name: b016_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b016_s11_20261129T055714Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1016.5
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1016.5
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_7
+    - 1209.0
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_9
+    - 1215.6
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_2
+    - 1259.5
+    - 19.74
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1313.2
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_6
+    - 1314.2
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1363.5
+    - 18.98
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1416.1
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1416.6
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1469.3
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1469.8
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1522.7
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1527.1
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1575.7
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1577.1
+    - 19.56
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1628.7
+    - 19.64
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1628.9
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1681.4
+    - 19.75
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1681.8
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1734.6
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1734.8
+    - 19.76
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1787.7
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1787.9
+    - 19.64
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1840.9
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1841.0
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1893.9
+    - 19.68
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 1893.9
+    - 19.71
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1958.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 1963.3
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_23
+    - 4100.8
+    - 19.66
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 4100.8
+    - 19.9
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+- name: b016_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b016_s2_20261129T055714Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_13
+  - 1201.6
+  - 19.82
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_13
+    - 1201.6
+    - 19.82
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_7
+    - 4161.7
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 4200.3
+    - 5.48
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_14
+    - 4202.3
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b016_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b016_s4_20261129T055714Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_20
+  - ardupilot_iris_gimbal_21
+  - 1067.5
+  - 19.71
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_21
+    - 1067.5
+    - 19.71
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - separation
+  same_as: 1
+- name: b016_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b016_s5_20261129T055714Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_20
+  - ardupilot_iris_gimbal_23
+  - 1057.7
+  - 19.86
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1057.7
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1882.2
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_2
+    - 1898.8
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1923.5
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 4101.1
+    - 14.28
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b016_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b016_s6_20261129T055714Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  same_as: 2
+- name: b016_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b016_s8_20261129T055714Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_22
+  - 1735.1
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_22
+    - 1735.1
+    - 19.97
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 1767.8
+    - 'outside geofence: (-221.4, 250.1) is 0.1 m outside the corri'
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_22
+    - 1768.6
+    - 19.06
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_6
+    - 1788.9
+    - 19.53
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_7
+    - 1793.5
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_8
+    - 1911.9
+    - 19.8
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - geofence
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b016_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b016_s9_20261129T055714Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_8
+  - 1916.8
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1916.8
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1970.8
+    - 19.93
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b017_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b017_s1_20261129T081140Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_2
+  - ardupilot_iris_gimbal_3
+  - 1997.2
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1997.2
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_16
+    - 4160.7
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - separation
+  same_as: 1
+- name: b017_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b017_s10_20261129T081140Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_17
+  - 1893.5
+  - 19.98
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1893.5
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_21
+    - 2969.7
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 4199.2
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 4199.3
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b017_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b017_s11_20261129T081140Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_13
+  - 1949.5
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1949.5
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4101.3
+    - 19.13
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_13
+    - 4162.4
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_11
+    - 4163.5
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 4199.1
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_2
+    - 4200.6
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b017_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b017_s2_20261129T081140Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_12
+  - ardupilot_iris_gimbal_19
+  - 4199.2
+  - 5.46
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 4199.2
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_4
+    - 4199.2
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_2
+    - 4200.7
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b017_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b017_s3_20261129T081140Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_2
+  - 1890.7
+  - 19.94
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_2
+    - 1890.7
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1959.2
+    - 19.57
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_16
+    - 4160.5
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b017_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b017_s4_20261129T081141Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_13
+  - 1931.9
+  - 19.89
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1931.9
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4101.0
+    - 14.09
+  - - separation
+    - ardupilot_iris_gimbal_21
+    - ardupilot_iris_gimbal_6
+    - 4164.0
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b017_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b017_s5_20261129T081140Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_13
+  - 1931.8
+  - 19.79
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1931.8
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4100.8
+    - 14.09
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 4198.5
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+- name: b017_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b017_s8_20261129T081140Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_18
+  - ardupilot_iris_gimbal_23
+  - 1059.2
+  - 20.0
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1059.2
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_3
+    - 1265.9
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_2
+    - 1267.5
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1318.8
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_6
+    - ardupilot_iris_gimbal_8
+    - 1336.7
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_6
+    - ardupilot_iris_gimbal_8
+    - 1341.0
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_6
+    - ardupilot_iris_gimbal_8
+    - 1356.5
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1369.0
+    - 19.71
+  - - separation
+    - ardupilot_iris_gimbal_6
+    - ardupilot_iris_gimbal_8
+    - 1371.5
+    - 19.95
+  - - geofence
+    - ardupilot_iris_gimbal_8
+    - ''
+    - 1422.1
+    - 'outside geofence: (-258.2, -113.0) is 0.1 m outside the corr'
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1422.6
+    - 19.57
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1474.6
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1527.9
+    - 19.59
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1581.2
+    - 19.76
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1633.7
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1686.9
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1740.2
+    - 19.77
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_8
+    - 1771.8
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1793.0
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1846.3
+    - 19.61
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1898.9
+    - 19.75
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1977.2
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 1993.6
+    - 19.87
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_9
+    - 4198.6
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_20
+    - 4199.2
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - geofence
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b017_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b017_s9_20261129T081140Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_18
+  - ''
+  - 1112.8
+  - 'outside geofence: (-221.4, -250.0) is 0.0 m outside the corr'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 1112.8
+    - 'outside geofence: (-221.4, -250.0) is 0.0 m outside the corr'
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1624.8
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1931.4
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1962.1
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1971.0
+    - 19.29
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4100.7
+    - 11.61
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_16
+    - 4160.0
+    - 5.43
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - geofence
+  - hops
+  - separation
+  same_as: 1
+- name: b018_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b018_s1_20261129T123742Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  same_as: 1
+- name: b018_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b018_s11_20261129T123742Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_11
+  - 4162.0
+  - 5.46
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_11
+    - 4162.0
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_17
+    - 4164.4
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b018_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b018_s2_20261129T123742Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_21
+  - 1925.3
+  - 19.64
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_21
+    - 1925.3
+    - 19.64
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_11
+    - 1934.6
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 2069.3
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 4101.6
+    - 16.33
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_7
+    - 4162.7
+    - 5.48
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 4201.3
+    - 5.46
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b018_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b018_s3_20261129T123742Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_7
+  - 1864.8
+  - 19.98
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_7
+    - 1864.8
+    - 19.98
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b018_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b018_s4_20261129T123742Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_21
+  - 1948.2
+  - 19.98
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 1948.2
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1950.0
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_16
+    - 1971.6
+    - 19.89
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4101.4
+    - 18.91
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 4101.4
+    - 19.5
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_3
+    - 4160.6
+    - 5.44
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b018_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b018_s5_20261129T123742Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_18
+  - 1000.5
+  - 19.68
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 1000.5
+    - 19.68
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_20
+    - 1094.0
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1409.4
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1465.6
+    - 19.56
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1517.5
+    - 18.93
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1622.6
+    - 19.62
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1675.2
+    - 19.71
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_17
+    - 1698.8
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_17
+    - 1719.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1729.1
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1781.3
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1834.1
+    - 19.52
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 1887.1
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_23
+    - 2460.6
+    - 4.99
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b018_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b018_s6_20261129T123742Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_13
+  - 1995.2
+  - 19.58
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1995.2
+    - 19.58
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_7
+    - 4200.4
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b018_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b018_s9_20261129T123742Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 2
+- name: b019_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b019_s1_20261129T135955Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 1
+- name: b019_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b019_s12_20261129T135955Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  same_as: 1
+- name: b019_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b019_s3_20261129T135955Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_0
+  - ardupilot_iris_gimbal_11
+  - 4164.8
+  - 5.5
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_11
+    - 4164.8
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 2
+- name: b019_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b019_s4_20261129T135955Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_2
+  - 1983.4
+  - 19.64
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_2
+    - 1983.4
+    - 19.64
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b019_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b019_s5_20261129T135955Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_9
+  - ''
+  - 3228.4
+  - 'outside geofence: (-250.0, -145.7) is 0.0 m outside the corr'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_9
+    - ''
+    - 3228.4
+    - 'outside geofence: (-250.0, -145.7) is 0.0 m outside the corr'
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3228.5
+    - 19.25
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3235.5
+    - 19.32
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3253.6
+    - 19.82
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3324.5
+    - 19.78
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3332.2
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_9
+    - 3391.4
+    - 19.93
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 4101.6
+    - 4.05
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_9
+    - 4101.6
+    - 3.48
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 4101.6
+    - 1.75
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - geofence
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b019_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b019_s6_20261129T135955Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 2
+- name: b019_s8
+  from: runs/mpstme_skyquest_T9_dry_s8_b019_s8_20261129T135955Z
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_12
+  - ardupilot_iris_gimbal_4
+  - 3227.7
+  - 19.83
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3227.7
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3229.8
+    - 19.2
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3237.6
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_13
+    - 3243.2
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3247.4
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3309.7
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 3327.6
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 3328.9
+    - 19.16
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_9
+    - 3357.8
+    - 19.82
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 4101.7
+    - 8.85
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_9
+    - 4101.7
+    - 11.47
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 4101.7
+    - 3.41
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b020_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b020_s1_20261129T151912Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_20
+  - 1024.7
+  - 19.96
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_20
+    - 1024.7
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_14
+    - 1909.8
+    - 19.7
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 2085.9
+    - 19.69
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 4202.9
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b020_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b020_s12_20261129T160409Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - hops
+  same_as: 1
+- name: b020_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b020_s2_20261129T151912Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  same_as: 1
+- name: b020_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b020_s4_20261129T151912Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_1
+  - ardupilot_iris_gimbal_3
+  - 1729.3
+  - 19.86
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_3
+    - 1729.3
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_3
+    - 1787.2
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_14
+    - 1796.1
+    - 19.92
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1879.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_2
+    - ardupilot_iris_gimbal_3
+    - 1940.8
+    - 19.84
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 2591.4
+    - 5.43
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b020_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b020_s5_20261129T151912Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_7
+  - 4199.2
+  - 5.43
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_7
+    - 4199.2
+    - 5.43
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+- name: b020_s6
+  from: runs/mpstme_skyquest_T9_dry_s6_b020_s6_20261129T151912Z
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - hops
+  same_as: 2
+- name: b020_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b020_s7_20261129T151912Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - hops
+  same_as: 1
+- name: b020_s9
+  from: runs/mpstme_skyquest_T9_dry_s9_b020_s9_20261129T160128Z
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_11
+  - ardupilot_iris_gimbal_22
+  - 1753.4
+  - 19.79
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_22
+    - 1753.4
+    - 19.79
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_6
+    - 4201.3
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+- name: b021_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b021_s11_20261129T172254Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_13
+  - ardupilot_iris_gimbal_14
+  - 1460.2
+  - 19.88
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_14
+    - 1460.2
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_11
+    - 4162.6
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_17
+    - 4165.1
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 2
+- name: b021_s12
+  from: runs/mpstme_skyquest_T9_dry_s12_b021_s12_20261129T172254Z
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_16
+  - ardupilot_iris_gimbal_18
+  - 911.0
+  - 19.71
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 911.0
+    - 19.71
+  - - geofence
+    - ardupilot_iris_gimbal_11
+    - ''
+    - 1668.3
+    - 'outside geofence: (-265.7, 106.5) is 0.0 m outside the corri'
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_8
+    - 4202.9
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - landed
+  - separation
+  same_as: 1
+- name: b021_s4
+  from: runs/mpstme_skyquest_T9_dry_s4_b021_s4_20261129T172254Z
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_7
+  - 4202.9
+  - 5.48
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_7
+    - 4202.9
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 2
+- name: b021_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b021_s5_20261129T172254Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_15
+  - ardupilot_iris_gimbal_22
+  - 1045.7
+  - 19.96
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_15
+    - ardupilot_iris_gimbal_22
+    - 1045.7
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_2
+    - 4202.9
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+- name: b021_s7
+  from: runs/mpstme_skyquest_T9_dry_s7_b021_s7_20261129T172254Z
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  same_as: 2
+- name: b022_s14
+  from: runs/mpstme_skyquest_T9_dry_s14_b022_s14_20261129T184230Z
+  seed: 14
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_20
+  - ardupilot_iris_gimbal_23
+  - 1042.4
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1042.4
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_14
+    - 1452.7
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_2
+    - 4111.4
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 4160.1
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - separation
+  same_as: 2
+- name: b022_s15
+  from: runs/mpstme_skyquest_T9_dry_s15_b022_s15_20261129T184230Z
+  seed: 15
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - geofence
+  - ardupilot_iris_gimbal_11
+  - ''
+  - 1670.9
+  - 'outside geofence: (-288.2, 87.7) is 0.4 m outside the corrid'
+  breaches:
+  - - geofence
+    - ardupilot_iris_gimbal_11
+    - ''
+    - 1670.9
+    - 'outside geofence: (-288.2, 87.7) is 0.4 m outside the corrid'
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1832.0
+    - 19.79
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - hops
+  - separation
+  same_as: 1
+- name: b022_s18
+  from: runs/mpstme_skyquest_T9_dry_s18_b022_s18_20261129T184230Z
+  seed: 18
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_8
+  - 4202.7
+  - 5.47
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_8
+    - 4202.7
+    - 5.47
+  failed:
+  - battery
+  - ended
+  - landed
+  - separation
+  same_as: 1
+- name: b022_s19
+  from: runs/mpstme_skyquest_T9_dry_s19_b022_s19_20261129T184230Z
+  seed: 19
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_7
+  - 1626.5
+  - 19.81
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_7
+    - 1626.5
+    - 19.81
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - separation
+  same_as: 1
+- name: b022_s22
+  from: runs/mpstme_skyquest_T9_dry_s22_b022_s22_20261129T184230Z
+  seed: 22
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  same_as: 2
+- name: b022_s23
+  from: runs/mpstme_skyquest_T9_dry_s23_b022_s23_20261129T184230Z
+  seed: 23
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_14
+  - ardupilot_iris_gimbal_8
+  - 1843.1
+  - 19.97
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_8
+    - 1843.1
+    - 19.97
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - separation
+  same_as: 1
+- name: sim_shakedown1_0655
+  from: runs/mpstme_skyquest_T9_sim_shakedown1_20261128T065532Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_10
+  - ardupilot_iris_gimbal_12
+  - 922.8
+  - 19.88
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_12
+    - 922.8
+    - 19.88
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_6
+    - 924.4
+    - 19.83
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_6
+    - 1009.9
+    - 19.99
+  failed: []
+  same_as: 1
+  note: 'simulator trace, replayed dry (drone names: plan names, T9-98)'
+- name: sim_shakedown4_1132
+  from: runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]
+  plan: runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  first:
+  - separation
+  - ardupilot_iris_gimbal_22
+  - ardupilot_iris_gimbal_4
+  - 681.8
+  - 19.99
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_22
+    - ardupilot_iris_gimbal_4
+    - 681.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 751.3
+    - 19.87
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 765.1
+    - 'outside geofence: (-265.1, 89.8) is 0.1 m outside the corrid'
+  - - geofence
+    - ardupilot_iris_gimbal_18
+    - ''
+    - 776.4
+    - 'outside geofence: (-250.3, 110.0) is 0.3 m outside the corri'
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_9
+    - 1475.4
+    - 5.44
+  failed: []
+  same_as: 1
+  note: 'simulator trace, replayed dry (drone names: plan names, T9-98)'
+- name: end_b012_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b012_s2_20261129T005420Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_15
+    - 4199.1
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b012_s3
+  from: runs/mpstme_skyquest_T9_dry_s3_b012_s3_20261129T005420Z
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1626.3
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 2092.4
+    - 5.22
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_4
+    - 2135.0
+    - 5.48
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2240.9
+    - 4.99
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 2243.4
+    - 1.85
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_5
+    - 4160.7
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_21
+    - 4162.8
+    - 5.49
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b014_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b014_s11_20261129T022118Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 917.4
+    - 19.9
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_18
+    - 944.8
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1100.4
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1106.0
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_17
+    - ardupilot_iris_gimbal_20
+    - 1896.0
+    - 19.85
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_4
+    - 1976.8
+    - 19.91
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_4
+    - 4100.9
+    - 17.3
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b014_s2
+  from: runs/mpstme_skyquest_T9_dry_s2_b014_s2_20261129T022118Z
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_7
+    - 1598.8
+    - 19.54
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b015_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b015_s1_20261129T034431Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_17
+    - 1479.3
+    - 19.86
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 1935.6
+    - 19.6
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 1947.7
+    - 19.59
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1951.9
+    - 19.73
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_18
+    - 4101.2
+    - 13.71
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b015_s5
+  from: runs/mpstme_skyquest_T9_dry_s5_b015_s5_20261129T034431Z
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b016_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b016_s1_20261129T055714Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_19
+    - 931.3
+    - 19.91
+  - - geofence
+    - ardupilot_iris_gimbal_11
+    - ''
+    - 1662.7
+    - 'outside geofence: (-263.5, 108.5) is 0.1 m outside the corri'
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - geofence
+  - landed
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b016_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b016_s10_20261129T055714Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b017_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b017_s10_20261129T081140Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_17
+    - 1893.5
+    - 19.98
+  - - separation
+    - ardupilot_iris_gimbal_13
+    - ardupilot_iris_gimbal_21
+    - 2969.7
+    - 19.81
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_6
+    - 4199.2
+    - 5.47
+  - - separation
+    - ardupilot_iris_gimbal_3
+    - ardupilot_iris_gimbal_7
+    - 4199.3
+    - 5.45
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - landed
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b017_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b017_s11_20261129T081140Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 1949.5
+    - 19.94
+  - - separation
+    - ardupilot_iris_gimbal_11
+    - ardupilot_iris_gimbal_13
+    - 4101.3
+    - 19.13
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_13
+    - 4162.4
+    - 5.49
+  - - separation
+    - ardupilot_iris_gimbal_1
+    - ardupilot_iris_gimbal_11
+    - 4163.5
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_19
+    - 4199.1
+    - 5.46
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_2
+    - 4200.6
+    - 5.47
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b018_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b018_s1_20261129T123742Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - pads
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b018_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b018_s10_20261129T123742Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1788.5
+    - 20.0
+  - - separation
+    - ardupilot_iris_gimbal_18
+    - ardupilot_iris_gimbal_23
+    - 1845.3
+    - 19.96
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - separation
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b019_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b019_s1_20261129T135955Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b019_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b019_s10_20261129T135955Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b020_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b020_s1_20261129T151912Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_16
+    - ardupilot_iris_gimbal_20
+    - 1024.7
+    - 19.96
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_14
+    - 1909.8
+    - 19.7
+  - - separation
+    - ardupilot_iris_gimbal_4
+    - ardupilot_iris_gimbal_9
+    - 2085.9
+    - 19.69
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_14
+    - 4202.9
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b020_s11
+  from: runs/mpstme_skyquest_T9_dry_s11_b020_s11_20261129T160401Z
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b021_s1
+  from: runs/mpstme_skyquest_T9_dry_s1_b021_s1_20261129T172254Z
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b021_s10
+  from: runs/mpstme_skyquest_T9_dry_s10_b021_s10_20261129T172254Z
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches: []
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b022_s13
+  from: runs/mpstme_skyquest_T9_dry_s13_b022_s13_20261129T184230Z
+  seed: 13
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_14
+    - ardupilot_iris_gimbal_7
+    - 4203.4
+    - 5.5
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - hops
+  - landed
+  - pads
+  - separation
+  same_as: 1
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_b022_s14
+  from: runs/mpstme_skyquest_T9_dry_s14_b022_s14_20261129T184230Z
+  seed: 14
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  plan: runs/swap_plans/rev2_ne/ok_11_47_2.json
+  first: null
+  breaches:
+  - - separation
+    - ardupilot_iris_gimbal_20
+    - ardupilot_iris_gimbal_23
+    - 1042.4
+    - 19.97
+  - - separation
+    - ardupilot_iris_gimbal_0
+    - ardupilot_iris_gimbal_14
+    - 1452.7
+    - 19.99
+  - - separation
+    - ardupilot_iris_gimbal_10
+    - ardupilot_iris_gimbal_2
+    - 4111.4
+    - 19.95
+  - - separation
+    - ardupilot_iris_gimbal_12
+    - ardupilot_iris_gimbal_4
+    - 4160.1
+    - 5.48
+  failed:
+  - battery
+  - connectivity
+  - coverage
+  - ended
+  - landed
+  - separation
+  same_as: 2
+  end: true
+  note: 'end stall (Review 8 item 5): reached the mission end, not everyone landed'
+- name: end_x002_s4
+  seed: 4
+  from: task/T9-codex runs/t9_batches/x002/s4 (T9X, Codex)
+  set:
+  - swaps.round1_backtracks=8
+  - swaps.later_backtracks=20
+  - swaps.rescue_window_s=300
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+  - geofence.v.edge_half_width_m=120
+  - swaps.schedule_file=runs/swap_plans/xp001/gap49/ok_11_49_117.json
+  plan: runs/swap_plans/xp001/gap49/ok_11_49_117.json
+  note: 'T9X x002 s4: 16 of 31 handovers, approach waits at 74 m (drones 0 and 5, 24.00 m), never landed'
+  first: null
+  breaches: []
+  failed:
+  - landed
+  same_as: 1
+  end: true

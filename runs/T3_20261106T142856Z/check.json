@@ -1,0 +1,109 @@
+{
+ "landing": {
+  "ardupilot_iris_gimbal_0": {
+   "distance_m": 0.006,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_1": {
+   "distance_m": 0.005,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_2": {
+   "distance_m": 0.006,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_3": {
+   "distance_m": 0.006,
+   "armed": false,
+   "z": 0.19
+  }
+ },
+ "min_airborne_separation": {
+  "distance_m": 30.44,
+  "sim_time_s": 67.008,
+  "pair": [
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_2"
+  ]
+ },
+ "geofence_exits": {
+  "rows": 0,
+  "first": []
+ },
+ "laps": {
+  "sim_s": 114.4,
+  "z_min": 19.95,
+  "z_max": 20.07
+ },
+ "clock": {
+  "gps_rate_vs_boot": {
+   "ardupilot_iris_gimbal_0": 1.0,
+   "ardupilot_iris_gimbal_1": 1.0,
+   "ardupilot_iris_gimbal_2": 1.0,
+   "ardupilot_iris_gimbal_3": 1.0
+  },
+  "gps_minus_boot_s": {
+   "ardupilot_iris_gimbal_0": {
+    "first": 1793975323.834,
+    "last": 1793975323.834
+   },
+   "ardupilot_iris_gimbal_1": {
+    "first": 1793975327.005,
+    "last": 1793975327.005
+   },
+   "ardupilot_iris_gimbal_2": {
+    "first": 1793975328.981,
+    "last": 1793975328.981
+   },
+   "ardupilot_iris_gimbal_3": {
+    "first": 1793975332.952,
+    "last": 1793975332.952
+   }
+  },
+  "gps_spread_between_drones": {
+   "max_s": 9.198,
+   "median_s": 9.198,
+   "moments": 643
+  },
+  "boot_spread_between_drones": {
+   "max_s": 0.081,
+   "median_s": 0.08,
+   "moments": 651
+  },
+  "rtf": 0.301,
+  "logged_sim_s": 649.0,
+  "logged_wall_s": 2155.8
+ },
+ "demo": {
+  "ok": true,
+  "wall_s": 2155.5,
+  "sim_s": 648.9,
+  "corner_of": {
+   "ardupilot_iris_gimbal_0": 1,
+   "ardupilot_iris_gimbal_1": 2,
+   "ardupilot_iris_gimbal_2": 0,
+   "ardupilot_iris_gimbal_3": 3
+  },
+  "corners": [
+   [
+    -350.0,
+    -50.0
+   ],
+   [
+    -250.0,
+    -50.0
+   ],
+   [
+    -250.0,
+    50.0
+   ],
+   [
+    -350.0,
+    50.0
+   ]
+  ]
+ }
+}

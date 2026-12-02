@@ -1,0 +1,21 @@
+name: b031r
+note: 'b031 WITHOUT T9-178 (swaps.accel_ahead_s / accel_ahead_only for relays on station), seeds 1-4. T9-178 (from b027) brought
+  the radio chain break at 790-850 s: 0 of 36 runs before it (b024-b026), 27 of 40 after (b028-b030x) - relays on station held
+  43 times at 740-800 s against the spare descending beside them in the V swing (b026: 0) and fell 30-80 m behind.'
+procs: 4
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.live.hold_extra_m=1.0
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4

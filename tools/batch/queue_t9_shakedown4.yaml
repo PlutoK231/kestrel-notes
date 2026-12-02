@@ -1,0 +1,19 @@
+# queue_t9_shakedown4.yaml - T9 Review 3 item 1: simulator shakedown 4, on the T9-103 code
+# (T9-103: a yielder still held climbs out of the tie). Shakedown 3 deadlocked at launch (150 s sim:
+# surveyors 0 and 1 held for each other over the pads 22.8 m apart; 7 surveyors never took off).
+# Same plan as shakedown 3 (rev2_w100b/ok_11_45_51, made before the T9-99 lane-ahead rule): this
+# run tests the simulator-only problems (launch, real flight times, holds), not the plan.
+#
+#   bash tools/t9loop/sim_queue.sh tools/batch/queue_t9_shakedown4.yaml t9-shakedown-4
+#
+# In-flight swaps, 24 lab drones (no camera), V +-100 m. D57: run-time buffer 1.0 m; the run flies
+# on past breaches and stops only if two drones come within 5 m. It does not count toward rung 2.
+batch: "t9-shakedown-4"
+
+runs:
+  - {label: shakedown4, t9: true, no_cameras: true, scenario: mission/scenarios/t9_lab.yaml, seed: 1,
+     expected_min: 600, max_min: 1500,
+     overrides: {"mission.mode": "inflight", "mission.run_tag": "T9_sim_shakedown4",
+                 "swaps.schedule_file": "runs/swap_plans/rev2_w100b/ok_11_45_51.json",
+                 "geofence.v.edge_half_width_m": 100,
+                 "swaps.relay_side_angles_deg": [0, 35, 60, 90, -35, -60]}}

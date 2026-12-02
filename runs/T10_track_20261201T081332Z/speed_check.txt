@@ -1,0 +1,99 @@
+{
+ "limit_mps": 10.0,
+ "kit_pose_log": {
+  "lab_iris_gimbal_nocam_0": {
+   "samples": 3867,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.695,
+     "at_sim_s": 73.44
+    },
+    "3d": {
+     "max_mps": 10.696,
+     "at_sim_s": 73.44
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.441,
+     "at_sim_s": 73.96
+    },
+    "3d": {
+     "max_mps": 10.442,
+     "at_sim_s": 73.96
+    }
+   }
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "samples": 3867,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.719,
+     "at_sim_s": 116.66
+    },
+    "3d": {
+     "max_mps": 10.802,
+     "at_sim_s": 116.66
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.406,
+     "at_sim_s": 117.18
+    },
+    "3d": {
+     "max_mps": 10.476,
+     "at_sim_s": 117.18
+    }
+   }
+  },
+  "lab_iris_gimbal_nocam_2": {
+   "samples": 3867,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.867,
+     "at_sim_s": 191.37
+    },
+    "3d": {
+     "max_mps": 10.869,
+     "at_sim_s": 191.37
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.577,
+     "at_sim_s": 191.88
+    },
+    "3d": {
+     "max_mps": 10.578,
+     "at_sim_s": 191.88
+    }
+   }
+  },
+  "lab_iris_gimbal_nocam_3": {
+   "samples": 3867,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.917,
+     "at_sim_s": 238.02
+    },
+    "3d": {
+     "max_mps": 10.99,
+     "at_sim_s": 238.02
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.649,
+     "at_sim_s": 238.46
+    },
+    "3d": {
+     "max_mps": 10.73,
+     "at_sim_s": 238.46
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 10.99,
+ "within_limit": false
+}

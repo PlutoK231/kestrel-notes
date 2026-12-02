@@ -1,0 +1,26 @@
+11	40.0	1	False	12	None	None			124	surveyor 8: no first-round handover between 399 and 1183 s (target 1106); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 283)
+11	40.0	3	False	12	None	None			127	surveyor 8: no first-round handover between 399 and 1183 s (target 1113); last: spare ardupilot_iris_gimbal_9 not ready (1340 > 283)
+11	40.0	6	False	8	None	None			144	surveyor 4: no first-round handover between 399 and 1079 s (target 843); last: spare ardupilot_iris_gimbal_13 not ready (1254 > 287)
+11	40.0	4	False	16	None	None			151	relay 1: not relieved by its deadline 1277 s (+60); last: relay side point outside the fence
+11	40.0	5	False	12	None	None			153	surveyor 8: no first-round handover between 399 and 1183 s (target 1080); last: spare ardupilot_iris_gimbal_9 not ready (1348 > 288)
+11	40.0	10	False	17	None	None			155	relay 0: not relieved by its deadline 1406 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1594 > 1313)
+11	40.0	16	False	16	None	None			165	relay 1: not relieved by its deadline 1276 s (+60); last: separation 6.1 m ('ardupilot_iris_gimbal_13', 'ardupilot_iris_gimbal_3', 1263.0)
+11	40.0	9	False	15	None	None			165	surveyor 8: not relieved by its deadline 1190 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1412 > 1048)
+11	40.0	25	False	16	None	None			175	relay 1: not relieved by its deadline 1279 s (+60); last: relay side point outside the fence
+11	40.0	11	False	15	None	None			179	surveyor 8: not relieved by its deadline 1193 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1409 > 1046)
+11	40.0	19	False	12	None	None			179	surveyor 8: no first-round handover between 399 and 1183 s (target 1047); last: spare ardupilot_iris_gimbal_9 not ready (1346 > 288)
+11	40.0	24	False	12	None	None			182	surveyor 8: no first-round handover between 399 and 1183 s (target 1077); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 288)
+11	40.0	13	False	12	None	None			191	surveyor 8: no first-round handover between 399 and 1183 s (target 1064); last: spare ardupilot_iris_gimbal_9 not ready (1341 > 284)
+11	40.0	2	False	16	None	None			194	relay 1: not relieved by its deadline 1315 s (+60); last: relay side point outside the fence
+11	40.0	7	False	18	None	None			198	relay 0: not relieved by its deadline 1381 s (+60); last: relay side point outside the fence
+11	40.0	12	False	12	None	None			199	surveyor 8: no first-round handover between 399 and 1183 s (target 1051); last: spare ardupilot_iris_gimbal_9 not ready (1395 > 284)
+11	40.0	23	False	11	None	None			200	surveyor 7: no first-round handover between 399 and 1167 s (target 1022); last: spare ardupilot_iris_gimbal_8 not ready (1285 > 270)
+11	40.0	15	False	12	None	None			221	surveyor 8: no first-round handover between 399 and 1183 s (target 1101); last: spare ardupilot_iris_gimbal_9 not ready (1397 > 263)
+11	40.0	8	False	12	None	None			237	surveyor 8: no first-round handover between 399 and 1183 s (target 1055); last: spare ardupilot_iris_gimbal_9 not ready (1395 > 285)
+11	40.0	21	False	12	None	None			237	surveyor 8: no first-round handover between 399 and 1183 s (target 1090); last: spare ardupilot_iris_gimbal_9 not ready (1397 > 285)
+11	40.0	17	False	17	None	None			237	relay 1: not relieved by its deadline 1278 s (+60); last: relay side point outside the fence
+11	40.0	14	False	12	None	None			246	surveyor 8: no first-round handover between 399 and 1183 s (target 1048); last: spare ardupilot_iris_gimbal_9 not ready (1342 > 285)
+11	40.0	20	False	12	None	None			248	surveyor 8: no first-round handover between 399 and 1183 s (target 1047); last: spare ardupilot_iris_gimbal_9 not ready (1395 > 265)
+11	40.0	0	False	18	None	None			257	relay 0: not relieved by its deadline 1406 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1588 > 1313)
+11	40.0	18	False	18	None	None			312	surveyor 1: not relieved by its deadline 1376 s (+60); last: relay side point outside the fence
+11	40.0	22	False	12	None	None			340	surveyor 8: no first-round handover between 399 and 1183 s (target 1092); last: spare ardupilot_iris_gimbal_1 not ready (1318 > 290)

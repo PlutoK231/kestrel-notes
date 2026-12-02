@@ -1,0 +1,30 @@
+$ python3 -m analysis.t6b_score runs/mpstme_skyquest_T6e_20261110T081419Z uavsim/uavsim_runs/mpstme_skyquest_20261110T081319Z
+(exit 0)
+kit time = our common time + -0.01 s (fit rms 0.21 m); sweep [394.2, 831.3]
+| id | appear (common s) | during sweep | covered | reported | by | error m | appear->reported s | miss reason |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 1270.0 | no | no | no |  |  |  | appeared after the sweep |
+| 1 | 1799.6 | no | no | no |  |  |  | appeared after the sweep |
+| 2 | 622.1 | yes | yes | yes | ardupilot_iris_gimbal_7 | 0.34 | 1.4 |  |
+| 3 | 1463.6 | no | no | no |  |  |  | appeared after the sweep |
+| 4 | 1276.1 | no | no | no |  |  |  | appeared after the sweep |
+| 5 | 0.0 | yes | yes | yes | ardupilot_iris_gimbal_4 | 0.44 | 417.5 |  |
+| 6 | 1371.2 | no | no | no |  |  |  | appeared after the sweep |
+| 7 | 1187.7 | no | no | no |  |  |  | appeared after the sweep |
+| 8 | 0.0 | yes | yes | yes | ardupilot_iris_gimbal_8 | 0.13 | 478.0 |  |
+| 9 | 633.7 | yes | yes | yes | ardupilot_iris_gimbal_7 | 0.34 | 6.3 |  |
+{
+ "during_sweep": {
+  "appeared": 4,
+  "covered": 4,
+  "reported": 4,
+  "missed": 0
+ },
+ "reported_total": 4,
+ "of": 10,
+ "false_reports": [],
+ "all_within_10s_of_confirmation": true,
+ "all_with_both_images": true
+}
+reports: [{"id": 5, "drone": "ardupilot_iris_gimbal_4", "latency_from_confirm_s": 0.208, "latency_from_first_frame_s": 0.408, "n_images": 2, "image_bytes": 13415}, {"id": 8, "drone": "ardupilot_iris_gimbal_8", "latency_from_confirm_s": 0.417, "latency_from_first_frame_s": 0.617, "n_images": 2, "image_bytes": 14115}, {"id": 2, "drone": "ardupilot_iris_gimbal_7", "latency_from_confirm_s": 0.216, "latency_from_first_frame_s": 0.416, "n_images": 2, "image_bytes": 13315}, {"id": 9, "drone": "ardupilot_iris_gimbal_7", "latency_from_confirm_s": 0.316, "latency_from_first_frame_s": 0.516, "n_images": 2, "image_bytes": 13927}]
+[INFO] [1794302354.873934100] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261110T081319Z/bag/bag_0.db3' for READ_ONLY.

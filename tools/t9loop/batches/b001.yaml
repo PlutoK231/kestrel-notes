@@ -1,0 +1,28 @@
+# b001 - T9 Rev 2, rung 1 (D56 a): the first dry-run batch on the FIRST complete schedule
+# (search rev2_t80_106: + 4 m planning margin, 11 spares, gap 50 s, seed 106, 33 handovers;
+# independent rebuild passes every check, tools/t9loop/verify_plan.py).
+# 10 plain seeds + the ladder's failure cases. Kill times are seconds after START (t0 = 389 s):
+#   spare in transit   = job 6's spare (gimbal_20, launches at +176 s, handover +315 s) at +230 s
+#   mid-handover       = job 10's tired drone (gimbal_8, handover at +516 s) at +516 s
+# speedup 1.5 (not 2): a schedule search shares the machine (pitfall: a faster fake clock goes stale).
+name: b001
+procs: 16
+speedup: 1.5
+set: [swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json]
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: kill_relay_mid, seed: 11, kill: ["relay:1@middle:3"]}
+  - {label: kill_relay_turn, seed: 12, kill: ["relay:2@turn:4"]}
+  - {label: kill_spare_transit, seed: 13, kill: ["ardupilot_iris_gimbal_20@230"]}
+  - {label: kill_mid_handover, seed: 14, kill: ["ardupilot_iris_gimbal_8@516"]}
+  - {label: loss10, seed: 15, radio: ["0:loss:0.1"]}   # WRONG NAME ("extra_loss"): no loss applied; redone in b003
+  - {label: ber1e-4, seed: 16, radio: ["0:ber:1e-4"]}

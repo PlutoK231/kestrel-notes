@@ -1,0 +1,19 @@
+name: d02
+spares: 11
+margin: 4
+set: ["geofence.v.edge_half_width_m=120", "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"]
+note: round 1 - far lanes first (their drones took off last and may be relieved early), near lanes, relays last; S4 closes it
+rows:
+  - [S8, 540]
+  - [S7, 585]
+  - [S6, 630]
+  - [S5, 675]
+  - [S3, 720]
+  - [S1, 766]
+  - [S0, 805]
+  - [S2, 843]
+  - [R1, 872]
+  - [R0, 910]
+  - [R3, 948]
+  - [R2, 986]
+  - [S4, 1024]

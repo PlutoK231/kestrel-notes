@@ -1,0 +1,7 @@
+# queue_t6g_check.yaml - task T6g run 2: ONE full-size simulator run (seed 12) with the calm
+# landing queue (D31). The night queue (queue.yaml, seeds 21-29) is started only if this run
+# passes every hard limit in every phase, from the kit log.
+#   python3 tools/batch/run_queue.py --queue tools/batch/queue_t6g_check.yaml
+batch: "2026-11-10-t6g-check"
+runs:
+  - {label: full_s12, scenario: mission/scenarios/t6b_full.yaml, seed: 12, overrides: {}, expected_min: 72, max_min: 105}

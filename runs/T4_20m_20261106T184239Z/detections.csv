@@ -1,0 +1,2 @@
+sighting,marker_id,first_frame_t,confirm_t,est_x,est_y,n_frames,max_pose_gap_s,height_m,clock_offset_s,reported
+1,4,184.800,185.000,-167.912,50.698,3,0.000,19.99,0.103,1

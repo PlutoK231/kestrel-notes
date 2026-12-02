@@ -1,0 +1,3134 @@
+{
+ "schema_version": 4,
+ "created": "2026-12-01T16:30:00+0000",
+ "world": {
+  "name": "rescue",
+  "sdf": "/workspace/uavsim/build/worlds/rescue.sdf",
+  "origin": {
+   "latitude_deg": -35.389138,
+   "longitude_deg": 149.219188,
+   "elevation_m": 580.0
+  },
+  "note": "world ENU origin is the centre of the region of interest"
+ },
+ "roi": {
+  "id": "roi_forest",
+  "centre_enu": [
+   0.0,
+   0.0
+  ],
+  "centre_geo": [
+   -35.389138,
+   149.219188
+  ],
+  "size_m": [
+   1000.0,
+   1000.0
+  ],
+  "mission_extent_enu": [
+   -500.0,
+   500.0,
+   -500.0,
+   500.0
+  ],
+  "boundary_geo": [
+   [
+    -35.39362958,
+    149.21367847
+   ],
+   [
+    -35.39362958,
+    149.22469753
+   ],
+   [
+    -35.38464642,
+    149.22469753
+   ],
+   [
+    -35.38464642,
+    149.21367847
+   ]
+  ]
+ },
+ "gcs": {
+  "pose_enu": [
+   -615,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "geo": [
+   -35.389138,
+   149.2124112774858
+  ],
+  "distance_to_roi_m": 615.0,
+  "standoff_m": 100.0,
+  "pads": 24
+ },
+ "targets": {
+  "note": "positions are not published; finding the sites is the task",
+  "roi_count": 10,
+  "marker": {
+   "dictionary": "4x4_50",
+   "size_m": 3.0,
+   "ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "normal": "+Z (horizontal, faces a nadir camera)"
+  }
+ },
+ "vehicles": [
+  {
+   "name": "ardupilot_iris_gimbal_0",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 1,
+   "spawn": {
+    "enu": [
+     -556.0,
+     -42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_1",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 2,
+   "spawn": {
+    "enu": [
+     -556.0,
+     -25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_2",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 3,
+   "spawn": {
+    "enu": [
+     -556.0,
+     -8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_3",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 4,
+   "spawn": {
+    "enu": [
+     -556.0,
+     8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_4",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 5,
+   "spawn": {
+    "enu": [
+     -556.0,
+     25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_5",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 6,
+   "spawn": {
+    "enu": [
+     -556.0,
+     42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_6",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 7,
+   "spawn": {
+    "enu": [
+     -573.0,
+     -42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_7",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 8,
+   "spawn": {
+    "enu": [
+     -573.0,
+     -25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_8",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 9,
+   "spawn": {
+    "enu": [
+     -573.0,
+     -8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_9",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 10,
+   "spawn": {
+    "enu": [
+     -573.0,
+     8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_10",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 11,
+   "spawn": {
+    "enu": [
+     -573.0,
+     25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_11",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 12,
+   "spawn": {
+    "enu": [
+     -573.0,
+     42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_12",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 13,
+   "spawn": {
+    "enu": [
+     -590.0,
+     -42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_13",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 14,
+   "spawn": {
+    "enu": [
+     -590.0,
+     -25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_14",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 15,
+   "spawn": {
+    "enu": [
+     -590.0,
+     -8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_15",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 16,
+   "spawn": {
+    "enu": [
+     -590.0,
+     8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_16",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 17,
+   "spawn": {
+    "enu": [
+     -590.0,
+     25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_17",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 18,
+   "spawn": {
+    "enu": [
+     -590.0,
+     42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_18",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 19,
+   "spawn": {
+    "enu": [
+     -607.0,
+     -42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_19",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 20,
+   "spawn": {
+    "enu": [
+     -607.0,
+     -25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_20",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 21,
+   "spawn": {
+    "enu": [
+     -607.0,
+     -8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_21",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 22,
+   "spawn": {
+    "enu": [
+     -607.0,
+     8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_22",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 23,
+   "spawn": {
+    "enu": [
+     -607.0,
+     25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_23",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 24,
+   "spawn": {
+    "enu": [
+     -607.0,
+     42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_24",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 25,
+   "spawn": {
+    "enu": [
+     -624.0,
+     -42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_25",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 26,
+   "spawn": {
+    "enu": [
+     -624.0,
+     -25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_26",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 27,
+   "spawn": {
+    "enu": [
+     -624.0,
+     -8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_27",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 28,
+   "spawn": {
+    "enu": [
+     -624.0,
+     8.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_28",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 29,
+   "spawn": {
+    "enu": [
+     -624.0,
+     25.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  },
+  {
+   "name": "ardupilot_iris_gimbal_29",
+   "type": "ardupilot_iris_gimbal",
+   "airframe": "iris",
+   "backend": "ardupilot",
+   "index": 0,
+   "sysid": 30,
+   "spawn": {
+    "enu": [
+     -624.0,
+     42.5,
+     0.195,
+     0.0,
+     0.0,
+     0.02474742194802284
+    ],
+    "geo": [
+     -35.38927275,
+     149.21251045
+    ]
+   },
+   "capabilities": {
+    "platform": {
+     "class": "multirotor",
+     "hover": true,
+     "cruise_mps": 10.0,
+     "max_mps": 15.0,
+     "endurance_min": 18.0,
+     "mass_kg": 1.5,
+     "max_payload_kg": 0.4,
+     "footprint_radius_m": 0.35
+    },
+    "autopilot": {
+     "backend": "ardupilot",
+     "protocols": [
+      "mavlink2"
+     ],
+     "ros2_native": false,
+     "offboard": [
+      "mavlink_guided",
+      "mavlink_auto"
+     ],
+     "sim_time": "lockstep"
+    },
+    "sensors": [
+     {
+      "id": "camera",
+      "kind": "camera.rgb",
+      "rate_hz": 10,
+      "frame": "pitch_link",
+      "gz_topic": "/world/rescue/model/ardupilot_iris_gimbal_0/model/gimbal_cam/link/pitch_link/sensor/camera/image",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/image_raw",
+       "type": "sensor_msgs/msg/Image",
+       "gz_type": "gz.msgs.Image",
+       "direction": "GZ_TO_ROS"
+      },
+      "payload": "gimbal_cam"
+     },
+     {
+      "id": "imu",
+      "kind": "imu",
+      "payload": null,
+      "gz_topic": null,
+      "ros": null
+     }
+    ],
+    "actuators": [
+     {
+      "id": "gimbal",
+      "kind": "gimbal.3axis",
+      "axes": [
+       "roll",
+       "pitch",
+       "yaw"
+      ],
+      "gz_topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+      "ros": {
+       "topic": "/ardupilot_iris_gimbal_0/gimbal_cam/cmd_{axis}",
+       "type": "std_msgs/msg/Float64",
+       "gz_type": "gz.msgs.Double",
+       "direction": "ROS_TO_GZ"
+      },
+      "payload": "gimbal_cam"
+     }
+    ]
+   },
+   "endpoints": {
+    "protocol": "mavlink2",
+    "sysid": 1,
+    "sitl_instance": 0,
+    "fdm_udp": 9002,
+    "sitl_tcp": "tcp:127.0.0.1:5760",
+    "mavlink": "tcp:127.0.0.1:5760",
+    "mavlink_udp": null,
+    "mavproxy": false,
+    "extra_out": [],
+    "home": "-35.389138,149.219188,580.0,0"
+   },
+   "run_dir": "/tmp/uavsim/rescue/ardupilot_iris_gimbal_0"
+  }
+ ],
+ "ros2": {
+  "bridge_config": "/tmp/uavsim/rescue/bridge.yaml",
+  "clock": "/world/rescue/clock"
+ },
+ "run_dir": "/tmp/uavsim/rescue",
+ "ready": {
+  "ardupilot_iris_gimbal_0": true,
+  "ardupilot_iris_gimbal_1": true,
+  "ardupilot_iris_gimbal_2": true,
+  "ardupilot_iris_gimbal_3": true
+ }
+}

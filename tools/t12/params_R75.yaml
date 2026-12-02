@@ -1,0 +1,12 @@
+# This file should be used to define the parameters for your tests.
+# In the evaluation process, we will modify the following parameters/configurations that will be used during the evaluation process.
+
+# Following parameters must be incorporated in your developed code/algorithm/script.
+
+R_SAFE: 20               # meters  (min. inter-UAV distance)
+
+R_COMM: 75
+
+T_MAX_BATTERY: 20        # minutes (max. battery time for UAVs)
+
+# You can use the above parameters in your solution, but you have make agnostic to the values of these parameters. In other words, your solution should work for any values of these parameters.

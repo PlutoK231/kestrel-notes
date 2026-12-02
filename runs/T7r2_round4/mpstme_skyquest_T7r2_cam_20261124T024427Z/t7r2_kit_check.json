@@ -1,0 +1,174 @@
+{
+ "run": "runs/mpstme_skyquest_T7r2_cam_20261124T024427Z",
+ "kit": "uavsim/uavsim_runs/mpstme_skyquest_20261124T024230Z",
+ "kit_minus_common_s": 0.0,
+ "offset_fit_rms_m": 0.038,
+ "telemetry_rows_without_kit_position": 0,
+ "checks_on_kit_positions": {
+  "separation": {
+   "pass": true,
+   "airborne_min_m": 23.4,
+   "at": 1645.7818,
+   "pair": [
+    "ardupilot_iris_gimbal_8",
+    "ardupilot_iris_gimbal_9"
+   ],
+   "parked_min_m": 6.25,
+   "parked_pair": [
+    "ardupilot_iris_gimbal_4",
+    "ardupilot_iris_gimbal_1"
+   ]
+  },
+  "geofence": {
+   "pass": true,
+   "outside": []
+  },
+  "speed_cmd": {
+   "pass": true,
+   "max_commanded_mps": 10.0,
+   "at": [
+    "ardupilot_iris_gimbal_9",
+    1829.8,
+    "sweeping"
+   ],
+   "max_flown_mps_our_telemetry": 10.253,
+   "flown_at": [
+    "ardupilot_iris_gimbal_5",
+    1821.8,
+    "sweeping"
+   ],
+   "flown_flag": false
+  },
+  "hops": {
+   "pass": true,
+   "max_hop_no_failure_m": 69.24,
+   "max_hop_with_failure_m": 0.0,
+   "where": {
+    "no_failure": [
+     1870.8,
+     4
+    ]
+   },
+   "limits_m": [
+    85.0,
+    95.0
+   ]
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "pad_uses": 52
+  },
+  "landed": {
+   "pass": true,
+   "off_pad": [],
+   "not_home_pad": []
+  },
+  "battery": {
+   "pass": true,
+   "longest_sortie_s": 1006.0,
+   "cap_s": 1080.0,
+   "too_long": [],
+   "lowest_battery_pct": 18.01,
+   "lowest_at": [
+    "ardupilot_iris_gimbal_12",
+    1032.8
+   ]
+  },
+  "connectivity": {
+   "pass": true,
+   "share": {
+    "ardupilot_iris_gimbal_0": 1.0,
+    "ardupilot_iris_gimbal_1": 1.0,
+    "ardupilot_iris_gimbal_10": 1.0,
+    "ardupilot_iris_gimbal_11": 1.0,
+    "ardupilot_iris_gimbal_12": 1.0,
+    "ardupilot_iris_gimbal_13": 1.0,
+    "ardupilot_iris_gimbal_3": 1.0,
+    "ardupilot_iris_gimbal_4": 1.0,
+    "ardupilot_iris_gimbal_5": 1.0,
+    "ardupilot_iris_gimbal_6": 1.0,
+    "ardupilot_iris_gimbal_7": 1.0,
+    "ardupilot_iris_gimbal_8": 1.0,
+    "ardupilot_iris_gimbal_9": 1.0
+   },
+   "gap_times": {},
+   "gaps_outside_kill_windows": {},
+   "radio_gap_after_kill_s": {}
+  },
+  "sweep_window": {
+   "pass": true,
+   "sweeps": [
+    [
+     447.0,
+     523.6,
+     1
+    ],
+    [
+     1788.1,
+     1854.3,
+     2
+    ]
+   ],
+   "need": [
+    1800,
+    1906.1
+   ]
+  },
+  "ended": {
+   "pass": true,
+   "end": "done",
+   "mission_end": {
+    "t": 1854.2818,
+    "reason": "all_markers_reported"
+   }
+  },
+  "team_log": {
+   "pass": true,
+   "records": {
+    "mission": 2,
+    "comms": 67,
+    "state": 346,
+    "command": 9720,
+    "detection": 18,
+    "report": 10
+   },
+   "problems": []
+  }
+ },
+ "kit_10hz": {
+  "separation_10hz": {
+   "pass": true,
+   "airborne_min_m": 23.26,
+   "at_common_s": 1645.18,
+   "pair": [
+    "ardupilot_iris_gimbal_8",
+    "ardupilot_iris_gimbal_9"
+   ],
+   "r_safe_m": 20.0,
+   "program_end_common_s": 2369.78,
+   "after_program_end": {
+    "airborne_min_m": null,
+    "at_common_s": null,
+    "pair": null
+   }
+  },
+  "landed_kit": {
+   "pass": true,
+   "landings": 26,
+   "off_pad_over_1m": []
+  },
+  "speed_kit": {
+   "pass": true,
+   "peak_h_0p1s_mps": 10.283,
+   "drone": "ardupilot_iris_gimbal_9",
+   "at_kit_s": 1822.12,
+   "peak_3d_0p1s_mps": 10.285,
+   "peak_h_1s_mps": 10.046,
+   "flag_above_mps": 12.0,
+   "flagged": false
+  }
+ },
+ "pass": true,
+ "failed": []
+}

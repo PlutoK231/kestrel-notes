@@ -1,0 +1,23 @@
+config override: swaps.round1_backtracks = 8
+config override: swaps.rescue_window_s = 300
+config override: swaps.sep_margin_m = 4
+config override: swaps.relay_side_angles_deg = [0, 35, 60, 90, -60, -90]
+result: relay 1: not relieved by its deadline 1277 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1532 > 895)
+           pos  spare  launch      H  tired   land  ready sortie
+       relay 1     23     311    399     10    476    596    399
+       relay 0     17     380    463     12    537    657    463
+       relay 3     22     426    524     _4    623    743    492
+       surve 1     18     380    564     11    688    808    499
+       relay 2     19     489    586     _6    665    785    554
+       surve 3     21     558    691     _5    816    936    593
+       surve 0     20     617    744     _0    846    966    678
+       surve 2     _2     719    851     13    975   1095    753
+       surve 4     _4     769    904     _7   1035   1155    774
+       surve 5     16     818    957     _1   1088   1208    794
+       surve 6     10     849   1010     _8   1153   1273    815
+       surve 7     12     891   1077     _9   1240   1360    849
+       surve 8     11     940   1116     _3   1287   1407    855
+       surve 1     _6    1018   1187     18   1308   1428    807
+       relay 3     _5    1078   1213     22   1312   1432    787
+       relay 0     13    1192   1275     17   1349   1469    895
+       relay 2     _1    1236   1335     19   1412   1532    846

@@ -1,0 +1,29 @@
+id: gimbal_3axis_nocam
+description: >
+  T6j recall lab ONLY (team file, not for the organisers' runs or full missions).
+  The shipped 3-axis gimbal (models/gimbal_small_3d_nocam = models/gimbal_small_3d with
+  the camera <sensor> removed): same links, masses, joints and RC 6/7/8 control, so the
+  drone flies the same, but nothing is rendered and no image topic exists. Lets many
+  simulations run side by side on the CPU.
+
+fragment: fragment.sdf.j2
+mount: belly
+
+params:
+  rc_control: true
+  p_gain: 2.0
+
+backend_fragments:
+  ardupilot: backends/ardupilot.sdf.j2
+
+provides:
+  - id: gimbal
+    kind: gimbal.3axis
+    role: actuator
+    axes: [roll, pitch, yaw]
+    gz_topic: "/{name}/{payload}/cmd_{axis}"
+    ros:
+      topic: "/{name}/{payload}/cmd_{axis}"
+      type: std_msgs/msg/Float64
+      gz_type: gz.msgs.Double
+      direction: ROS_TO_GZ

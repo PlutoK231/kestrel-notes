@@ -1,0 +1,13 @@
+# TEAM VARIANT (T11, tools/t11/make_cam_variants.py): the shipped ardupilot_iris_gimbal with a 3840x2160 camera.
+id: iris_gimbal_4k
+description: ArduCopter Iris with a 3-axis gimbal camera. The workhorse of the forest search mission.
+airframe: iris
+backend: ardupilot
+
+payloads:
+  - type: gimbal_camera_3axis_4k
+    id: gimbal_cam
+    mount: belly
+
+backend_config:
+  param_files: [config/gazebo-iris-gimbal.parm]

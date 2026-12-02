@@ -1,0 +1,4 @@
+11	45.0	85	False	16	None	None			156	relay 0: not relieved by its deadline 1356 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1532 > 1252)
+11	45.0	22	False	23	None	None			164	surveyor 4: not relieved by its deadline 1646 s (+60); last: separation 8.6 m ('ardupilot_iris_gimbal_8', 'ardupilot_iris_gimbal_18', 1553.5)
+11	45.0	3	False	16	None	None			164	surveyor 8: not relieved by its deadline 1191 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1408 > 1048)
+11	45.0	0	False	12	None	None			287	surveyor 8: no first-round handover between 399 and 1183 s (target 1083); last: spare ardupilot_iris_gimbal_9 not ready (1378 > 283)

@@ -1,0 +1,529 @@
+{
+ "run": "mpstme_skyquest_T9_dry_s7_b002_s7_20261128T004507Z",
+ "pass": false,
+ "two_loss_turns": [],
+ "failures": [
+  {
+   "battery": {
+    "longest_sortie_s": null,
+    "cap_s": 1080.0,
+    "too_long": [
+     [
+      "ardupilot_iris_gimbal_12",
+      101.2,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_10",
+      101.2,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_17",
+      418.1,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_22",
+      484.6,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_18",
+      485.5,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_2",
+      564.4,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_23",
+      566.1,
+      "never landed"
+     ],
+     [
+      "ardupilot_iris_gimbal_19",
+      610.8,
+      "never landed"
+     ]
+    ],
+    "lowest_battery_pct": 56.41,
+    "lowest_at": [
+     "ardupilot_iris_gimbal_12",
+     625.9
+    ]
+   }
+  },
+  {
+   "connectivity": {
+    "share": {
+     "ardupilot_iris_gimbal_10": 1.0,
+     "ardupilot_iris_gimbal_12": 1.0,
+     "ardupilot_iris_gimbal_17": 1.0,
+     "ardupilot_iris_gimbal_18": 0.39857,
+     "ardupilot_iris_gimbal_19": 1.0,
+     "ardupilot_iris_gimbal_2": 1.0,
+     "ardupilot_iris_gimbal_22": 1.0,
+     "ardupilot_iris_gimbal_23": 1.0
+    },
+    "gap_times": {
+     "ardupilot_iris_gimbal_18": [
+      547.2,
+      549.4,
+      552.2,
+      552.4,
+      552.7,
+      552.9,
+      553.2,
+      553.4,
+      553.7,
+      553.9
+     ]
+    },
+    "gaps_outside_kill_windows": {
+     "ardupilot_iris_gimbal_18": [
+      547.1901,
+      549.3528,
+      552.1632,
+      552.4132,
+      552.6632,
+      552.9132,
+      553.1632,
+      553.4132,
+      553.6632,
+      553.9132
+     ]
+    },
+    "radio_gap_after_kill_s": {}
+   }
+  },
+  {
+   "sweep_window": {
+    "sweeps": [],
+    "need": [
+     1800,
+     1906.1
+    ]
+   }
+  },
+  {
+   "ended": {
+    "end": "SAFETY BREACH: [('separation', 'ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_23', 19.72, 626.09)]",
+    "mission_end": null
+   }
+  },
+  {
+   "coverage": {
+    "longest_gap_s": 0.0,
+    "lane": 0,
+    "from_t": null,
+    "per_lane_s": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0
+    }
+   }
+  },
+  {
+   "handovers": {
+    "count": 0,
+    "jobs_sent": 6,
+    "repairs": 1,
+    "latest_s": 0.0
+   }
+  }
+ ],
+ "checks": {
+  "separation": {
+   "pass": true,
+   "airborne_min_m": 20.89,
+   "at": 625.9255,
+   "pair": [
+    "ardupilot_iris_gimbal_2",
+    "ardupilot_iris_gimbal_23"
+   ],
+   "parked_min_m": 6.27,
+   "parked_pair": [
+    "ardupilot_iris_gimbal_16",
+    "ardupilot_iris_gimbal_22"
+   ]
+  },
+  "geofence": {
+   "pass": true,
+   "outside": []
+  },
+  "speed_cmd": {
+   "pass": true,
+   "max_commanded_mps": 9.996,
+   "at": [
+    "ardupilot_iris_gimbal_18",
+    552.7,
+    "riding_out"
+   ],
+   "max_flown_mps_our_telemetry": 10.147,
+   "flown_at": [
+    "ardupilot_iris_gimbal_18",
+    548.7,
+    "riding_out"
+   ],
+   "flown_flag": false
+  },
+  "hops": {
+   "pass": true,
+   "max_hop_no_failure_m": 0.0,
+   "at": null,
+   "max_hop_with_failure_m": 0.0,
+   "with_failure_at": null,
+   "limits_m": [
+    85.0,
+    95.0
+   ]
+  },
+  "pads": {
+   "pass": true,
+   "clashes": [],
+   "rule": "low only (< 21 m)",
+   "old_rule_clashes": 0
+  },
+  "landed": {
+   "pass": true,
+   "off_pad": [],
+   "not_booked_pad": []
+  },
+  "battery": {
+   "pass": false,
+   "longest_sortie_s": null,
+   "cap_s": 1080.0,
+   "too_long": [
+    [
+     "ardupilot_iris_gimbal_12",
+     101.2,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_10",
+     101.2,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_17",
+     418.1,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_22",
+     484.6,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_18",
+     485.5,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_2",
+     564.4,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_23",
+     566.1,
+     "never landed"
+    ],
+    [
+     "ardupilot_iris_gimbal_19",
+     610.8,
+     "never landed"
+    ]
+   ],
+   "lowest_battery_pct": 56.41,
+   "lowest_at": [
+    "ardupilot_iris_gimbal_12",
+    625.9
+   ]
+  },
+  "connectivity": {
+   "pass": false,
+   "share": {
+    "ardupilot_iris_gimbal_10": 1.0,
+    "ardupilot_iris_gimbal_12": 1.0,
+    "ardupilot_iris_gimbal_17": 1.0,
+    "ardupilot_iris_gimbal_18": 0.39857,
+    "ardupilot_iris_gimbal_19": 1.0,
+    "ardupilot_iris_gimbal_2": 1.0,
+    "ardupilot_iris_gimbal_22": 1.0,
+    "ardupilot_iris_gimbal_23": 1.0
+   },
+   "gap_times": {
+    "ardupilot_iris_gimbal_18": [
+     547.2,
+     549.4,
+     552.2,
+     552.4,
+     552.7,
+     552.9,
+     553.2,
+     553.4,
+     553.7,
+     553.9
+    ]
+   },
+   "gaps_outside_kill_windows": {
+    "ardupilot_iris_gimbal_18": [
+     547.1901,
+     549.3528,
+     552.1632,
+     552.4132,
+     552.6632,
+     552.9132,
+     553.1632,
+     553.4132,
+     553.6632,
+     553.9132
+    ]
+   },
+   "radio_gap_after_kill_s": {}
+  },
+  "sweep_window": {
+   "pass": false,
+   "sweeps": [],
+   "need": [
+    1800,
+    1906.1
+   ]
+  },
+  "ended": {
+   "pass": false,
+   "end": "SAFETY BREACH: [('separation', 'ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_23', 19.72, 626.09)]",
+   "mission_end": null
+  },
+  "team_log": {
+   "pass": true,
+   "records": {
+    "mission": 2,
+    "comms": 8,
+    "state": 56,
+    "command": 1518
+   },
+   "problems": []
+  },
+  "coverage": {
+   "pass": false,
+   "longest_gap_s": 0.0,
+   "lane": 0,
+   "from_t": null,
+   "per_lane_s": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0
+   }
+  },
+  "pad_use": {
+   "pass": true,
+   "max": 0.092,
+   "window_from": 312.8,
+   "rule": "low only"
+  },
+  "exposure": {
+   "pass": true,
+   "strip_half_width_m": 21.0,
+   "longest_outside_s": 157.3,
+   "longest_who_from": [
+    "ardupilot_iris_gimbal_17",
+    468.7
+   ],
+   "max_abs_y_m": 28.4,
+   "furthest": [
+    "ardupilot_iris_gimbal_17",
+    471.9,
+    -299.7,
+    -28.4
+   ],
+   "drone_seconds_outside": 249.5,
+   "fence": [
+    [
+     -380.0,
+     -21.0
+    ],
+    [
+     -365.0,
+     -21.0
+    ],
+    [
+     -250.0,
+     -80.0
+    ],
+    [
+     -250.0,
+     -250.0
+    ],
+    [
+     250.0,
+     -250.0
+    ],
+    [
+     250.0,
+     250.0
+    ],
+    [
+     -250.0,
+     250.0
+    ],
+    [
+     -250.0,
+     80.0
+    ],
+    [
+     -365.0,
+     21.0
+    ],
+    [
+     -380.0,
+     21.0
+    ]
+   ]
+  },
+  "handovers": {
+   "pass": false,
+   "count": 0,
+   "jobs_sent": 6,
+   "repairs": 1,
+   "latest_s": 0.0
+  }
+ },
+ "kills": {},
+ "losses": [
+  {
+   "t_common_s": 559.2461,
+   "drone": "ardupilot_iris_gimbal_18",
+   "silent_s": 10.01,
+   "last_state": "riding_out"
+  }
+ ],
+ "replacements": [],
+ "respace_events": [],
+ "timeline": {
+  "drones": {
+   "ardupilot_iris_gimbal_12#1": {
+    "takeoff": 101.2,
+    "on_station": 168.4
+   },
+   "ardupilot_iris_gimbal_10#1": {
+    "takeoff": 101.2,
+    "on_station": 183.3
+   },
+   "ardupilot_iris_gimbal_17#1": {
+    "takeoff": 418.1
+   },
+   "ardupilot_iris_gimbal_22#1": {
+    "takeoff": 484.6
+   },
+   "ardupilot_iris_gimbal_18#1": {
+    "takeoff": 485.5
+   },
+   "ardupilot_iris_gimbal_2#1": {
+    "takeoff": 564.4
+   },
+   "ardupilot_iris_gimbal_23#1": {
+    "takeoff": 566.1
+   },
+   "ardupilot_iris_gimbal_19#1": {
+    "takeoff": 610.8
+   }
+  },
+  "recall": {},
+  "reports": []
+ },
+ "batch_result": {
+  "label": "s7",
+  "rc": 1,
+  "wall_min": 6.0,
+  "run_dir": "/root/uavx-stage2/runs/mpstme_skyquest_T9_dry_s7_b002_s7_20261128T004507Z",
+  "passed": false,
+  "failures": [
+   "battery",
+   "connectivity",
+   "sweep_window",
+   "ended",
+   "coverage",
+   "handovers"
+  ],
+  "sep": null,
+  "handovers": 0,
+  "exposure": {
+   "pass": true,
+   "strip_half_width_m": 21.0,
+   "longest_outside_s": 157.3,
+   "longest_who_from": [
+    "ardupilot_iris_gimbal_17",
+    468.7
+   ],
+   "max_abs_y_m": 28.4,
+   "furthest": [
+    "ardupilot_iris_gimbal_17",
+    471.9,
+    -299.7,
+    -28.4
+   ],
+   "drone_seconds_outside": 249.5,
+   "fence": [
+    [
+     -380.0,
+     -21.0
+    ],
+    [
+     -365.0,
+     -21.0
+    ],
+    [
+     -250.0,
+     -80.0
+    ],
+    [
+     -250.0,
+     -250.0
+    ],
+    [
+     250.0,
+     -250.0
+    ],
+    [
+     250.0,
+     250.0
+    ],
+    [
+     -250.0,
+     250.0
+    ],
+    [
+     -250.0,
+     80.0
+    ],
+    [
+     -365.0,
+     21.0
+    ],
+    [
+     -380.0,
+     21.0
+    ]
+   ]
+  },
+  "end": null,
+  "sim_s": 533.2
+ }
+}

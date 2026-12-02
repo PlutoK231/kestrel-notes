@@ -1,0 +1,479 @@
+{
+ "run": "runs/T4_25m_20261106T170750Z",
+ "kit_run": "uavsim/uavsim_runs/meitychallenge_20261106T170736Z",
+ "altitude_m": 25.0,
+ "margin_m": 0.0,
+ "passes": {
+  "total": 23,
+  "detected": 10,
+  "rate": 0.435,
+  "by_kind": {
+   "pass": {
+    "total": 23,
+    "detected": 10
+   }
+  }
+ },
+ "across_track_bands": {
+  "5-10 m": {
+   "passes": 1,
+   "detected": 1,
+   "rate": 1.0
+  },
+  "10-15 m": {
+   "passes": 4,
+   "detected": 4,
+   "rate": 1.0
+  },
+  "15-20 m": {
+   "passes": 4,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "20-25 m": {
+   "passes": 2,
+   "detected": 2,
+   "rate": 1.0
+  },
+  "25-30 m": {
+   "passes": 6,
+   "detected": 1,
+   "rate": 0.167
+  },
+  "30-35 m": {
+   "passes": 3,
+   "detected": 1,
+   "rate": 0.333
+  },
+  "35-40 m": {
+   "passes": 3,
+   "detected": 1,
+   "rate": 0.333
+  }
+ },
+ "pass_list": [
+  {
+   "marker_id": 4,
+   "t0": 171.05,
+   "t1": 176.85,
+   "kind": "pass",
+   "across_track_m": 25.5,
+   "closest_t": 173.85,
+   "closest_m": 25.51,
+   "detected": false,
+   "seen_frames": 2,
+   "number": 1,
+   "missed_frame": "pass001_id4_t173.9.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 2,
+   "t0": 477.25,
+   "t1": 483.25,
+   "kind": "pass",
+   "across_track_m": 13.62,
+   "closest_t": 480.25,
+   "closest_m": 13.65,
+   "detected": true,
+   "seen_frames": 4,
+   "number": 2
+  },
+  {
+   "marker_id": 0,
+   "t0": 723.45,
+   "t1": 729.25,
+   "kind": "pass",
+   "across_track_m": 18.69,
+   "closest_t": 726.25,
+   "closest_m": 18.69,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 3,
+   "missed_frame": "pass003_id0_t726.2.jpg",
+   "missed_frame_dt": -0.05
+  },
+  {
+   "marker_id": 4,
+   "t0": 788.65,
+   "t1": 794.65,
+   "kind": "pass",
+   "across_track_m": 25.5,
+   "closest_t": 791.45,
+   "closest_m": 25.52,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 4,
+   "missed_frame": "pass004_id4_t791.5.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 4,
+   "t0": 912.25,
+   "t1": 918.05,
+   "kind": "pass",
+   "across_track_m": 25.5,
+   "closest_t": 915.05,
+   "closest_m": 25.51,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 5,
+   "missed_frame": "pass005_id4_t915.1.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 0,
+   "t0": 970.65,
+   "t1": 976.45,
+   "kind": "pass",
+   "across_track_m": 18.69,
+   "closest_t": 973.45,
+   "closest_m": 18.69,
+   "detected": false,
+   "seen_frames": 0,
+   "number": 6,
+   "missed_frame": "pass006_id0_t973.5.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 8,
+   "t0": 1104.85,
+   "t1": 1110.05,
+   "kind": "pass",
+   "across_track_m": 36.83,
+   "closest_t": 1107.05,
+   "closest_m": 36.84,
+   "detected": false,
+   "seen_frames": 1,
+   "number": 7,
+   "missed_frame": "pass007_id8_t1107.1.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 8,
+   "t0": 1162.85,
+   "t1": 1168.65,
+   "kind": "pass",
+   "across_track_m": 34.36,
+   "closest_t": 1165.65,
+   "closest_m": 34.35,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 8,
+   "missed_frame": "pass008_id8_t1165.7.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 2,
+   "t0": 1218.65,
+   "t1": 1224.45,
+   "kind": "pass",
+   "across_track_m": 13.62,
+   "closest_t": 1221.45,
+   "closest_m": 13.62,
+   "detected": true,
+   "seen_frames": 8,
+   "number": 9
+  },
+  {
+   "marker_id": 5,
+   "t0": 1225.05,
+   "t1": 1230.85,
+   "kind": "pass",
+   "across_track_m": 9.48,
+   "closest_t": 1227.85,
+   "closest_m": 9.5,
+   "detected": true,
+   "seen_frames": 14,
+   "number": 10
+  },
+  {
+   "marker_id": 8,
+   "t0": 1286.45,
+   "t1": 1292.25,
+   "kind": "pass",
+   "across_track_m": 34.36,
+   "closest_t": 1289.25,
+   "closest_m": 34.36,
+   "detected": false,
+   "seen_frames": 0,
+   "number": 11,
+   "missed_frame": "pass011_id8_t1289.3.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 7,
+   "t0": 1348.65,
+   "t1": 1354.45,
+   "kind": "pass",
+   "across_track_m": 10.82,
+   "closest_t": 1351.45,
+   "closest_m": 10.83,
+   "detected": true,
+   "seen_frames": 17,
+   "number": 12
+  },
+  {
+   "marker_id": 8,
+   "t0": 1351.25,
+   "t1": 1357.25,
+   "kind": "pass",
+   "across_track_m": 36.83,
+   "closest_t": 1354.25,
+   "closest_m": 36.84,
+   "detected": false,
+   "seen_frames": 4,
+   "number": 13,
+   "missed_frame": "pass013_id8_t1354.3.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 1,
+   "t0": 1358.65,
+   "t1": 1364.45,
+   "kind": "pass",
+   "across_track_m": 30.73,
+   "closest_t": 1361.45,
+   "closest_m": 30.73,
+   "detected": true,
+   "seen_frames": 6,
+   "number": 14
+  },
+  {
+   "marker_id": 0,
+   "t0": 1464.85,
+   "t1": 1470.65,
+   "kind": "pass",
+   "across_track_m": 18.69,
+   "closest_t": 1467.65,
+   "closest_m": 18.69,
+   "detected": false,
+   "seen_frames": 4,
+   "number": 15,
+   "missed_frame": "pass015_id0_t1467.7.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 4,
+   "t0": 1530.05,
+   "t1": 1535.85,
+   "kind": "pass",
+   "across_track_m": 25.5,
+   "closest_t": 1532.85,
+   "closest_m": 25.5,
+   "detected": true,
+   "seen_frames": 7,
+   "number": 16
+  },
+  {
+   "marker_id": 3,
+   "t0": 1542.85,
+   "t1": 1548.65,
+   "kind": "pass",
+   "across_track_m": 22.41,
+   "closest_t": 1545.65,
+   "closest_m": 22.42,
+   "detected": true,
+   "seen_frames": 34,
+   "number": 17
+  },
+  {
+   "marker_id": 4,
+   "t0": 1653.65,
+   "t1": 1659.45,
+   "kind": "pass",
+   "across_track_m": 25.5,
+   "closest_t": 1656.45,
+   "closest_m": 25.5,
+   "detected": false,
+   "seen_frames": 3,
+   "number": 18,
+   "missed_frame": "pass018_id4_t1656.5.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 3,
+   "t0": 1666.45,
+   "t1": 1672.25,
+   "kind": "pass",
+   "across_track_m": 22.41,
+   "closest_t": 1669.25,
+   "closest_m": 22.42,
+   "detected": true,
+   "seen_frames": 24,
+   "number": 19
+  },
+  {
+   "marker_id": 0,
+   "t0": 1711.85,
+   "t1": 1717.85,
+   "kind": "pass",
+   "across_track_m": 18.69,
+   "closest_t": 1714.85,
+   "closest_m": 18.7,
+   "detected": false,
+   "seen_frames": 2,
+   "number": 20,
+   "missed_frame": "pass020_id0_t1714.9.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 9,
+   "t0": 1734.45,
+   "t1": 1740.25,
+   "kind": "pass",
+   "across_track_m": 27.1,
+   "closest_t": 1737.25,
+   "closest_m": 27.1,
+   "detected": false,
+   "seen_frames": 0,
+   "number": 21,
+   "missed_frame": "pass021_id9_t1737.3.jpg",
+   "missed_frame_dt": 0.05
+  },
+  {
+   "marker_id": 7,
+   "t0": 1842.85,
+   "t1": 1848.65,
+   "kind": "pass",
+   "across_track_m": 10.82,
+   "closest_t": 1845.65,
+   "closest_m": 10.84,
+   "detected": true,
+   "seen_frames": 8,
+   "number": 22
+  },
+  {
+   "marker_id": 8,
+   "t0": 1845.65,
+   "t1": 1850.25,
+   "kind": "pass",
+   "across_track_m": 36.83,
+   "closest_t": 1848.45,
+   "closest_m": 36.84,
+   "detected": true,
+   "seen_frames": 3,
+   "number": 23
+  }
+ ],
+ "markers_found": {
+  "reported": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "count": 7,
+  "of": 10
+ },
+ "position_error_reports_m": {
+  "n": 7,
+  "mean": 0.735,
+  "max": 0.933,
+  "min": 0.459
+ },
+ "false_reports": [],
+ "position_error_detections_m": {
+  "n": 10,
+  "mean": 0.729,
+  "max": 0.933,
+  "min": 0.459
+ },
+ "along_track_error_by_direction_m": {
+  "north": {
+   "n": 7,
+   "mean": 0.744,
+   "max": 0.915,
+   "min": 0.475
+  },
+  "south": {
+   "n": 3,
+   "mean": -0.627,
+   "max": -0.458,
+   "min": -0.83
+  }
+ },
+ "position_error_sightings_all_frames_m": {
+  "n": 10,
+  "mean": 0.645,
+  "max": 0.804,
+  "min": 0.49
+ },
+ "pose_gap_s": {
+  "n": 10,
+  "mean": 0.049,
+  "max": 0.049,
+  "min": 0.049
+ },
+ "report_images_kb": {
+  "crop": {
+   "n": 7,
+   "mean": 2.954,
+   "max": 3.387,
+   "min": 2.664
+  },
+  "frame_320x240": {
+   "n": 7,
+   "mean": 10.923,
+   "max": 11.682,
+   "min": 10.513
+  }
+ },
+ "latency_s": {
+  "n": 7,
+  "mean": 0.68,
+  "max": 1.051,
+  "min": 0.251
+ },
+ "flight": {
+  "cruise_speed_mps": {
+   "n": 5667,
+   "mean": 9.992,
+   "max": 10.633,
+   "min": 9.36
+  },
+  "cruise_rows_within_10_pm_0.5": 0.9963,
+  "max_speed_sweep_mps": 10.741,
+  "max_speed_whole_run_mps": 10.741,
+  "cross_track_m_cruise": {
+   "n": 5667,
+   "mean": 0.004,
+   "max": 0.023,
+   "min": 0.0
+  },
+  "cross_track_m_all_lane_rows": {
+   "n": 7089,
+   "mean": 0.012,
+   "max": 0.29,
+   "min": 0.0
+  },
+  "along_track_lag_m_cruise": {
+   "n": 5667,
+   "mean": 1.261,
+   "max": 2.845,
+   "min": 0.003
+  },
+  "altitude_m_sweep": {
+   "n": 8790,
+   "mean": 24.999,
+   "max": 25.13,
+   "min": 24.94
+  }
+ },
+ "geofence_exit_rows": 0,
+ "times": {
+  "wall_s": 2429.0,
+  "sim_s": 1981.8,
+  "rtf": 0.816,
+  "sweep_start_s": 92.251,
+  "sweep_end_s": 1850.051
+ },
+ "landing": {
+  "distance_m": 0.005,
+  "armed_at_end": false,
+  "ok": true,
+  "failure": null
+ }
+}

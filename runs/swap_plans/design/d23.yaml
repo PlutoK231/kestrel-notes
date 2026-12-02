@@ -1,0 +1,42 @@
+name: d23
+spares: 11
+margin: 4
+set:
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.land_options=12
+- swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]
+- swaps.timing.column_ops=true
+- swaps.max_early_launch_s=60
+note: 'Lanes are the rigid part (d14: all nine fit alone, far to near, 590-984 s) and are built first. The four relays go right after START
+  (420-530 s) in the slots the scan on d14 found beside the lanes; they are built AFTER lanes 8-3 because their tired drones use the lane
+  spares in transit as radio hops on the way home. Their tired drones (back by ~690-760 s) are the spares for lanes 1 and 0. The relays then
+  need three reliefs. (d15 showed the other way round fails: relays at 800-990 s have no spare whose pad is free - the lane landings of
+  708-921 s fill the pad area.)'
+rows:
+- [S8, 590]
+- [S7, 632]
+- [S6, 674, null, null, [-362.0, 15.0]]
+- [S5, 716]
+- [S4, 758]
+- [S3, 800]
+- [R3, 420]
+- [R1, 462]
+- [R0, 516]
+- [R2, 549]
+- [S2, 900]
+- [S1, 952]
+- [S0, 978]
+- [R3, 1146]
+- [S8, 1165]
+- [S7, 1228]
+- [R1, 1264]
+- [R2, 1210]
+- [R0, 1210]
+- [S6, 1347]
+- [S5, 1392]
+- [S4, 1431]
+- [S3, 1473]
+- [S2, 1573]
+- [S1, 1625]
+- [S0, 1677]

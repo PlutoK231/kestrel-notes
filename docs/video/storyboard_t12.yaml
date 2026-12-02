@@ -1,0 +1,36 @@
+# T12 (Dev 2): the 1 km two-sortie demo video, about 2.5 minutes.
+#   python3 -m analysis.t8_make_video docs/video/storyboard_t12.yaml --out demo_t12_613.mp4
+# RUN: replace runs/RUN with the camera run's own folder (camera run A or B, seed 613), and the
+# report images with that run's images/report_<n>_crop.jpg files. Needs ffmpeg (not on Dev 2's node).
+# The top-down views read the run's manifest.json (1 km forest, GCS at x -615).
+- card: "UAV-X Stage 2 - team mpstme_skyquest\n1 km forest, 18 drones, two sorties, 4K cameras on the 11 surveyors"
+  seconds: 6
+- topdown: runs/RUN
+  t0: 0
+  t1: 330
+  speed: 10
+  zoom: apron
+  caption: "Launch: stacked lifts from 24 pads, out on tracks beside the line, relays build the chain"
+- topdown: runs/RUN
+  t0: 300
+  t1: 520
+  speed: 8
+  zoom: whole
+  caption: "Sortie 1: the line sweeps north-south; markers reported through the relay chain"
+- topdown: runs/RUN
+  t0: 470
+  t1: 1100
+  speed: 25
+  zoom: apron
+  caption: "Recall: home on offset tracks, stacked landings, battery swap on the pads"
+- topdown: runs/RUN
+  t0: 1400
+  t1: 2100
+  speed: 20
+  zoom: whole
+  caption: "Sortie 2: launched so its sweep starts just before 1,800 s and covers the whole forest again"
+- images: [runs/RUN/images/report_1_crop.jpg, runs/RUN/images/report_2_crop.jpg]
+  seconds: 8
+  title: "Reports received at the GCS (marker crops from the 4K cameras)"
+- card: "Every check of the run: see docs/results/T12.md, Part B"
+  seconds: 5

@@ -1,0 +1,51 @@
+# Camera run A (Dev 3): the 1 km two-sortie demo video from camera run A (commit 2ccb5d9a, seed 613, 4K cameras).
+# Dev 2's storyboard_t12.yaml with run A's folder, the panel clips filmed during A (tools/t8_autorec.py) and its
+# results card. Render: python3 -m analysis.t8_make_video docs/video/storyboard_t12_runA.yaml --out demo_t12_A.mp4
+#   --var RUN=<run A folder> --var REC=<run A panel clips> --var RESULTS="<analysis.t8_results_card output>"
+- card: "UAV-X Stage 2 - team mpstme_skyquest\n1 km forest, 18 drones, two sorties, 4K cameras on the 11 surveyors\n(camera run A: real simulator, seed 613)"
+  seconds: 7
+- topdown: RUN
+  t0: 0
+  t1: 330
+  speed: 10
+  zoom: apron
+  caption: "Launch: stacked lifts from 24 pads, out on tracks beside the line, relays build the chain"
+- clip: REC/launch/panel.mp4
+  start: 0
+  seconds: 300
+  speed: 12
+  caption: "The control panel during the launch: every drone's state, battery and radio link"
+- topdown: RUN
+  t0: 300
+  t1: 520
+  speed: 8
+  zoom: whole
+  caption: "Sortie 1: the line sweeps north-south; markers reported through the relay chain"
+- clip: REC/sweep/panel.mp4
+  start: 0
+  seconds: 300
+  speed: 12
+  caption: "Reports arrive at the GCS with their 4K crops, under a second after detection"
+- topdown: RUN
+  t0: 470
+  t1: 1100
+  speed: 25
+  zoom: apron
+  caption: "Recall: home on offset tracks, stacked landings, battery swap on the pads"
+- topdown: RUN
+  t0: 1400
+  t1: END
+  speed: 20
+  zoom: whole
+  caption: "Sortie 2 sweeps from just before 1,800 s; all 10 markers are reported by 1,813 s and the fleet flies home"
+- clip: REC/sweep2/panel.mp4
+  start: 0
+  seconds: 600
+  speed: 15
+  caption: "Sortie 2 on the panel: the last markers appear from 1,800 s and are reported at once"
+- images: [RUN/images/report_1_crop.jpg, RUN/images/report_4_crop.jpg, RUN/images/report_9_crop.jpg, RUN/images/report_0_crop.jpg, RUN/images/report_6_crop.jpg, RUN/images/report_8_crop.jpg]
+  seconds: 9
+  title: "Reports received at the GCS (marker crops from the 4K cameras)"
+- card: "RESULTS"
+  seconds: 14
+  size: 28

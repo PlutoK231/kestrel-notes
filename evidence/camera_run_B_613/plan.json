@@ -1,0 +1,660 @@
+{
+ "surveyors": 11,
+ "relays": 6,
+ "spares": [
+  "lab_iris_gimbal_nocam_1"
+ ],
+ "flying": 17,
+ "extent": [
+  -500.0,
+  500.0,
+  -500.0,
+  500.0
+ ],
+ "lanes_x": [
+  -424.63,
+  -339.7,
+  -254.78,
+  -169.85,
+  -84.93,
+  0.0,
+  84.93,
+  169.85,
+  254.78,
+  339.7,
+  424.63
+ ],
+ "spacing_m": 84.93,
+ "y_turn_m": 444.1,
+ "pass_s": 98.29,
+ "roles": {
+  "lab_iris_gimbal_nocam_5": [
+   "relay",
+   0
+  ],
+  "lab_iris_gimbal_nocam_6": [
+   "relay",
+   1
+  ],
+  "lab_iris_gimbal_nocam_3": [
+   "relay",
+   2
+  ],
+  "lab_iris_gimbal_nocam_4": [
+   "relay",
+   3
+  ],
+  "lab_iris_gimbal_nocam_0": [
+   "relay",
+   4
+  ],
+  "lab_iris_gimbal_nocam_2": [
+   "relay",
+   5
+  ],
+  "iris_gimbal_4k_7": [
+   "surveyor",
+   0
+  ],
+  "iris_gimbal_4k_10": [
+   "surveyor",
+   1
+  ],
+  "iris_gimbal_4k_3": [
+   "surveyor",
+   2
+  ],
+  "iris_gimbal_4k_6": [
+   "surveyor",
+   3
+  ],
+  "iris_gimbal_4k_0": [
+   "surveyor",
+   4
+  ],
+  "iris_gimbal_4k_2": [
+   "surveyor",
+   5
+  ],
+  "iris_gimbal_4k_8": [
+   "surveyor",
+   6
+  ],
+  "iris_gimbal_4k_4": [
+   "surveyor",
+   7
+  ],
+  "iris_gimbal_4k_9": [
+   "surveyor",
+   8
+  ],
+  "iris_gimbal_4k_5": [
+   "surveyor",
+   9
+  ],
+  "iris_gimbal_4k_1": [
+   "surveyor",
+   10
+  ]
+ },
+ "launch_groups": [
+  [
+   "lab_iris_gimbal_nocam_5",
+   "lab_iris_gimbal_nocam_6"
+  ],
+  [
+   "lab_iris_gimbal_nocam_3",
+   "lab_iris_gimbal_nocam_4"
+  ],
+  [
+   "lab_iris_gimbal_nocam_0",
+   "lab_iris_gimbal_nocam_2"
+  ],
+  [
+   "iris_gimbal_4k_7",
+   "iris_gimbal_4k_10"
+  ],
+  [
+   "iris_gimbal_4k_3",
+   "iris_gimbal_4k_6"
+  ],
+  [
+   "iris_gimbal_4k_0",
+   "iris_gimbal_4k_2"
+  ],
+  [
+   "iris_gimbal_4k_8"
+  ],
+  [
+   "iris_gimbal_4k_4"
+  ],
+  [
+   "iris_gimbal_4k_9"
+  ],
+  [
+   "iris_gimbal_4k_5"
+  ],
+  [
+   "iris_gimbal_4k_1"
+  ]
+ ],
+ "launch_groups_s2": [
+  [
+   "lab_iris_gimbal_nocam_5"
+  ],
+  [
+   "lab_iris_gimbal_nocam_6"
+  ],
+  [
+   "lab_iris_gimbal_nocam_3"
+  ],
+  [
+   "lab_iris_gimbal_nocam_4"
+  ],
+  [
+   "lab_iris_gimbal_nocam_0"
+  ],
+  [
+   "lab_iris_gimbal_nocam_2",
+   "iris_gimbal_4k_7"
+  ],
+  [
+   "iris_gimbal_4k_10",
+   "iris_gimbal_4k_3"
+  ],
+  [
+   "iris_gimbal_4k_6",
+   "iris_gimbal_4k_0"
+  ],
+  [
+   "iris_gimbal_4k_2",
+   "iris_gimbal_4k_8"
+  ],
+  [
+   "iris_gimbal_4k_4",
+   "iris_gimbal_4k_9"
+  ],
+  [
+   "iris_gimbal_4k_5",
+   "iris_gimbal_4k_1"
+  ]
+ ],
+ "chain": [
+  "iris_gimbal_4k_1",
+  "iris_gimbal_4k_5",
+  "iris_gimbal_4k_9",
+  "iris_gimbal_4k_4",
+  "iris_gimbal_4k_8",
+  "iris_gimbal_4k_2",
+  "iris_gimbal_4k_0",
+  "iris_gimbal_4k_6",
+  "iris_gimbal_4k_3",
+  "iris_gimbal_4k_10",
+  "iris_gimbal_4k_7",
+  "lab_iris_gimbal_nocam_2",
+  "lab_iris_gimbal_nocam_0",
+  "lab_iris_gimbal_nocam_4",
+  "lab_iris_gimbal_nocam_3",
+  "lab_iris_gimbal_nocam_6",
+  "lab_iris_gimbal_nocam_5",
+  "GCS"
+ ],
+ "trickle_order": [
+  "iris_gimbal_4k_1",
+  "iris_gimbal_4k_5",
+  "iris_gimbal_4k_9",
+  "iris_gimbal_4k_4",
+  "iris_gimbal_4k_8",
+  "iris_gimbal_4k_2",
+  "iris_gimbal_4k_0",
+  "iris_gimbal_4k_6",
+  "iris_gimbal_4k_3",
+  "iris_gimbal_4k_10",
+  "iris_gimbal_4k_7",
+  "lab_iris_gimbal_nocam_2",
+  "lab_iris_gimbal_nocam_0",
+  "lab_iris_gimbal_nocam_4",
+  "lab_iris_gimbal_nocam_3",
+  "lab_iris_gimbal_nocam_6",
+  "lab_iris_gimbal_nocam_5"
+ ],
+ "fence_polygon": [
+  [
+   -630.0,
+   -500.0
+  ],
+  [
+   500.0,
+   -500.0
+  ],
+  [
+   500.0,
+   500.0
+  ],
+  [
+   -630.0,
+   500.0
+  ]
+ ],
+ "spawn_pads": {
+  "lab_iris_gimbal_nocam_0": [
+   -606.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_0": [
+   -606.0,
+   -9.0
+  ],
+  "iris_gimbal_4k_1": [
+   -606.0,
+   3.0
+  ],
+  "lab_iris_gimbal_nocam_2": [
+   -606.0,
+   9.0
+  ],
+  "iris_gimbal_4k_2": [
+   -606.0,
+   15.0
+  ],
+  "lab_iris_gimbal_nocam_3": [
+   -612.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_3": [
+   -612.0,
+   -9.0
+  ],
+  "iris_gimbal_4k_4": [
+   -612.0,
+   -3.0
+  ],
+  "iris_gimbal_4k_5": [
+   -612.0,
+   3.0
+  ],
+  "lab_iris_gimbal_nocam_4": [
+   -612.0,
+   9.0
+  ],
+  "iris_gimbal_4k_6": [
+   -612.0,
+   15.0
+  ],
+  "lab_iris_gimbal_nocam_5": [
+   -618.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_7": [
+   -618.0,
+   -9.0
+  ],
+  "iris_gimbal_4k_8": [
+   -618.0,
+   -3.0
+  ],
+  "iris_gimbal_4k_9": [
+   -618.0,
+   3.0
+  ],
+  "lab_iris_gimbal_nocam_6": [
+   -618.0,
+   9.0
+  ],
+  "iris_gimbal_4k_10": [
+   -618.0,
+   15.0
+  ],
+  "lab_iris_gimbal_nocam_1": [
+   -606.0,
+   -3.0
+  ]
+ },
+ "home_pads": {
+  "iris_gimbal_4k_1": [
+   -624.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_5": [
+   -624.0,
+   9.0
+  ],
+  "iris_gimbal_4k_9": [
+   -618.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_4": [
+   -624.0,
+   15.0
+  ],
+  "iris_gimbal_4k_8": [
+   -624.0,
+   -9.0
+  ],
+  "iris_gimbal_4k_2": [
+   -618.0,
+   15.0
+  ],
+  "iris_gimbal_4k_0": [
+   -618.0,
+   -9.0
+  ],
+  "iris_gimbal_4k_6": [
+   -612.0,
+   15.0
+  ],
+  "iris_gimbal_4k_3": [
+   -612.0,
+   -15.0
+  ],
+  "iris_gimbal_4k_10": [
+   -618.0,
+   9.0
+  ],
+  "iris_gimbal_4k_7": [
+   -606.0,
+   -15.0
+  ],
+  "lab_iris_gimbal_nocam_2": [
+   -612.0,
+   9.0
+  ],
+  "lab_iris_gimbal_nocam_0": [
+   -624.0,
+   -3.0
+  ],
+  "lab_iris_gimbal_nocam_4": [
+   -624.0,
+   3.0
+  ],
+  "lab_iris_gimbal_nocam_3": [
+   -618.0,
+   -3.0
+  ],
+  "lab_iris_gimbal_nocam_6": [
+   -618.0,
+   3.0
+  ],
+  "lab_iris_gimbal_nocam_5": [
+   -612.0,
+   -9.0
+  ],
+  "lab_iris_gimbal_nocam_1": [
+   -606.0,
+   -3.0
+  ]
+ },
+ "relay_chain_check": {
+  "n": 6,
+  "max_hop_n": 79.22,
+  "max_hop_n_minus_1": 87.37,
+  "min_sep_m": 30.92,
+  "min_hop_n": 30.92
+ },
+ "relay_chain_problems": [],
+ "two_loss_turn_y_m": 362.59721032544115,
+ "no_gap_at_loss": {
+  "share": 0.605,
+  "within_y_m": 268.4542687135813
+ },
+ "route_problems": [],
+ "gate_x": -576.0,
+ "sortie_cap_s": 1080.0,
+ "sweep_end_after_first_takeoff_s": 487.9,
+ "timeline": {
+  "pass_s": 98.29,
+  "cycle_s": 196.59,
+  "cap_s": 1080.0,
+  "swap_s": 120,
+  "t_start": 15.3,
+  "s1": {
+   "start_rel": 308.5,
+   "sweep_end_rel": 487.9,
+   "takeoff_rel": {
+    "lab_iris_gimbal_nocam_5": 0.0,
+    "lab_iris_gimbal_nocam_6": 0.0,
+    "lab_iris_gimbal_nocam_3": 16.6,
+    "lab_iris_gimbal_nocam_4": 16.6,
+    "lab_iris_gimbal_nocam_0": 33.2,
+    "lab_iris_gimbal_nocam_2": 33.2,
+    "iris_gimbal_4k_7": 49.8,
+    "iris_gimbal_4k_10": 49.8,
+    "iris_gimbal_4k_3": 66.4,
+    "iris_gimbal_4k_6": 66.4,
+    "iris_gimbal_4k_0": 83.0,
+    "iris_gimbal_4k_2": 83.0,
+    "iris_gimbal_4k_8": 99.6,
+    "iris_gimbal_4k_4": 116.2,
+    "iris_gimbal_4k_9": 132.8,
+    "iris_gimbal_4k_5": 149.4,
+    "iris_gimbal_4k_1": 166.0
+   },
+   "on_station_rel": {
+    "lab_iris_gimbal_nocam_5": 65.6,
+    "lab_iris_gimbal_nocam_6": 68.5,
+    "lab_iris_gimbal_nocam_3": 85.7,
+    "lab_iris_gimbal_nocam_4": 88.6,
+    "lab_iris_gimbal_nocam_0": 105.5,
+    "lab_iris_gimbal_nocam_2": 108.4,
+    "iris_gimbal_4k_7": 127.6,
+    "iris_gimbal_4k_10": 132.6,
+    "iris_gimbal_4k_3": 155.9,
+    "iris_gimbal_4k_6": 160.9,
+    "iris_gimbal_4k_0": 184.2,
+    "iris_gimbal_4k_2": 189.2,
+    "iris_gimbal_4k_8": 214.7,
+    "iris_gimbal_4k_4": 236.9,
+    "iris_gimbal_4k_9": 260.0,
+    "iris_gimbal_4k_5": 282.2,
+    "iris_gimbal_4k_1": 304.5
+   },
+   "landing_rel": {
+    "iris_gimbal_4k_1": 648.7,
+    "iris_gimbal_4k_5": 672.7,
+    "iris_gimbal_4k_9": 696.7,
+    "iris_gimbal_4k_4": 720.7,
+    "iris_gimbal_4k_8": 744.7,
+    "iris_gimbal_4k_2": 768.7,
+    "iris_gimbal_4k_0": 792.7,
+    "iris_gimbal_4k_6": 816.7,
+    "iris_gimbal_4k_3": 840.7,
+    "iris_gimbal_4k_10": 864.7,
+    "iris_gimbal_4k_7": 888.7,
+    "lab_iris_gimbal_nocam_2": 912.7,
+    "lab_iris_gimbal_nocam_0": 940.2,
+    "lab_iris_gimbal_nocam_4": 967.6,
+    "lab_iris_gimbal_nocam_3": 995.1,
+    "lab_iris_gimbal_nocam_6": 1022.5,
+    "lab_iris_gimbal_nocam_5": 1050.0
+   },
+   "sortie_s": {
+    "iris_gimbal_4k_1": 482.7,
+    "iris_gimbal_4k_5": 523.3,
+    "iris_gimbal_4k_9": 563.9,
+    "iris_gimbal_4k_4": 604.5,
+    "iris_gimbal_4k_8": 645.1,
+    "iris_gimbal_4k_2": 685.7,
+    "iris_gimbal_4k_0": 709.7,
+    "iris_gimbal_4k_6": 750.3,
+    "iris_gimbal_4k_3": 774.3,
+    "iris_gimbal_4k_10": 814.9,
+    "iris_gimbal_4k_7": 838.9,
+    "lab_iris_gimbal_nocam_2": 879.5,
+    "lab_iris_gimbal_nocam_0": 907.0,
+    "lab_iris_gimbal_nocam_4": 951.0,
+    "lab_iris_gimbal_nocam_3": 978.5,
+    "lab_iris_gimbal_nocam_6": 1022.5,
+    "lab_iris_gimbal_nocam_5": 1050.0
+   }
+  },
+  "s2": {
+   "launch_abs": 1433.6,
+   "t0_target_abs": 1751.452925228901,
+   "start_rel": 307.8,
+   "sweep_end_rel_limit": 487.9,
+   "sweep_until_abs_limit": 1921.5,
+   "need_until_abs": 1901.3,
+   "takeoff_rel": {
+    "lab_iris_gimbal_nocam_5": 0.0,
+    "lab_iris_gimbal_nocam_6": 16.6,
+    "lab_iris_gimbal_nocam_3": 33.2,
+    "lab_iris_gimbal_nocam_4": 49.8,
+    "lab_iris_gimbal_nocam_0": 66.4,
+    "lab_iris_gimbal_nocam_2": 83.0,
+    "iris_gimbal_4k_7": 83.0,
+    "iris_gimbal_4k_10": 99.6,
+    "iris_gimbal_4k_3": 99.6,
+    "iris_gimbal_4k_6": 116.2,
+    "iris_gimbal_4k_0": 116.2,
+    "iris_gimbal_4k_2": 132.8,
+    "iris_gimbal_4k_8": 132.8,
+    "iris_gimbal_4k_4": 149.4,
+    "iris_gimbal_4k_9": 149.4,
+    "iris_gimbal_4k_5": 166.0,
+    "iris_gimbal_4k_1": 166.0
+   },
+   "on_station_rel": {
+    "lab_iris_gimbal_nocam_5": 66.0,
+    "lab_iris_gimbal_nocam_6": 86.0,
+    "lab_iris_gimbal_nocam_3": 104.7,
+    "lab_iris_gimbal_nocam_4": 123.5,
+    "lab_iris_gimbal_nocam_0": 142.0,
+    "lab_iris_gimbal_nocam_2": 158.6,
+    "iris_gimbal_4k_7": 158.9,
+    "iris_gimbal_4k_10": 183.4,
+    "iris_gimbal_4k_3": 188.0,
+    "iris_gimbal_4k_6": 210.7,
+    "iris_gimbal_4k_0": 218.2,
+    "iris_gimbal_4k_2": 239.9,
+    "iris_gimbal_4k_8": 247.4,
+    "iris_gimbal_4k_4": 269.0,
+    "iris_gimbal_4k_9": 274.7,
+    "iris_gimbal_4k_5": 298.8,
+    "iris_gimbal_4k_1": 303.8
+   },
+   "landing_rel_at_limit": {
+    "iris_gimbal_4k_1": 648.7,
+    "iris_gimbal_4k_5": 672.7,
+    "iris_gimbal_4k_9": 696.7,
+    "iris_gimbal_4k_4": 720.7,
+    "iris_gimbal_4k_8": 744.7,
+    "iris_gimbal_4k_2": 768.7,
+    "iris_gimbal_4k_0": 792.7,
+    "iris_gimbal_4k_6": 816.7,
+    "iris_gimbal_4k_3": 840.7,
+    "iris_gimbal_4k_10": 864.7,
+    "iris_gimbal_4k_7": 888.7,
+    "lab_iris_gimbal_nocam_2": 912.7,
+    "lab_iris_gimbal_nocam_0": 940.2,
+    "lab_iris_gimbal_nocam_4": 967.6,
+    "lab_iris_gimbal_nocam_3": 995.1,
+    "lab_iris_gimbal_nocam_6": 1022.5,
+    "lab_iris_gimbal_nocam_5": 1050.0
+   },
+   "sortie_s_at_limit": {
+    "iris_gimbal_4k_1": 482.7,
+    "iris_gimbal_4k_5": 506.7,
+    "iris_gimbal_4k_9": 547.3,
+    "iris_gimbal_4k_4": 571.3,
+    "iris_gimbal_4k_8": 611.9,
+    "iris_gimbal_4k_2": 635.9,
+    "iris_gimbal_4k_0": 676.5,
+    "iris_gimbal_4k_6": 700.5,
+    "iris_gimbal_4k_3": 741.1,
+    "iris_gimbal_4k_10": 765.1,
+    "iris_gimbal_4k_7": 805.7,
+    "lab_iris_gimbal_nocam_2": 829.7,
+    "lab_iris_gimbal_nocam_0": 873.8,
+    "lab_iris_gimbal_nocam_4": 917.8,
+    "lab_iris_gimbal_nocam_3": 961.9,
+    "lab_iris_gimbal_nocam_6": 1005.9,
+    "lab_iris_gimbal_nocam_5": 1050.0
+   }
+  },
+  "problems": [],
+  "mode": "two_sortie",
+  "choice": "TWO SORTIES (both fit)"
+ },
+ "expected": {
+  "start_t": 308.5,
+  "takeoff": {
+   "lab_iris_gimbal_nocam_5": 0.0,
+   "lab_iris_gimbal_nocam_6": 0.0,
+   "lab_iris_gimbal_nocam_3": 16.6,
+   "lab_iris_gimbal_nocam_4": 16.6,
+   "lab_iris_gimbal_nocam_0": 33.2,
+   "lab_iris_gimbal_nocam_2": 33.2,
+   "iris_gimbal_4k_7": 49.8,
+   "iris_gimbal_4k_10": 49.8,
+   "iris_gimbal_4k_3": 66.4,
+   "iris_gimbal_4k_6": 66.4,
+   "iris_gimbal_4k_0": 83.0,
+   "iris_gimbal_4k_2": 83.0,
+   "iris_gimbal_4k_8": 99.6,
+   "iris_gimbal_4k_4": 116.2,
+   "iris_gimbal_4k_9": 132.8,
+   "iris_gimbal_4k_5": 149.4,
+   "iris_gimbal_4k_1": 166.0
+  },
+  "on_station": {
+   "lab_iris_gimbal_nocam_5": 65.6,
+   "lab_iris_gimbal_nocam_6": 68.5,
+   "lab_iris_gimbal_nocam_3": 85.7,
+   "lab_iris_gimbal_nocam_4": 88.6,
+   "lab_iris_gimbal_nocam_0": 105.5,
+   "lab_iris_gimbal_nocam_2": 108.4,
+   "iris_gimbal_4k_7": 127.6,
+   "iris_gimbal_4k_10": 132.6,
+   "iris_gimbal_4k_3": 155.9,
+   "iris_gimbal_4k_6": 160.9,
+   "iris_gimbal_4k_0": 184.2,
+   "iris_gimbal_4k_2": 189.2,
+   "iris_gimbal_4k_8": 214.7,
+   "iris_gimbal_4k_4": 236.9,
+   "iris_gimbal_4k_9": 260.0,
+   "iris_gimbal_4k_5": 282.2,
+   "iris_gimbal_4k_1": 304.5
+  },
+  "landing": {
+   "iris_gimbal_4k_1": 648.7,
+   "iris_gimbal_4k_5": 672.7,
+   "iris_gimbal_4k_9": 696.7,
+   "iris_gimbal_4k_4": 720.7,
+   "iris_gimbal_4k_8": 744.7,
+   "iris_gimbal_4k_2": 768.7,
+   "iris_gimbal_4k_0": 792.7,
+   "iris_gimbal_4k_6": 816.7,
+   "iris_gimbal_4k_3": 840.7,
+   "iris_gimbal_4k_10": 864.7,
+   "iris_gimbal_4k_7": 888.7,
+   "lab_iris_gimbal_nocam_2": 912.7,
+   "lab_iris_gimbal_nocam_0": 940.2,
+   "lab_iris_gimbal_nocam_4": 967.6,
+   "lab_iris_gimbal_nocam_3": 995.1,
+   "lab_iris_gimbal_nocam_6": 1022.5,
+   "lab_iris_gimbal_nocam_5": 1050.0
+  },
+  "sortie_s": {
+   "iris_gimbal_4k_1": 482.7,
+   "iris_gimbal_4k_5": 523.3,
+   "iris_gimbal_4k_9": 563.9,
+   "iris_gimbal_4k_4": 604.5,
+   "iris_gimbal_4k_8": 645.1,
+   "iris_gimbal_4k_2": 685.7,
+   "iris_gimbal_4k_0": 709.7,
+   "iris_gimbal_4k_6": 750.3,
+   "iris_gimbal_4k_3": 774.3,
+   "iris_gimbal_4k_10": 814.9,
+   "iris_gimbal_4k_7": 838.9,
+   "lab_iris_gimbal_nocam_2": 879.5,
+   "lab_iris_gimbal_nocam_0": 907.0,
+   "lab_iris_gimbal_nocam_4": 951.0,
+   "lab_iris_gimbal_nocam_3": 978.5,
+   "lab_iris_gimbal_nocam_6": 1022.5,
+   "lab_iris_gimbal_nocam_5": 1050.0
+  }
+ },
+ "timeline_text": "PLAN: TWO SORTIES (both fit)\nTimeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 98.3 s.\nSortie 1: first take-off 15, line sweeping from 324, sweep ends 503.\nSortie 2: first take-off 1434, line sweeping from 1741 (target 1751), sweep may last until 1922 (needed 1901).\ndrone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*\nlab_iris_gimbal_nocam_5   relay 0           15      81    1065    1050    1434    1500     2484    1050\nlab_iris_gimbal_nocam_6   relay 1           15      84    1038    1022    1450    1520     2456    1006\nlab_iris_gimbal_nocam_3   relay 2           32     101    1010     978    1467    1538     2429     962\nlab_iris_gimbal_nocam_4   relay 3           32     104     983     951    1483    1557     2401     918\nlab_iris_gimbal_nocam_0   relay 4           48     121     956     907    1500    1576     2374     874\nlab_iris_gimbal_nocam_2   relay 5           48     124     928     880    1517    1592     2346     830\niris_gimbal_4k_7          surveyor 0        65     143     904     839    1517    1592     2322     806\niris_gimbal_4k_10         surveyor 1        65     148     880     815    1533    1617     2298     765\niris_gimbal_4k_3          surveyor 2        82     171     856     774    1533    1622     2274     741\niris_gimbal_4k_6          surveyor 3        82     176     832     750    1550    1644     2250     700\niris_gimbal_4k_0          surveyor 4        98     200     808     710    1550    1652     2226     676\niris_gimbal_4k_2          surveyor 5        98     204     784     686    1566    1674     2202     636\niris_gimbal_4k_8          surveyor 6       115     230     760     645    1566    1681     2178     612\niris_gimbal_4k_4          surveyor 7       132     252     736     604    1583    1703     2154     571\niris_gimbal_4k_9          surveyor 8       148     275     712     564    1583    1708     2130     547\niris_gimbal_4k_5          surveyor 9       165     298     688     523    1600    1732     2106     507\niris_gimbal_4k_1          surveyor 10      181     320     664     483    1600    1737     2082     483\nlab_iris_gimbal_nocam_1   spare         parked on its pad (column 3/4) unless a relay is lost\n(* sortie 2 at its battery limit; it ends earlier when all markers are reported)",
+ "two_sortie_problems": [],
+ "chain_problems_not_flown": []
+}

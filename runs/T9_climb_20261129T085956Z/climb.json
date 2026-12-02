@@ -1,0 +1,81 @@
+{
+ "rate_mps": 5.0,
+ "accel_mps2": 2.5,
+ "run_dir": "runs/T9_climb_20261129T085956Z",
+ "flights": [
+  {
+   "drone": "lab_iris_gimbal_nocam_0",
+   "label": "autopilot defaults",
+   "params_before": {
+    "WPNAV_SPEED_UP": null,
+    "PILOT_SPEED_UP": null,
+    "WPNAV_SPEED_DN": null,
+    "WPNAV_ACCEL_Z": null,
+    "PILOT_ACCEL_Z": null,
+    "PSC_JERK_Z": null,
+    "ANGLE_MAX": null
+   },
+   "legs": [
+    {
+     "what": "spare: take-off guard 3 m -> 47 m",
+     "from_m": 3.0,
+     "to_m": 47.0,
+     "commanded_mps": 5.0,
+     "seconds_to_top": 10.1,
+     "ideal_s": 10.8,
+     "peak_vz_mps": 6.16,
+     "peak_3d_mps": 6.41,
+     "mean_vz_mid_mps": 5.93
+    },
+    {
+     "what": "tired drone: 20 m -> 74 m",
+     "from_m": 20.0,
+     "to_m": 74.0,
+     "commanded_mps": 5.0,
+     "seconds_to_top": 11.9,
+     "ideal_s": 12.8,
+     "peak_vz_mps": 6.14,
+     "peak_3d_mps": 6.17,
+     "mean_vz_mid_mps": 6.04
+    }
+   ]
+  },
+  {
+   "drone": "lab_iris_gimbal_nocam_1",
+   "label": "up-speed limits raised to 500 cm/s",
+   "params_before": {
+    "WPNAV_SPEED_UP": null,
+    "PILOT_SPEED_UP": null,
+    "WPNAV_SPEED_DN": null,
+    "WPNAV_ACCEL_Z": null,
+    "PILOT_ACCEL_Z": null,
+    "PSC_JERK_Z": null,
+    "ANGLE_MAX": null
+   },
+   "legs": [
+    {
+     "what": "spare: take-off guard 3 m -> 47 m",
+     "from_m": 3.0,
+     "to_m": 47.0,
+     "commanded_mps": 5.0,
+     "seconds_to_top": 10.0,
+     "ideal_s": 10.8,
+     "peak_vz_mps": 6.15,
+     "peak_3d_mps": 6.32,
+     "mean_vz_mid_mps": 5.93
+    },
+    {
+     "what": "tired drone: 20 m -> 74 m",
+     "from_m": 20.0,
+     "to_m": 74.0,
+     "commanded_mps": 5.0,
+     "seconds_to_top": 12.0,
+     "ideal_s": 12.8,
+     "peak_vz_mps": 6.12,
+     "peak_3d_mps": 6.19,
+     "mean_vz_mid_mps": 6.02
+    }
+   ]
+  }
+ ]
+}

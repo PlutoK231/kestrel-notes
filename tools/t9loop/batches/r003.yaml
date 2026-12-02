@@ -1,0 +1,67 @@
+# T9 replay batch (tools/t9loop/replay.py batch). Compare: replay.py compare r003
+name: r003
+note: replay library (10 cases, quick)
+procs: 5
+speedup: 1.0
+max_min: 150
+replay: true
+runs:
+- label: b005_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1648
+- label: b005_s3
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1890
+- label: b005_s5
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1409
+- label: b005_s7
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+- label: b005_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1376
+- label: b009_s12
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1729
+- label: b009_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1626
+- label: b009_s4
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1180
+- label: b009_s5
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1768
+- label: b009_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1422

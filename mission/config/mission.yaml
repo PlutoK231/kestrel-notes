@@ -1,0 +1,1243 @@
+# mission.yaml - all of OUR mission settings (SPEC section 15).
+# R_COMM, R_SAFE and T_MAX_BATTERY are NOT here: they come only from
+# test/params.yaml, which the organisers change for evaluation.
+# Task T3 starts this file with only the keys the flight library and the
+# T3 demo use; later tasks add their own keys.
+
+# Our team name (D24: MPSTME SkyQuest), used in run folder names
+# (runs/<team>_<task>_<UTC time>/, SPEC 13) and passed to 'uavsim up --team'.
+team_name: mpstme_skyquest
+
+# Where 'uavsim up' writes the fleet description (kit manual section 5.3).
+manifest: /tmp/uavsim/rescue/manifest.json
+
+# T11 item 1 (D72): the world's geometry comes from the manifest (mission/world.py apply_world).
+# Every place below is written as a distance FROM something (the GCS, the forest's west edge,
+# the outermost pads) or as a ratio; the absolute numbers (geofence.polygon, geofence.v.gcs_x /
+# edge_x, geofence.rectangle, swaps.west_zone_x / corridor_x, conductor.fixes / columns_x, ...)
+# are filled in from the manifest. mission/run.py does it with the simulator's real manifest;
+# tools and tests use default_manifest (the kit's current world, written by the kit's own code).
+world:
+  default_manifest: mission/tests/fixtures/manifest_4drones_1km.json   # the 1 km world (kit of 23-24 Nov)
+  apron_edge_m: 6.0         # the apron's rear / front edge = the outermost pad row -+ this (kit: 3 m margin + half a pad spacing)
+# The organisers' parameter file (path inside the container).
+params_file: test/params.yaml   # relative to the repository's top folder
+
+# Altitude layers, metres above the ground (SPEC section 4.5).
+survey_alt_m: 20          # work layer: surveyors and relays
+transit_out_alt_m: 45     # flying out from the pads
+transit_back_alt_m: 70    # flying home
+# T11 part B item 4 (owner, 1 Dec 15:59): the three heights, set here and applied over the keys
+# above (and swaps.layers_m) by mission/world.py apply_layers; checked at start (check_layers):
+# every pair at least R_SAFE + margin_m apart (24 m today), the lowest at least min_m (trees reach
+# about 7 m; the kit advises 10 m or more), the highest at most geofence.z_max. The transit layers
+# may be BELOW the work layer (e.g. work 45 -> 20 / 70, work 60 -> 12 / 36); OUT is always the
+# lower transit layer: a spare riding out passes under (or over) the working line with the full
+# layer gap, and the tired drone climbs out to the higher one, away from the spares coming in.
+layers:
+  work_m: 50                # T12-9: Dev 1's recommendation (T11 part A, provisional 1 Dec: 50 m, 4K camera). Was 30.
+  transit_m: [26, 74]       # OUT = the lower, HOME = the higher (work 50 -> 26 / 74; work 30 -> 54 / 78)
+  out_is_high: false        # T12-9 (the conductor in the 1 km world sets true): OUT = the HIGHER transit layer, HOME the lower
+  min_m: 12
+  margin_m: 4.0
+
+speed_mps: 9.5           # T7r2 (D48 g): cruise 9.5 m/s (sweep and launch legs). The organisers allow any
+                          # COMMANDED speed up to 10 m/s; the autopilot's own overshoot above that is
+                          # acceptable. 9.5 + the 0.1 catch-up stays under 10 commanded, and the measured
+                          # overshoots (+0.7 at turns, +2.2 after a stop, T4-T6j) stay under 12 (flag).
+                          # It makes the two-sortie timeline fit (8.5: sortie 2 too short). Before T7r2:
+                          # horizontal cruise speed for EVERY horizontal leg (D18, D19, D20).
+                          # At 10.0 the autopilot overshot to 10.73 (T4). At 9.0 the kit log
+                          # peaked at 9.80 (T4c), too little margin, so 8.5 (D20, T5). The speed
+                          # feedback loop that raises it in flight comes in T6.
+speed_limit_mps: 15.0     # D74 (T12 Rev 2, Dev 3's speed line, T12 Review 3): cap 15 m/s. Was 10.0, D48 g (replaces D18/D40): we never COMMAND more than this (horizontal and 3D;
+                          # the governor enforces it). The kit log's peak is reported, no limit
+kit_log_flag_mps: 12.0    # ... but a kit-log peak above this is flagged in the report (task 1.3)
+accel_mps2: 2.5           # sweep acceleration (ArduCopter default WPNAV_ACCEL, SPEC 4.3)
+
+# Camera (kit manual section 5.2). The manifest does not give the field of view,
+# so it is set here; the image width and height are read from each image.
+camera_hfov_rad: 2.0
+
+# Formation planner (SPEC section 4.2).
+planner:
+  edge_see_m: 2.5           # the camera must see this far past the search-area edge
+  strip_overlap_m: 5        # neighbouring camera strips overlap by this much
+  hop_margin: 0.95          # D46 (T7r2): every planned hop and the lane spacing <= hop_margin x R_COMM
+  # T11 Review 1 item 1 (owner, 1 Dec 16:12): neighbours in any radio chain (surveyors in the line,
+  # relays in the backbone) at most spacing_margin x R_COMM apart in normal flight; losing any ONE
+  # must be closed by re-spacing within hop_margin x R_COMM (0.95) with no spare.
+  spacing_margin: 0.85
+                            # (95 m at R_COMM 100; was 0.8, a T7 Rev 1 assumption)
+  safety_extra_m: 3         # lane spacing must be >= R_SAFE + this
+  image_w_px: 640           # used only for planning before the first image arrives
+  image_h_px: 480           # (kit manual 5.2); detection uses each image's real size
+
+# Marker detection (SPEC section 7, mission/detect.py).
+detect:
+  aruco_dictionary: DICT_4X4_50   # manifest targets.marker.dictionary "4x4_50"
+  min_perimeter_rate: 0.02  # accept markers down to ~3 px a side (default 0.03)
+  thresh_ref_width_px: 640  # the window sizes below are for images this wide; detect.py scales them with
+                            # the real width (3840: 19 / 139 / 60, as T11's 4K flights; 640: unchanged)
+  thresh_win_min: 3         # adaptive threshold window sizes (pixels)
+  thresh_win_max: 23
+  thresh_win_step: 10
+  confirm_frames: 3         # an id is confirmed after this many frames ...
+  confirm_window_s: 1.0     # ... within this many sim seconds
+  sighting_gap_s: 2.0       # a new sighting starts after the id is unseen this long
+  ground_z_m: 0.0           # flat ground (SPEC 2, assumption checked in T4)
+  crop_px: 128              # report crop size
+  report_frame_px: [320, 240]
+  jpeg_quality: 70
+  frame_save_quality: 75    # every frame saved locally for checking misses (T4 only)
+  clock_offset_correction: true   # match frames to telemetry using the measured camera-vs-
+  clock_offset_samples: 50        # autopilot clock offset (median of the last N frames)
+
+# Our geofence, ENU metres from the forest centre, derived from the manifest (mission/world.py).
+# T11 (D72, owner, 1 Dec): geofence.area "rectangle" = the whole rectangle from the apron's rear
+# edge to the forest's east edge, forest south to north (1 km world: x -630 ... +500, y -500 ...
+# +500), apron included; an assumption to confirm with the organisers. "corridor" = the
+# organisers' rule of 21 Nov (D48 c): the forest PLUS a strip y +-strip_half_width_m from the
+# apron's rear to the forest (geofence.polygon, filled in from the manifest), or D55's V.
+geofence:
+  area: rectangle           # rectangle (D72) | corridor (D48 c strip / D55 V, by corridor_shape below)
+  strip_half_width_m: 21    # the corridor strip's half width (D48 c)
+  # T9 Rev 2 (D55, owner's assumption): in-flight swaps use a V-shaped corridor. The strip polygon
+  # stays the two-sortie mission's (D48 c); mission/safety.py fence_polygon() builds the V from it.
+  # auto = v for mission.mode inflight, strip otherwise. Only with area: corridor.
+  corridor_shape: auto      # auto | v (D55, in-flight swaps) | strip (D48 c: y +-21 m, two-sortie)
+  v:                        # gcs_x / edge_x come from the manifest: the V starts at the GCS's x ...
+    gcs_half_width_m: 21    # ... at y +-21 m (from the apron's rear to the GCS the corridor stays +-21 m)
+    edge_half_width_m: 80   # ... and widens in straight lines to y +-80 m at the forest's west edge (D55 steps: 80, 100, 120)
+  z_max: 80                 # no height limit given: we keep 80 m [ASSUMPTION; asked]
+  plan_margin_m: 5          # every PLANNED point and route stays this far inside (task 1.2)
+  guard_m: 2.0              # governor: the stop point must stay this far inside, else no velocity toward the fence
+  clamp_m: 3.0              # governor (decision 92): every commanded point is kept at least this far inside
+  relay_real_decel_mps2: 1.5   # decision 93: relays' guard assumes the real drone brakes only this hard ...
+  relay_react_s: 1.5           # ... and needs this long to start braking (surveyors: accel_mps2, 1.0 s)
+
+# Flight-library behaviour (fleet.py). All times are SIMULATED seconds.
+fleet:
+  # T12 Review 2 item 1 (D76): hard limit on the drones a mission may use in total (spares included).
+  # The planner refuses any plan above it (mission_plan.plan_mission, test_t12_two_sortie.py). One value
+  # per mission.mode; a mode not listed has no limit here.
+  max_drones:
+    two_sortie: 24
+    conductor: 30
+    inflight: 30
+  connect_timeout_s: 60       # wall seconds to wait for the first heartbeat
+                              # (wall clock: before a heartbeat there is no sim clock yet)
+  telemetry_rate_hz: 10       # how often each drone sends position / time messages
+  history_s: 10               # sim seconds of position history kept (to match camera frames)
+  arm_timeout_s: 120          # ArduPilot refuses to arm until its GPS/EKF settles (~35 sim s)
+  mode_timeout_s: 10
+  takeoff_timeout_s: 90
+  goto_timeout_s: 300
+  land_timeout_s: 180
+  arrive_tolerance_m: 1.0     # "arrived" when this close to a go-to target ...
+  arrive_speed_mps: 0.5       # ... and slower than this
+  settled_cmd_mps: 0.05       # ... and the governor commands no more than this (T6c)
+  climb_tolerance_m: 1.0      # take-off counts as done within this of the target height
+  land_align_tolerance_m: 0.3 # how close above its pad a drone must be before it lands
+  route_rate_hz: 5            # route targets per SIMULATED second (SPEC 5)
+  route_smoothing_s: 1.0      # acceleration ramp of every route (T4: 1.0 s keeps the
+                              # autopilot's overshoot small)
+  route_settle_s: 30          # sim s allowed after a route ends to reach its end point
+  fly_to_height_tolerance_m: 2.0  # fly_to needs the drone within this of the leg's height
+  goto_max_horizontal_m: 3.0  # plain go-to only for vertical moves / small corrections (D19)
+  retry_every_s: 2.0          # re-send a command that has not taken effect yet (sim s)
+  poll_wall_s: 0.05           # wall-clock pause between checks while waiting (polling only)
+  link_lost_wall_s: 60        # give up if a drone sends nothing for this many WALL seconds
+  # Which clock is "simulation time" (SPEC section 2):
+  #   boot = autopilot boot clock (time_boot_ms). Chosen after T3: it runs at
+  #          sim rate and all drones agree.
+  #   gps  = GPS time (SYSTEM_TIME). Runs at sim rate too, but T3 measured each
+  #          drone's GPS clock starting ~3 s apart, so drones disagree.
+  clock_source: boot
+  airborne_above_m: 2.0       # above this height a drone counts as airborne (SPEC 11)
+  gimbal_pitch_deg: -90       # camera straight down
+
+# T3 demo (mission/tools/t3_square.py).
+t3_demo:
+  square_from_gcs: [65, 0]    # the square's centre, metres from the GCS (x, y); square_centre is derived
+  square_side_m: 100
+  laps: 2
+  launch_next_above_m: 25     # next drone takes off once the previous is this high above its pad
+  telemetry_log_hz: 1         # rows per drone per SIMULATED second in telemetry.csv
+  runs_dir: runs              # each run writes runs/T3_<UTC time>/ (relative to the repo)
+
+# T4 survey demo (mission/tools/t4_survey.py).
+t4_survey:
+  # The sweep uses the flight library's route settings (fleet: route_rate_hz,
+  # route_smoothing_s; acceleration feed-forward always on). T4 tests of the ramp:
+  # 0 s -> 11.4 m/s peaks, 0.5 s -> 11.0, 1.0 s -> 10.5. Without acceleration
+  # feed-forward the drone overshot every lane change by ~20 m.
+  sweep_until_s: 1850         # sweep until this sim time (sites appear up to 1800 s, SPEC 1)
+  telemetry_log_hz: 5         # rows per SIMULATED second in telemetry.csv
+  runs_dir: runs
+
+# Scoring (analysis/ only, after a run).
+scoring:
+  whole_plate_margin_m: 2.2   # a pass needs the marker centre this far inside every
+                              # footprint edge (half the 3 m plate's diagonal, rounded up; T4b)
+
+# Software radio (SPEC section 8, mission/radio.py). R_COMM comes ONLY from
+# test/params.yaml. Every value marked live can be changed during a run with
+# radio.set_param(name, value) (T5b's control panel calls the same function).
+radio:
+  tick_hz: 20               # link table rebuilt this often (SIMULATED time)
+  ber: 0.0                  # live: bit error rate, 0..1 (FAQ Q33)
+  extra_loss: 0.0           # live: extra packet-loss probability per fragment, 0..1
+  rate_bps: 2.0e6           # live: data rate of every link, bits per second
+  hop_latency_s: 0.005      # live: fixed delay per hop, seconds
+  # T7r2 (D47) distance-dependent loss per fragment, as fractions of R_COMM (live):
+  # 0 up to dist_loss_start x R_COMM, linear to dist_loss_p_edge at dist_loss_edge x R_COMM,
+  # linear to 1.0 at R_COMM. At R_COMM 100: 0 % to 85 m, 15 % at 90 m, 30 % at 95 m.
+  dist_loss_start: 0.85
+  dist_loss_edge: 0.95
+  dist_loss_p_edge: 0.30    # Manager [ASSUMPTION], easy to change
+  log_heartbeat_packets: true   # T7r2: every heartbeat fragment in packets.csv.gz (D23). The dry runs
+                            # switch it off (it is most of the radio's CPU; the counters stay)
+  fragment_bytes: 1024      # largest payload per fragment ...
+  header_bytes: 40          # ... plus this header on every fragment
+  ack_bytes: 20             # one per received unicast fragment
+  ack_timeout_s: 0.05       # retransmit a fragment if its ACK has not come back by then
+  neighbour_timeout_s: 1.0  # a node counts as a neighbour if heard directly this recently
+  flood_memory: 2000        # remember this many (origin, sequence) pairs per origin
+  deadline_s:               # a message delivered later than this is logged as "late"
+    POI_REPORT: 10.0        # FAQ Q23-Q24
+    default: 5.0
+  size_bytes:               # payload size of each message type (SPEC 8.4, assumptions)
+    HEARTBEAT: 80
+    REPORTED_LIST: 40
+    COMMAND: 60
+    POI_REPORT_FIELDS: 200  # report fields; the images' real size is added on top
+    TRACK: 94               # T10 (design 5): 13 points of the conductor's track, int16 dm (mission/messages.py)
+    HEARTBEAT_T10_EXTRA: 24  # T10: heartbeat + track_seq (u32) + track_err (u16 dm) + next 3 s of the TRACK (18 B, Review 2 item 1b) in conductor mode
+
+# Agents (mission/agents/), SPEC sections 6, 9 and decision D21.
+agents:
+  heartbeat_hz: 5           # D21: every drone and the GCS flood a heartbeat this often
+  stale_after_s: 1.0        # a table entry older than this is stale
+  reported_list_period_s: 2.0   # GCS broadcasts its list of reported ids (SPEC 7)
+  report_resend_s: 3.0      # a surveyor re-sends a report not yet on the list
+  command_repeat_s: 1.0     # GCS repeats START / RECALL / GRANT until every drone shows it
+  apron_clear_m: 25         # apron lock released once the drone is this far away (SPEC 6)
+  holding_offset_x_m: 30    # holding point for landing: this far east of the drone's own pad
+  land_from_m: 10           # descend straight down to this height over the pad, then LAND
+  gcs_antenna_m: 2          # GCS antenna height (SPEC 4.4, assumption)
+
+# T5 formation test (mission/tools/t5_formation.py).
+t5_formation:
+  # Laptop fallback (task T5 'Stop and ask'): 5 drones ran at 0.15x real time, below 0.5x,
+  # so 2 surveyors + 1 relay sweeping +-40 m. The planned test is 3 + 2 sweeping +-60 m.
+  surveyors: 2              # the westmost lanes of the full-size plan (planner, SPEC 4.2)
+  relays: 1                 # relays between the GCS antenna and the westmost surveyor
+  turn_y_m: 40              # the line sweeps between y = -turn_y_m and +turn_y_m
+  sweep_s: 200              # sweep for this many sim seconds after START (then stop at a turn)
+  fake_report_every_s: 20   # the eastmost surveyor sends a dummy POI_REPORT this often
+  fake_image_bytes: 15000   # size of the dummy image (SPEC 7: about 15 kB per report)
+  seed: 5555                # random seed for the radio (fragment losses)
+  # Scripted radio changes: [seconds after START, parameter, value].
+  radio_schedule:
+    - [0, ber, 0.0]
+    - [65, ber, 1.0e-5]
+    - [130, ber, 1.0e-4]
+  log_hz: 1                 # telemetry.csv, links.csv and tables.csv rows per sim second
+  max_sim_s: 1500           # give up (and land everyone where they are) after this many sim s
+  runs_dir: runs
+
+# Control panel (task T5b, SPEC 12): a web page served by the mission program.
+# Open http://localhost:<port> in a browser on the same machine (the container uses
+# host networking). The panel only DISPLAYS the mission and changes radio settings;
+# nothing it shows is passed to any agent (CLAUDE.md rule 12).
+panel:
+  enabled: true
+  host: 127.0.0.1           # only this machine can open it (use 0.0.0.0 for other machines)
+  port: 8080
+  wait_for_start: false     # true: the drones wait on their pads until "Start mission" is
+                            # pressed. false: the mission starts by itself (unattended runs)
+  status_cache_s: 0.5       # the status is rebuilt at most this often, however many browsers poll
+  poll_ms: 1000             # how often the page asks for a new status
+  apron_margin_m: 10        # apron zone drawn on the map: pads plus this margin (D25)
+  loop_report_s: 10         # sim seconds between 'loop_rate' events (mission loop speed)
+
+# T5b panel test flight (mission/tools/t5_formation.py --profile t5b): the T5 formation
+# with these t5_formation keys replaced. The radio changes and the recall come from the
+# panel (driven by mission/tools/t5b_panel_drive.py), not from the script.
+t5b:
+  sweep_s: 400              # long enough that the panel's Recall comes first
+  radio_schedule: []        # no scripted changes
+  # What the drive script does through the panel: [seconds after START, action, value].
+  drive:
+    - [20, ber, 1.0e-4]
+    - [50, ber, 0.0]
+    - [80, extra_loss, 0.3]
+    - [110, extra_loss, 0.0]
+    - [140, recall, null]
+  screenshots_s: [12, 70]   # seconds after START for the two page screenshots
+  open_closed_wall_s: 30    # the drive script alternates 'page open' (status polled every
+                            # second) and 'page closed' (no requests) this many wall seconds
+
+
+# Full mission (task T6a, mission/run.py and mission/mission_plan.py). The fleet size and
+# every slot come from the planner (SPEC 4); nothing here sets a count.
+mission:
+  mode: two_sortie          # T9 / T8 item 4: two_sortie (D49 fallback) | inflight (D53, task T9)
+  relays: columns           # T12 Review 2 item 3: gateways = Stage 1's two gateways + link (mission/gateways.py).
+                            # T11 Review 1 item 4a, two_sortie only: chain (D50) | columns (the conductor's
+                            # column search, conductor.column_alt_layer; chain when none fits)
+  extent_override: null     # null = the manifest's search area. Small test flights set a
+                            # smaller [xmin, xmax, ymin, ymax] (profile t6a_small below)
+  # Launch (D22, D25)
+  parallel_pad_sep_m: 24    # drones whose pads are at least this far apart (4 pads) take off
+                            # and land together
+  launch_group_max: 2       # at most this many in one group (one per launch corridor)
+  # T12 part B step 2 (a), decision T12-2: STACKED DEPARTURES. The next launch group is granted as
+  # soon as every drone of the group before it is R_SAFE + launch_stack_margin_m away (3D) from the
+  # next group's pads (it climbs straight up first), instead of once it has reached the transit
+  # height and flown apron_clear_m sideways (about 40 s a pair in the 1 km world). false = T7r2's rule.
+  launch_stack: true
+  # T12-C14 (real simulator, 2 Dec): the GCS releases the next group against the height a climbing drone
+  # will REST at: its ceiling, and up to launch_overshoot_m lower while it has not stood still
+  # (|vz| <= launch_settled_mps for launch_settled_s); one climbing faster than launch_climbing_mps counts as it is.
+  launch_overshoot_m: 4.0     # the real autopilot overshoots a 5 m/s climb's hold by 3-4 m (speed test)
+  launch_settled_mps: 0.3
+  launch_settled_s: 2.0
+  launch_climbing_mps: 1.5
+  launch_stack_margin_m: 7.0  # = hold_margin_m 3 + hold_hysteresis_m 2 + 2 m for the autopilot's overshoot: at 4 a
+                            # follower stopped 22.8 m under the drone ahead, inside that one's own safety hold
+                            # (R_SAFE + 3, release at + 5), and both waited for ever (T12 dry run, seed 7)
+  takeoff_handoff_m: 6.0    # stacked: the autopilot's own take-off only to this height; our own climb
+                            # (with the safety hold) does the rest at launch_climb_mps
+  launch_climb_mps: 5.0     # T12-2 (D64 a): launch climbs at 5 m/s (real autopilot up to ~6.1, D67 test)
+  launch_descent_mps: 5.0   # ... and the descent at the slot down to the work height (real: 8.4 at 7, D67)
+  launch_vertical_accel_mps2: 2.0   # ... that descent speeds up and plans its slow-down at this rate
+  launch_layer: home        # T12-20: the launch tracks fly the HOME layer (74 m at work 50 m); out = the OUT layer
+  launch_track_m: 30        # T12-8 (stacked launch): the launch tracks run +-this beside the line's rest row (y = 0)
+                            # at the OUT layer (even when relays use it: they rest at y = 0, 30 m away); each drone
+                            # slides in over its slot at that layer and goes straight down / up. null = track_m.
+  launch_lead_max_m: 60.0   # T12-7: on the way out a surveyor stays at most this far east of the surveyor of the
+                            # lane west of it while that one is still on its way (radio hop <= ~70 m); 60, not
+                            # less, so that nobody has to stop over the pads (it blocks the stack below)
+  launch_corridor_y_m: 30   # outbound flights go out at 45 m along y = +-this (one corridor per
+                            # side), so they never pass over a slot where someone is descending
+  climb_mps: 2.5            # vertical speed we ask for when climbing (autopilot default up speed)
+  descent_mps: 3.0          # our own position-controlled descent (D25 "fast descent"); the
+                            # autopilot may limit it (measured in the flight)
+  land_from_m: 3            # fast descent down to this height above the pad, then LAND
+  # Separation hold (SPEC 11, D25)
+  apron_margin_m: 10        # apron zone = pads + this margin ...
+  apron_top_m: 20           # ... below this height
+  parked_min_m: 5.5         # a drone may come this close to a drone parked on a pad (apron)
+  hold_extra_m: 3           # (T6a hold; T6c: still used for the take-off column check only)
+  # T6c (D28 b): a hold starts when another drone (dead-reckoned, from our D21 table) is
+  # closer than R_SAFE + v^2 / (2 accel_mps2) + hold_margin_m, v = how fast we close on it
+  # (own speed and its velocity). A hold BRAKES at accel_mps2. It ends only after
+  # min_hold_s, by the same check with hold_hysteresis_m more distance (T6b problem 3).
+  hold_margin_m: 3
+  yield_margin_m: 1         # T7r2 decision 89: ... only this from a drone that is GIVING WAY to us (it holds still)
+  mutual_yield_after_s: 5.0 # T7r2 decision 98: two drones holding for EACH OTHER this long: the later name yields
+  yield_climb_after_s: 8.0  # T9-103: a yielder still held this long after yielding climbs straight up (deadlock fix)
+  yield_climb_m: 12.0       # T9-103: ... at most this far above its route height (never within 6 m of z_max)
+  yield_climb_mps: 1.0      # T9-103: ... at this climb rate, only while no other drone is near its column
+  yield_descend_m: 15.0     # T9-127: a yielder whose route is already at the top height steps DOWN up to this (null = off)
+  # T9-161: after such a step, keep that height and keep giving way at most this long (null = off).
+  # T9-162: OFF again - b021 (b020 seeds on it) landed everyone in 2 of 12 runs, b020 without it 8 of 12:
+  # the kept yielder (16) also froze a lander (2) whose wait froze the drone it yielded to (14), then
+  # climbed back into the same tie when the 90 s ran out (7 of 12 runs, 14/16 frozen from ~1,630 s).
+  yield_keep_s: null
+  yield_keep_m: 4.0         # T9-161: ... while the other drone is within R_SAFE + hold_margin_m + this
+  hold_reaction_s: 0.5      # T6g (D31 e): + v x this, v = the drone's REAL speed (T6e: a hold
+                            # fired in time by the formula, the real drone stopped 0.7 m inside)
+  hold_hysteresis_m: 2
+  min_hold_s: 0.5
+  # T6c (owner's addition to D28 b): on the out and return legs, follow the drone ahead on
+  # our path using its broadcast velocity: our speed is capped so that
+  # gap - (own braking distance - leader's braking distance) - own speed x follow_reaction_s
+  # >= R_SAFE + follow_margin_m. Larger than hold_margin_m, so following acts before a hold.
+  follow_margin_m: 6
+  follow_margin_transit_m: 10    # T12-12: on a 14 m/s transit leg (the fake autopilot is not re-fit at 14 m/s yet;
+  follow_reaction_transit_s: 3.0 # 1 km dry run: the follower kept 11.9 m/s for ~2 s after the cap fell to 10; 19.4 m)
+  follow_reaction_s: 2.0    # heartbeat age (5 Hz) + our 5 Hz control step + the autopilot's
+                            # lag in starting to brake (T6c dry runs: 0.6 s was too little).
+                            # T7r2 decision 99: was 1.2. Lab rounds 3-4: surveyor 13 coming home
+                            # behind surveyor 5 (waiting at its gate, on 13's route) came 22.49,
+                            # 20.63, then 19.77 m close: the loaded lab autopilot slowed 1-2 s
+                            # after the command (at 833 s: cap 5.0 m/s, command 6.85, flown 7.2).
+  follow_lateral_m: 22      # a drone counts as "on our path" within this of it sideways ...
+                            # T7r2: was 26. The two transit tracks are 24 m apart; at 26 two drones
+                            # launched side by side each waited for the other for 925 s (dry run s1)
+  follow_vertical_m: 20     # ... and this vertically (layers are 25 m apart)
+  # Return (recall). T6c (D28 a): one continuous route per drone, corners rounded.
+  lateral_accel_mps2: 2.0   # corner arcs: radius = v^2 / this (8.5 m/s -> 36 m)
+  # T6c 3c (optional, owner's idea): during the FINAL recall, consecutive drones along the
+  # return alternate between transit_out_alt_m (45 m) and transit_back_alt_m (70 m), so even
+  # side by side they are 25 m apart. Off by default. Layers merge (all at 70 m) at the queue.
+  alternate_return_layers: false
+  home_link_margin: 0.95    # the drone nearest the GCS climbs at most so high that it stays
+                            # within this x R_COMM of the GCS antenna (connectivity)
+  queue_first_m: 50         # first holding (queue) point: this far from the GCS along the spine.
+                            # T6g (D31 c geometry): 40 put queue point 0 22.5 m from the nearest
+                            # pad; 50 gives 32.5 m (>= 30). Routes from later queue points to the
+                            # pads still pass over point 0 (it is on the spine toward the pads),
+                            # which is why nobody enters it until the landing group is low.
+  queue_spacing_m: 35       # queue points this far apart (>= R_SAFE + hold_extra_m, plus room
+                            # for dead-reckoning overshoot when the drone ahead slows down)
+  # T6g (D31): the CALM landing queue. T6e: when the whole queue restarted at once it went
+  # stop-and-go, and the real autopilot overshoots by about 2.4 m/s whenever it speeds up
+  # again after a stop. So: (a) every queue move and every flight to a pad is slow and
+  # gentle; (b) queued drones move up ONE AT A TIME from the front, each only after the
+  # drone ahead has finished its own move (from its heartbeat); (c) nobody moves into queue
+  # point 0 until every drone of the landing group is below queue_zero_clear_below_m.
+  calm_landing: true        # false = the T6e landing (everyone moves at once, at cruise); only
+                            # for the dry-run comparison (t6a_dry_run --old-landing)
+  queue_speed_mps: 5.0      # D31 a: peak with a 2.4 m/s overshoot about 7.4 m/s ...
+  queue_accel_mps2: 1.5     # ... and braking from 5 m/s takes about 8 m
+  queue_zero_clear_below_m: 45   # D31 c
+  # T6h (D32): TRICKLE RECALL replaces the landing queue. At RECALL every drone waits at its
+  # working position at 20 m (the radio chain stays whole). The GCS sends GO HOME to one
+  # drone at a time from the far east end of the chain, relays last; the next one goes when
+  # the previous drone has been on its way for recall_gap_s AND its pad is at least
+  # recall_pad_sep_m (24 m) from every pad a drone is descending onto. The drone climbs to
+  # recall_alt_m where it is, flies straight to above its own pad (one smoothed route), descends
+  # at recall_descent_mps (recall_descent_accel_mps2) to land_from_m, then LANDs.
+  recall_mode: trickle      # trickle (D32) | queue (the T6g landing queue, kept for comparison)
+  recall_gap_s: 25          # seconds between one drone leaving and the next GO HOME
+  recall_pad_sep_m: 0       # D33: 0 = OFF. (D32 had 24: no GO HOME while a drone whose pad is closer
+                            # than this to ours is descending. T6h: the kit's 12 pads sit in a
+                            # 30 x 6 m block, so it waited ~100 s each time and left a 61 s sweep.
+                            # The 25 s gap and the descent hold keep landing drones apart.)
+  recall_route: spine       # D33: spine = surveyors first fly west along the stopped line to its west
+                            # end, then to the pad (along the relay chain), so they stay over the
+                            # radio chain all the way home. straight (D32) lost the radio for 3-25 s
+                            # (T6h dry runs, 93-99 % connectivity).
+  recall_alt_m: 45          # owner: nobody flies out during the final recall, so the 45 m layer
+                            # is free and 25 m above every drone still waiting at 20 m. (T7's
+                            # mid-mission returns keep transit_back_alt_m, 70 m.)
+  recall_descent_mps: 5.0   # D32: descent over the pad at queue speed ...
+  recall_descent_accel_mps2: 1.5   # ... speeding up and slowing down this gently
+  # T6h (D34) NO DEADLOCKS. Seed-12 simulator run: a drone held 5 s on its climb, so the next
+  # GO HOME came while it was still flying over the next drone; that drone climbed into its path
+  # and the two held for each other for good (nothing said who gives way).
+  # (a) The next GO HOME also waits until the previous drone is at least recall_clear_rsafe x
+  #     R_SAFE (2 x 20 = 40 m) away sideways from the next drone (GCS, from heartbeats). 0 = off.
+  # (b) Right of way by departure order: if two drones on their way home hold for each other
+  #     for more than give_way_after_s, the one sent home LATER drops back to the height it
+  #     waited at and waits until the other is recall_clear_rsafe x R_SAFE clear sideways (or
+  #     has landed), then starts its trip again. null = off.
+  recall_clear_rsafe: 2.0
+  give_way_after_s: 3.0
+  give_way_side_m: 26       # T7r2 decision 97: a drone giving way first steps sideways until it is at
+                            # least this far (R_SAFE + hold_margin_m + 3) from the other's column
+  # T6j round 2 (D35 recall lab). (c) The release follows REAL progress, not just the clock:
+  #     the next GO HOME also waits until no drone sent home earlier (and not landed) has any
+  #     route home left within recall_route_clear_rsafe x R_SAFE (2 x 20 = 40 m) sideways of the
+  #     next drone's working position (GCS, heartbeat positions, the route each drone will fly).
+  #     Round 1: a drone stalled on its climb; the next went on the 25 s gap and the stalled
+  #     one flew over it while it climbed (19.2 m, lane 10). 0 = off.
+  # (d) The trip home (climb done, to the pad) flies at recall_speed_mps instead of the cruise.
+  #     Round 1: every kit-log peak over 9.3 m/s (25 drones, 12 lanes) was on this leg, when the
+  #     drone sped up again after slowing for another drone; the autopilot overshot our 8.5 by up
+  #     to 2.2 m/s (10.72, lane 8). 7.0 + 2.2 = 9.2 < 9.9. null = cruise.
+  recall_route_clear_rsafe: 2.0
+  # T12 part B 2a (landing side), decision T12-3: the SURVEYORS' TRIP HOME ON AN OFFSET TRACK.
+  # The trickle above waits ~40 s per drone in the 1 km world: each surveyor may climb only once the
+  # one before has flown over it and 40 m on. Now, once the line has stopped, every surveyor climbs
+  # where it is to recall_alt_m (they are a lane, ~83 m, apart), and the drones going home fly west
+  # recall_offset_m beside the stopped line (towards the forest's middle), so never over a waiting
+  # drone. A surveyor's GO HOME comes once the one before it is level with it (at most
+  # recall_merge_ahead_m east of it); it then merges diagonally onto the track, recall_merge_back_m
+  # west of its own x. Relays keep the rules above. false = T7r2's trickle.
+  recall_offset: true
+  recall_offset_m: 30
+  recall_merge_back_m: 30
+  recall_merge_ahead_m: 10
+  recall_offset_gap_s: 2.0  # ... and at least this long after the one before has left
+  recall_at_turn: true      # T12-5: the battery-limit recall comes one turn early, so the line stops at a turn
+  recall_freeze_window_s: 10.0   # T12-37: a relay's count frozen at the RECALL = every relay counted in the last 10 s
+  relay_hold_chain_waiting: true # T12-37: a relay waiting for GO HOME keeps flying its chain place
+  stable_silent_s: 5.0          # T12-37d: waiting for GO HOME, a relay drops another from its count after 5 s of silence (not 1 s)
+                            # at or before the limit (the model no longer adds a whole pass after it)
+  recall_climb_mps: 5.0     # T12-3 (D64 a): recall climbs at 5 m/s (was climb_mps, 2.5)
+  # T12-4: STACKED LANDINGS, the stacked launch in reverse. A drone at its gate flies over its pad
+  # once that point is R_SAFE + launch_stack_margin_m (3D) from every airborne drone, and comes down
+  # under a moving floor that keeps it that far (3D) above any drone still landing on a nearby pad
+  # (until that one's heartbeat says landed). Replaces D51's one landing at a time per pad block
+  # (~40 s each). false = D51 (wait_at_gate).
+  land_stack: true
+  stack_descent_mps: 5.5         # T12-18: stacked landing descent (D67: the real drone descended 8.4 m/s at 7). 7.0
+  stack_descent_accel_mps2: 2.0  # with 2.5 overshot the 3 m stop to 0.4 m in the dry runs (7b0762d5)
+  stack_land_interval_s: 24.0    # T12-18: the planner's model lands at most one drone every this many s (24: median
+                                 # gap in dry run 46b9f5eb with the straight pad legs, 21-27 s; at
+                                 # 7bb9fa0a: ~36 s with the slower legs; the model's own pad rule said ~14.5 s)
+  stack_pad_speed_mps: 8.0       # T12-21: the straight leg from the hold point to above the pad
+  stack_pad_accel_mps2: 2.5      # the gate and pad legs (queue speed) at this acceleration (was queue_accel 1.5).
+                                 # Dry run: a landing took ~43 s end to end (gate-pad 18 s, descent+LAND 25 s)
+  transit_speed_mps: 14.0   # T12-12 (D74, Dev 3's speed line): the launch tracks and the trip home fly 14 m/s (sweep 9.5)
+  top_pause_s: 2.0          # T12-12 (T12 Review 3): a climb ending within top_guard_m of z_max pauses this long at the top
+  takeoff_lead_s: {fresh: 1.8, rearmed: 3.8}   # T12-12 (T12 Review 3, Dev 3): command -> leaving the pad, by state.
+                            # Information for planning: the launch model's takeoff_overhead_s (8 s) covers both.
+  recall_speed_mps: 14.0    # T12-12: was 8.5 (T7r2: was 7.0 to keep the kit log under 9.9 (D18, now replaced by D48 g).
+                            # 8.5 + the 2.2 m/s overshoot seen after a slow-down = 10.7 < 12 (flag).
+  # T6h (D32, item 6) GENTLE STARTS: every horizontal leg that starts from rest outside the
+  # sweep (the three launch legs, the trip home) speeds up at most this hard. Braking (holds,
+  # the end of a leg) keeps accel_mps2. T6g: one launch leg reached 10.65 m/s (kit log).
+  start_accel_mps2: 1.5
+  # Mission time limit (SPEC 6 end condition b): the planner's timeline model
+  plan_fraction: 0.9        # sortie cap = plan_fraction x T_MAX_BATTERY (SPEC 10.3)
+  end_margin_s: 30          # the sweep ends this much before the latest end the model allows.
+                            # T7r2: was 60. The cap is already 0.9 x T_MAX (1080 s); in the T7r2 dry
+                            # runs real sorties were 950-965 s where the model said about 1020 s
+  takeoff_overhead_s: 8     # arm + mode + take-off command, sim s (T5: about 6-8 s)
+  settle_s: 5               # sim s to settle after a climb or descent
+  command_lag_s: 2          # START / RECALL spread through the radio, sim s
+  land_s: 15                # LAND from land_from_m to disarmed, sim s
+  land_cycle_s: 40          # one landing after another (model). D29 a: the measured value. T6g:
+                            # the calm landing (D31) took about 605 s after RECALL in the dry
+                            # runs (old landing: about 424 s), sorties up to 1162 s with 25 here
+                            # (cap 1080). 40 makes the planner end the sweep 143 s earlier.
+  # Speed loop (D20). Ceiling 8.8 (D29 c, T6d) until full-size kit logs show the peak after
+  # every turn at 9.5 or below (T6c: 9.865 after a turn at 9.0).
+  speed_ceiling_mps: 14.0   # T12 Review 3: the governor's horizontal ceiling = 14 m/s (committed tracks <= 14 with the
+                            # 4 m margin). Was 10.0 (D48 g). The sweep keeps speed_mps 9.5.
+  # T6h (D32): the speed loop is OFF: fixed cruise speed_mps (8.5). It is first on D10's cut
+  # list, and T6g's only sweep overspeed came on the pass after it raised the cruise.
+  speed_loop: false
+  # D29 (b), T6d: each sweep pass starts from where the drone really is; a drone behind the
+  # shared schedule wins the lag back flying at most this much faster than the cruise, and
+  # the speed loop keeps the cruise at least this much below the ceiling.
+  catchup_mps: 0.5         # T7r2: was 0.1 (under the old 9.9 m/s kit-log limit). 9.5 + 0.5 stays at the
+                            # 10 m/s command limit (D48 g); a surveyor held up by a failure catches up 5x faster
+  speed_floor_mps: 9.5
+  speed_up_below_mps: 9.4
+  speed_down_above_mps: 9.5
+  speed_step_up_mps: 0.1
+  speed_step_down_mps: 0.3
+  # ----- T7r2 (D46-D51): two sorties inside the corridor geofence --------------------------
+  spares: 1                 # failure spare(s), parked on a pad in spare_columns (D51)
+  spare_columns: [3, 4]     # pad columns (1-6 from y -15) that keep the spare; otherwise empty
+  home_columns: [1, 2, 5, 6]   # D51: after sortie 1 every formation drone lands in these columns
+  track_m: 12               # transit tracks at 45 m: y = +-12 (inside the corridor's 5 m margin,
+                            # +-16); paired drones fly opposite tracks, 24 m apart
+  top_guard_m: 8.0          # T11-13: take-off stops this far under z_max; our climbs ending within it
+  top_climb_accel_mps2: 1.0 #   plan their slow-down at this rate (78 m under z_max 80 overshot to 80.3 m)
+  track_m_rectangle: 16     # T11-14: with D72's rectangle fence the two transit tracks are 32 m apart (24 m was
+                            # at the agents' separation limit: paired drones stopped each other, 1 km dry run)
+  gate_from_pads_m: 30      # coming home, a drone leaves the chain path for its pad this far east
+                            # of the pad rows (x = -326 with the kit's pads)
+  relay_pad_clear_m: 30     # D50: the first relay stays this far (horizontally) from every pad
+  relay_sep_extra_m: 5      # task 2.3: relay-relay and relay-surveyor distances >= R_SAFE + this
+  swap_s: 120               # D49: battery swap on the pad between sorties (sim s)
+  sortie2_sweep_from_s: 1790   # D49: the whole line sweeping from about this sim time ...
+  sortie2_launch_slack_s: 10   # ... sortie 2's launch starts this much earlier than the model says (T12-18: was 30; the
+                               # stacked launch model is ~45-65 s pessimistic in the 1 km dry runs)
+  # T12-6: sortie 2 sweeps the whole forest ONCE after the last marker appears (task T12 part B 2): its
+  # START is held until last_marker_s - (the first half pass) + sortie2_align_margin_s, so the line's first
+  # turn comes just after the last marker appears and the next turn (one pass later) completes the sweep.
+  # The plan then needs sortie 2 to sweep until START + half a pass + one pass, not last_marker_s + a
+  # whole cycle (two passes). Dry runs end there. false = sortie2_sweep_from_s and one cycle (T7r2).
+  sortie2_align_turn: true
+  sortie2_align_margin_s: 3.0
+  last_marker_s: 1800       # D48 e: the kit's last site appears at exactly 30 min (kit update)
+  lab_end_cycles: 1         # without cameras (dry runs, CPU lab) the mission ends at last_marker_s
+                            # + this many cycles (a cycle = 2 passes), task 3.3
+  refuse_bad_plan: true     # task 2.6: the planner refuses a plan that breaks a limit
+  relay_smooth_s: 4.0       # T7r2: a relay flies the moving average of its D50 place over this window
+                            # (the exact place jumps in velocity where the path starts to bend)
+  dead_reckon_max_s: 2.0    # T7r2: a late heartbeat is dead-reckoned this long, then taken as stopped
+  relay_follow_dev_m: 8     # T7r2: relays follow the west surveyor's heard position if it is this far
+                            # from the shared schedule (held up); otherwise the schedule (task 2.3)
+  respace_lead_m: 15
+  respace_catchup_mps: 5.0  # ... at the place's speed plus this (at most the ceiling)
+  respace_fence_m: 5.0      # ... and the straight line to its next lead point stays this far inside the fence
+                            # (at most our own depth - 0.5 m); decision 73: was 3 m, the autopilot overshoot is ~4 m
+  respace_corner_mps: 3.0   # ... but at most this where the path turns > 20 deg (the corridor exit)        # T7r2: a relay further than this from its place moves to it along the path
+  relay_suspect_s: 1.0
+  lane_suspect_s: 3.0       # a western neighbour silent this long no longer sets our lane floor (decision 80).
+                            # Review 1 problem 12: lanes close up on the GCS's confirmed LOST, not on short silences ...
+  lane_cutoff_s: 10.0       # ... or (decision 88) when a western neighbour has been silent this long: a surveyor
+                            # cut off from the GCS can never receive the LOST (surveyor killed mid-line)
+  suspect_pass_below_m: 8.0 # review 1 problem 10: relays may pass a suspected relay last heard at least this far
+                            # below the working height (it is falling or down); not kept clear of      # D50: a relay not heard for this long is left out of the spacing at once
+  suspect_fall_s: 3.0       # decision 90: after this much silence a suspected relay is kept clear of at the place it
+                            # would fly if alive (its schedule place), not its last heard position (a crashed one is down)
+  ground_silent_s: 10.0     # T7r2: a drone on its pad silent this long is lost too (killed on the ground)
+  loss_confirm_s: 3.0       # D50: the GCS confirms a drone lost after this much silence (in the air)
+  transit_confirm_s: 10.0   # T7r2: ... a drone in transit (flying out or home) after this much silence (decision 65)
+  lane_settle_s: 2.0        # T7r2 decision 79: a surveyor takes a new lane only once its rank has held this long
+  start_lead_s: 8.0         # T7r2 decision 69: START gives this much notice (was 2 s, built in) ...
+  start_confirm_s: 0.0      # ... POSTPONE if a formation drone has not confirmed t0 this long before it: OFF
+                            # (decision 74: under 20 % loss drones that missed a postponement started alone at
+                            # the old time and the GCS postponed 204 times; 0 = never postpone)
+  pull_in_margin_m: 2.0     # D50 two losses: the turn rows come in until every hop <= 95 - this
+  turns_cut_lead_s: 8.0     # T7r2 decision 100: the pass IN PROGRESS is cut at the new turn row if the line
+                            # flies the same for at least this long (every agent gets TURNS_GO before it brakes)
+  replace_min_s: 150        # D50: a replacement relay launches only if the sweep has at least this
+                            # long to go (its launch and join take about 90-120 s) and the GCS is free
+  gate_free_s: 1.0          # D51: a drone at its pad gate goes on once its pad has been free this long
+  gate_wait_alt_m: 70       # ... and if it must wait, it waits this high (above the 45 m route home)
+  # Kill switch (task 2.7; scenario files and the panel). Each entry: {target: NAME or relay:K or
+  # surveyor:I, sortie: S, at: middle|turn|<seconds after START>, pass: P}. "middle" = the line at
+  # y = 0 in pass P, "turn" = the line at the turn that starts pass P. mode: crash (radio off AND
+  # motors off: the drone falls, like a real failure; chosen, see report) or land (radio off, LAND).
+  kills: []
+  radio_schedule: []        # T7r2 lab: scripted radio changes [[sim s after the first take-off, name, value]] (run.py)
+  kill_mode: crash
+  # Runner
+  seed: 1
+  log_hz: 1
+  max_sim_s: 3000
+  runs_dir: runs
+  run_tag: T6j              # run folders are runs/<team>_<run_tag>_<UTC time>
+  # The harness's all-seeing safety monitor (D28 e). test: on a breach it logs, stops the
+  # run, and (T6e) every airborne drone BRAKES to a stop through its own speed governor and
+  # holds there (development). evaluation: it only logs and never commands a drone (the
+  # organisers' runs; a simulator shortcut must not fly the mission).
+  monitor_mode: test
+  monitor_hz: 10            # T6g: the monitor checks this often (sim time), not only at log_hz
+  # T6e: the test-mode stop. Landing everyone where they were while still moving caused
+  # the 2.13 m pair and some of the overspeed of the T6d night.
+  breach_stop:
+    brake_max_s: 20         # give up braking after this many sim s (then hold anyway)
+    hold_s: 5               # hold the stopped position this long before the run ends
+  # T6b: camera runs refuse to start unless Gazebo draws on the NVIDIA GPU (CLAUDE.md 5)
+  gpu_check:
+    required: true
+    render_log: ~/.gz/rendering/ogre2.log   # Gazebo's render log (T2)
+    must_contain: NVIDIA
+
+# D57 (T9, mission.mode inflight only): run-time separation buffer and breach handling.
+safety:
+  runtime_buffer_m: 1.0     # D57 b: every run-time separation rule uses R_SAFE + this (the pass check stays R_SAFE)
+  stop_within_m: 5.0        # D57 c: a simulator run stops only if two airborne drones come this close
+  dry_stop_within_m: 0.0    # ... a dry run never stops for separation (0); every breach is logged, the run FAILS
+  tag_window_s: 10.0        # D57 c: COMMAND / PHYSICS tag looks at the closest approach and this long before
+  geofence_stop_out_m: 5.0  # T9-97: a geofence exit is logged once per episode; the run stops only beyond this far outside (still FAILS)
+
+# Speed governor (mission/fleet.py SpeedGovernor, task T6c, D28 c). EVERY target a mission
+# agent sends passes through it: horizontal speed <= mission.speed_ceiling_mps, change of
+# velocity <= accel_mps2. Vertical speed <= vertical_max_mps.
+governor:
+  vertical_max_mps: 3.0     # our fastest vertical move (mission.descent_mps)
+  vertical_accel_mps2: 2.5
+  gain: 1.0                 # position correction toward the requested point (1/s)
+  reset_after_s: 1.0        # after a pause longer than this, start again from telemetry
+  # T6e leash: if the commanded point is more than leash_m from the drone (after allowing
+  # for the autopilot's normal lag of lag_s behind it at speed), or the commanded velocity
+  # differs from the real one by more than leash_mps, start again from the drone's real
+  # position and velocity. T6d night: the point drifted 5-10 m ahead in stop-and-go queue
+  # moves and the autopilot chased it at up to 11.6 m/s. Normal flight: about 0.8 m behind
+  # at 8.5 m/s (lag 0.09 s), velocity within about 1.7 m/s only at the very start of a move.
+  leash_m: 1.5
+  leash_mps: 1.5
+  lag_s: 0.09
+  # T6g (D31 d): a re-anchor takes the drone's real position but never a faster velocity than
+  # the governor's own (no ratchet: the autopilot's overshoot is not copied into our command).
+  # T6h (D32): D31 d is DROPPED: false = back to the T6e leash (the re-anchor copies the
+  # drone's real velocity). T6g: the no-ratchet leash made sweep turns stop-and-go (10.9 m/s).
+  no_ratchet: false
+
+# Fake drones of the dry runs (mission/tools/fake_autopilot.py, task T6c, D28 d). They fly
+# like the real autopilot so a dry run can fail the way a real flight does (T6b). Limits
+# measured from T6b's kit log with analysis/accel_measure.py (12 drones, 1 s windows):
+# speeding up at most 4.3 m/s^2, braking at most 5.3 m/s^2. Gains and jerk tuned so a
+# smoothed 9.0 m/s route peaks at about 4% over (real: 9.34-9.43 in T6b, T6p) and a target
+# that runs away is chased at the autopilot's own top speed (real: 10.05 m/s, T4b, T6b).
+fake_drone:
+  physics_step_s: 0.02      # integration step, sim s
+  pos_p: 1.0                # position loop gain (ArduPilot PSC_POSXY_P default)
+  vel_p: 0.8                # velocity loop gain (tuned: about 4% overshoot at 9.0 m/s)
+  jerk_max_mps3: 4.5        # how fast the acceleration itself may change (tuned with vel_p)
+  accel_max_mps2: 4.3       # speeding up (T6b kit log)
+  brake_max_mps2: 5.3       # braking and turning (T6b kit log)
+  autopilot_speed_mps: 10.0 # the autopilot's own top speed for a position-only target
+  chase_speed_mps: 22.0     # T12 Rev 2 item 3 (Dev 3): at 12 the fake lost 26-49 m on every 14 m/s leg and needed 77 m to stop (the real drone: 2-3 m and 46 m, kit log, 1 Dec). With it the 10-15 m/s legs match the real drone (mission/tools/t12_fake_fit.py): no evidence of any cap below 18
+                            # ran ahead (T6d night, kit log: up to 11.6 m/s)
+  # T6e: the real drone does not answer at once (link, autopilot shaping): a target takes
+  # effect command_delay_s after we send it, and telemetry shows the drone as it was
+  # telemetry_delay_s ago. T6e used 0.2 + 0.2 s to reproduce the night; the fake then lagged
+  # 2.6 m behind our point at cruise. T6g calibration (mission/tools/t6g_fake_lag.py):
+  # 0.05 + 0.05 s -> 0.85 m behind at 8.5 m/s, like the real drone (T6d logs: 0.77 m), and
+  # no leash re-anchors in normal flight.
+  command_delay_s: 0.05     # a target takes effect this long after we send it
+  telemetry_delay_s: 0.05   # telemetry shows the drone as it was this long ago
+  # T6g: how strongly the fake reacts to our acceleration feed-forward. 1.0 = as asked.
+  # The real autopilot sped up at about 2x what we asked after a stop (T6e) and overshot by
+  # about 2.4 m/s. 2.0 reproduces that overshoot on one 120 m move (8.8 -> 11.0 with the T6e
+  # re-anchor, 9.99 with D31 d), but in a full dry run the fake then oscillates at the end
+  # of short legs and never settles (agents fail during launch). Not usable as it is; kept
+  # at 1.0. (t6a_dry_run --accel-ff-gain sets it for experiments.)
+  accel_ff_gain: 1.0
+  pos_p_z: 1.0              # vertical: position gain ...
+  climb_max_mps: 6.1        # ... climb and descent caps. D67 (2-drone simulator test 30 Nov): the real
+                            # autopilot climbs at most ~6.1 m/s with a velocity feed-forward (commanded 5 or 7;
+                            # was 2.5 here: the fake climbed D64's 5 m/s climbs at half speed) ...
+  descent_max_mps: 8.7      # T6h: was 3.0, then 6.0. The real drone descended at 4.6 m/s when we commanded
+                            # 3.0 (T6g kit run), and at 8.4 (peak 8.7) when we commanded 7 (D67 test, 30 Nov).
+  accel_z_mps2: 2.5         # ... and vertical acceleration
+  land_mps: 0.7             # LAND mode descent
+  takeoff_spinup_s: 4.2     # T9-112 (D60 a): on the ground this long after the take-off command (kit: arm -> 1 m 5.1 s
+                            # median, fake 0.9 s; the climb rates match: 1->20 m 8.0 vs 8.4 s, 20->44 m 10.0 vs 9.6 s)
+  # T6h (D34): make one fake drone stall, like the real drone 11 that held 5 s on its climb home.
+  # null = off. {drone: NAME, after_s: T, above_m: Z, seconds: S}: the first time after sim time
+  # T that NAME is sent a target above Z m, it ignores every target for S seconds (it hovers).
+  # Dry runs only (t6a_dry_run --set fake_drone.stall=...).
+  stall: null
+
+# T6j RECALL LAB (D35; python3 -m mission.run --profile recall_lab --no-cameras, scenario
+# mission/scenarios/recall_lab.yaml with the camera-free lab drone). A TEST profile, not for the
+# organisers: launch as the mission does, SKIP THE SWEEP (after START every surveyor flies straight
+# to its own spot at one turn point of the line, the relays follow the chain), and once every
+# surveyor is there the GCS sends RECALL. Then the normal return and landing, unchanged.
+# Per-run settings come from the lab loop as --set recall_lab.KEY=VALUE.
+recall_lab:
+  lab_mode: true
+  lab_turn: south           # north (y = +y_turn) | south (y = -y_turn): where the line stops
+  lab_hold_s: 5             # every surveyor at the turn this long (sim s) before RECALL
+  # Disturbances (from round 3 on):
+  # radio changes, [seconds after RECALL, parameter, value], applied by the harness through
+  # radio.set_param (like the control panel), e.g. [[0, ber, 1.0e-4]] or [[0, extra_loss, 0.1]]
+  lab_radio_schedule: []
+  # one drone held still during its return: {drone: NAME, seconds: S, at_m: H} - on its climb
+  # home, after climbing H m, it hovers S seconds (like T6h's drone 11). null = none.
+  lab_stall: null
+
+# T6a small-fleet flight on the laptop (python3 -m mission.run --profile t6a_small):
+# only the search area is smaller, so the planner itself picks at most 3 drones.
+t6a_small:
+  extent_from_forest: [0, 110, -60, 60]   # [x from the forest's west edge, x to, ymin, ymax]; extent_override is derived
+
+# T9 (D53): in-flight battery swaps (mission.mode: inflight). mission/swaps.py, mission/swap_plan.py,
+# mission/agents/swap.py, mission/agents/swap_gcs.py. Decisions T9-1 ... in docs/results/T9.md.
+swaps:
+  ride_scale: 0.9           # T9-1: spares and tired drones fly y = this x the line's y over the forest. T11-8: 0.9 (was 0.7):
+                            # in the 1 km world 0.7 put a riding spare up to 140 m from the line, out of radio (1,699
+                            # lift refusals on radio, seed 1); at 0.9 it is <= 47 m away and 24 m above the line
+  ride_speed_mps: 9.5       # their own top speed on that ride (the east-west part is what is left)
+  catch_speed_mps: 9.9      # pursuit cap of the ride's reference point (never above 10, D48 g)
+  ride_gain: 0.6            # pursuit gain (1/s)
+  west_zone_dx_m: 12.0      # west_zone_x = the forest's west edge + this: near the west edge the chain path gives radio anywhere between exit and line
+  corridor_dx_m: -8.0       # corridor_x = the forest's west edge + this: the corridor point where a ride starts / ends (inside the corridor)
+  exit_y_m: 12.0            # |y| at that point (the transit tracks)
+  home_exit_y_v_m: 60.0     # T9 Rev 2 (D55): in the V a ride home ends anywhere within +-this at the corridor
+                            # point (the V is +-76 m there): drones going home at once fan out (dry run 61)
+  trail_m: 30.0             # "trail" handover: the spare this far behind (or ahead of) the worker
+  close_mps: 0.3            # ... and it closes that offset this fast after the handover
+  all_beside: true          # T9-6: every lane's spare comes in BESIDE its worker (half a lane spacing)
+  lane0_beside: true        # T9-3: lane 0 always beside (the last relay is on its west / centre side)
+  slide_mps: 2.5            # beside: after the handover the spare slides onto the lane this fast ...
+  slide_accel_mps2: 1.0
+  slide_wait_s: 3.0         # ... starting this long after the tired drone starts to climb
+  tired_safe_z_m: 40.0      # the tired surveyor keeps its camera on until it is above this
+  relay_leave_z_m: 42.0     # T9-7: a relay climbing out stops counting (the 4 re-space) here
+  layers_m: [47, 74]        # T9-58 (Rev 2): in-flight mode flies OUT at 47 m and HOME at 74 m (two-sortie: 45 / 70),
+                            # 27 m apart and 27 m above the 20 m work layer: a drone passing straight over
+                            # another is >= R_SAFE + 6 m away (at 45 / 70: 25 m - no + 6 m schedule existed)
+  relay_handover: beside    # T9 Rev 2 (Review 2 item 1): "beside" = no 5th relay: the spare comes down
+                            # relay_side_m across the chain from the relay's place, relays from there,
+                            # takes the duty; the old relay climbs straight up; then the spare slides in.
+                            # "insert" = the old T9-7 handover (a 5th relay while the chain is long)
+  relay_side_m: 28.0        # ... how far to the side (R_SAFE + 8: the planner's margin + 2)
+  relay_slide_after_z_m: 36.0   # ... the spare slides in once the old relay is above this
+  relay_slide_anchor: true  # T9-87: after the handover the side point moves with the computed place (+ lag at H)
+  takeoff_overhead_s: 11.2  # T9-112 (D60 a; swaps only - the swap-free mission keeps mission.takeoff_overhead_s 8): take-off
+                            # command to the climb's start; 11.2 + 47 m / 2.5 m/s = 30.0 s = the kit's p90 to the top (shakedown 4)
+  ride_slack_s: 20.0        # T9-111 / T9-112 (20 s: 83 % of the clean b007-b009 ride starts were <= 20 s late): a surveyor spare waits this long at the corridor exit before its ride out (the
+  ride_lock_dx_m: [0, 30]  # T9-166: lock-on points of a lane spare's ride, m east of the west zone's edge (two spares of one pass)
+  ride_wait_back_m: [0, 30]  # T9-168 (as T9X-C16): how far back from the corridor exit a lane spare may wait for its ride
+  job_lost_grace_s: 30      # T9-170: a job's spare LOST on its way out keeps the job this long before another spare gets it
+  # D67 (T9 Review 12): the LIVE PLANNER at the GCS (mission/live_plan.py). Every cycle_s it matches every
+  # drone in transit to its planned track (the plan rebuilt as verify() builds it) and, at lag >= lag_on_s,
+  # PACEs it (horizontal h_mps, climbs up_mps, descents over the pad dn_mps, queue moves queue_mps; 3D <= 10)
+  # until the lag is < lag_off_s - only after predicting horizon_s ahead that it makes no pair, pad column,
+  # radio link or the geofence worse. 2-drone simulator test 30 Nov (docs/results/T9_speed_test.md):
+  # commanded 7 m/s the autopilot climbs at ~6.0 (its own cap) and descends at ~8.4 m/s; a hold from a 7 m/s
+  # descent stops in 7.0 m / 2.5 s (extra_brake_v_m: against ~3.5 m from 5 m/s).
+  live:
+    enabled: true
+    cycle_s: 1.0
+    lag_on_s: 5.0
+    lag_off_s: 1.0
+    horizon_s: 150
+    dt_s: 0.5
+    h_mps: 10.0
+    up_mps: 7.0
+    dn_mps: 7.0
+    dn_accel_mps2: 2.0
+    queue_mps: 7.0
+    extra_brake_v_m: 3.5
+    extra_brake_h_m: 2.0
+    match_m: 8.0
+    match_far_m: 30.0
+    repeat_s: 20.0
+    # D69 step 1 (T9 Review 13; b024: 0 of 12, the runs stuck at the pads): HOLDs at the two safe gates -
+    # a spare with its JOB waits on its pad, a drone coming home waits over its pad before its descent -
+    # chosen every cycle from the prediction so that no pair comes within R_SAFE + the plan margin
+    holds: true
+    hold_look_s: 90.0       # ... conflicts looked for this far ahead
+    hold_steps_s: [5, 10, 15, 20, 30, 45, 60, 90]   # ... the candidate holds (s from now)
+    hold_max_s: 120.0       # ... one drone at one gate never held longer than this in all
+    hold_w_spare: 1.0       # ... cost of a second of waiting on the ground
+    hold_w_lander: 1.5      # ... and in the air (battery)
+    hold_change_s: 3.0      # ... a new HOLD only when its end moves at least this much
+    hold_extra_m: 1.0       # ... a conflict = closer than R_SAFE + the plan margin (sep_margin_m) + this (1.0 in every batch from b026 on)
+    hold_listen_s: 2.5      # T9-177: a spare listens this long after its JOB for a HOLD before lifting off (the planner sees it only once the JOB is out; b025: holds came 0.5-1 s after the JOB, too late for the gate)
+    hold_brake: false       # OFF (T9-193, b032: with it coverage failed 12/12 runs, without 5/10, and every drone landed). T9-179: a HOLD conflict also counts braking at the pair's predicted closing speed, as the drones'
+                            # own hold does (b026 s1: spare 6 released by the planner at 25 m climbed under lander 0
+                            # hovering at 74 m over a pad 6 m away; its own hold fired at 33.6 m and each waited for the
+                            # other for 2,900 s)
+    hold_leg_end: false     # T9-184: the drones' T9-181 rule in the HOLD conflict (a climb's end beside a still drone: no braking)
+                            # plan models the wait). The ride's arrival is a step: starting 2 s late misses the
+                            # line's pass (+38..51 s, all 99 b007-b009 rides); a spare late by < this starts on time
+  rules:                    # Review 6 item 2: run-time rules that can be switched off to test whether the plan
+    out_queue: true         # ... makes them unnecessary (T9-38/47/49/53: a rider pauses behind a rider in front, steps aside)
+    home_queue: true        # ... (T9-33/36/42/43/53/60: riders home queue for the corridor mouth)
+    pad_occupied: true      # T9-117 (plain bug): never descend onto our pad while another drone's last report has it ON that pad
+    recheck_after_claim: true   # T9-123 (plain deadlock, b011 9/12 runs): a lander checks its descent again after its pad claim
+  climb_mps: 5.0            # D64 a: every commanded climb in the in-flight mission (2-drone simulator test 29 Nov,
+                            #     runs/T9_climb_20261129T085956Z: real 5.7-6.1 m/s, 3->47 m 10.0 s, 20->74 m 11.9 s, no cap)
+  swap_s: 90                # D64 b: battery swap on the pad in the in-flight mission (two-sortie keeps mission.swap_s 120)
+  # D64 d: the fixed-rhythm timetable (SwapPlanner.schedule_rhythm, tool mission/tools/t9_rhythm.py): its local adjustments
+  rhythm_shifts_s: [0, 2, -2, 4, -4, 6, -6, 8, -8, 10, -10]   # each handover may move off its beat by these (s), nearest first
+  rhythm_defer_max: 0       # T9-145: a position that cannot be placed on its beat waits and the beat goes to the next
+                            #     position in the order; at most this many wait at once (0 = strict order)
+  rhythm_empty_beats: 0     # T9-145: a beat nothing fits stays empty; at most this many in a row (0 = stop at the first miss)
+  timing:                   # Timing feedback (owner, 29 Nov: every timing miss is explained and worked into the planner;
+                            # analysis/t9_timing_feedback.py -> runs/t9loop/atlas/TIMING.md). Saved plans keep their own values.
+    home_extra_s: 30.0      # ... a relieved drone lands this much later than its modelled trip home (b014-b015: median +32.8 s,
+                            #     p90 +220.7 s; pad approach waits 7,583 s = most of it, fixed at the cause by column_ops below)
+    column_ops: false       # (T9-140: OFF - searches rev2_tf/rev2_tg found no complete plan with it (first-round spare
+                            #  take-offs no longer fit); the RUN-TIME check was matched to the plan instead: column_limit_extra_m)
+                            # ... pads: a take-off blocks pads < 24 m away for its whole climb + column_leave_s, a landing from
+                            #     its descent start (the run-time column check; b015: 56 landers waited 52 s each for a take-off)
+    column_leave_s: 10.0
+  radio_leash: true         # T9 Review 8 item 1 (run time): a spare / relieved drone in transit holds (or flies back toward
+                            # the chain) rather than fly where no connected drone hears it (b015: 2.5 s cuts in 7 of 12 runs)
+  leash_link_frac: 0.95     # ... a link is at most this x R_COMM (D46) ...
+  leash_margin_m: 3.0       # ... minus this (heard positions are up to leash_heard_s old)
+  leash_heard_s: 2.0
+  leash_ahead_s: 2.0        # ... also checked where our own motion takes us in this long
+  end:                      # T9 Review 8 / D63: the end of the mission (mission/swap_end.py)
+    d63: true               # ... per swap in progress: spare back or swap finished; first wave home; then the T7r2 trickle
+    reserve_s: 60           # ... a tired drone must still have this left after its turn in the trickle (D63: >= 60 s)
+    wave_trip_s: 240        # ... a first-wave drone from GO HOME (or its handover) to low over its pad; in-mission trips
+                            #     home b012-b015: surveyors median 181 s / p90 308 s, relays 98 / 307 (from the moving line)
+    wait_s: 15              # ... a recalled spare hovers this long for its END decision, then goes back
+    finish_timeout_s: 300   # ... a finishing spare not in place by then goes back (logged)
+    finish_self_back_s: 60  # T9-187: ... and a spare waiting in place with no HANDOVER this long after that takes it as back
+                            # (b029 s2: out of the GCS's radio range it never heard the "back"; it waited 2,040 s)
+    relay_respace_s: 30     # ... the chain re-spaces to 3 this long before a relay leaves in the first wave
+    relay_wait_high: true   # T9-157: ... that relay waits for its GO HOME ABOVE the chain, not in it (b019 s2/s11: the
+                            #     next relay re-spaced to 15 m from it at the same height) ...
+    relay_wait_gap_m: 4.0   # ... at R_SAFE + run-time buffer + this under the home layer (it climbs the rest on GO HOME)
+    wave_timeout_s: 900     # ... the formation's trickle starts anyway after this (logged: something is stuck)
+    clear_z_m: 21.0         # ... a first-wave drone is clear of the corridor once landed or below this over its pad
+    link_frac: 0.95         # ... radio links for the first wave's order: <= this x R_COMM (D46)
+    near_pad_m: 40.0        # T9-174: ... a first-wave drone heard LOW (below the home layer) within this of a free pad gets the
+                            #     nearest one and lands there from its height (b024: spares just launched at the end climbed
+                            #     into the landers waiting at 74 m over the pads next to them; null = off)
+    plan:                   # T9-164 (b020: every run failed battery): what the PLANNER assumes about this end
+      home_by_end: true     # ... a clean end: every tired drone lands before the mission end (no swap in progress then)
+      wave_s: 30            # ... the first wave before the trickle starts: with a clean end and every place lasting it is
+                            #     empty (D63 c), this is the GCS's change-over (b020, swaps in progress at the end: 300-362 s)
+      reserve_s: 60         # ... left after the trickle landing (D63), not swaps.reserve_s
+      relays_by_end: true   # ... D63 b: no relay swap after the mission end, so a relay's last relief hands over before it
+  pad_occupied_m: 3.0       # T9-117: "on our pad" = within this many metres of the pad centre (and below low_z)
+  out_on_plan: true         # T9-88: spares leave the climb's top at the planned time, pad->track->gate as one route
+  relay_climb_check_moving: true  # T9-89: a relieved relay's climb check moves with its place (it climbs following it)
+  relay_climb_skip_replacement: true  # T9-107: ... and ignores its own replacement beside it (whose slide waits for our climb)
+  relay_slide_wait_heard: true    # T9-90: no slide by time-out while the old relay is still heard (below the slide height)
+  relay_slide_unheard_s: 3.0      # ... "not heard" = no heartbeat for this long
+  relay_side_fence_m: 5.0   # ... the side point stays this far inside the fence (= plan_margin_m, T7r2 1.2)
+  relay_late_retries: 3     # T9-105: a relay spare that would arrive late is launched earlier by its lateness, up to this many re-plans
+  track_radio: true         # T9-80: when a handover is planned, the radio check (every airborne drone reaches the GCS) runs on its time span
+  lane_ahead_clear_m: 60.0  # T9-99: a relay job's spare at the survey layer is never in a lane's strip less than this far AHEAD of
+                            # that lane's surveyor (b009: relay 3's side point sat ~30 m ahead of surveyor 0; it held ~12 s, the line broke)
+  lane_strip_m: 24.0        # T9-99: ... the strip = lane x +- this (R_SAFE + the planned margin 4 m)
+  lane_rule: hold           # T9-109: "strip" (T9-99 above) or "hold": the plan must never wake a sweeping surveyor's
+                            # run-time hold against a relay spare (planned positions and speeds, braking distance)
+  lane_hold_slack_m: 2.0    # T9-109: ... keeping this much more than the hold's trigger distance (flown drift 2-4 m in
+                            # b009; 3 m left none of the 16 earlier complete plans, 2 m leaves 3, 0 m 12)
+  track_fence_m: 0.0        # T9-78: when a handover is planned, all its new flights (whole tracks, incl.
+                            # the relay slide) stay this far inside the fence (null = only the final check)
+  relay_side_angles_deg: [0, 35, 60]  # T9-73: the side point may also turn this many degrees toward the next
+                            # relay (tried in order, both sides each; [0] = square only, the old way). Near the GCS
+                            # the V is +-21..33 m wide and the square point fell outside the fence.
+  relay_follow_climb: true  # T9-74: the old relay follows its moving place up to the back layer (else it
+                            # hovers from relay_leave_z_m on; at 74 m it lost radio contact with the chain)
+  retime_margin_s: 30.0     # Review 2 item 2: a job whose planned spare is late moves back by whole passes,
+                            # while its handover stays this far before the relieved drone's hard time
+  relay_window_s: 29.0      # run time: a relay spare joins only if 5 relays fit for this long. = the planner's
+                            # span: down and settle (~16 s) + duty change (3 s) + climb to the leave height (~9 s)
+                            # + 2 x relay_span_margin_s - T9-28 (was 35: joins waited a whole extra pass)
+  relay_leave_fit_s: 4.0    # Review 1 item 2: a relay still climbing out stops counting AT ONCE (the chain
+                            # goes back to 4) when 5 relays would not keep relay_room_m for this long
+  hold_cpa_horizon_s: 0     # Review 1 item 2, option (b) (closest approach over this horizon waives the braking
+  hold_cpa_margin_m: 2.0    # distance part of the hold): OFF (decision T9-19). Dry run 3 (711 s): two spares on
+                            # CURVED rides were predicted to pass clear on straight lines, the hold fired 18 m too
+                            # late and they met at 19.77 m. The climb-out case is covered by T9-17 instead.
+  relay_span_margin_s: 2.0  # planner: 5 relays must fit from the join to the old relay's leave +- this (was 5)
+  relay_join_quiet_s: 15.0  # run time: a relay spare joins only with no other relay handover going on and the
+                            # roster unchanged this long (Review 1 dry run: 5 -> 4 -> 5 in 3 s, 19.79 m)
+  respace_catchup_mps: 5.0  # relays re-space at their place's speed + this in a swap mission (= T7r2; dry run 5:
+                            # 2.5 was worse - the inner relays moved out of the way too slowly)
+  degrade_margin_s: 60.0    # Review 1 item 3b: with no spare in time, the drone leaves this long before it would
+                            # pass 0.9 x T_MAX (planned trip home); the line closes up / the chain goes to 3
+  column_predict_s: 10.0    # T9-31: take-offs and landings check their vertical move against the other drones'
+                            # heard motion extrapolated this long (then held), at R_SAFE + sep_margin_m
+  column_limit_extra_m: 3.5 # T9-140: ... or, when set, at the REAL R_SAFE + this (23.5 m: below the planner's 24 m
+                            # pad spacing, so drones straight over two pads the plan uses together never wait
+                            # for each other; b015: 56 landers waited 52 s each). null = the old limit (25 m)
+  climb_wait_s: 20.0        # T9-41: a relieved relay keeps its place (still counted) at most this long while its
+                            # climb out would meet a drone about to pass over it
+  queue_battery_s: 0.0      # T9-43: a drone this close to its cap (0.9 x T_MAX) would not wait in a home queue -
+                            # OFF (T9-46): dry run 27, a drone at 20 % skipped the queue and met the one ahead
+  takeoff_claim_s: 1.5      # T9-44: a spare claims its take-off in its heartbeat this long before it goes (two
+                            # take-offs from pads < 24 m apart never overlap)
+  yield_margin_m: 2.5       # T9-48: a T9 drone keeps R_SAFE + this from a drone that yields to it (T7r2: 1 m;
+                            # dry run 31: creeping hold/release cycles at 1 m reached 20.05 m)
+  hold_reaction_s: 1.0      # T9-50: a T9 drone's hold allows this reaction time (T7r2: 0.5 s): + closing x 0.5 s
+                            # more trigger distance at speed, little at the planner's slow close passes
+  yield_climb_descent: true # T9-146: a T9 drone that yields while DESCENDING onto its pad steps back up its own
+                            # column (at most yield_climb_m, never above where the descent began) so the other
+                            # can pass (e006 s1: a lander and a departing spare held for each other for ever)
+  yield_step_down_climb: true  # T9-156: ... and one that yields while CLIMBING (out of the chain, to the home layer)
+                            # steps back DOWN its own column, never below where the climb began (b019 s5/s8/s9:
+                            # a relay climbing out and a home rider above it held for each other for 1,290 s)
+  hold_margin_m: 3.0        # T9-54: a T9 drone's hold triggers at R_SAFE + this + braking (= T7r2's 3 m). 5 m was
+                            # tried: the formation's own planned spacing woke the holds and the line never started
+  takeoff_guard_z_m: 3.0    # T9-55: the autopilot's take-off goes only this high; the climb on to 45 m is ours,
+                            # with the safety hold on (dry run 48: a spare climbed into one hovering at 45 m)
+  accel_ahead_s: 0.0        # T9-56: the hold also judges our (and each neighbour's) velocity this long ahead at the
+                            # measured acceleration; 0 = off. OFF after dry runs 56-60: at 1.0 s the earlier holds
+                            # cost the plan time (a relay spare missed its join window) and runs ended sooner
+  descent_abort_min_z_m: 30 # T9-185: a lander descending above this whose pad a drone starts departing near climbs back to the
+                            # approach height and waits (b029 s7: lander held at 56 m over a spare stopped 22.5 m off, 900 s)
+  end_wave_pad_fresh: true  # T9-186: once the end's wave pads run out, a wave drone gets a free pad now, not its old one
+                            # (b029 s5: drone 0 sent to a pad drone 20 had just landed on; 2,000 s over it)
+  hold_point_move_min_mps: 0.5  # T9-188: a queued drone's hold point moves forward only while it still brakes faster than
+                            # this (b030 s2: a 0.05 m/s drift ratcheted the point 4 m -> 0.3 m behind the drone ahead)
+  climb_top_guard_m: 10.0   # T9-192: a climb that ends within this of the height limit (geofence.z_max; the 74 m home layer is 6 m
+  climb_top_accel_mps2: 2.0 # under it) slows down before its top at this rate (planned at 80 % of it). b032: at the catch-up
+                            # pace (7 m/s) the target stopped dead at 74 m and the drone went to 80.1-81.4 m in 9 of 10 runs
+  slide_old_landed: true    # T9-189: a relay spare slides into the place once the old relay is heard ON THE GROUND
+                            # (b030 s10: it had gone home and landed; the spare waited beside the place for 2,494 s)
+  degrade_holder_on_ground: true  # T9-190: no degrade for a holder still on its pad (its battery clock has not started;
+                            # b030 s5: an early handover's spare, still on its pad, was sent home with its first sortie's clock)
+  end_form_pads_kept: true  # T9-194: after the mission end the formation's reserved pads are not given to a tired drone of a
+                            # late handover, and every trickle pad is checked before the trickle starts (b032 s7: drone 7
+                            # landed on top of drone 10, 1.8 m)
+  pads_heard_occupied: true # T9-191: the GCS never hands out a pad a drone is HEARD sitting on (under its bookkeeping;
+                            # b030 s4: the end sent drone 6 to the pad drone 18 sat on, 2,100 s)
+  end_low_first: true       # T9-183: at the mission end the GCS sends home first a drone heard low near the pads (a spare
+                            # launched just before the RECALL): b028 s5, landers waited over the pads for it for 2,000 s
+  yield_descent_climb_m: 30 # T9-182: a lander yielding in its descent steps back up at most this far (never above where the
+                            # descent began). 12 m (yield_climb_m) left it 10 m above a spare's way out (b028 s4, s9)
+  hold_leg_end: true        # T9-181: on a vertical move a drone heard still (hovering, waiting) is no hold if the rest of
+                            # our move plus our braking overshoot stays R_SAFE + hold_margin_m from it (b028: a spare held
+                            # 1 m below 45 m, 29.5 m from a lander hovering over the next pad; both waited 2,400 s)
+  accel_ahead_only: []      # T9-178: [[role, state], ...] - the look-ahead only for these (empty: every drone). b025
+                            # (5 of 12 runs, 16.5-19.4 m at ~860-900 s): relay 19, 10 s behind its place, sprinted
+                            # from rest to 8 m/s in 2.5 s toward relay 22 on its own place; its hold judged 6.8 m/s at
+                            # 37.4 m (limit 40.2, already inside) and it stopped 16.5 m away. b027 tries
+                            # accel_ahead_s 1.0 for [[relay, on_station]] only.
+  relay_respace_s: 8.0      # (planner's model) the relays re-space over about this long
+  relay_room_m: 26.0        # 5 relays only when every gap is at least this (R_SAFE + 6)
+  relay_gap_s: 60.0         # task 2: no two relay handovers within 60 s
+  min_gap_s: 20.0           # any two handovers at least this far apart
+  reserve_s: 30.0           # task 3: deadline = take-off + cap - trip home - this
+  deadline_slack_s: 60.0    # a handover may pass the worst-case deadline if the REAL trip home allows
+  handover_s: 3.0           # both steady at 20 m before the duty passes
+  launch_slack_s: 15.0      # a spare is in place at least this early ...
+  max_wait_s: 55.0          # ... and waits at most about one pass more
+  max_early_launch_s: 40.0  # a pad clash may move a take-off this much earlier (T9-5)
+  gate_waits_s: [0, 4, 8, 12, 16, 20, 25, 30]   # a tired drone may hover at its gate this long (T9-5)
+  pad_low_extra_m: 1.0      # Review 1 item 1 (D51 clarified): a take-off / landing occupies its pad (for the
+                            # 24 m pairing and pad use) only while airborne and below R_SAFE + this
+  pad_use_max: 0.7          # task 3: pad use <= 70 % in every 5-minute window
+  pad_window_s: 300
+  sep_margin_m: 6.0         # the planner keeps R_SAFE + this between every two flights (Review 2: + 6 m; was 3)
+  plan_dt_s: 0.5            # planner's time step
+  plan_step_s: 3.0          # list scheduler's step
+  round1_even: true         # T9-9: the formation's 13 handovers spread evenly from START
+  round1_end_margin_s: 40.0
+  round1_jitter_s: 45.0     # search variants (seed > 0): each first-round target moved by up to +- this
+  round1_far_first: 0       # T9-68: this many east-most surveyor lanes go FIRST in round 1 (0 = most urgent first)
+  round1_backtracks: 0      # T9-69: round 1 may undo the previous handover and re-time it, this many times (0 = off)
+  round1_backtrack_jump_s: 15.0   # ... the re-timed handover moves at least this far from every time it had
+  later_backtracks: 0       # T9-79: after round 1, a late position may undo the last handovers (re-timed or replaced), this many times (0 = off)
+  rescue_window_s: 0.0      # T9-70: before a position is declared late, try handovers back to this long before its deadline (0 = off)
+  land_options: 1           # T9-72: the tired drone's best N (pad, gate wait) choices are each checked for separation (1 = only the best, as before)
+  early_first: false
+  late_lead_s: 40.0
+  early_lead_s: 400.0
+  plan_candidates: 5
+  plan_candidate_window_s: 200.0
+  any_kind: true            # T9-10: one spare pool for every position (a spare may become a relay)
+  plan_end_cycles: 1        # the planned mission end: last marker + this many cycles
+  after_launch_s: 30.0      # no spare takes off until this long after the formation's last take-off
+  min_spares: 8             # the fleet search starts here
+  gaps_s: [40, 45, 50, 55]  # handover rates tried (one per >= this)
+  seeds: [0, 1, 2, 3]       # search variants tried
+  shift_from_takeoffs: true # T9-85 (run only): before START, the plan's times move with the formation's REAL
+                            # take-offs (b004/b005: each take-off slot ~4.5 s longer than planned, START
+                            # 49-65 s later than the first take-off said, early spares flew off the plan)
+  shift_extrapolate: true   # ... and the stretch seen so far is applied to the take-offs still to come
+  schedule_file: null       # a saved schedule (JSON) to fly instead of searching (tests)
+  allow_partial: false      # true: with no complete schedule, fly the best partial one (TESTING ONLY:
+                            # some drones would run past their battery limit)
+
+# T10 (D70): the CONDUCTOR (mission.mode: conductor). One live planner at the GCS owns every drone's
+# future as a track (a 3D point every swaps.plan_dt_s) and streams each drone the next snip_s of its
+# own track every tick. Design: docs/plans/T10_CONDUCTOR.md. Code: mission/conductor/.
+# Shared block: Dev 1 (conductor) owns the keys below; Dev 2 adds the follower's / message's keys.
+conductor:
+  snip_s: 6.0               # each TRACK carries this much of the drone's track (R2: the commit horizon)
+  tick_s: 1.0               # the conductor runs once per sim second
+  margin_m: 4.0             # R4: grants keep R_SAFE + this in 3D (design 7.2 item 3: from measured tracking)
+  v_edge_half_width_m: 100  # task item 6: the D55 V at +-100 m in this mode (at +-80 relay waits drift out)
+  fence_margin_m: 1.0       # R4: every airborne track point at least this far inside the V
+  radio_step_s: 2.0         # R4: the radio chain is checked at this step
+  # R4 kinematics (design 7.2 item 5, L9): a track must be flyable before it is granted
+  v_max_mps: 10.0           # horizontal speed between two track points (CLAUDE.md rule 10)
+  vz_max_mps: 5.5           # vertical speed between two track points (climb 5, recall descent 5)
+  smooth_jumps: true        # repair a builder's jump by flying its chord at <= smooth_v_mps (then checked like any track)
+  smooth_v_mps: 9.5
+  # the strategic layer (design 4.0)
+  slack_s: 220.0            # plan each handover this long before its tired drone's deadline
+  gap_s: 48.0               # at most one handover every gap_s (G)
+  end_margin_s: 60.0        # D63: the last handovers are planned at least this long before the mission end
+  # LIFT (design 4.1)
+  timetable: false          # T12-18: handovers on the line's own rhythm: each at a moment a just-in-time spare arrives, and as late
+                            # as the tired drone's real trip home from that moment allows (needs lead_by_phase)
+  tt_overflow_later: false  # T12-31: ... and a job that finds every earlier moment full takes the next free one after
+  tt_far_first: false       # T12-25: ... and the later moments go to the places with the shortest trip out
+  tt_per_moment: 2          # ... at most this many handovers within tt_moment_s of each other (the lanes share their moments)
+  tt_moment_s: 20.0
+  lead_by_phase: false      # T12-15: lift each spare as late as its trip allows for its handover time (the trip out depends on where
+  lead_phase_step_s: 5.0    # the moving line is when it lifts: a table per position, this fine), arriving lead_spare_s early;
+  lead_spare_s: 15.0        # and hold a due lift back while lifting up to lift_wait_max_s later would arrive lift_wait_gain_s
+  lift_wait_max_s: 60.0     # sooner (the spare would only wait in the air for the line). false = one worst-case lead
+  lift_wait_gain_s: 20.0
+  prep_by_lift_time: false  # T12-32: the spare goes to the planned job that must LIFT first among those due (false = earliest handover only)
+  prep_lead_s: 14.0         # a spare is told to arm / GUIDED this long before its planned lift
+  prep_timeout_s: 40.0      # ... and if it does not report READY within this, another spare is taken
+  h_shifts_s: [0, 12, 24, 48, 96]    # a LIFT / REJOIN may move its handover later by one of these
+  join_direct: false        # T12-33: a spare over its lane flies straight to its place behind the worker (false = it waits for the
+                            # line to cross the scaled line, once per sweep)
+  ride_lane_dx_m: null      # T12-30: lane k's spare joins the scaled line k x this far east of the west zone's edge (null = off)
+  ride_opts: [[0, 0], [30, 30]]      # surveyor spares: (lock_dx, wait_back) options of T9-166/168
+  lane_west_if_free: false  # T12-35: a lane's spare waits on its west side only while the lane west of it has no swap coming
+  lane_west_free_s: 400.0
+  lane_side_clear_relays: false   # T12-23: the west lane's spare never waits on a side that comes within R_SAFE + margin of a relay's place
+  lane_sides: [1, -1]                # which side of the lane the spare waits (east / west half a lane); lane 8: west first
+  relay_sides: [[1, 0], [-1, 0], [1, 35], [-1, 35]]   # (sign, degrees) options of T9's relay_side_xy
+  early_down: true          # lane spares come down to 20 m as soon as they are over their beside point
+  check_tail_s: 20.0        # a LIFT is checked until this long after its handover (then R6 re-certifies)
+  retry_s: 3.0              # a refused grant asks again after this long
+  options_per_tick: 6       # design 7.2 item 4: at most this many candidate tracks are built per grant per tick
+  overdue_first: false      # T12-26: a job that can no longer meet its deadline gets the next free spare
+  next_by_lift_deadline: false   # T12-24: the next job to get a spare is the one whose spare must lift soonest (false = earliest handover)
+  lift_starve_s: null       # T12-22: a lift refused this long gets the way out to itself until it is granted (null = off)
+  lift_delays_s: [0]        # T10-A17: a LIFT may be granted for this long ahead (one value per round of options)
+  lift_in_order: false      # T10-A16: lifts strictly in the order of the battery deadlines (a refused lift keeps the turn)
+  lift_cost_relay: 3          # T10 Review 1: building a relay spare's flight counts as this many options (it takes about 40 ms)
+  # T10-A21 (Review 2 item 3c, the simulator track test): after a climb the track stands this long before its next
+  # leg (the real autopilot is 1.1-1.7 s late at the top of a 5 m/s climb, and a late drone can make that up only
+  # at the 0.5 m/s between the 9.5 m/s cruise and the 10 m/s cap: 14.6 m behind on the corridor leg)
+  climb_settle_s: 2.0
+  slow_tail: false          # T12-44: drones slow down together over the last 2 s of a TRACK that is not renewed (conductor/clock.py)
+  lift_hover_s: 0.0         # T12-41: a lift pauses this long at takeoff_alt_m before it climbs (takes up a late take-off; 0 = T9's lift)
+  tired_v3d_mps: 9.7        # T12-4: a tired surveyor's track climbs home at this 3D speed at most (line speed 9.5 plus the 5 m/s
+                            # climb was 10.7 m/s: the governor cut it to 10 and the drone fell 6-8 m behind, held, and lost the radio)
+  # T10-A22: every built track is smoothed over this long before it is checked (a speed step becomes a ramp:
+  # 9.5 m/s over 4 s = 2.4 m/s^2, the autopilot's own acceleration)
+  shape_window_s: 4.0
+  shape_accel_mps2: 3.0     # T12-5: where the smoothed track still turns harder than this (a hairpin in a ride), the window is
+                            # doubled there (0 = off)
+  # T10-A23: T9's rides chased the line at up to 9.9 m/s (6-20 % of a ride): with the 10 m/s cap a drone that fell
+  # behind could never make it up, and then held (8 m). Rides and their pursuit no faster than this:
+  # (9.5 = cruise; with 9.3 or less T9's rider no longer catches the line's far end: "rider out did not finish")
+  transit_mps: null         # T12-7 (D74): the straight legs out and home at this speed (null = the cruise speed). Use with
+                            # ride_mps, v_max_mps, smooth_v_mps, speed_limit_mps and mission.speed_ceiling_mps; only after
+                            # Dev 3's speed line (T12 Rev 2 item 3) says the simulated drone flies it
+  ride_mps: 9.5
+  # T10-A18 (Review 2 item 3b): the radio gap at a relay handover
+  handover_radio_fine_s: 60    # after a handover the radio is checked at every grid step for this long (0 = off)
+  relay_hold: false            # the tired relay pauses just clear above its place until the new one is in
+  relay_hold_clear_m: 1.0      # ... this far above R_SAFE + the margin over the work height
+  relay_hold_extra_s: 1.0      # ... and this long after the new relay's slide ends
+  handover_early_s: 30.0    # a HANDOVER is asked for from this long before its time (then the wait beside needs no R6)
+  # R6: waits beside
+  cert_ahead_s: 25.0        # a wait beside must stay certified this far beyond what was streamed ...
+  cert_step_s: 20.0         # ... and is extended this much at a time
+  retreat_inward_m: 0.5       # T10 Review 1: a retreating spare is held this far inside the fence margin when its wait swings out of the V
+  retreat_delays_s: [0, 4, 8]  # T10-A10: a RETREAT may start now or this much later (something may be passing overhead)
+  # hold fixes (design 4.3): at the HOME layer, >= 30 m apart, inside the V
+  # (T11: written from the GCS; fixes is derived; the 500 m world's -335 / -305 / -275 = GCS + 30 / 60 / 90)
+  launch_by_conductor: false   # T12-36: the conductor launches the line itself: every place starts empty and is filled by a checked
+  launch_gap_s: 20.0           # lift, relays near to far then lanes west to east, this far apart (false = T7r2's launch, then START)
+  camera_by_type: true      # T12-38: false = the manifest's drone types are not looked at (a camera-off flying check)
+  camera_band_m: 6.0        # T12-47: a conductor drone's detector is on within this of the work height
+  camera_free_last: null    # T12-38: for the dry tools: the last N drones of the manifest count as camera-free (relays only)
+  spares_max: null          # T12-6 (D74): the most spares the conductor rotates (null = 11, the 24-pad fleet)
+  dry_liftoff_late_s: 0.0   # T12-39: dry run only: a drone leaves its pad this late after its track
+  dry_heartbeat_age_s: 0.0  # T12-39: dry run only: drones hear each other's heartbeats this much later
+  dry_drones: null          # T12-6: drones in the dry-run tools' manifest (null = 24); pads from mission/config/pads.yaml / UAVX_PADS
+  fixes_from_gcs: [[30, -15], [30, 15], [60, -30], [60, 0], [60, 30],
+                   [90, -45], [90, -15], [90, 15], [90, 45]]
+  fix_leg_mps: null         # T12-20: the straight legs to a hold fix no faster than this (null = the transit speed)
+  home_centre_line: false   # Review 1 item 4 (tested, see docs/results/T10.md): trips home join y = 0 and turn off at the fix's x
+  descent_corners: true     # T12-42: a landing may also fly an L-shaped way in (y first or x first), not only straight
+  descent_pads: 10          # a DESCENT tries the nearest this many free pads
+  descent_checks_per_tick: 8  # T10 Review 1: whole-future checks per tick for all descents together (tick time)
+  land_max_s: 20.0          # the pad's low window is booked for the longest LAND (land_from_m to the ground)
+  land_nominal_s: 16.0      # ... the track itself shows this
+  end_recall: null          # T12-29: [first_s, gap_s], e.g. [60, 35] = each place's last drone must last until its own turn in
+                            # the recall (the east lane first_s after the end, each next place gap_s later) plus its trip home
+  end_finish_swaps: false   # T12-34: at the mission end a spare already out for a drone that cannot last through the recall still
+  end_finish_wait_s: 240.0  # relieves it (the place is recalled after that handover, or after this long)
+  recall_any_spare: false   # T12-27: at the mission end the spares that are out go home in any order (false = strictly in turn)
+  recall_gap_s: 4.0         # mission end: one RECALL at most every this long
+  # EMERGENCY OVERRIDE (Review 2 item 1b; mission/conductor/override.py)
+  override: false              # built and unit-tested; OFF until Dev 2's no-chase follower is in (with the present
+                               # follower it made the follower-flown run worse: docs/results/T10.md, T10-A19)
+  override_off_m: 8.0          # a drone this far off its track (or silent) is a danger to others
+  override_grow_mps: 3.0       # its danger zone: a ball at its last heard position growing this fast
+                               # (Review 2 said 10 m/s: with that the override fired all the time in the
+                               #  follower-flown run, drones 100 m away were stopped; T10-A19)
+  override_catch: 0.25         # after standing, the drone flies its path this much faster until it is back on time (if flyable)
+  override_near_s: 40.0        # an override that is not clean to the mission end must at least be clean this far
+  override_holds_s: [6, 12, 24]   # an endangered drone stands this long on its own path (first that passes the check)
+  override_ramp_s: 4.0         # ... slowing down and speeding up over this long
+  override_checks_per_tick: 6  # at most this many whole-future checks per tick for all overrides together
+  override_settle_s: 4.0       # a drone just told to stand is not itself counted as off its track for this long after
+  override_gain_m: 2.0         # ... only if standing keeps it this much further from the danger than flying on
+  # a drone that HOLDS (Dev 2's no-chase follower) gets its own path back from where it is (override.py, Rejoin; T10-A20)
+  rejoin: true
+  rejoin_waits_s: [0, 4, 8, 16, 32, 64]   # it flies on after standing this long (first that passes the check)
+  rejoin_join_mps: 3.0         # the short leg from where it stands to the nearest point of its path
+  rejoin_back_s: 120.0         # the nearest point of its path is looked for this far back
+  rejoin_checks_per_tick: 8    # whole-future checks per tick for all holding drones together
+  rejoin_retry_s: 3.0          # a drone still standing is tried again this often
+  rejoin_work: false           # a WORKER that holds flies straight back to its place (tried, OFF: 2 of 8 follower-flown
+                               # seeds finished instead of 1, but 4 instead of 2 had breaches; docs/results/T10.md T10-A24)
+  rejoin_work_mps: 8.0         # a WORKER that holds flies straight back to its place no faster than this
+  stand_home_s: 9.0            # a drone standing this long with no way on along its path is sent HOME from where it is (a fresh track)
+  # WATCH (R8)
+  watch_every_s: 5.0
+  watch_ahead_s: 120.0
+  # lateness and silence (design 6)
+  late_never_keep: true     # T12-40: a late spare's or worker's delay is always made up (false = T10: it may be kept for ever)
+  late_m: 8.0               # a drone this far off its track ...
+  late_s: 2.0               # ... for this long gets a re-timed future (checked)
+  respace: false            # T12 Review 2 item 4 (respace.py): the lanes close a silent surveyor's gap at once and open it
+  respace_s: 3.0            # again for its replacement. A working surveyor silent this long is suspected;
+  respace_mps: 5.0          # the lanes slide sideways this fast;
+  restore_before_s: 14.0    # they open the gap again this long before the replacement's take-over time
+  lost_s: 12.0              # T12 Review 2 item 4: silent this long = LOST (unless most of the fleet is silent: the GCS's own radio)
+  silent_s: 1.0             # no heartbeat for this long: the drone's track becomes a keep-out tube ...
+  tube_mps: 3.0             # ... growing this fast ...
+  tube_max_m: 60.0          # ... up to this much
+  # relay layout (D71; task item 5a): chain = D50's chain (T9's geometry); columns = fixed x, y = frac x line y
+  relays: columns
+  # Review 1 item 3: Dev 2's numbers (longest hop 86.0 m, closest pair 25.7 m, lane 0 / 1 beside
+  # points free; the first ones, [-285, -255, -195] x [0.20, 0.35, 0.65], blocked them: T10-P-4)
+  # (T11: x from the GCS, columns_x is derived; the 500 m world's -310 / -278 / -247 = GCS + 55 / 87 / 118)
+  columns_dx_from_gcs: [55, 87, 118]
+  columns_y_frac: [0.15, 0.30, 0.65]
+  # T11 part B item 3: find the columns for the world and test/params.yaml (columns.py
+  # resolve_columns: the fewest relays with every hop <= 0.95 R_COMM and every pair >= R_SAFE +
+  # margin_m for every line position); the two keys above are then overwritten. When no column
+  # layout exists (R_COMM 50 / 75 in the 1 km world) the mission falls back to D50's chain (T11-5).
+  columns_auto: true
+  # T11 Review 1 item 2: every second column relay on another layer, R_SAFE + margin below the work
+  # layer (above when below is under layers.min_m): "off" | "auto" | "below" | "above" | metres
+  column_alt_layer: auto
+  relay_vertical: false     # T12-13: the new relay waits straight above the place (OUT layer) and comes down as the old one
+                            # goes down to the HOME layer (needs layers.out_is_high); false = T9's slide in from beside
+  column_first: null        # T12-12: which layer the relay nearest the GCS is on: null = the search's choice | alt | work
+  columns_3d: false         # the conductor flies column relays on two heights (needs Dev 1's relay_place
+                            # with columns_z); false = the conductor's search keeps one height
+  column_pad_clear_m: null  # a column relay's horizontal distance from every pad (null = mission.relay_pad_clear_m, D50's 30 m)
+  west_lane_beside_west: false   # T11-4: the search leaves out lane 0's WEST waiting point (with it, no room for 5 columns);
+                                 # the conductor's own check then refuses that side whenever a column relay is near it
+  # --- the drones' side (Dev 2: mission/agents/follower.py; the harness uses the same values)
+  follower_hz: 10.0         # the follower's rate
+  takeoff_lead_s: 1.8       # take-off command this long before the TRACK leaves the pad. T10 Review 3 item 3b: 1.8 s, Dev 1's
+                            # measurement on the L4 (4 drones, conductor-style tracks); was T9's 5.1 s (D60 a)
+  takeoff_lead_rearmed_s: 3.7   # T12 Review 3: ... and this long for a drone that had to arm again (Dev 3: 3.6-3.8 s on the real autopilot)
+  rearm_before_s: 2.0       # T10 Review 3 item 3a: this long before the take-off command, re-arm if the autopilot disarmed
+  takeoff_alt_m: 2.0
+  vertical_max_mps: 5.0     # the governor's vertical cap in this mode (the tracks climb / descend at up to 5 m/s, D64).
+                            # T10-P-11 (tried, dropped): 6.0 made up the ~5 m a lift-off loses, but overshot the top of
+                            # the climb by 3.6 m (climb-out worst 8.6 -> 10.7 m); the track's climb must start flyably
+  vertical_accel_mps2: 2.5
+  cpa_horizon_s: 3.0        # the CPA brake looks this far ahead ...
+  cpa_brake_mps2: 4.0       # T12-43: the brake fires only if stopping at this rate keeps the drone at least cpa_gain_m further away
+  cpa_gain_m: 0.5           # than flying on does (Dev 3: about 5 m/s^2 is the hardest the real drone stops)
+  cpa_path_err_m: 3.0       # ... along the heard drones' planned paths (heartbeat), unless one is this far off it (Review 2 item 1b)
+  hold_m: 8.0               # Review 2 item 1c: this far off the TRACK, hold where it is (no chasing) ...
+  resume_m: 4.0             # ... and fly again once the TRACK is back within this
+  workers_hold: false       # T10 Review 3 item 1a: false = only drones in transit hold; a drone whose TRACK is on the work
+  worker_band_m: 6.0        # layer (within this of survey_alt_m: on its place, beside it, sliding in) keeps following it
+
+# T12 Review 2 item 3 (Dev 2): Stage 1's two-gateway relay layout for the two-sortie mission
+# (mission.relays: gateways; mission/gateways.py). Gateways at (GCS x + dx_m, +-dy_m), height z_m
+# (null = the work height); the link alternates the OUT layer and the work height; the anchor slides
+# between the gateways while the line is within band_m of the middle.
+gateways:
+  dx_m: 55.0
+  dy_m: 40.0
+  z_m: null
+  band_m: 60.0
+  max_link: 10
+
+# ---------------------------------------------------------------------------------------------
+# Entries (T12 Review 5 item 2, Dev 1): a named set of overrides that makes one of our missions
+# what its passing batch flew, without touching the other mission's defaults. Chosen with
+# `--entry NAME` (mission.run, mission.tools.t10_dry_run) or the environment variable UAVX_ENTRY.
+#   pads   the pad layout of mission/config/pads.yaml (as UAVX_PADS would)
+#   mode   mission.mode
+#   set    KEY=VALUE overrides, applied like --set (later --set values still win)
+entries:
+  inflight_1km:              # the in-flight mission in the 1 km world: 30 drones (D76), 11 lanes + 6 relays,
+    pads: pads30_inflight3   # the conductor launches, swaps and recalls. Batch: runs/t12/ (see docs/results/T12.md part A)
+    mode: conductor
+    set:
+      - "layers.work_m=50"
+      - "layers.transit_m=[74,26]"
+      - "layers.out_is_high=true"
+      - "conductor.dry_drones=30"
+      - "conductor.spares_max=20"
+      - "mission.relay_pad_clear_m=12"
+      - "conductor.column_alt_layer=off"
+      - "conductor.column_pad_clear_m=24"
+      - "conductor.transit_mps=14"
+      - "conductor.ride_mps=14"
+      - "conductor.smooth_v_mps=14"
+      - "conductor.tired_v3d_mps=14"
+      - "conductor.relay_vertical=true"
+      - "conductor.lead_by_phase=true"
+      - "conductor.timetable=true"
+      - "conductor.slack_s=120"
+      - "conductor.fixes_from_gcs=[[-9,-54],[-9,54],[-9,-78],[-9,78],[15,-54],[15,54],[15,-78],[15,78],[39,-54],[39,54],[39,-78],[39,78],[63,-60],[63,60],[63,-36],[63,36],[63,-12],[63,12]]"
+      - "conductor.fix_leg_mps=9.5"
+      - "conductor.v_max_mps=14.6"
+      - "conductor.shape_accel_mps2=2.0"
+      - "conductor.lane_side_clear_relays=true"
+      - "conductor.tt_far_first=true"
+      - "conductor.overdue_first=true"
+      - "conductor.recall_any_spare=true"
+      - "conductor.hold_m=30"
+      - "conductor.resume_m=15"
+      - "conductor.join_direct=true"
+      - "conductor.tt_per_moment=1"
+      - "conductor.tt_moment_s=24"
+      - "conductor.end_finish_swaps=true"
+      - "conductor.lane_west_if_free=true"
+      - "conductor.launch_by_conductor=true"
+      - "conductor.camera_free_last=10"
+      - "conductor.lift_hover_s=4.0"
+      - "conductor.slow_tail=true"

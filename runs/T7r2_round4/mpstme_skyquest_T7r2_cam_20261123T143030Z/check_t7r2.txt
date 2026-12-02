@@ -1,0 +1,14 @@
+$ python3 -m analysis.t7r2_check runs/mpstme_skyquest_T7r2_cam_20261123T143030Z
+(exit 0)
+PASS  mpstme_skyquest_T7r2_cam_20261123T143030Z
+  ok   separation: {"airborne_min_m": 23.67, "at": 86.6805, "pair": ["ardupilot_iris_gimbal_6", "ardupilot_iris_gimbal_4"], "parked_min_m": 6.26, "parked_pair": ["ardupilot_iris_gimbal_6", "ardupilot_iris_gimbal_7"]}
+  ok   geofence: {"outside": []}
+  ok   speed_cmd: {"max_commanded_mps": 9.575, "at": ["ardupilot_iris_gimbal_7", 478.7, "sweeping"], "max_flown_mps_our_telemetry": 9.959, "flown_at": ["ardupilot_iris_gimbal_8", 1825.7, "sweeping"], "flown_flag": false}
+  ok   hops: {"max_hop_no_failure_m": 69.21, "max_hop_with_failure_m": 0.0, "where": {"no_failure": [525.7, 4]}, "limits_m": [85.0, 95.0]}
+  ok   pads: {"clashes": [], "pad_uses": 52}
+  ok   landed: {"off_pad": [], "not_home_pad": []}
+  ok   battery: {"longest_sortie_s": 991.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 19.29, "lowest_at": ["ardupilot_iris_gimbal_12", 1019.7]}
+  ok   connectivity: {"gap_times": {}, "gaps_outside_kill_windows": {}, "radio_gap_after_kill_s": {}}
+  ok   sweep_window: {"sweeps": [[443.7, 523.6, 1], [1791.7, 1859.7, 2]], "need": [1800, 1906.1]}
+  ok   ended: {"end": "done", "mission_end": {"t": 1859.731, "reason": "all_markers_reported"}}
+  ok   team_log: {"problems": []}

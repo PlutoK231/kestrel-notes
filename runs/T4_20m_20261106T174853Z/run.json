@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "failure": null,
+ "altitude_m": 20.0,
+ "wall_s": 422.0,
+ "sim_s": 349.9,
+ "rtf": 0.829,
+ "end_sim_time_s": 355.227,
+ "landed_distance_m": 0.005,
+ "armed_at_end": false,
+ "plan": {
+  "lanes_x": [
+   -221.352,
+   -166.014,
+   -110.676,
+   -55.338,
+   0.0,
+   55.338,
+   110.676,
+   166.014,
+   221.352
+  ],
+  "spacing_m": 55.338,
+  "footprint_m": [
+   62.296,
+   46.722
+  ],
+  "y_turn_m": 229.139
+ },
+ "reported_ids": [
+  4
+ ],
+ "report_repeats_ignored": 0,
+ "detector_stats": {
+  "frames": 1292,
+  "no_pose": 0,
+  "markers_seen": 35,
+  "invalid_ids": 0,
+  "proc_wall_s": 10.736979484558105
+ },
+ "camera_clock_offset_s": 0.073,
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ }
+}

@@ -1,0 +1,27 @@
+# Gazebo plugin build output (cmake -B build -S gz_plugins)
+build/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# colcon
+install/
+log/
+
+# runtime junk from ArduPilot / MAVProxy, if run from the repo root
+logs/
+eeprom.bin
+mav.parm
+*.tlog
+*.tlog.raw
+
+# run logs (uavsim up/down): hand in the .tar.gz, never commit them
+uavsim_runs/
+
+# editor / OS
+*.swp
+*~
+.DS_Store

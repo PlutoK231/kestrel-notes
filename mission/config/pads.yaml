@@ -1,0 +1,31 @@
+# pads.yaml - where the landing pads are (T12 Rev 2, D74; mission/pad_layout.py reads this file).
+# The kit's default is the organisers' shipped apron: 4 rows x 6 columns, 6 m apart, centred on the GCS.
+# To use another layout, change `use` (or set the environment variable UAVX_PADS to a layout's name).
+# Row 0 is nearest the forest. apron_x_m / apron_y_m: where the middle of the pad grid is, from the GCS.
+# The scenario handed to 'uavsim up' must say the same numbers (its spawn.grid block) and the manifest
+# fixture for the fake-autopilot runs is made from this file (python -m mission.pad_layout --manifest N FILE).
+max_pads: 30   # D77: never more than this many pads; mission/pad_layout.py refuses a bigger layout
+use: shipped
+layouts:
+  shipped: {rows: 4, cols: 6, spacing_m: 6.0, apron_x_m: 0.0, apron_y_m: 0.0}
+  # pads30: 5 rows x 6 columns, 17 m apart (rear row on the shipped rear row): 30 pads, 15 of them in use at
+  # one moment with every pair >= 24 m apart (diagonal neighbours 24.04 m); 9 at once for R_SAFE 25. The most
+  # simultaneous use of any grid of <= 30 pads at R_COMM 100 (T12-C12). Not for R_COMM 75: pads too far out.
+  pads30: {rows: 5, cols: 6, spacing_m: 17.0, apron_x_m: 25.0, apron_y_m: 0.0}
+  # pads30_r75: 3 rows x 10 columns, 13 m apart: 30 pads, 10 at once. Keeps every rule down to R_COMM 75.
+  pads30_r75: {rows: 3, cols: 10, spacing_m: 13.0, apron_x_m: 4.0, apron_y_m: 0.0}
+  # pads30_wide (T12-26, Dev 2, two-sortie): 3 rows x 10 columns, 17 m apart, rear row on the shipped rear row:
+  # 30 pads, 15 at once (diagonal neighbours 24.04 m, as pads30), but only 34 m deep (front row x -590), so the
+  # two-sortie mission's column relays keep relay_pad_clear_m 30 from every pad (pads30, 68 m deep: no column
+  # layout at 24 m or more; at 18 m a relay beside a pad caps that pad's climbs). Checked with pad_layout.problems.
+  pads30_wide: {rows: 3, cols: 10, spacing_m: 17.0, apron_x_m: 8.0, apron_y_m: 0.0}
+  # pads30_inflight (T12-14, Dev 1): 5 rows x 6 columns, 12 m apart, front row 39 m in front of the GCS. 30 pads,
+  # 9 in use at one moment (every second pad). For the in-flight mission: its six one-height column relays need
+  # the 121 m between the pad field's front row and the west lane (pads30's front row is 20 m further east, and
+  # then no relay layout fits); a swap needs one lift and one landing at a time, not fifteen.
+  pads30_inflight: {rows: 5, cols: 6, spacing_m: 12.0, apron_x_m: 15.0, apron_y_m: 0.0}
+  # pads30_inflight3 (T12-37, Dev 1): 3 rows x 10 columns, 12 m apart, front row 15 m in front of the GCS. Every pad is
+  # at least 24 m from the first relay column, so a relay overhead never blocks a lift (with pads30_inflight the two
+  # front rows, 12 pads, could lift only while the first relay was at the far end of its swing), and the six relay
+  # columns get 29 m each instead of 24.
+  pads30_inflight3: {rows: 3, cols: 10, spacing_m: 12.0, apron_x_m: 3.0, apron_y_m: 0.0}

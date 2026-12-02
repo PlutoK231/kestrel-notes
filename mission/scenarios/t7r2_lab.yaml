@@ -1,0 +1,41 @@
+# T7r2 CPU LAB scenario (task 3.3; a test profile, NOT for the organisers): the full-size T7r2
+# fleet (14 = 9 surveyors + 4 relays + 1 spare) with the camera-free lab drone (lab_iris_gimbal_nocam =
+# the shipped Iris and gimbal, camera sensor removed), so several runs can share the CPU. Fly it with
+# python3 -m mission.run --no-cameras (the mission then ends at 1800 s + one cycle).
+# We never edit the kit's scenarios; our runs use copies in mission/scenarios/.
+# Changes from the kit's original: the name, headless Gazebo (no window on the cloud node)
+# and the 'subprocess' supervisor (no tmux / MAVProxy). World, targets (10 markers) and
+# spawn spacing are unchanged; the fleet count is the planner's 14.
+
+name: t7r2_lab
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 14
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

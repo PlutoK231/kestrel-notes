@@ -1,0 +1,35 @@
+# T10 Review 2 item 3c: 4 camera-off lab drones following conductor-style TRACKs (mission/tools/t10_track_test.py).
+# Copied from t9_climb2.yaml; only the name and the fleet count differ. We never edit the kit's scenarios.
+
+name: t10_track4
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 4
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

@@ -1,0 +1,90 @@
+{
+ "ok": true,
+ "failure": null,
+ "altitude_m": 20.0,
+ "wall_s": 609.8,
+ "sim_s": 533.9,
+ "rtf": 0.875,
+ "end_sim_time_s": 539.395,
+ "landed_distance_m": 0.011,
+ "armed_at_end": false,
+ "plan": {
+  "lanes_x": [
+   -221.352,
+   -166.014,
+   -110.676,
+   -55.338,
+   0.0,
+   55.338,
+   110.676,
+   166.014,
+   221.352
+  ],
+  "spacing_m": 55.338,
+  "footprint_m": [
+   62.296,
+   46.722
+  ],
+  "y_turn_m": 229.139
+ },
+ "reported_ids": [
+  4
+ ],
+ "report_repeats_ignored": 0,
+ "phases_sim_s": {
+  "guided": [
+   5.5,
+   5.5
+  ],
+  "arm": [
+   5.5,
+   26.4
+  ],
+  "take-off": [
+   26.4,
+   48.0
+  ],
+  "camera": [
+   48.0,
+   48.0
+  ],
+  "out leg": [
+   48.0,
+   80.8
+  ],
+  "descend": [
+   80.8,
+   98.69
+  ],
+  "sweep": [
+   98.69,
+   400.1
+  ],
+  "climb": [
+   400.1,
+   422.19
+  ],
+  "home leg": [
+   422.19,
+   467.69
+  ],
+  "land": [
+   467.69,
+   539.39
+  ]
+ },
+ "speed_mps": 9.0,
+ "detector_stats": {
+  "frames": 2896,
+  "no_pose": 0,
+  "markers_seen": 39,
+  "invalid_ids": 0,
+  "proc_wall_s": 22.304933786392212
+ },
+ "camera_clock_offset_s": 0.105,
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ }
+}

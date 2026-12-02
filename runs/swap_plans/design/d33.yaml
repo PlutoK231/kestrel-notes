@@ -1,0 +1,40 @@
+name: d33
+spares: 11
+margin: 4
+set: [geofence.v.edge_half_width_m=120, 'swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]', swaps.land_options=12, 'swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]',
+  swaps.timing.column_ops=true, swaps.max_early_launch_s=60]
+note: 'd32 + third reliefs: relay 3 at 1785, lane 8 at 1765 with drone 21 (its pad is free 1538-1574 s), lane 7 at 1830.'
+rows:
+- [S8, 590]
+- [S7, 632]
+- - S6
+  - 674
+  - null
+  - null
+  - [-362.0, 15.0]
+- [S5, 716]
+- [S4, 758]
+- [S3, 800]
+- [R3, 420]
+- [R1, 462]
+- [R0, 516]
+- [R2, 549]
+- [S2, 900]
+- [S1, 952]
+- [S0, 978]
+- [R3, 1146]
+- [S8, 1165]
+- [S7, 1228]
+- [S6, 1347]
+- [S5, 1392]
+- [S4, 1431]
+- [S3, 1473]
+- [R1, 1134]
+- [R0, 1324]
+- [R2, 1366]
+- [S2, 1573]
+- [S1, 1625]
+- [S0, 1680]
+- [R3, 1785]
+- [S8, 1765, ardupilot_iris_gimbal_21]
+- [S7, 1830]

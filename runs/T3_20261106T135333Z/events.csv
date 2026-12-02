@@ -1,0 +1,34 @@
+sim_time_s,wall_time_s,event
+6.010,1793973220.567,"demo start; corners [(-350.0, -50.0), (-250.0, -50.0), (-250.0, 50.0), (-350.0, 50.0)]; assignment {'ardupilot_iris_gimbal_0': 1, 'ardupilot_iris_gimbal_1': 2, 'ardupilot_iris_gimbal_2': 0, 'ardupilot_iris_gimbal_3': 3}"
+6.010,1793973220.567,ardupilot_iris_gimbal_0: launch
+40.876,1793973396.333,"ardupilot_iris_gimbal_0: 25.2 m above its pad, next may launch"
+40.876,1793973396.333,ardupilot_iris_gimbal_1: launch
+55.509,1793973454.176,"ardupilot_iris_gimbal_1: 25.2 m above its pad, next may launch"
+55.509,1793973454.176,ardupilot_iris_gimbal_2: launch
+70.129,1793973500.043,"ardupilot_iris_gimbal_2: 25.2 m above its pad, next may launch"
+70.129,1793973500.043,ardupilot_iris_gimbal_3: launch
+84.753,1793973533.934,"ardupilot_iris_gimbal_3: 25.2 m above its pad, next may launch"
+119.351,1793973606.281,all drones at their corners at 20 m
+119.410,1793973606.356,ardupilot_iris_gimbal_0: image saved at z 20.0 m: ardupilot_iris_gimbal_0_z20m.png
+119.430,1793973606.417,ardupilot_iris_gimbal_1: image saved at z 20.0 m: ardupilot_iris_gimbal_1_z20m.png
+119.630,1793973606.821,ardupilot_iris_gimbal_2: image saved at z 20.0 m: ardupilot_iris_gimbal_2_z20m.png
+119.651,1793973606.874,ardupilot_iris_gimbal_3: image saved at z 20.0 m: ardupilot_iris_gimbal_3_z20m.png
+119.651,1793973606.874,laps start
+133.930,1793973637.665,"lap 1, leg 1 done"
+148.253,1793973668.051,"lap 1, leg 2 done"
+162.553,1793973698.088,"lap 1, leg 3 done"
+176.875,1793973728.273,"lap 1, leg 4 done"
+191.176,1793973758.367,"lap 2, leg 1 done"
+205.474,1793973788.701,"lap 2, leg 2 done"
+219.776,1793973818.844,"lap 2, leg 3 done"
+234.076,1793973848.978,"lap 2, leg 4 done"
+234.076,1793973848.978,laps end
+234.076,1793973848.978,ardupilot_iris_gimbal_0: return
+342.053,1793974079.141,"ardupilot_iris_gimbal_0: landed 0.01 m from its spawn point, armed False"
+342.053,1793974079.142,ardupilot_iris_gimbal_1: return
+451.076,1793974398.438,"ardupilot_iris_gimbal_1: landed 0.01 m from its spawn point, armed False"
+451.076,1793974398.438,ardupilot_iris_gimbal_2: return
+553.109,1793974773.190,"ardupilot_iris_gimbal_2: landed 0.01 m from its spawn point, armed False"
+553.109,1793974773.190,ardupilot_iris_gimbal_3: return
+655.129,1793975224.422,"ardupilot_iris_gimbal_3: landed 0.01 m from its spawn point, armed False"
+655.129,1793975224.422,"demo end: OK; wall 2004 s, sim 649.1 s"

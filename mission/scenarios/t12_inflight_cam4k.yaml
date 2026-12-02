@@ -1,0 +1,39 @@
+# made by tools/t12/make_inflight_scenario.py from the config entry inflight_1km; do not edit
+name: t12_inflight_cam4k
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose:
+  - -615
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+targets:
+  rois:
+    count: 10
+fleet:
+- type: iris_gimbal_4k
+  count: 20
+- type: lab_iris_gimbal_nocam
+  count: 10
+spawn:
+  pads:
+    rows: 3
+    cols: 10
+    spacing_m: 12.0
+    apron_x_m: 3.0
+    apron_y_m: 0.0
+backends:
+  ardupilot:
+    extra_out:
+    - 127.0.0.1:1475{index}
+ros2:
+  bridge: true
+  clock: true
+supervisor: subprocess
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

@@ -1,0 +1,43 @@
+panel is up; mission state launch
+18:14:30 page closed
+18:14:52 screenshot /home/chinmay/t5b_shots/panel_12s.png exit 0, saved
+18:15:01 page open
+18:15:04 ber 200 {"ok": true, "message": "ber = 0.0001 (applied at the radio's next tick)"}
+18:15:31 page closed
+18:15:56 ber 200 {"ok": true, "message": "ber = 0 (applied at the radio's next tick)"}
+18:16:01 page open
+18:16:31 page closed
+18:16:33 screenshot /home/chinmay/t5b_shots/panel_70s.png exit 0, saved
+18:16:49 extra_loss 200 {"ok": true, "message": "extra_loss = 0.3 (applied at the radio's next tick)"}
+18:17:02 page open
+18:17:32 page closed
+18:17:41 extra_loss 200 {"ok": true, "message": "extra_loss = 0 (applied at the radio's next tick)"}
+18:18:02 page open
+18:18:32 page closed
+18:18:34 recall 200 {"ok": true, "message": "recall requested: the GCS floods RECALL through the radio"}
+18:19:02 page open
+18:19:32 page closed
+18:20:02 page open
+18:20:32 page closed
+18:21:02 page open
+18:21:32 page closed
+18:22:02 page open
+18:22:32 page closed
+18:23:02 page open
+18:23:32 page closed
+18:24:02 page open
+18:24:32 page closed
+18:25:02 page open
+18:25:32 page closed
+18:26:02 page open
+18:26:32 page closed
+18:27:02 page open
+18:27:32 page closed
+18:28:02 page open
+18:28:32 page closed
+18:29:02 page open
+18:29:32 page closed
+18:30:02 page open
+18:30:32 page closed
+18:31:02 page open
+mission done; drive log written

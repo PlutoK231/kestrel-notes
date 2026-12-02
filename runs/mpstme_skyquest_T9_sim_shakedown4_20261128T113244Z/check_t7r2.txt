@@ -1,0 +1,14 @@
+$ python3 -m analysis.t7r2_check runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+(exit 1)
+FAIL  mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+  FAIL separation: {"airborne_min_m": 17.35, "at": 683.9863, "pair": ["lab_iris_gimbal_nocam_4", "lab_iris_gimbal_nocam_22"], "parked_min_m": 1.97, "parked_pair": ["lab_iris_gimbal_nocam_1", "lab_iris_gimbal_nocam_9"]}
+  FAIL geofence: {"outside": [["lab_iris_gimbal_nocam_18", 766.0, "outside geofence: (-262.6, 93.4) is 1.7 m outside the corridor/forest polygon"], ["lab_iris_gimbal_nocam_18", 767.0, "outside geofence: (-258.7, 95.0) is 0.8 m outside the corridor/forest polygon"], ["lab_iris_gimbal_nocam_18", 777.0, "outside geofen
+  ok   speed_cmd: {"max_commanded_mps": 10.0, "at": ["lab_iris_gimbal_nocam_16", 1082.0, "riding_out"], "max_flown_mps_our_telemetry": 11.971, "flown_at": ["lab_iris_gimbal_nocam_7", 990.0, "sweeping"], "flown_flag": false}
+  FAIL hops: {"max_hop_no_failure_m": 60.33, "max_hop_with_failure_m": 116.81, "where": {"no_failure": [665.0, 4], "with_failure": [613.0, 3]}, "limits_m": [85.0, 95.0]}
+  FAIL pads: {"clashes": [["lab_iris_gimbal_nocam_12", "landing", "lab_iris_gimbal_nocam_10", "landing", 639.4, 18.0], ["lab_iris_gimbal_nocam_12", "take-off", "lab_iris_gimbal_nocam_11", "landing", 950.2, 19.0], ["lab_iris_gimbal_nocam_12", "take-off", "lab_iris_gimbal_nocam_5", "landing", 938.5, 6.0], ["lab_ir
+  FAIL landed: {"off_pad": [], "not_home_pad": [["lab_iris_gimbal_nocam_10", [-356.0, -9.0]], ["lab_iris_gimbal_nocam_12", [-356.0, 9.0]], ["lab_iris_gimbal_nocam_4", [-356.0, -15.0]], ["lab_iris_gimbal_nocam_6", [-356.0, 15.0]], ["lab_iris_gimbal_nocam_3", [-368.0, -15.0]], ["lab_iris_gimbal_nocam_5", [-362.0, 9.
+  FAIL battery: {"longest_sortie_s": 1156.0, "cap_s": 1080.0, "too_long": [["lab_iris_gimbal_nocam_10", 1045.1, "never landed"], ["lab_iris_gimbal_nocam_12", 939.2, "never landed"], ["lab_iris_gimbal_nocam_4", 1187.0, "never landed"], ["lab_iris_gimbal_nocam_6", 1029.0, "never landed"], ["lab_iris_gimbal_nocam_11",
+  FAIL connectivity: {"gap_times": {"lab_iris_gimbal_nocam_1": [802.4, 803.4, 804.5, 805.5, 806.6], "lab_iris_gimbal_nocam_11": [802.4, 803.4, 804.5, 805.5, 806.6], "lab_iris_gimbal_nocam_13": [802.4, 803.4, 804.5, 805.5, 806.6], "lab_iris_gimbal_nocam_2": [802.4, 803.4, 804.5, 805.5, 806.6], "lab_iris_gimbal_nocam_21":
+  ok   sweep_window: {"sweeps": [[531.2, null, 1]], "need": [1800, 1906.1]}
+  FAIL ended: {"end": "SAFETY BREACH: [('separation', 'lab_iris_gimbal_nocam_4', 'lab_iris_gimbal_nocam_22', 19.99, 681.79), ('separation', 'lab_iris_gimbal_nocam_6', 'lab_iris_gimbal_nocam_18', 19.87, 751.29), ('geofence', 'lab_iris_gimbal_nocam_18', 'outside geofence: (-265.1, 89.8) is 0.1 m outside the corrido
+  ok   team_log: {"problems": []}

@@ -1,0 +1,52 @@
+# queue_t7r2_lab.yaml - the T7r2 CPU lab round (task T7r2 section 3.3, review 1 of 22 Nov).
+#
+#   python3 tools/batch/run_queue.py --queue tools/batch/queue_t7r2_lab.yaml --lanes N
+#
+# Full-size missions (9 surveyors + 4 relays + 1 spare) with the camera-free lab drone, each in
+# its own CPU-only container (lane). No markers can be seen in the lab, so the mission ends at
+# 1800 s + one cycle. One case per run; the cases are spread over the lanes (field `lane`).
+# The kill specs are those of the dry runs (mission/tools/t7r2_dry_run.py --kill):
+#   at: middle = the line at y = 0, at: turn = the turn that starts that pass.
+# Results: branch batch/<batch>, runs/batch_<batch>/<label>/ (t7r2_check.json = our logs,
+# t7r2_kit_check.json = the same checks on the kit's true positions).
+# Lanes (measured 22 Nov, T7r2 lab drone with D44 legs): 1 lane 0.088x, 4 lanes 0.081x each (92 %,
+# load 24 of 25 cores), 7 lanes 0.072x (82 %, load 38: overloaded). So 4 lanes; lane 4 has one run
+# so the first camera mission can start when it is free. A run is ~2450 sim s: ~8.4 h at 0.081x.
+# Start with LAB_LEGS=simple in the environment (else lane_container.sh recreates the lanes with
+# the shipped legs).
+
+# Round 3 (23 Nov, new node): 3 lanes + camera missions A then B in the main GPU container beside
+# them (3 lanes + 1 camera mission ~ what 4 lanes use). The relay-killed-mid-line case runs first
+# (it failed round 2 at sim 554 s; decision 93); relay killed at a turn runs second on lane 3
+# (decision 94, after its dry runs). ~3 runs x 8.5 h on lane 1.
+# Round 4 (23 Nov evening, decisions 95-98): every case again on the new code, the two that
+# failed round 3 first (two relays killed: decision 96/97; BER 1e-4: sortie-2 launch pair in a
+# mutual hold, decision 98). Lane 1 has 3 runs (~22 h), lanes 2 and 3 two each.
+batch: "t7r2-lab-r4"
+
+runs:
+  - {label: kill-two-relays, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 506, lane: 1,
+     overrides: {"mission.run_tag": "T7r2_lab_killtwo",
+                 "mission.kills": [{"target": "relay:1", "at": "turn", "pass": 1, "sortie": 1},
+                                   {"target": "relay:2", "at": "middle", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}
+  - {label: ber1e-4, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 502, lane: 2,
+     overrides: {"mission.run_tag": "T7r2_lab_ber", "mission.radio_schedule": [[0, "ber", 0.0001]]},
+     expected_min: 520, max_min: 900}
+  - {label: kill-relay-turn, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 505, lane: 3,
+     overrides: {"mission.run_tag": "T7r2_lab_killturn",
+                 "mission.kills": [{"target": "relay:2", "at": "turn", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}
+  - {label: clean, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 501, lane: 1,
+     overrides: {"mission.run_tag": "T7r2_lab_clean"}, expected_min: 520, max_min: 900}
+  - {label: kill-surveyor, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 507, lane: 2,
+     overrides: {"mission.run_tag": "T7r2_lab_killsurv",
+                 "mission.kills": [{"target": "surveyor:4", "at": "middle", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}
+  - {label: loss0.1, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 503, lane: 3,
+     overrides: {"mission.run_tag": "T7r2_lab_loss", "mission.radio_schedule": [[0, "extra_loss", 0.1]]},
+     expected_min: 520, max_min: 900}
+  - {label: kill-relay-middle, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 504, lane: 1,
+     overrides: {"mission.run_tag": "T7r2_lab_killmid",
+                 "mission.kills": [{"target": "relay:1", "at": "middle", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}

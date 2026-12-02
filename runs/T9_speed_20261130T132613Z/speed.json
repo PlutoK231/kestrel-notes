@@ -1,0 +1,539 @@
+{
+ "vrate_mps": 7.0,
+ "hrate_mps": 7.0,
+ "accel_mps2": 2.5,
+ "run_dir": "runs/T9_speed_20261130T132613Z",
+ "flights": [
+  {
+   "drone": "lab_iris_gimbal_nocam_0",
+   "label": "autopilot defaults",
+   "params_before": {
+    "WPNAV_SPEED_UP": null,
+    "PILOT_SPEED_UP": null,
+    "WPNAV_SPEED_DN": null,
+    "WPNAV_ACCEL_Z": null,
+    "PILOT_ACCEL_Z": null,
+    "PSC_JERK_Z": null,
+    "ANGLE_MAX": null
+   },
+   "legs": [
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      2.2
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      47.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 11.6,
+     "ideal_s": 9.23,
+     "overshoot_m": 1.55,
+     "peak_vz_mps": 6.11,
+     "peak_h_mps": 2.33,
+     "peak_3d_mps": 6.33,
+     "mean_vz_mid_mps": 5.9,
+     "what": "climb 3 -> 47 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      47.4
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      20.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 5.8,
+     "ideal_s": 6.69,
+     "overshoot_m": 1.83,
+     "peak_vz_mps": 8.72,
+     "peak_h_mps": 0.05,
+     "peak_3d_mps": 8.72,
+     "mean_vz_mid_mps": -8.41,
+     "what": "descend 47 -> 20 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      20.3
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      74.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 14.1,
+     "ideal_s": 10.5,
+     "overshoot_m": 1.56,
+     "peak_vz_mps": 6.11,
+     "peak_h_mps": 2.41,
+     "peak_3d_mps": 6.3,
+     "mean_vz_mid_mps": 6.01,
+     "what": "climb 20 -> 74 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      74.4
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      20.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "brake_at_z": 55.01,
+     "vz_at_hold_mps": -8.46,
+     "brake_distance_m": 7.0,
+     "brake_seconds": 2.5,
+     "back_at_hold_err_m": 0.04,
+     "seconds": 12.8,
+     "what": "BRAKE DOWN: descend from 74 m, hold at 55 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      55.1
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      30.2
+     ],
+     "speed_cmd_mps": 2.5,
+     "v_cmd_mps": 2.5,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 10.1,
+     "ideal_s": 10.95,
+     "overshoot_m": 1.43,
+     "peak_vz_mps": 4.17,
+     "peak_h_mps": 0.02,
+     "peak_3d_mps": 4.17,
+     "mean_vz_mid_mps": -2.71,
+     "what": "back to 30 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      30.3
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      74.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "brake_at_z": 65.24,
+     "vz_at_hold_mps": 4.03,
+     "brake_distance_m": 4.98,
+     "brake_seconds": 2.9,
+     "back_at_hold_err_m": -0.05,
+     "seconds": 16.8,
+     "what": "BRAKE UP: climb from 30 m, hold at 65 m"
+    },
+    {
+     "from": [
+      -357.6,
+      -16.4,
+      65.2
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      60.2
+     ],
+     "speed_cmd_mps": 2.71,
+     "v_cmd_mps": 2.5,
+     "h_cmd_mps": 1.04,
+     "seconds_to_1m": 2.9,
+     "ideal_s": 3.08,
+     "overshoot_m": 1.31,
+     "peak_vz_mps": 3.35,
+     "peak_h_mps": 1.56,
+     "peak_3d_mps": 3.53,
+     "what": "to 60 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.1,
+      60.2
+     ],
+     "to": [
+      -311.0,
+      -15.0,
+      25.2
+     ],
+     "speed_cmd_mps": 8.87,
+     "v_cmd_mps": 5.44,
+     "h_cmd_mps": 7.0,
+     "seconds_to_1m": 8.8,
+     "ideal_s": 9.98,
+     "overshoot_m": 0.62,
+     "peak_vz_mps": 6.97,
+     "peak_h_mps": 8.44,
+     "peak_3d_mps": 10.93,
+     "mean_vz_mid_mps": -5.92,
+     "what": "DIAGONAL: east while descending 60 -> 25 m"
+    },
+    {
+     "from": [
+      -311.1,
+      -15.0,
+      25.2
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      25.2
+     ],
+     "speed_cmd_mps": 5.0,
+     "v_cmd_mps": 0.0,
+     "h_cmd_mps": 5.0,
+     "seconds_to_1m": 9.9,
+     "ideal_s": 10.99,
+     "overshoot_m": 0.01,
+     "peak_vz_mps": 0.14,
+     "peak_h_mps": 6.82,
+     "peak_3d_mps": 6.82,
+     "what": "back west at 25 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      25.2
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      10.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.01,
+     "seconds_to_1m": 4.7,
+     "ideal_s": 4.94,
+     "overshoot_m": 0.95,
+     "peak_vz_mps": 6.69,
+     "peak_h_mps": 0.22,
+     "peak_3d_mps": 6.69,
+     "mean_vz_mid_mps": -6.06,
+     "what": "descend 25 -> 10 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -15.0,
+      10.3
+     ],
+     "to": [
+      -356.0,
+      -15.0,
+      3.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.01,
+     "seconds_to_1m": 3.4,
+     "ideal_s": 3.81,
+     "overshoot_m": 0.66,
+     "peak_vz_mps": 3.99,
+     "peak_h_mps": 0.01,
+     "peak_3d_mps": 3.99,
+     "mean_vz_mid_mps": -3.54,
+     "what": "descend 10 -> 3 m at 7"
+    }
+   ],
+   "land_last_3m_s": 15.7
+  },
+  {
+   "drone": "lab_iris_gimbal_nocam_1",
+   "label": "up/down speed limits raised to 700 cm/s",
+   "params_before": {
+    "WPNAV_SPEED_UP": null,
+    "PILOT_SPEED_UP": null,
+    "WPNAV_SPEED_DN": null,
+    "WPNAV_ACCEL_Z": null,
+    "PILOT_ACCEL_Z": null,
+    "PSC_JERK_Z": null,
+    "ANGLE_MAX": null
+   },
+   "legs": [
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      2.2
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      47.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 11.5,
+     "ideal_s": 9.23,
+     "overshoot_m": 1.56,
+     "peak_vz_mps": 6.15,
+     "peak_h_mps": 1.76,
+     "peak_3d_mps": 6.26,
+     "mean_vz_mid_mps": 5.9,
+     "what": "climb 3 -> 47 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      47.4
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      20.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 5.9,
+     "ideal_s": 6.68,
+     "overshoot_m": 1.87,
+     "peak_vz_mps": 8.79,
+     "peak_h_mps": 0.04,
+     "peak_3d_mps": 8.79,
+     "mean_vz_mid_mps": -8.4,
+     "what": "descend 47 -> 20 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      20.2
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      74.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 14.1,
+     "ideal_s": 10.51,
+     "overshoot_m": 1.57,
+     "peak_vz_mps": 6.1,
+     "peak_h_mps": 2.58,
+     "peak_3d_mps": 6.34,
+     "mean_vz_mid_mps": 6.0,
+     "what": "climb 20 -> 74 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      74.4
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      20.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "brake_at_z": 54.5,
+     "vz_at_hold_mps": -8.43,
+     "brake_distance_m": 7.26,
+     "brake_seconds": 2.6,
+     "back_at_hold_err_m": 0.0,
+     "seconds": 12.7,
+     "what": "BRAKE DOWN: descend from 74 m, hold at 55 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      54.5
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      30.2
+     ],
+     "speed_cmd_mps": 2.5,
+     "v_cmd_mps": 2.5,
+     "h_cmd_mps": 0.0,
+     "seconds_to_1m": 9.9,
+     "ideal_s": 10.73,
+     "overshoot_m": 1.4,
+     "peak_vz_mps": 4.16,
+     "peak_h_mps": 0.02,
+     "peak_3d_mps": 4.16,
+     "mean_vz_mid_mps": -2.69,
+     "what": "back to 30 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      30.3
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      74.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.0,
+     "brake_at_z": 65.31,
+     "vz_at_hold_mps": 4.02,
+     "brake_distance_m": 4.95,
+     "brake_seconds": 2.8,
+     "back_at_hold_err_m": -0.05,
+     "seconds": 16.8,
+     "what": "BRAKE UP: climb from 30 m, hold at 65 m"
+    },
+    {
+     "from": [
+      -357.4,
+      -10.0,
+      65.3
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      60.2
+     ],
+     "speed_cmd_mps": 2.64,
+     "v_cmd_mps": 2.5,
+     "h_cmd_mps": 0.84,
+     "seconds_to_1m": 2.9,
+     "ideal_s": 3.08,
+     "overshoot_m": 1.31,
+     "peak_vz_mps": 3.36,
+     "peak_h_mps": 1.26,
+     "peak_3d_mps": 3.49,
+     "mean_vz_mid_mps": -2.74,
+     "what": "to 60 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      60.2
+     ],
+     "to": [
+      -311.0,
+      -9.0,
+      25.2
+     ],
+     "speed_cmd_mps": 8.87,
+     "v_cmd_mps": 5.44,
+     "h_cmd_mps": 7.0,
+     "seconds_to_1m": 8.8,
+     "ideal_s": 9.98,
+     "overshoot_m": 0.62,
+     "peak_vz_mps": 6.97,
+     "peak_h_mps": 8.45,
+     "peak_3d_mps": 10.93,
+     "mean_vz_mid_mps": -5.97,
+     "what": "DIAGONAL: east while descending 60 -> 25 m"
+    },
+    {
+     "from": [
+      -311.1,
+      -9.0,
+      25.2
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      25.2
+     ],
+     "speed_cmd_mps": 5.0,
+     "v_cmd_mps": 0.0,
+     "h_cmd_mps": 5.0,
+     "seconds_to_1m": 9.9,
+     "ideal_s": 10.99,
+     "overshoot_m": 0.01,
+     "peak_vz_mps": 0.15,
+     "peak_h_mps": 6.91,
+     "peak_3d_mps": 6.91,
+     "what": "back west at 25 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      25.2
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      10.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.01,
+     "seconds_to_1m": 4.7,
+     "ideal_s": 4.94,
+     "overshoot_m": 0.93,
+     "peak_vz_mps": 6.73,
+     "peak_h_mps": 0.22,
+     "peak_3d_mps": 6.73,
+     "mean_vz_mid_mps": -6.15,
+     "what": "descend 25 -> 10 m"
+    },
+    {
+     "from": [
+      -356.0,
+      -9.0,
+      10.3
+     ],
+     "to": [
+      -356.0,
+      -9.0,
+      3.2
+     ],
+     "speed_cmd_mps": 7.0,
+     "v_cmd_mps": 7.0,
+     "h_cmd_mps": 0.01,
+     "seconds_to_1m": 3.4,
+     "ideal_s": 3.81,
+     "overshoot_m": 0.61,
+     "peak_vz_mps": 3.96,
+     "peak_h_mps": 0.02,
+     "peak_3d_mps": 3.96,
+     "mean_vz_mid_mps": -3.47,
+     "what": "descend 10 -> 3 m at 7"
+    }
+   ],
+   "land_last_3m_s": 15.8
+  }
+ ]
+}

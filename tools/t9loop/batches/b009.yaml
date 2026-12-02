@@ -1,0 +1,28 @@
+# b009 - T9 Review 3 (D57): battery-swap cases only (plain seeds, no kills / radio loss / BER),
+# 12 at once (the simulator shakedown runs next to it). Same plan as b007/b008.
+# Code: T9-89 (relieved relay's climb check moves with its place), T9-90 (no slide by time-out
+# while the old relay is heard and low), D57 b run-time buffer 1.0 m (agents fly by R_SAFE 21 m;
+# the pass check stays 20 m), D57 c runs fly on past breaches; every breach tagged
+# COMMAND / PHYSICS (analysis/breach_tag.py, BREACHES.md at the end).
+name: b009
+note: "D57: plain seeds only; buffer 1.0 m; runs continue past breaches; COMMAND/PHYSICS tags"
+procs: 12
+speedup: 1.0
+max_min: 150
+set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]"
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: s11, seed: 11}
+  - {label: s12, seed: 12}

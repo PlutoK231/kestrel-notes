@@ -1,0 +1,4 @@
+11	47.0	4	False	17	None	None			714	relay 3: not relieved by its deadline 1332 s (+60); last: separation 0.1 m ('ardupilot_iris_gimbal_11', 'slot11', 1033.5)
+11	47.0	2	False	20	None	None			827	surveyor 2: not relieved by its deadline 1536 s (+60); last: spare ardupilot_iris_gimbal_7 not ready (1124 > 1069)
+11	47.0	3	False	17	None	None			842	relay 3: not relieved by its deadline 1332 s (+60); last: relay spare late
+11	47.0	1	False	12	None	None			844	surveyor 8: no first-round handover between 399 and 1183 s (target 1106); last: spare ardupilot_iris_gimbal_22 launch 259 s before the formation's take-offs end (291 s)

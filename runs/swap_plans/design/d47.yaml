@@ -1,0 +1,39 @@
+name: d47
+spares: 11
+margin: 4
+set: [geofence.v.edge_half_width_m=120, 'swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]',
+  swaps.land_options=12, 'swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]', swaps.timing.column_ops=true,
+  swaps.max_early_launch_s=60]
+note: 'Designed by hand (owner 30 Nov: make the whole plan yourself), no plan search.
+  Rounds 1-2 from the headless round''s d43 (lever b: lanes relieved later in round
+  1, so every lane needs only TWO reliefs); then the relays'' last reliefs in the
+  order R0 1733, R3 1730, R1 1739, R2 1783 - all four last the D63 end (T9-164: clean
+  end, 60 s), every tired drone home before 1,906 s.'
+rows:
+- [S5, 716.0]
+- [S4, 758.0]
+- [S3, 800.0]
+- [S8, 852.0]
+- [R3, 388.0]
+- [R1, 440.0]
+- [R0, 500.0]
+- [R2, 548.0]
+- [S2, 860.0]
+- [S1, 918.0]
+- [S0, 956.0]
+- [S6, 918.0]
+- [S7, 1022.0]
+- [R3, 1040.0]
+- [R1, 1116.0]
+- [S8, 1330.0]
+- [S5, 1404.0]
+- [S4, 1434.0]
+- [R0, 1234.0]
+- [R2, 1288.0]
+- [S3, 1488.0]
+- [S2, 1512.0]
+- [S6, 1540.0]
+- [S1, 1594.0]
+- [S7, 1594.0]
+- [S0, 1662.0]
+- [R3, 1682.0]

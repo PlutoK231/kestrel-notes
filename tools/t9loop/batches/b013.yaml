@@ -1,0 +1,31 @@
+# b013 - b012 again (same plan rev2_ne ok_11_47_2, V +-120 m, gap 47 s, same 12 seeds) on the code
+# with the two end-of-mission fixes of round 07:37 IST 29 Nov (both plain bugs):
+#   T9-125:  a spare recalled at ANY point of its ride out (also waiting over its lane) rides home
+#            on a frozen line (its own y, not the stopped line's phantom motion) to the corridor
+#            exit; recalled at the corridor mouth it waits there. b012: 7 of 12 runs stalled with
+#            a spare hovering out of radio range (s8 14, s9 2), the landing trickle waiting for it.
+#   T9-125b: the landing trickle never hands out a pad booked by a drone already on its way home
+#            (b012 s3/s4/s9: landers came down to 1.8 m of a drone parked there).
+# D57: plain seeds only, buffer 1.0 m. 12 at once (search rev2_nh 8 cores, replay r004 6).
+name: b013
+note: "b012 rerun on T9-125 + T9-125b (plan rev2_ne ok_11_47_2, V +-120, gap 47); D57 plain seeds; buffer 1.0 m"
+procs: 12
+speedup: 1.0
+max_min: 90
+set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: s11, seed: 11}
+  - {label: s12, seed: 12}

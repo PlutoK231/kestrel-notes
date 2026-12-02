@@ -1,0 +1,229 @@
+{
+ "url": "http://localhost:8080",
+ "requests": [
+  {
+   "wall": 1794055504.153,
+   "kind": "ber",
+   "code": 200,
+   "reply": {
+    "ok": true,
+    "message": "ber = 0.0001 (applied at the radio's next tick)"
+   },
+   "planned_since_start_s": 20,
+   "estimated_since_start_s": 20.3,
+   "value": 0.0001,
+   "page_mode": "open"
+  },
+  {
+   "wall": 1794055556.155,
+   "kind": "ber",
+   "code": 200,
+   "reply": {
+    "ok": true,
+    "message": "ber = 0 (applied at the radio's next tick)"
+   },
+   "planned_since_start_s": 50,
+   "estimated_since_start_s": 50.12,
+   "value": 0.0,
+   "page_mode": "closed"
+  },
+  {
+   "wall": 1794055609.074,
+   "kind": "extra_loss",
+   "code": 200,
+   "reply": {
+    "ok": true,
+    "message": "extra_loss = 0.3 (applied at the radio's next tick)"
+   },
+   "planned_since_start_s": 80,
+   "estimated_since_start_s": 80.42,
+   "value": 0.3,
+   "page_mode": "closed"
+  },
+  {
+   "wall": 1794055661.079,
+   "kind": "extra_loss",
+   "code": 200,
+   "reply": {
+    "ok": true,
+    "message": "extra_loss = 0 (applied at the radio's next tick)"
+   },
+   "planned_since_start_s": 110,
+   "estimated_since_start_s": 110.04,
+   "value": 0.0,
+   "page_mode": "closed"
+  },
+  {
+   "wall": 1794055714.083,
+   "kind": "recall",
+   "code": 200,
+   "reply": {
+    "ok": true,
+    "message": "recall requested: the GCS floods RECALL through the radio"
+   },
+   "planned_since_start_s": 140,
+   "estimated_since_start_s": 140.56,
+   "value": null,
+   "page_mode": "closed"
+  }
+ ],
+ "periods": [
+  {
+   "mode": "open",
+   "wall": 1794055079.295
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055470.327
+  },
+  {
+   "mode": "open",
+   "wall": 1794055501.149
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055531.152
+  },
+  {
+   "mode": "open",
+   "wall": 1794055561.154
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055591.156
+  },
+  {
+   "mode": "open",
+   "wall": 1794055622.074
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055652.076
+  },
+  {
+   "mode": "open",
+   "wall": 1794055682.079
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055712.081
+  },
+  {
+   "mode": "open",
+   "wall": 1794055742.084
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055772.086
+  },
+  {
+   "mode": "open",
+   "wall": 1794055802.089
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055832.091
+  },
+  {
+   "mode": "open",
+   "wall": 1794055862.094
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055892.096
+  },
+  {
+   "mode": "open",
+   "wall": 1794055922.099
+  },
+  {
+   "mode": "closed",
+   "wall": 1794055952.101
+  },
+  {
+   "mode": "open",
+   "wall": 1794055982.104
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056012.106
+  },
+  {
+   "mode": "open",
+   "wall": 1794056042.109
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056072.111
+  },
+  {
+   "mode": "open",
+   "wall": 1794056102.114
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056132.116
+  },
+  {
+   "mode": "open",
+   "wall": 1794056162.119
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056192.121
+  },
+  {
+   "mode": "open",
+   "wall": 1794056222.124
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056252.126
+  },
+  {
+   "mode": "open",
+   "wall": 1794056282.129
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056312.131
+  },
+  {
+   "mode": "open",
+   "wall": 1794056342.134
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056372.137
+  },
+  {
+   "mode": "open",
+   "wall": 1794056402.14
+  },
+  {
+   "mode": "closed",
+   "wall": 1794056432.143
+  },
+  {
+   "mode": "open",
+   "wall": 1794056462.145
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "panel_12s.png",
+   "planned_since_start_s": 12,
+   "wall_start": 1794055490.329,
+   "wall_end": 1794055492.148,
+   "result": "exit 0, saved"
+  },
+  {
+   "file": "panel_70s.png",
+   "planned_since_start_s": 70,
+   "wall_start": 1794055591.156,
+   "wall_end": 1794055593.071,
+   "result": "exit 0, saved"
+  }
+ ],
+ "end_wall": 1794056479.149
+}

@@ -1,0 +1,17 @@
+name: d57
+spares: 11
+margin: 4
+set: [geofence.v.edge_half_width_m=120, 'swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]',
+  swaps.land_options=12, 'swaps.gate_waits_s=[0,4,8,12,16,20,25,30,40,50,60]', swaps.timing.column_ops=true,
+  swaps.max_early_launch_s=60, 'swaps.ride_wait_back_m=[0,30]', 'swaps.ride_lock_dx_m=[0,60]']
+note: Designed by hand (owner 30 Nov). As d54/d55, but relay 0's first relief at the
+  end of its window (~772 s) so its SECOND relief lasts the D63 end; relays 3 and
+  1 get a third. Relay handovers >= 60 s apart.
+rows:
+- [S5, 716.0]
+- [S4, 758.0]
+- [S3, 800.0]
+- [S8, 852.0]
+- [R3, 388.0]
+- [R1, 448.0]
+- [R2, 654.0]

@@ -1,0 +1,22 @@
+name: b002
+procs: 8
+speedup: 1.5
+set:
+- swaps.schedule_file=runs/swap_plans/rev2_m4g/ok_11_45_9.json
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8

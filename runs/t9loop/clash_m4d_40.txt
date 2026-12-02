@@ -1,0 +1,62 @@
+config override: swaps.round1_backtracks = 8
+config override: swaps.rescue_window_s = 300
+config override: swaps.relay_side_angles_deg = [0, 35, 60, 90, -35, -60]
+seed 0: ok=False jobs=11 refusals=1965
+    8.2 ('ardupilot_iris_gimbal_16', 'slot12', 516.5) [('ardupilot_iris_gimbal_16', 'spare', -240, 135, 21)]
+    8.2 ('ardupilot_iris_gimbal_17', 'slot12', 516.5) [('ardupilot_iris_gimbal_17', 'spare', -240, 135, 21)]
+    8.2 ('ardupilot_iris_gimbal_18', 'slot12', 516.5) [('ardupilot_iris_gimbal_18', 'spare', -240, 135, 21)]
+    8.2 ('ardupilot_iris_gimbal_19', 'slot12', 516.5) [('ardupilot_iris_gimbal_19', 'spare', -240, 135, 21)]
+    3.0 ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_10', 452.5) [('ardupilot_iris_gimbal_2', 'spare', -356, -6, 47), ('ardupilot_iris_gimbal_10', 'tired', -356, -9, 46)]
+    8.2 ('ardupilot_iris_gimbal_20', 'slot12', 516.5) [('ardupilot_iris_gimbal_20', 'spare', -240, 135, 21)]
+    8.2 ('ardupilot_iris_gimbal_21', 'slot12', 516.5) [('ardupilot_iris_gimbal_21', 'spare', -240, 135, 21)]
+    8.2 ('ardupilot_iris_gimbal_22', 'slot12', 516.5) [('ardupilot_iris_gimbal_22', 'spare', -240, 135, 21)]
+config override: swaps.round1_backtracks = 8
+config override: swaps.rescue_window_s = 300
+config override: swaps.relay_side_angles_deg = [0, 35, 60, 90, -35, -60]
+seed 1: ok=False jobs=11 refusals=1818
+    12.3 ('ardupilot_iris_gimbal_18', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_18', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    12.3 ('ardupilot_iris_gimbal_14', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_14', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    12.3 ('ardupilot_iris_gimbal_20', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_20', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    6.1 ('ardupilot_iris_gimbal_2', 'ardupilot_iris_gimbal_10', 459.0) [('ardupilot_iris_gimbal_2', 'spare', -356, -3, 21), ('ardupilot_iris_gimbal_10', 'tired', -356, -9, 21)]
+    12.3 ('ardupilot_iris_gimbal_17', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_17', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    12.3 ('ardupilot_iris_gimbal_16', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_16', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    12.3 ('ardupilot_iris_gimbal_19', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_19', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+    12.3 ('ardupilot_iris_gimbal_23', 'ardupilot_iris_gimbal_4', 552.5) [('ardupilot_iris_gimbal_23', 'spare', -240, -16, 20), ('ardupilot_iris_gimbal_4', 'tired', -248, -15, 30)]
+config override: swaps.round1_backtracks = 8
+config override: swaps.rescue_window_s = 300
+config override: swaps.relay_side_angles_deg = [0, 35, 60, 90, -35, -60]
+seed 2: ok=False jobs=11 refusals=1595
+    0.1 ('ardupilot_iris_gimbal_18', 'slot10', 503.0) [('ardupilot_iris_gimbal_18', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_16', 'slot10', 503.0) [('ardupilot_iris_gimbal_16', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_14', 'slot10', 503.0) [('ardupilot_iris_gimbal_14', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_23', 'slot10', 503.0) [('ardupilot_iris_gimbal_23', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_21', 'slot10', 503.0) [('ardupilot_iris_gimbal_21', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_15', 'slot10', 503.0) [('ardupilot_iris_gimbal_15', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_19', 'slot10', 503.0) [('ardupilot_iris_gimbal_19', 'spare', -300, 24, 20)]
+    0.1 ('ardupilot_iris_gimbal_22', 'slot10', 503.0) [('ardupilot_iris_gimbal_22', 'spare', -300, 24, 20)]
+config override: swaps.round1_backtracks = 8
+config override: swaps.rescue_window_s = 300
+config override: swaps.relay_side_angles_deg = [0, 35, 60, 90, -35, -60]
+seed 3: ok=False jobs=11 refusals=3103
+    14.8 ('ardupilot_iris_gimbal_19', 'slot10', 451.5) [('ardupilot_iris_gimbal_19', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_23', 'slot10', 451.5) [('ardupilot_iris_gimbal_23', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_18', 'slot10', 451.5) [('ardupilot_iris_gimbal_18', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_17', 'slot10', 451.5) [('ardupilot_iris_gimbal_17', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_2', 'slot10', 451.5) [('ardupilot_iris_gimbal_2', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_20', 'slot10', 451.5) [('ardupilot_iris_gimbal_20', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_21', 'slot10', 451.5) [('ardupilot_iris_gimbal_21', 'spare', -298, -16, 21)]
+    14.8 ('ardupilot_iris_gimbal_14', 'slot10', 451.5) [('ardupilot_iris_gimbal_14', 'spare', -298, -16, 21)]
+
+TALLY (zone of the new track, kinds):
+   2222  ('gcs/pads', 'spare+tired')
+   1315  ('forest edge', 'spare+slot')
+   1256  ('forest edge', 'spare+spare')
+    990  ('V corridor', 'tired+tired')
+    549  ('gcs/pads', 'spare+spare')
+    446  ('V corridor', 'spare+slot')
+    407  ('search area', 'spare+spare')
+    380  ('forest edge', 'spare+tired')
+    372  ('V corridor', 'spare+spare')
+    258  ('V corridor', 'spare+tired')
+    167  ('forest edge', 'tired+tired')
+    119  ('search area', 'spare+tired')

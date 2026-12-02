@@ -1,0 +1,19 @@
+name: d01
+spares: 11
+margin: 4
+set: ["geofence.v.edge_half_width_m=120", "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"]
+note: round 1 every 50 s from 500 s (S1, S3, relays in the middle, far lanes last); round 2 every 40 s from 1210 s
+rows:
+  - [S1, 500]
+  - [S3, 550]
+  - [R1, 600]
+  - [R0, 650]
+  - [R3, 700]
+  - [R2, 750]
+  - [S0, 800]
+  - [S2, 850]
+  - [S4, 900]
+  - [S5, 950]
+  - [S6, 1000]
+  - [S7, 1050]
+  - [S8, 1100]

@@ -1,0 +1,40 @@
+name: b032
+note: 'b031 WITHOUT T9-178 (relay look-ahead) and WITHOUT T9-179 (the planner''s braking-aware HOLD), every jam fix kept. The
+  regression tables (analysis/t9_jams.py) showed both doing harm from b028 on: T9-178 the chain break at 790-850 s (0/36 runs
+  before, 27/40 after); T9-179 the coverage gaps (coverage failed 3-5/12 before, 12/12 after: e.g. job 14''s spare held on its
+  pad 119 s by 90 s HOLDs against riders passing at 9 m/s - replayed without T9-179 it goes at 1,044 s, as in b026). The jam
+  T9-179 was for (a spare climbing under a hovering lander) is now solved in the drones (T9-181, T9-185).'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.live.hold_extra_m=1.0
+- swaps.live.hold_brake=false
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8
+- label: s9
+  seed: 9
+- label: s10
+  seed: 10
+- label: s11
+  seed: 11
+- label: s12
+  seed: 12

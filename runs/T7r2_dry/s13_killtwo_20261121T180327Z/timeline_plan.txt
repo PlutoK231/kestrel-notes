@@ -1,0 +1,18 @@
+Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 53.0 s.
+Sortie 1: first take-off 106, line sweeping from 487, sweep ends 623.
+Sortie 2: first take-off 1442, line sweeping from 1760 (target 1790), sweep may last until 1960 (needed 1906).
+drone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*
+ardupilot_iris_gimbal_12  relay 0          106     170    1156    1050    1442    1506     2492    1050
+ardupilot_iris_gimbal_10  relay 1          106     172    1128    1022    1442    1508     2464    1022
+ardupilot_iris_gimbal_6   relay 2          137     207    1101     964    1474    1544     2438     964
+ardupilot_iris_gimbal_4   relay 3          137     209    1074     937    1474    1546     2411     937
+ardupilot_iris_gimbal_0   surveyor 0       169     243    1047     877    1506    1580     2384     877
+ardupilot_iris_gimbal_11  surveyor 1       169     250    1021     852    1506    1587     2358     852
+ardupilot_iris_gimbal_7   surveyor 2       201     287     993     792    1538    1624     2330     792
+ardupilot_iris_gimbal_5   surveyor 3       201     293     967     766    1538    1632     2304     766
+ardupilot_iris_gimbal_1   surveyor 4       233     330     940     707    1570    1668     2277     707
+ardupilot_iris_gimbal_8   surveyor 5       265     370     913     648    1570    1674     2250     680
+ardupilot_iris_gimbal_2   surveyor 6       296     407     886     590    1602    1713     2223     622
+ardupilot_iris_gimbal_9   surveyor 7       328     446     860     532    1602    1718     2197     595
+ardupilot_iris_gimbal_3   surveyor 8       360     483     833     473    1633    1756     2170     536
+(* sortie 2 at its battery limit; it ends earlier when all markers are reported)

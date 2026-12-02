@@ -1,0 +1,55 @@
+config override: mission.monitor_mode = 'evaluation'
+config override: panel.port = 8080
+00:12:27 GPU check: renderer: NVIDIA L4/PCIe/SSE2; vendor: NVIDIA Corporation
+00:12:27 world: forest x [-500.0, 500.0], y [-500.0, 500.0], GCS [-615.0, 0.0], fence rectangle
+00:12:49 18 drones connected
+00:12:55 clock offsets (s): {'lab_iris_gimbal_nocam_0': 0.0, 'iris_gimbal_4k_0': -0.0016986210788010325, 'lab_iris_gimbal_nocam_1': -0.0015807827915592654, 'iris_gimbal_4k_1': -0.0014621188122347917, 'lab_iris_gimbal_nocam_2': -0.0009183086002195751, 'iris_gimbal_4k_2': -0.0009572563647486376, 'lab_iris_gimbal_nocam_3': -0.0015866561529058743, 'iris_gimbal_4k_3': -0.0010203911251753794, 'iris_gimbal_4k_4': 0.0002198857337756266, 'iris_gimbal_4k_5': -0.0014440628306191527, 'lab_iris_gimbal_nocam_4': -0.0012121599233738678, 'iris_gimbal_4k_6': -0.0009497958397304274, 'lab_iris_gimbal_nocam_5': 0.00044686409316430087, 'iris_gimbal_4k_7': -0.00029621129144352665, 'iris_gimbal_4k_8': -0.0018857290726179698, 'iris_gimbal_4k_9': -0.001599358242200033, 'lab_iris_gimbal_nocam_6': 0.0002108508429268241, 'iris_gimbal_4k_10': -0.0006996422849017137}; sim rate 0.081
+00:12:56 plan: {"surveyors": 11, "relays": 6, "spares": ["lab_iris_gimbal_nocam_1"], "flying": 17, "extent": [-500.0, 500.0, -500.0, 500.0], "lanes_x": [-424.63, -339.7, -254.78, -169.85, -84.93, 0.0, 84.93, 169.85, 254.78, 339.7, 424.63], "spacing_m": 84.93, "y_turn_m": 444.1, "pass_s": 98.29, "roles": {"lab_iris_gimbal_nocam_5": ["relay", 0], "lab_iris_gimbal_nocam_6": ["relay", 1], "lab_iris_gimbal_nocam_3": ["relay", 2], "lab_iris_gimbal_nocam_4": ["relay", 3], "lab_iris_gimbal_nocam_0": ["relay", 4], "lab_iris_gimbal_nocam_2": ["relay", 5], "iris_gimbal_4k_7": ["surveyor", 0], "iris_gimbal_4k_10": ["surveyor", 1], "iris_gimbal_4k_3": ["surveyor", 2], "iris_gimbal_4k_6": ["surveyor", 3], "iris_gimbal_4k_0": ["surveyor", 4], "iris_gimbal_4k_2": ["surveyor", 5], "iris_gimbal_4k_8": ["surveyor", 6], "iris_gimbal_4k_4": ["surveyor", 7], "iris_gimbal_4k_9": ["surveyor", 8], "iris_gimbal_4k_5": ["surveyor", 9], "iris_gimbal_4k_1": ["surveyor", 10]}, "launch_groups": [["lab_iris_gimbal_nocam_5", "lab_iris_gimbal_nocam_6"], ["lab_iris_gimbal_nocam_3", "lab_iris_gimbal_nocam_4"], ["lab_iris_gimbal_nocam_0", "lab_iris_gimbal_nocam_2"], ["iris_gimbal_4k_7", "iris_gimbal_4k_10"], ["iris_gimbal_4k_3", "iris_gimbal_4k_6"], ["iris_gimbal_4k_0", "iris_gimbal_4k_2"], ["iris_gimbal_4k_8"], ["iris_gimbal_4k_4"], ["iris_gimbal_4k_9"], ["iris_gimbal_4k_5"], ["iris_gimbal_4k_1"]], "launch_groups_s2": [["lab_iris_gimbal_nocam_5"], ["lab_iris_gimbal_nocam_6"], ["lab_iris_gimbal_nocam_3"], ["lab_iris_gimbal_noc
+00:12:56 
+PLAN: TWO SORTIES (both fit)
+Timeline (sim s, common clock). Battery cap per sortie 1080 s; swap 120 s; pass 98.3 s.
+Sortie 1: first take-off 15, line sweeping from 324, sweep ends 503.
+Sortie 2: first take-off 1434, line sweeping from 1741 (target 1751), sweep may last until 1922 (needed 1901).
+drone                     role          S1 off  S1 stn S1 land  S1 len  S2 off  S2 stn S2 land* S2 len*
+lab_iris_gimbal_nocam_5   relay 0           15      81    1065    1050    1434    1500     2484    1050
+lab_iris_gimbal_nocam_6   relay 1           15      84    1038    1022    1450    1520     2456    1006
+lab_iris_gimbal_nocam_3   relay 2           32     101    1010     978    1467    1538     2429     962
+lab_iris_gimbal_nocam_4   relay 3           32     104     983     951    1483    1557     2401     918
+lab_iris_gimbal_nocam_0   relay 4           48     121     956     907    1500    1576     2374     874
+lab_iris_gimbal_nocam_2   relay 5           48     124     928     880    1517    1592     2346     830
+iris_gimbal_4k_7          surveyor 0        65     143     904     839    1517    1592     2322     806
+iris_gimbal_4k_10         surveyor 1        65     148     880     815    1533    1617     2298     765
+iris_gimbal_4k_3          surveyor 2        82     171     856     774    1533    1622     2274     741
+iris_gimbal_4k_6          surveyor 3        82     176     832     750    1550    1644     2250     700
+iris_gimbal_4k_0          surveyor 4        98     200     808     710    1550    1652     2226     676
+iris_gimbal_4k_2          surveyor 5        98     204     784     686    1566    1674     2202     636
+iris_gimbal_4k_8          surveyor 6       115     230     760     645    1566    1681     2178     612
+iris_gimbal_4k_4          surveyor 7       132     252     736     604    1583    1703     2154     571
+iris_gimbal_4k_9          surveyor 8       148     275     712     564    1583    1708     2130     547
+iris_gimbal_4k_5          surveyor 9       165     298     688     523    1600    1732     2106     507
+iris_gimbal_4k_1          surveyor 10      181     320     664     483    1600    1737     2082     483
+lab_iris_gimbal_nocam_1   spare         parked on its pad (column 3/4) unless a relay is lost
+(* sortie 2 at its battery limit; it ends earlier when all markers are reported)
+00:12:56 run-time separation: R_SAFE 20.0 + buffer 0.0 m = 20.0 m for the agents (the monitor and the checks keep 20.0 m)
+00:12:56 cameras: detection on 11 surveyors
+00:12:56 safety monitor mode: evaluation; separation stop: first breach
+00:12:56 control panel: http://localhost:8080
+00:12:56 GCS phase: launch at sim 7.4 s (wall 0 s)
+00:43:08 GCS phase: form at sim 183.4 s (wall 1811 s)
+00:59:03 GCS phase: start at sim 316.7 s (wall 2767 s)
+00:59:56 GCS phase: sweep at sim 325.1 s (wall 2820 s)
+01:06:01 GCS phase: recall at sim 376.2 s (wall 3185 s)
+01:17:10 GCS phase: land at sim 478.8 s (wall 3853 s)
+02:43:15 GCS phase: swap at sim 1049.8 s (wall 9019 s)
+03:14:06 GCS phase: wait_launch at sim 1169.8 s (wall 10870 s)
+04:20:33 GCS phase: launch at sim 1472.2 s (wall 14856 s)
+04:46:14 GCS phase: form at sim 1629.3 s (wall 16398 s)
+04:59:12 GCS phase: start at sim 1770.6 s (wall 17176 s)
+04:59:59 GCS phase: sweep at sim 1779.1 s (wall 17222 s)
+05:04:02 GCS phase: recall at sim 1817.9 s (wall 17466 s)
+05:05:44 GCS phase: land at sim 1834.6 s (wall 17567 s)
+06:26:22 GCS phase: done at sim 2403.9 s (wall 22405 s)
+06:26:22 finished: SAFETY BREACH (run continued, D57 c): 13 breaches, first [('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.94, 1649.6), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.88, 1649.7), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.82, 1649.8)]
+06:28:57 summary: {"packet_delivery": {"fragments_per_hop": {"overall_delivery_ratio": 0.9883, "by_type": {"ACK": {"sent": 1982, "delivered": 1953, "lost": {"ber": 0, "extra": 0, "no_link": 0, "distance": 29}, "delivery_ratio": 0.9854}, "COMMAND": {"sent": 491762, "delivered": 485856, "lost": {"ber": 0, "extra": 0, "no_link": 0, "distance": 5906}, "delivery_ratio": 0.988}, "HEARTBEAT": {"sent": 44609708, "delivered": 44087271, "lost": {"ber": 0, "extra": 0, "no_link": 0, "distance": 522437}, "delivery_ratio": 0.9883}, "POI_REPORT": {"sent": 2276, "delivered": 1982, "lost": {"ber": 0, "extra": 0, "no_link": 161, "distance": 133}, "delivery_ratio": 0.8708}, "REPORTED_LIST": {"sent": 234772, "delivered": 232109, "lost": {"ber": 0, "extra": 0, "no_link": 0, "distance": 2663}, "delivery_ratio": 0.9887}}}, "unicast_messages": {"POI_REPORT": {"created": 13, "delivered": 13, "late": 0, "expired": 0, "delivery_ratio": 1.0, "latency_s": {"min": 0.1107, "mean": 0.3568, "max": 1.3637}}}, "floods": {"COMMAND": {"floods": 2639, "mean_share_of_nodes_reached": 0.9995}, "HEARTBEAT": {"floods": 227677, "mean_share_of_nodes_reached": 0.9993}, "REPORTED_LIST": {"floods": 1198, "mean_share_of_nodes_reached": 0.9997}}, "params_at_end": {"ber": 0.0, "extra_loss": 0.0, "r_comm": 100.0, "rate_bps": 2000000.0, "hop_latency_s": 0.005, "dist_loss_start": 0.85, "dist_loss_edge": 0.95, "dist_loss_p_edge": 0.3}}, "report_latency_s": {"min": 0.6077, "mean": 1.0086, "max": 1.9, "n": 10}, "markers_reported": 10, "connectivity_availability": {"iris_gimbal_4k_0": {"samples": 1137, "share_with_path": 1.0}, "iris_gimbal_4k_1": {"samples": 835, "share_with_path": 1.0}, "iris_gimbal_4k_10": {"samples": 1221, "share_with_path": 1.0}, "iris_gimbal_4k_2": {"samples": 1084, "share_with_path": 1.0}, "iris_gimbal_4k_3": {"samples": 1196, "share_with_path": 1.0}, "iris_gimbal_4k_4": {"samples": 988, "share_with_path": 1.0}, "iris_gimbal_4k_5": {"samples": 878, "share_with_path": 1.0}, "iris_gimbal_4k_6": {"samples": 1172, "share_with_path": 1.0}, "iris_gimbal_4k_7": {"samples": 1240, "share_with_path": 1.0}, "iris_gimbal_4k_8": {"samples": 1041, "share_with_path": 1.0}, "iris_gimbal_4k_9": {"samples": 948, "share_with_path": 1.0}, "lab_iris_gimbal_nocam_0": {"samples": 1281, "share_with_path": 1.0}, "lab_iris_gimbal_nocam_2": {"samples": 1264, "share_with_path": 1.0}, "lab_iris_gimbal_nocam_3": {"samples": 1136, "share_with_path": 1.0}, "lab_iris_gimbal_nocam_4": {"samples": 1190, "share_with_path": 1.0}, "lab_iris_gimb
+06:28:57 T7r2 check: FAIL [{"separation": {"airborne_min_m": 19.74, "at": 1650.395, "pair": ["iris_gimbal_4k_9", "iris_gimbal_4k_1"], "parked_min_m": 5.87, "parked_pair": ["lab_iris_gimbal_nocam_6", "iris_gimbal_4k_10"]}}, {"ended": {"end": "SAFETY BREACH (run continued, D57 c): 13 breaches, first [('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.94, 1649.6), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.88, 1649.7), ('separation', 'iris_gimbal_4k_9', 'iris_gimbal_4k_1', 19.82, 1649.8)]", "mission_end": {"t": 1817.8554, "reason": "all_markers_reported"}}}]
+06:28:57 run folder: /workspace/runs/mpstme_skyquest_T6j_20261202T001256Z

@@ -1,0 +1,12 @@
+$ python3 -m analysis.team_log_check runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z
+(exit 0)
+{
+ "file": "runs/mpstme_skyquest_T9_sim_shakedown4_20261128T113244Z/team_log/mission.jsonl",
+ "records": {
+  "mission": 2,
+  "comms": 66,
+  "state": 326,
+  "command": 19567
+ },
+ "problems": 0
+}

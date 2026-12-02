@@ -1,0 +1,40 @@
+name: b029
+note: 'b028 + T9-181 (a vertical move does not hold for braking room past its own end, against a drone heard still: b028
+  s6/s7/s8/s10/s11/s12 - a spare held 1 m below 45 m under a lander hovering at 74 m over the next pad, 29.5 m away, each
+  waited for the other for 2,400 s) + T9-182 (a lander yielding in its descent may step back up 30 m, not 12: b028 s4/s9 -
+  it stopped 10 m above a spare''s way out, neither moved for 935 s). Compare with b028.'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.live.hold_extra_m=1.0
+- swaps.accel_ahead_s=1.0
+- swaps.accel_ahead_only=[[relay,on_station]]
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8
+- label: s9
+  seed: 9
+- label: s10
+  seed: 10
+- label: s11
+  seed: 11
+- label: s12
+  seed: 12

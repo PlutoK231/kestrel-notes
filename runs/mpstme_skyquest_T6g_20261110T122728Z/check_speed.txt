@@ -1,0 +1,562 @@
+[INFO] [1794319990.920043481] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261110T122629Z/bag/bag_0.db3' for READ_ONLY.
+{
+ "limit_mps": 9.9,
+ "kit_pose_log": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.748,
+     "at_sim_s": 567.62
+    },
+    "3d": {
+     "max_mps": 10.751,
+     "at_sim_s": 567.62
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.459,
+     "at_sim_s": 568.13
+    },
+    "3d": {
+     "max_mps": 10.462,
+     "at_sim_s": 568.13
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.897,
+     "at_sim_s": 560.14
+    },
+    "3d": {
+     "max_mps": 10.901,
+     "at_sim_s": 560.14
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.614,
+     "at_sim_s": 560.66
+    },
+    "3d": {
+     "max_mps": 10.617,
+     "at_sim_s": 560.66
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.81,
+     "at_sim_s": 560.25
+    },
+    "3d": {
+     "max_mps": 10.813,
+     "at_sim_s": 560.25
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.533,
+     "at_sim_s": 560.76
+    },
+    "3d": {
+     "max_mps": 10.536,
+     "at_sim_s": 560.76
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_3": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 9.201,
+     "at_sim_s": 309.07
+    },
+    "3d": {
+     "max_mps": 9.204,
+     "at_sim_s": 309.07
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.989,
+     "at_sim_s": 309.68
+    },
+    "3d": {
+     "max_mps": 8.991,
+     "at_sim_s": 309.68
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_4": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 9.822,
+     "at_sim_s": 559.84
+    },
+    "3d": {
+     "max_mps": 9.825,
+     "at_sim_s": 559.84
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.537,
+     "at_sim_s": 560.35
+    },
+    "3d": {
+     "max_mps": 9.539,
+     "at_sim_s": 560.35
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_5": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.572,
+     "at_sim_s": 560.25
+    },
+    "3d": {
+     "max_mps": 10.576,
+     "at_sim_s": 560.25
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.295,
+     "at_sim_s": 560.66
+    },
+    "3d": {
+     "max_mps": 10.297,
+     "at_sim_s": 560.66
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_6": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 8.811,
+     "at_sim_s": 62.94
+    },
+    "3d": {
+     "max_mps": 8.813,
+     "at_sim_s": 62.94
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.542,
+     "at_sim_s": 63.44
+    },
+    "3d": {
+     "max_mps": 8.544,
+     "at_sim_s": 63.44
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_7": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.09,
+     "at_sim_s": 617.92
+    },
+    "3d": {
+     "max_mps": 10.093,
+     "at_sim_s": 617.92
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.815,
+     "at_sim_s": 618.42
+    },
+    "3d": {
+     "max_mps": 9.818,
+     "at_sim_s": 618.42
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_8": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 9.42,
+     "at_sim_s": 220.11
+    },
+    "3d": {
+     "max_mps": 9.424,
+     "at_sim_s": 220.11
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.164,
+     "at_sim_s": 220.62
+    },
+    "3d": {
+     "max_mps": 9.166,
+     "at_sim_s": 220.62
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_9": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.333,
+     "at_sim_s": 560.04
+    },
+    "3d": {
+     "max_mps": 10.337,
+     "at_sim_s": 560.04
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.039,
+     "at_sim_s": 560.56
+    },
+    "3d": {
+     "max_mps": 10.041,
+     "at_sim_s": 560.56
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_10": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.647,
+     "at_sim_s": 69.5
+    },
+    "3d": {
+     "max_mps": 10.65,
+     "at_sim_s": 69.5
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.352,
+     "at_sim_s": 70.01
+    },
+    "3d": {
+     "max_mps": 10.355,
+     "at_sim_s": 70.01
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_11": {
+   "samples": 12367,
+   "over_0.1s": {
+    "horizontal": {
+     "max_mps": 10.435,
+     "at_sim_s": 560.25
+    },
+    "3d": {
+     "max_mps": 10.439,
+     "at_sim_s": 560.25
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.155,
+     "at_sim_s": 560.76
+    },
+    "3d": {
+     "max_mps": 10.158,
+     "at_sim_s": 560.76
+    }
+   }
+  }
+ },
+ "our_telemetry": {
+  "ardupilot_iris_gimbal_6": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.333,
+     "at_sim_s": 63.22
+    },
+    "3d": {
+     "max_mps": 8.334,
+     "at_sim_s": 63.22
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_10": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.478,
+     "at_sim_s": 70.22
+    },
+    "3d": {
+     "max_mps": 9.481,
+     "at_sim_s": 70.22
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_0": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.453,
+     "at_sim_s": 568.14
+    },
+    "3d": {
+     "max_mps": 10.456,
+     "at_sim_s": 568.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_4": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.496,
+     "at_sim_s": 560.14
+    },
+    "3d": {
+     "max_mps": 9.497,
+     "at_sim_s": 560.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_7": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.685,
+     "at_sim_s": 643.14
+    },
+    "3d": {
+     "max_mps": 9.685,
+     "at_sim_s": 643.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_11": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.579,
+     "at_sim_s": 156.14
+    },
+    "3d": {
+     "max_mps": 9.579,
+     "at_sim_s": 156.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.963,
+     "at_sim_s": 560.14
+    },
+    "3d": {
+     "max_mps": 9.963,
+     "at_sim_s": 560.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_5": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.651,
+     "at_sim_s": 561.14
+    },
+    "3d": {
+     "max_mps": 9.654,
+     "at_sim_s": 561.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_8": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.559,
+     "at_sim_s": 227.14
+    },
+    "3d": {
+     "max_mps": 9.559,
+     "at_sim_s": 227.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 10.019,
+     "at_sim_s": 561.14
+    },
+    "3d": {
+     "max_mps": 10.021,
+     "at_sim_s": 561.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_9": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 9.729,
+     "at_sim_s": 560.14
+    },
+    "3d": {
+     "max_mps": 9.73,
+     "at_sim_s": 560.14
+    }
+   }
+  },
+  "ardupilot_iris_gimbal_3": {
+   "samples": 1255,
+   "over_0.2s": {
+    "horizontal": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    },
+    "3d": {
+     "max_mps": 0.0,
+     "at_sim_s": null
+    }
+   },
+   "over_1s": {
+    "horizontal": {
+     "max_mps": 8.857,
+     "at_sim_s": 313.14
+    },
+    "3d": {
+     "max_mps": 8.857,
+     "at_sim_s": 313.14
+    }
+   }
+  }
+ },
+ "kit_max_0.1s_mps": 10.901,
+ "within_limit": false
+}

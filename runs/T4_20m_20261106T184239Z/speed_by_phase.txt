@@ -1,0 +1,10 @@
+guided     sim     5.5-    5.5 (   0.0 s)  max horiz 0.000 at 5.519  max 3D 0.000 at 5.519
+arm        sim     5.5-   26.4 (  20.9 s)  max horiz 0.000 at 5.519  max 3D 0.000 at 5.519
+take-off   sim    26.4-   48.0 (  21.6 s)  max horiz 0.019 at 29.75  max 3D 2.567 at 32.066
+camera     sim    48.0-   48.0 (   0.0 s)  max horiz 0.002 at 48.011  max 3D 1.468 at 48.011
+out leg    sim    48.0-   80.8 (  32.8 s)  max horiz 9.460 at 52.693  max 3D 9.461 at 52.693
+descend    sim    80.8-   98.7 (  17.9 s)  max horiz 0.403 at 81.794  max 3D 1.574 at 83.007
+sweep      sim    98.7-  400.1 ( 301.4 s)  max horiz 9.802 at 357.821  max 3D 9.803 at 357.821
+climb      sim   400.1-  422.2 (  22.1 s)  max horiz 9.020 at 400.163  max 3D 9.020 at 400.163
+home leg   sim   422.2-  467.7 (  45.5 s)  max horiz 9.314 at 426.892  max 3D 9.315 at 426.892
+land       sim   467.7-  539.4 (  71.7 s)  max horiz 0.565 at 468.845  max 3D 1.568 at 471.46

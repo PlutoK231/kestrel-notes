@@ -1,0 +1,26 @@
+18:42:39 plan at 20 m: 9 lanes, spacing 55.3 m, footprint 62.3 x 46.7 m, y_turn 229.1 m, pass 54.5 s
+18:42:40 1 drones connected
+18:42:40 ardupilot_iris_gimbal_0: set mode GUIDED: done
+18:43:23 ardupilot_iris_gimbal_0: arm: done
+18:43:52 ardupilot_iris_gimbal_0: take off to 45 m: done
+18:43:52 ardupilot_iris_gimbal_0: camera down: done
+18:44:29 ardupilot_iris_gimbal_0: route to (-221, -229, 45): done
+18:44:48 ardupilot_iris_gimbal_0: go to (-221, -229, 20): done
+18:44:48 sweep starts at sim 98.7 s; route 15 segments, 519 s; stops at sim 400.0 s
+18:44:48 segment 0: pass lane 0 at sim 99 s; 0 markers reported
+18:45:50 segment 1: shift lane 1 at sim 154 s; 0 markers reported
+18:46:02 segment 2: pass lane 1 at sim 165 s; 0 markers reported
+18:46:23 marker 4 confirmed at (-167.9, 50.7) -> reported
+18:47:03 segment 3: shift lane 2 at sim 220 s; 1 markers reported
+18:47:15 segment 4: pass lane 2 at sim 231 s; 1 markers reported
+18:48:16 segment 5: shift lane 3 at sim 287 s; 1 markers reported
+18:48:28 segment 6: pass lane 3 at sim 298 s; 1 markers reported
+18:49:30 segment 7: shift lane 4 at sim 353 s; 1 markers reported
+18:49:42 segment 8: pass lane 4 at sim 364 s; 1 markers reported
+18:50:21 sweep done at sim 400.1 s
+18:50:44 ardupilot_iris_gimbal_0: go to (0, 77, 70): done
+18:51:32 ardupilot_iris_gimbal_0: route to (-356, -15, 70): done
+18:52:50 ardupilot_iris_gimbal_0: landed and disarmed: done
+18:52:50 landed 0.011 m from the spawn point, armed False
+18:52:50 done: {"ok": true, "failure": null, "altitude_m": 20.0, "wall_s": 609.8, "sim_s": 533.9, "rtf": 0.875, "end_sim_time_s": 539.395, "landed_distance_m": 0.011, "armed_at_end": false, "plan": {"lanes_x": [-221.352, -166.014, -110.676, -55.338, 0.0, 55.338, 110.676, 166.014, 221.352], "spacing_m": 55.338, "footprint_m": [62.296, 46.722], "y_turn_m": 229.139}, "reported_ids": [4], "report_repeats_ignored": 0, "phases_sim_s": {"guided": [5.5, 5.5], "arm": [5.5, 26.4], "take-off": [26.4, 48.0], "camera": [48.0, 48.0], "out leg": [48.0, 80.8], "descend": [80.8, 98.69], "sweep": [98.69, 400.1], "climb": [400.1, 422.19], "home leg": [422.19, 467.69], "land": [467.69, 539.39]}, "speed_mps": 9.0, "detector_stats": {"frames": 2896, "no_pose": 0, "markers_seen": 39, "invalid_ids": 0, "proc_wall_s": 22.304933786392212}, "camera_clock_offset_s": 0.105, "params": {"R_SAFE": 20.0, "R_COMM": 100.0, "T_MAX_BATTERY": 20.0}}
+EXIT CODE 0

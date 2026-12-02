@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "wall_s": 2003.9,
+ "sim_s": 649.1,
+ "corner_of": {
+  "ardupilot_iris_gimbal_0": 1,
+  "ardupilot_iris_gimbal_1": 2,
+  "ardupilot_iris_gimbal_2": 0,
+  "ardupilot_iris_gimbal_3": 3
+ },
+ "corners": [
+  [
+   -350.0,
+   -50.0
+  ],
+  [
+   -250.0,
+   -50.0
+  ],
+  [
+   -250.0,
+   50.0
+  ],
+  [
+   -350.0,
+   50.0
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+# storyboard_gpu.yaml - the demo video from the FINAL camera mission on a GPU machine (D58 c).
+# Built by tools/t8_gpu_final.sh at the end of the run, nobody at the keyboard:
+#   python3 -m analysis.t8_make_video docs/video/storyboard_gpu.yaml --out runs/video/demo.mp4 \
+#       --var CAM=runs/<camera run folder> --var REC=runs/rec_<seed> --var RESULTS="<check lines>"
+# REC/<clip>/panel.mp4 (and gazebo.mp4) are filmed by tools/t8_autorec.py during the run; a clip that
+# was not recorded is left out. Times: sim seconds (topdown), seconds into a recording (clip).
+
+- card: "UAV-X Resilient BVLOS Swarm Challenge - Stage 2\nTeam mpstme_skyquest\n\nThirteen drones search a 500 m x 500 m forest for 10 marked sites,\nreport each to the ground station within 10 s through a radio relay chain,\nand stay connected, 20 m apart and inside the geofence on 20-minute batteries."
+  seconds: 10
+  size: 34
+
+- topdown: CAM
+  t0: 100
+  t1: 510
+  speed: 14
+  zoom: whole
+  caption: "Launch: the four relays go first and form the radio chain; then the nine surveyors form the line"
+
+- clip: REC/launch/panel.mp4
+  start: 0
+  seconds: 300
+  speed: 10
+  caption: "The control panel during launch: every drone's state, battery, pad and radio link"
+
+- clip: REC/sweep/gazebo.mp4
+  start: 0
+  seconds: 120
+  speed: 2
+  caption: "The simulator (Gazebo): the line of surveyors over the forest"
+
+- clip: REC/sweep/panel.mp4
+  start: 0
+  seconds: 480
+  speed: 10
+  caption: "The sweep: each marker a camera sees is reported with two images; the GCS has it in under a second"
+
+- topdown: CAM
+  t0: 510
+  t1: 660
+  speed: 8
+  zoom: whole
+  caption: "Top-down: green lines are radio links that are up; orange crosses are reported sites"
+
+- clip: REC/land/panel.mp4
+  start: 0
+  seconds: 300
+  speed: 10
+  caption: "Before the battery limit the whole fleet flies home in turn and lands on its pads"
+
+- topdown: CAM
+  t0: 660
+  t1: 1300
+  speed: 30
+  zoom: apron
+  caption: "Landing queue at the gate: one drone at a time, at least 20 m apart; packs swapped on the pads"
+
+- clip: REC/sweep2/panel.mp4
+  start: 0
+  seconds: 480
+  speed: 10
+  caption: "Sortie 2 sweeps from about 1790 s, when the last site can appear; it ends on all 10 reports"
+
+- topdown: CAM
+  t0: 1400
+  t1: END
+  speed: 30
+  zoom: whole
+  caption: "Sortie 2 and the return home"
+
+- card: "RESULTS"
+  seconds: 14
+  size: 30

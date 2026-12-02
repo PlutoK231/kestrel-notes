@@ -1,0 +1,1220 @@
+{
+ "packet_delivery": {
+  "fragments_per_hop": {
+   "overall_delivery_ratio": 1.0,
+   "by_type": {
+    "COMMAND": {
+     "sent": 5022,
+     "delivered": 5022,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0
+     },
+     "delivery_ratio": 1.0
+    },
+    "HEARTBEAT": {
+     "sent": 154472,
+     "delivered": 154472,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0
+     },
+     "delivery_ratio": 1.0
+    },
+    "REPORTED_LIST": {
+     "sent": 3844,
+     "delivered": 3844,
+     "lost": {
+      "ber": 0,
+      "extra": 0,
+      "no_link": 0
+     },
+     "delivery_ratio": 1.0
+    }
+   }
+  },
+  "unicast_messages": {},
+  "floods": {
+   "COMMAND": {
+    "floods": 826,
+    "mean_share_of_nodes_reached": 1.0
+   },
+   "HEARTBEAT": {
+    "floods": 21680,
+    "mean_share_of_nodes_reached": 1.0
+   },
+   "REPORTED_LIST": {
+    "floods": 540,
+    "mean_share_of_nodes_reached": 1.0
+   }
+  },
+  "params_at_end": {
+   "ber": 0.0,
+   "extra_loss": 0.0,
+   "r_comm": 100.0,
+   "rate_bps": 2000000.0,
+   "hop_latency_s": 0.005
+  }
+ },
+ "report_latency_s": null,
+ "markers_reported": 0,
+ "connectivity_availability": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 1005,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 987,
+   "share_with_path": 1.0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 975,
+   "share_with_path": 1.0
+  }
+ },
+ "min_airborne_separation_our_telemetry": {
+  "metres": 29.57,
+  "t_common_s": "1033.5211",
+  "pair": [
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_2"
+  ]
+ },
+ "longest_delivered_hop_m": 99.843,
+ "battery": null,
+ "reliefs": null,
+ "packs": null,
+ "ok": true,
+ "end": "done",
+ "wall_s": 1507.0,
+ "sim_s": 1084.1,
+ "real_time_factor": 0.719,
+ "plan": {
+  "surveyors": 2,
+  "relays": 1,
+  "flying": 3,
+  "extent": [
+   -250,
+   -140,
+   -60,
+   60
+  ],
+  "lanes_x": [
+   -221.35,
+   -168.65
+  ],
+  "spacing_m": 52.7,
+  "y_turn_m": 39.14,
+  "pass_s": 13.61,
+  "roles": {
+   "ardupilot_iris_gimbal_0": [
+    "relay",
+    0
+   ],
+   "ardupilot_iris_gimbal_1": [
+    "surveyor",
+    0
+   ],
+   "ardupilot_iris_gimbal_2": [
+    "surveyor",
+    1
+   ]
+  },
+  "launch_groups": [
+   [
+    "ardupilot_iris_gimbal_0"
+   ],
+   [
+    "ardupilot_iris_gimbal_1"
+   ],
+   [
+    "ardupilot_iris_gimbal_2"
+   ]
+  ],
+  "corridor_y": {
+   "ardupilot_iris_gimbal_0": -30,
+   "ardupilot_iris_gimbal_1": -30,
+   "ardupilot_iris_gimbal_2": -30
+  },
+  "chain": [
+   "ardupilot_iris_gimbal_2",
+   "ardupilot_iris_gimbal_1",
+   "ardupilot_iris_gimbal_0",
+   "GCS"
+  ],
+  "sortie_cap_s": 1080.0,
+  "sweep_end_after_first_takeoff_s": 915.9,
+  "expected": {
+   "start_t": 147.5,
+   "takeoff": {
+    "ardupilot_iris_gimbal_0": 0.0,
+    "ardupilot_iris_gimbal_1": 31.1,
+    "ardupilot_iris_gimbal_2": 62.3
+   },
+   "on_station": {
+    "ardupilot_iris_gimbal_0": 65.0,
+    "ardupilot_iris_gimbal_1": 105.4,
+    "ardupilot_iris_gimbal_2": 143.5
+   },
+   "landing": {
+    "ardupilot_iris_gimbal_0": 1020.0,
+    "ardupilot_iris_gimbal_1": 1044.6,
+    "ardupilot_iris_gimbal_2": 1069.2
+   },
+   "sortie_s": {
+    "ardupilot_iris_gimbal_0": 1020.0,
+    "ardupilot_iris_gimbal_1": 1013.4,
+    "ardupilot_iris_gimbal_2": 1007.0
+   }
+  }
+ },
+ "profile": "t6a_small",
+ "end_reason": "time_limit",
+ "gcs_times": {
+  "first_takeoff": 20.722089501471192,
+  "form": 127.2210895014712,
+  "start": 187.4210895014712,
+  "sweep": 189.822,
+  "recall": 936.6210895014711,
+  "home": 943.4210895014712,
+  "land": 1001.8210895014712,
+  "done": 1103.821089501471
+ },
+ "t0_start": 189.4210895014712,
+ "landed": {
+  "ardupilot_iris_gimbal_0": {
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_1": {
+   "distance_from_pad_m": 0.024,
+   "armed": false,
+   "z": 0.19
+  },
+  "ardupilot_iris_gimbal_2": {
+   "distance_from_pad_m": 0.006,
+   "armed": false,
+   "z": 0.19
+  }
+ },
+ "breaches": [],
+ "params": {
+  "R_SAFE": 20.0,
+  "R_COMM": 100.0,
+  "T_MAX_BATTERY": 20.0
+ },
+ "safety_holds": {
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_1": 0,
+  "ardupilot_iris_gimbal_2": 0
+ },
+ "monitor_mode": "test",
+ "breaches_logged": 0,
+ "governor": {
+  "ardupilot_iris_gimbal_0": {
+   "sends": 4320,
+   "limited": 147,
+   "brakes": 0,
+   "max_cmd_h_mps": 8.373429844368642,
+   "max_cmd_v_mps": 3.0,
+   "max_cmd_accel_mps2": 2.5000000000000013,
+   "ceiling_mps": 8.8
+  },
+  "ardupilot_iris_gimbal_1": {
+   "sends": 3991,
+   "limited": 139,
+   "brakes": 0,
+   "max_cmd_h_mps": 8.744192401647068,
+   "max_cmd_v_mps": 3.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "ceiling_mps": 8.8
+  },
+  "ardupilot_iris_gimbal_2": {
+   "sends": 4112,
+   "limited": 139,
+   "brakes": 0,
+   "max_cmd_h_mps": 8.745158347547072,
+   "max_cmd_v_mps": 3.0,
+   "max_cmd_accel_mps2": 2.500000000000002,
+   "ceiling_mps": 8.8
+  }
+ },
+ "follow_slowed_ticks": {
+  "ardupilot_iris_gimbal_0": 0,
+  "ardupilot_iris_gimbal_1": 26,
+  "ardupilot_iris_gimbal_2": 55
+ },
+ "turn_lags_m": {
+  "ardupilot_iris_gimbal_1": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.745
+   ],
+   [
+    2,
+    -0.767
+   ],
+   [
+    3,
+    -0.756
+   ],
+   [
+    4,
+    -0.745
+   ],
+   [
+    5,
+    -0.734
+   ],
+   [
+    6,
+    -0.745
+   ],
+   [
+    7,
+    -0.745
+   ],
+   [
+    8,
+    -0.745
+   ],
+   [
+    9,
+    -0.745
+   ],
+   [
+    10,
+    -0.745
+   ],
+   [
+    11,
+    -0.745
+   ],
+   [
+    12,
+    -0.745
+   ],
+   [
+    13,
+    -0.745
+   ],
+   [
+    14,
+    -0.745
+   ],
+   [
+    15,
+    -0.745
+   ],
+   [
+    16,
+    -0.745
+   ],
+   [
+    17,
+    -0.745
+   ],
+   [
+    18,
+    -0.734
+   ],
+   [
+    19,
+    -0.745
+   ],
+   [
+    20,
+    -0.734
+   ],
+   [
+    21,
+    -0.745
+   ],
+   [
+    22,
+    -0.734
+   ],
+   [
+    23,
+    -0.745
+   ],
+   [
+    24,
+    -0.734
+   ],
+   [
+    25,
+    -1.001
+   ],
+   [
+    26,
+    -0.979
+   ],
+   [
+    27,
+    -0.957
+   ],
+   [
+    28,
+    -0.945
+   ],
+   [
+    29,
+    -0.945
+   ],
+   [
+    30,
+    -0.912
+   ],
+   [
+    31,
+    -0.912
+   ],
+   [
+    32,
+    -0.979
+   ],
+   [
+    33,
+    -1.012
+   ],
+   [
+    34,
+    -0.979
+   ],
+   [
+    35,
+    -0.99
+   ],
+   [
+    36,
+    -0.923
+   ],
+   [
+    37,
+    -0.912
+   ],
+   [
+    38,
+    -0.901
+   ],
+   [
+    39,
+    -0.934
+   ],
+   [
+    40,
+    -0.923
+   ],
+   [
+    41,
+    -0.957
+   ],
+   [
+    42,
+    -0.99
+   ],
+   [
+    43,
+    -0.99
+   ],
+   [
+    44,
+    -0.968
+   ],
+   [
+    45,
+    -0.945
+   ],
+   [
+    46,
+    -0.912
+   ],
+   [
+    47,
+    -0.912
+   ],
+   [
+    48,
+    -0.912
+   ],
+   [
+    49,
+    -0.945
+   ],
+   [
+    50,
+    -0.979
+   ],
+   [
+    51,
+    -1.001
+   ],
+   [
+    52,
+    -0.979
+   ],
+   [
+    53,
+    -0.968
+   ],
+   [
+    54,
+    -0.934
+   ],
+   [
+    55,
+    -0.934
+   ]
+  ],
+  "ardupilot_iris_gimbal_2": [
+   [
+    0,
+    0.0
+   ],
+   [
+    1,
+    -0.745
+   ],
+   [
+    2,
+    -0.767
+   ],
+   [
+    3,
+    -0.756
+   ],
+   [
+    4,
+    -0.745
+   ],
+   [
+    5,
+    -0.734
+   ],
+   [
+    6,
+    -0.778
+   ],
+   [
+    7,
+    -0.734
+   ],
+   [
+    8,
+    -0.767
+   ],
+   [
+    9,
+    -0.745
+   ],
+   [
+    10,
+    -0.734
+   ],
+   [
+    11,
+    -0.745
+   ],
+   [
+    12,
+    -0.745
+   ],
+   [
+    13,
+    -0.745
+   ],
+   [
+    14,
+    -0.745
+   ],
+   [
+    15,
+    -0.745
+   ],
+   [
+    16,
+    -0.767
+   ],
+   [
+    17,
+    -0.745
+   ],
+   [
+    18,
+    -0.734
+   ],
+   [
+    19,
+    -0.745
+   ],
+   [
+    20,
+    -0.734
+   ],
+   [
+    21,
+    -0.756
+   ],
+   [
+    22,
+    -0.734
+   ],
+   [
+    23,
+    -0.745
+   ],
+   [
+    24,
+    -0.734
+   ],
+   [
+    25,
+    -0.912
+   ],
+   [
+    26,
+    -0.912
+   ],
+   [
+    27,
+    -0.945
+   ],
+   [
+    28,
+    -0.968
+   ],
+   [
+    29,
+    -1.001
+   ],
+   [
+    30,
+    -0.979
+   ],
+   [
+    31,
+    -0.957
+   ],
+   [
+    32,
+    -0.923
+   ],
+   [
+    33,
+    -0.912
+   ],
+   [
+    34,
+    -0.912
+   ],
+   [
+    35,
+    -0.934
+   ],
+   [
+    36,
+    -0.912
+   ],
+   [
+    37,
+    -0.89
+   ],
+   [
+    38,
+    -0.901
+   ],
+   [
+    39,
+    -0.912
+   ],
+   [
+    40,
+    -0.879
+   ],
+   [
+    41,
+    -0.912
+   ],
+   [
+    42,
+    -0.901
+   ],
+   [
+    43,
+    -0.923
+   ],
+   [
+    44,
+    -0.912
+   ],
+   [
+    45,
+    -0.923
+   ],
+   [
+    46,
+    -0.879
+   ],
+   [
+    47,
+    -0.923
+   ],
+   [
+    48,
+    -0.912
+   ],
+   [
+    49,
+    -0.912
+   ],
+   [
+    50,
+    -0.912
+   ],
+   [
+    51,
+    -0.912
+   ],
+   [
+    52,
+    -0.912
+   ],
+   [
+    53,
+    -0.934
+   ],
+   [
+    54,
+    -0.968
+   ],
+   [
+    55,
+    -1.001
+   ]
+  ]
+ },
+ "speed_loop_history": [
+  {
+   "seg": 1,
+   "cruise_on_seg": 8.5,
+   "highest_peak": 8.552,
+   "reports": 2,
+   "next_seg": 3,
+   "next_cruise": 8.6
+  },
+  {
+   "seg": 2,
+   "cruise_on_seg": 8.5,
+   "highest_peak": 8.557,
+   "reports": 2,
+   "next_seg": 4,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 3,
+   "cruise_on_seg": 8.6,
+   "highest_peak": 8.694,
+   "reports": 2,
+   "next_seg": 5,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 4,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.77,
+   "reports": 2,
+   "next_seg": 6,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 5,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.779,
+   "reports": 2,
+   "next_seg": 7,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 6,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.774,
+   "reports": 2,
+   "next_seg": 8,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 7,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.801,
+   "reports": 2,
+   "next_seg": 9,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 8,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.784,
+   "reports": 2,
+   "next_seg": 10,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 9,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.763,
+   "reports": 2,
+   "next_seg": 11,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 10,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.836,
+   "reports": 2,
+   "next_seg": 12,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 11,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.819,
+   "reports": 2,
+   "next_seg": 13,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 12,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.776,
+   "reports": 2,
+   "next_seg": 14,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 13,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.796,
+   "reports": 2,
+   "next_seg": 15,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 14,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.779,
+   "reports": 2,
+   "next_seg": 16,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 15,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.822,
+   "reports": 2,
+   "next_seg": 17,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 16,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.778,
+   "reports": 2,
+   "next_seg": 18,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 17,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.793,
+   "reports": 2,
+   "next_seg": 19,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 18,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.772,
+   "reports": 2,
+   "next_seg": 20,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 19,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.8,
+   "reports": 2,
+   "next_seg": 21,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 20,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.825,
+   "reports": 2,
+   "next_seg": 22,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 21,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.777,
+   "reports": 2,
+   "next_seg": 23,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 22,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.77,
+   "reports": 2,
+   "next_seg": 24,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 23,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.778,
+   "reports": 2,
+   "next_seg": 25,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 24,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.91,
+   "reports": 2,
+   "next_seg": 26,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 25,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.938,
+   "reports": 2,
+   "next_seg": 27,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 26,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.865,
+   "reports": 2,
+   "next_seg": 28,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 27,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.898,
+   "reports": 2,
+   "next_seg": 29,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 28,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.87,
+   "reports": 2,
+   "next_seg": 30,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 29,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.699,
+   "reports": 2,
+   "next_seg": 31,
+   "next_cruise": 8.5
+  },
+  {
+   "seg": 30,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.066,
+   "reports": 2,
+   "next_seg": 32,
+   "next_cruise": 8.6
+  },
+  {
+   "seg": 31,
+   "cruise_on_seg": 8.5,
+   "highest_peak": 8.73,
+   "reports": 2,
+   "next_seg": 33,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 32,
+   "cruise_on_seg": 8.6,
+   "highest_peak": 8.848,
+   "reports": 2,
+   "next_seg": 34,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 33,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.557,
+   "reports": 2,
+   "next_seg": 35,
+   "next_cruise": 8.5
+  },
+  {
+   "seg": 34,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.967,
+   "reports": 2,
+   "next_seg": 36,
+   "next_cruise": 8.6
+  },
+  {
+   "seg": 35,
+   "cruise_on_seg": 8.5,
+   "highest_peak": 8.649,
+   "reports": 2,
+   "next_seg": 37,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 36,
+   "cruise_on_seg": 8.6,
+   "highest_peak": 8.756,
+   "reports": 2,
+   "next_seg": 38,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 37,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.003,
+   "reports": 2,
+   "next_seg": 39,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 38,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.867,
+   "reports": 2,
+   "next_seg": 40,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 39,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.825,
+   "reports": 2,
+   "next_seg": 41,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 40,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.76,
+   "reports": 2,
+   "next_seg": 42,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 41,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.786,
+   "reports": 2,
+   "next_seg": 43,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 42,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.636,
+   "reports": 2,
+   "next_seg": 44,
+   "next_cruise": 8.5
+  },
+  {
+   "seg": 43,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.055,
+   "reports": 2,
+   "next_seg": 45,
+   "next_cruise": 8.6
+  },
+  {
+   "seg": 44,
+   "cruise_on_seg": 8.5,
+   "highest_peak": 8.591,
+   "reports": 2,
+   "next_seg": 46,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 45,
+   "cruise_on_seg": 8.6,
+   "highest_peak": 8.718,
+   "reports": 2,
+   "next_seg": 47,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 46,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 9.083,
+   "reports": 2,
+   "next_seg": 48,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 47,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.843,
+   "reports": 2,
+   "next_seg": 49,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 48,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.787,
+   "reports": 2,
+   "next_seg": 50,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 49,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.804,
+   "reports": 2,
+   "next_seg": 51,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 50,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.95,
+   "reports": 2,
+   "next_seg": 52,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 51,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.886,
+   "reports": 2,
+   "next_seg": 53,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 52,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.974,
+   "reports": 2,
+   "next_seg": 54,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 53,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.94,
+   "reports": 2,
+   "next_seg": 55,
+   "next_cruise": 8.7
+  },
+  {
+   "seg": 54,
+   "cruise_on_seg": 8.7,
+   "highest_peak": 8.875,
+   "reports": 2,
+   "next_seg": 56,
+   "next_cruise": 8.7
+  }
+ ],
+ "cameras": {
+  "ardupilot_iris_gimbal_1": {
+   "frames": 6817,
+   "no_pose": 0,
+   "markers_seen": 1,
+   "invalid_ids": 1,
+   "proc_wall_s": 38.242552280426025,
+   "clock_offset_s": 0.079,
+   "confirmed": 0,
+   "reports": 0,
+   "skipped_already_reported": 0,
+   "skipped_already_pending": 0,
+   "sends": 0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "frames": 6923,
+   "no_pose": 0,
+   "markers_seen": 0,
+   "invalid_ids": 0,
+   "proc_wall_s": 33.79204034805298,
+   "clock_offset_s": 0.079,
+   "confirmed": 0,
+   "reports": 0,
+   "skipped_already_reported": 0,
+   "skipped_already_pending": 0,
+   "sends": 0
+  }
+ },
+ "reports_received": [],
+ "clock_offsets_at_start_s": {
+  "ardupilot_iris_gimbal_0": 0.0,
+  "ardupilot_iris_gimbal_1": 3.367650338503836e-05,
+  "ardupilot_iris_gimbal_2": -8.950147119080043e-05
+ },
+ "relay_position_sources": {
+  "ardupilot_iris_gimbal_0": {
+   "heartbeat": 3544,
+   "schedule": 0,
+   "plan": 201
+  }
+ },
+ "closest_approach": {
+  "apron_zone": {
+   "metres": 6.265,
+   "t": 1063.5211,
+   "pair": [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_1"
+   ]
+  },
+  "elsewhere": {
+   "metres": 21.203,
+   "t": 1055.5211,
+   "pair": [
+    "ardupilot_iris_gimbal_0",
+    "ardupilot_iris_gimbal_1"
+   ]
+  }
+ },
+ "connectivity_takeoff_to_landing": {
+  "ardupilot_iris_gimbal_0": {
+   "samples": 998,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_1": {
+   "samples": 987,
+   "share": 1.0
+  },
+  "ardupilot_iris_gimbal_2": {
+   "samples": 975,
+   "share": 1.0
+  }
+ },
+ "launch_duration_s": 159.6,
+ "landing_duration_s": 166.9,
+ "recall_t": 936.6211,
+ "sortie_s": {
+  "ardupilot_iris_gimbal_0": 1029.1,
+  "ardupilot_iris_gimbal_1": 1017.1,
+  "ardupilot_iris_gimbal_2": 1003.9
+ },
+ "sortie_cap_s": 1080.0
+}

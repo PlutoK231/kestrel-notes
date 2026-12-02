@@ -1,0 +1,37 @@
+14:28:56 run folder /workspace/runs/T3_20261106T142856Z; params {'R_SAFE': 20.0, 'R_COMM': 100.0, 'T_MAX_BATTERY': 20.0}
+14:29:04 4 drones connected
+14:29:04 demo start; corners [(-350.0, -50.0), (-250.0, -50.0), (-250.0, 50.0), (-350.0, 50.0)]; assignment {'ardupilot_iris_gimbal_0': 1, 'ardupilot_iris_gimbal_1': 2, 'ardupilot_iris_gimbal_2': 0, 'ardupilot_iris_gimbal_3': 3}
+14:29:04 ardupilot_iris_gimbal_0: launch
+14:32:02 ardupilot_iris_gimbal_0: 25.2 m above its pad, next may launch
+14:32:02 ardupilot_iris_gimbal_1: launch
+14:33:01 ardupilot_iris_gimbal_1: 25.2 m above its pad, next may launch
+14:33:01 ardupilot_iris_gimbal_2: launch
+14:33:49 ardupilot_iris_gimbal_2: 25.2 m above its pad, next may launch
+14:33:49 ardupilot_iris_gimbal_3: launch
+14:34:24 ardupilot_iris_gimbal_3: 25.2 m above its pad, next may launch
+14:35:39 all drones at their corners at 20 m
+14:35:40 ardupilot_iris_gimbal_0: image saved at z 20.0 m: ardupilot_iris_gimbal_0_z20m.png
+14:35:40 ardupilot_iris_gimbal_1: image saved at z 20.0 m: ardupilot_iris_gimbal_1_z20m.png
+14:35:40 ardupilot_iris_gimbal_2: image saved at z 20.0 m: ardupilot_iris_gimbal_2_z20m.png
+14:35:40 ardupilot_iris_gimbal_3: image saved at z 20.0 m: ardupilot_iris_gimbal_3_z20m.png
+14:35:40 laps start
+14:36:11 lap 1, leg 1 done
+14:36:43 lap 1, leg 2 done
+14:37:14 lap 1, leg 3 done
+14:37:45 lap 1, leg 4 done
+14:38:17 lap 2, leg 1 done
+14:38:48 lap 2, leg 2 done
+14:39:20 lap 2, leg 3 done
+14:39:55 lap 2, leg 4 done
+14:39:55 laps end
+14:39:55 ardupilot_iris_gimbal_0: return
+14:44:04 ardupilot_iris_gimbal_0: landed 0.01 m from its spawn point, armed False
+14:44:04 ardupilot_iris_gimbal_1: return
+14:49:47 ardupilot_iris_gimbal_1: landed 0.01 m from its spawn point, armed False
+14:49:47 ardupilot_iris_gimbal_2: return
+14:56:57 ardupilot_iris_gimbal_2: landed 0.01 m from its spawn point, armed False
+14:56:57 ardupilot_iris_gimbal_3: return
+15:04:59 ardupilot_iris_gimbal_3: landed 0.01 m from its spawn point, armed False
+15:04:59 demo end: OK; wall 2156 s, sim 648.9 s
+15:05:00 done; results in /workspace/runs/T3_20261106T142856Z
+EXIT CODE 0

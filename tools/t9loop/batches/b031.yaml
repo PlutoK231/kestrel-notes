@@ -1,0 +1,40 @@
+name: b031
+note: 'b030 + T9-188 (a queued drone''s hold point no longer ratchets forward on a slow drift: b030 s2/s12, b030x s16 drones
+  0.3-1.1 m apart) + T9-189 (relay spare slides once the old relay is heard on the ground: b030 s10) + T9-190 (no degrade for
+  a holder still on its pad: b030 s5) + T9-191 (the GCS never hands out a pad it hears a drone sitting on: b030 s4).
+  Regression: analysis/t9_jams.py b024 ... b031.'
+procs: 12
+speedup: 1.0
+max_min: 110
+set:
+- swaps.schedule_file=runs/swap_plans/design/d56.json
+- geofence.v.edge_half_width_m=120
+- swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]
+- swaps.live.hold_extra_m=1.0
+- swaps.accel_ahead_s=1.0
+- swaps.accel_ahead_only=[[relay,on_station]]
+runs:
+- label: s1
+  seed: 1
+- label: s2
+  seed: 2
+- label: s3
+  seed: 3
+- label: s4
+  seed: 4
+- label: s5
+  seed: 5
+- label: s6
+  seed: 6
+- label: s7
+  seed: 7
+- label: s8
+  seed: 8
+- label: s9
+  seed: 9
+- label: s10
+  seed: 10
+- label: s11
+  seed: 11
+- label: s12
+  seed: 12

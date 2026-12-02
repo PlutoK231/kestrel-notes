@@ -1,0 +1,13 @@
+# queue_t7r2_lab_r4c.yaml - round 4 second follow-up (24 Nov, 04:40 IST): two relays killed again,
+# on the code with decision 100 (the pass in progress is cut at the pulled-in turn row). Its
+# round-4 run (lane 1) stalled after the sortie-1 recall: the line stopped at the old turn row,
+# out of reach of the two relays left, and the GCS never heard the surveyors again (stopped by
+# hand at sim 2830 s, recorded as CRASH). Runs on lane 2's container after lane 2's round-4 runs
+# (tools/batch/t7r2_followup2.sh).
+batch: "t7r2-lab-r4c"
+runs:
+  - {label: kill-two-relays, t7r2: true, no_cameras: true, scenario: mission/scenarios/t7r2_lab.yaml, seed: 506, lane: 2,
+     overrides: {"mission.run_tag": "T7r2_lab_killtwo",
+                 "mission.kills": [{"target": "relay:1", "at": "turn", "pass": 1, "sortie": 1},
+                                   {"target": "relay:2", "at": "middle", "pass": 1, "sortie": 1}]},
+     expected_min: 520, max_min: 900}

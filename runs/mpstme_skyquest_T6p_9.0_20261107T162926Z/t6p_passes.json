@@ -1,0 +1,106 @@
+{
+ "cruise": 9.0,
+ "kit_time_offset_s": 0.05,
+ "alignment_rms_m": 0.117,
+ "passes": [
+  {
+   "seg": 0,
+   "length_m": 229.0,
+   "kit_h_0.1": 9.341,
+   "kit_3d_0.1": 9.341,
+   "kit_h_1.0": 9.194,
+   "kit_3d_1.0": 9.195,
+   "peak_where": "after turn",
+   "peak_frac": 0.09,
+   "own_3d": 9.344,
+   "own_h": 9.343,
+   "gap_kit_minus_own3d": -0.003
+  },
+  {
+   "seg": 1,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.332,
+   "kit_3d_0.1": 9.332,
+   "kit_h_1.0": 9.196,
+   "kit_3d_1.0": 9.197,
+   "peak_where": "after turn",
+   "peak_frac": 0.05,
+   "own_3d": 9.334,
+   "own_h": 9.333,
+   "gap_kit_minus_own3d": -0.002
+  },
+  {
+   "seg": 2,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.301,
+   "kit_3d_0.1": 9.302,
+   "kit_h_1.0": 9.147,
+   "kit_3d_1.0": 9.148,
+   "peak_where": "after turn",
+   "peak_frac": 0.05,
+   "own_3d": 9.302,
+   "own_h": 9.302,
+   "gap_kit_minus_own3d": -0.001
+  },
+  {
+   "seg": 3,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.307,
+   "kit_3d_0.1": 9.308,
+   "kit_h_1.0": 9.165,
+   "kit_3d_1.0": 9.166,
+   "peak_where": "after turn",
+   "peak_frac": 0.05,
+   "own_3d": 9.31,
+   "own_h": 9.309,
+   "gap_kit_minus_own3d": -0.003
+  },
+  {
+   "seg": 4,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.315,
+   "kit_3d_0.1": 9.315,
+   "kit_h_1.0": 9.181,
+   "kit_3d_1.0": 9.181,
+   "peak_where": "after turn",
+   "peak_frac": 0.05,
+   "own_3d": 9.318,
+   "own_h": 9.317,
+   "gap_kit_minus_own3d": -0.003
+  },
+  {
+   "seg": 5,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.315,
+   "kit_3d_0.1": 9.316,
+   "kit_h_1.0": 9.17,
+   "kit_3d_1.0": 9.171,
+   "peak_where": "after turn",
+   "peak_frac": 0.04,
+   "own_3d": 9.318,
+   "own_h": 9.317,
+   "gap_kit_minus_own3d": -0.003
+  },
+  {
+   "seg": 6,
+   "length_m": 457.8,
+   "kit_h_0.1": 9.326,
+   "kit_3d_0.1": 9.327,
+   "kit_h_1.0": 9.166,
+   "kit_3d_1.0": 9.167,
+   "peak_where": "after turn",
+   "peak_frac": 0.04,
+   "own_3d": 9.329,
+   "own_h": 9.329,
+   "gap_kit_minus_own3d": -0.003
+  }
+ ],
+ "highest_kit_0.1s_mps": 9.341,
+ "vs_9.5": "below",
+ "vs_9.9": "below",
+ "gap_full_passes": {
+  "mean": -0.003,
+  "max": -0.001,
+  "min": -0.003
+ }
+}

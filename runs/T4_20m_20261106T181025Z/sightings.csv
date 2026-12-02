@@ -1,0 +1,2 @@
+sighting,marker_id,start_t,end_t,n_frames,confirmed,est_x,est_y,max_pose_gap_s
+1,4,183.500,187.500,41,1,-167.933,50.057,0.000

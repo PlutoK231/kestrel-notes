@@ -1,0 +1,148 @@
+{
+ "run_dir": "runs/T10_track_20261201T081332Z",
+ "drones": 4,
+ "sim_rate": 0.33615347491701375,
+ "stagger_s": 60.0,
+ "track_loss_pct": 0,
+ "self_check": {
+  "closest_pair_m": 27.4,
+  "fence_depth_m": 10.0,
+  "track_vmax_mps": 9.5
+ },
+ "per_drone": {
+  "lab_iris_gimbal_nocam_0": {
+   "takeoff_lead_s": 5.1,
+   "arm_ahead_s": 14.0,
+   "arm_took_s": 4.3,
+   "takeoff_cmd_rel_s": 15.6,
+   "left_pad_after_s": 1.8,
+   "track_left_pad_rel_s": null,
+   "takeoff_done_after_s": 2.5,
+   "land_s": 13.3
+  },
+  "lab_iris_gimbal_nocam_1": {
+   "takeoff_lead_s": 5.1,
+   "arm_ahead_s": 14.0,
+   "arm_took_s": 0.3,
+   "takeoff_cmd_rel_s": 75.6,
+   "left_pad_after_s": 1.8,
+   "track_left_pad_rel_s": null,
+   "takeoff_done_after_s": 2.5,
+   "land_s": 13.2
+  },
+  "lab_iris_gimbal_nocam_2": {
+   "takeoff_lead_s": 5.1,
+   "arm_ahead_s": 14.0,
+   "arm_took_s": 0.3,
+   "takeoff_cmd_rel_s": 135.6,
+   "left_pad_after_s": 1.8,
+   "track_left_pad_rel_s": null,
+   "takeoff_done_after_s": 2.4,
+   "land_s": 14.4
+  },
+  "lab_iris_gimbal_nocam_3": {
+   "takeoff_lead_s": 5.1,
+   "arm_ahead_s": 45.0,
+   "arm_took_s": 0.3,
+   "disarmed_itself_after_s": 10.0,
+   "rearm_took_s": 0.8,
+   "takeoff_cmd_rel_s": 196.4,
+   "left_pad_after_s": 3.3,
+   "track_left_pad_rel_s": null,
+   "takeoff_done_after_s": 4.0,
+   "land_s": 13.2
+  }
+ },
+ "tracking_error_by_phase": {
+  "lift-off": {
+   "samples": 143,
+   "p50_m": 0.95,
+   "p99_m": 2.17,
+   "max_m": 2.17
+  },
+  "climb": {
+   "samples": 866,
+   "p50_m": 4.45,
+   "p99_m": 8.55,
+   "max_m": 8.6
+  },
+  "corridor": {
+   "samples": 1222,
+   "p50_m": 1.43,
+   "p99_m": 14.44,
+   "max_m": 14.6
+  },
+  "ride": {
+   "samples": 2294,
+   "p50_m": 0.51,
+   "p99_m": 6.32,
+   "max_m": 6.53
+  },
+  "down": {
+   "samples": 689,
+   "p50_m": 0.19,
+   "p99_m": 3.12,
+   "max_m": 3.19
+  },
+  "beside": {
+   "samples": 900,
+   "p50_m": 0.09,
+   "p99_m": 1.55,
+   "max_m": 1.58
+  },
+  "slide": {
+   "samples": 892,
+   "p50_m": 0.15,
+   "p99_m": 0.48,
+   "max_m": 0.5
+  },
+  "climb-out": {
+   "samples": 961,
+   "p50_m": 3.87,
+   "p99_m": 7.12,
+   "max_m": 7.14
+  },
+  "home": {
+   "samples": 3204,
+   "p50_m": 0.57,
+   "p99_m": 7.76,
+   "max_m": 8.11
+  },
+  "hold": {
+   "samples": 315,
+   "p50_m": 0.26,
+   "p99_m": 2.6,
+   "max_m": 2.6
+  },
+  "descent": {
+   "samples": 1983,
+   "p50_m": 0.17,
+   "p99_m": 2.63,
+   "max_m": 2.92
+  },
+  "LAND": {
+   "samples": 1089,
+   "p50_m": 1.52,
+   "p99_m": 3.0,
+   "max_m": 3.0
+  }
+ },
+ "tracking_error_all_but_liftoff_and_land": {
+  "p50_m": 0.5,
+  "p99_m": 12.68,
+  "p99_9_m": 14.4,
+  "max_m": 14.6
+ },
+ "peak_speed_telemetry_mps": 11.0,
+ "track_lag_at_leaving_pad": "see left_pad_after_s against takeoff_lead_s per drone",
+ "takeoff_command_to_leaving_pad_s": {
+  "each": [
+   1.8,
+   1.8,
+   1.8,
+   3.3
+  ],
+  "median": 1.8,
+  "max": 3.3
+ }
+}

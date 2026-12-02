@@ -1,0 +1,2 @@
+marker_id,x,y,detect_time_s,receive_time_s,latency_s,drone,n_frames,crop_bytes,frame_bytes,crop_file,frame_file
+4,-167.920,50.033,187.500,187.654,0.154,ardupilot_iris_gimbal_0,3,3543,10572,report_4_crop.jpg,report_4_frame.jpg

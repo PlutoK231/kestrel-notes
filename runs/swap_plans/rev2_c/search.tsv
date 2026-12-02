@@ -1,0 +1,180 @@
+11	40.0	17	False	16	None	None			100	relay 1: not relieved by its deadline 1278 s (+60); last: spare ardupilot_iris_gimbal_18 not ready (1521 > 957)
+11	40.0	0	False	18	None	None			131	relay 0: not relieved by its deadline 1349 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1586 > 966)
+11	40.0	1	False	18	None	None			163	relay 0: not relieved by its deadline 1371 s (+60); last: relay side point outside the fence
+11	40.0	13	False	17	None	None			176	relay 0: not relieved by its deadline 1359 s (+60); last: relay side point outside the fence
+11	40.0	4	False	17	None	None			177	relay 0: not relieved by its deadline 1348 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1525 > 963)
+11	40.0	23	False	19	None	None			177	relay 3: not relieved by its deadline 1440 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1673 > 1040)
+11	40.0	5	False	18	None	None			178	relay 0: not relieved by its deadline 1366 s (+60); last: relay side point outside the fence
+11	40.0	10	False	17	None	None			189	relay 0: not relieved by its deadline 1357 s (+60); last: relay side point outside the fence
+11	40.0	14	False	17	None	None			191	relay 0: not relieved by its deadline 1362 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1532 > 983)
+11	40.0	21	False	18	None	None			192	relay 3: not relieved by its deadline 1420 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1534 > 1035)
+11	40.0	19	False	17	None	None			201	relay 0: not relieved by its deadline 1369 s (+60); last: relay side point outside the fence
+11	40.0	9	False	17	None	None			204	relay 0: not relieved by its deadline 1350 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1548 > 965)
+11	40.0	2	False	14	None	None			214	surveyor 8: not relieved by its deadline 1190 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1392 > 730)
+11	40.0	15	False	18	None	None			246	relay 1: not relieved by its deadline 1317 s (+60); last: relay side point outside the fence
+11	40.0	11	False	17	None	None			251	relay 0: not relieved by its deadline 1347 s (+60); last: relay side point outside the fence
+11	40.0	27	False	18	None	None			160	relay 2: not relieved by its deadline 1391 s (+60); last: relay side point outside the fence
+11	40.0	8	False	19	None	None			297	relay 0: not relieved by its deadline 1379 s (+60); last: relay side point outside the fence
+11	40.0	7	False	19	None	None			303	surveyor 3: not relieved by its deadline 1452 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1731 > 983)
+11	40.0	12	False	18	None	None			324	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1657 > 1358)
+11	40.0	3	False	17	None	None			326	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1564 > 1328)
+11	40.0	22	False	19	None	None			328	relay 3: not relieved by its deadline 1443 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1710 > 1045)
+11	40.0	28	False	15	None	None			197	surveyor 8: not relieved by its deadline 1191 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1403 > 730)
+11	40.0	25	False	17	None	None			397	relay 1: not relieved by its deadline 1279 s (+60); last: relay side point outside the fence
+11	40.0	6	False	12	None	None			412	surveyor 8: no first-round handover between 399 and 1183 s (target 1103); last: spare ardupilot_iris_gimbal_8 not ready (1324 > 265)
+11	40.0	31	False	15	None	None			235	surveyor 8: not relieved by its deadline 1217 s (+60); last: spare ardupilot_iris_gimbal_18 not ready (1469 > 731)
+11	40.0	18	False	15	None	None			442	relay 1: not relieved by its deadline 1279 s (+60); last: relay side point outside the fence
+11	40.0	32	False	12	None	None			274	surveyor 8: no first-round handover between 399 and 1183 s (target 1071); last: spare ardupilot_iris_gimbal_9 not ready (1377 > 283)
+11	40.0	29	False	18	None	None			278	relay 1: not relieved by its deadline 1284 s (+60); last: relay side point outside the fence
+11	40.0	35	False	21	None	None			285	relay 3: not relieved by its deadline 1526 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1748 > 1334)
+11	40.0	33	False	16	None	None			294	relay 0: not relieved by its deadline 1356 s (+60); last: relay side point outside the fence
+11	40.0	30	False	22	None	None			309	surveyor 0: not relieved by its deadline 1554 s (+60); last: spare ardupilot_iris_gimbal_12 not ready (1843 > 1205)
+11	40.0	42	False	17	None	None			202	relay 0: not relieved by its deadline 1361 s (+60); last: relay side point outside the fence
+11	40.0	26	False	18	None	None			414	relay 0: not relieved by its deadline 1369 s (+60); last: spare ardupilot_iris_gimbal_10 not ready (1621 > 981)
+11	40.0	38	False	19	None	None			314	relay 0: not relieved by its deadline 1362 s (+60); last: relay side point outside the fence
+11	40.0	45	False	15	None	None			242	surveyor 1: not relieved by its deadline 1323 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1518 > 941)
+11	40.0	44	False	21	None	None			247	surveyor 2: not relieved by its deadline 1511 s (+60); last: spare ardupilot_iris_gimbal_20 not ready (1787 > 1145)
+11	40.0	39	False	20	None	None			335	relay 3: not relieved by its deadline 1475 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1674 > 1171)
+11	40.0	53	False	14	None	None			182	surveyor 8: not relieved by its deadline 1174 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 675)
+11	40.0	49	False	18	None	None			253	relay 0: not relieved by its deadline 1351 s (+60); last: relay side point outside the fence
+11	40.0	24	False	12	None	None			668	surveyor 8: no first-round handover between 399 and 1183 s (target 1077); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 288)
+11	40.0	55	False	20	None	None			190	relay 2: not relieved by its deadline 1440 s (+60); last: relay side point outside the fence
+11	40.0	52	False	20	None	None			225	relay 2: not relieved by its deadline 1482 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1751 > 1079)
+11	40.0	48	False	16	None	None			294	surveyor 7: not relieved by its deadline 1236 s (+60); last: spare ardupilot_iris_gimbal_20 not ready (1476 > 765)
+11	45.0	0	False	18	None	None			155	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1617 > 1036)
+11	40.0	43	False	22	None	None			430	surveyor 2: not relieved by its deadline 1625 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1893 > 1251)
+11	40.0	16	False	12	None	None			738	surveyor 8: no first-round handover between 399 and 1183 s (target 1105); last: spare ardupilot_iris_gimbal_9 not ready (1342 > 331)
+11	40.0	46	False	19	None	None			416	relay 0: not relieved by its deadline 1403 s (+60); last: relay side point outside the fence
+11	45.0	1	False	18	None	None			175	relay 0: not relieved by its deadline 1371 s (+60); last: relay side point outside the fence
+11	45.0	2	False	14	None	None			225	surveyor 8: not relieved by its deadline 1190 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1392 > 730)
+11	40.0	37	False	17	None	None			608	surveyor 4: not relieved by its deadline 1235 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1461 > 774)
+11	40.0	57	False	17	None	None			325	relay 0: not relieved by its deadline 1349 s (+60); last: relay side point outside the fence
+11	45.0	5	False	16	None	None			179	relay 1: not relieved by its deadline 1289 s (+60); last: relay side point outside the fence
+11	45.0	4	False	17	None	None			189	relay 0: not relieved by its deadline 1348 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1525 > 963)
+11	40.0	59	False	17	None	None			340	surveyor 3: not relieved by its deadline 1452 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1565 > 983)
+11	40.0	34	False	12	None	None			683	surveyor 8: no first-round handover between 399 and 1183 s (target 1062); last: spare ardupilot_iris_gimbal_9 not ready (1344 > 287)
+11	40.0	58	False	21	None	None			369	surveyor 2: not relieved by its deadline 1549 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1842 > 1094)
+11	45.0	7	False	16	None	None			217	relay 1: not relieved by its deadline 1277 s (+60); last: relay side point outside the fence
+11	40.0	20	False	11	None	None			901	surveyor 7: no first-round handover between 399 and 1167 s (target 1070); last: spare ardupilot_iris_gimbal_8 not ready (1323 > 272)
+11	40.0	36	False	17	None	None			705	relay 0: not relieved by its deadline 1381 s (+60); last: relay side point outside the fence
+11	45.0	10	False	16	None	None			177	relay 1: not relieved by its deadline 1284 s (+60); last: relay side point outside the fence
+11	45.0	9	False	17	None	None			211	relay 0: not relieved by its deadline 1350 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1545 > 965)
+11	45.0	17	False	18	None	None			107	relay 0: not relieved by its deadline 1369 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1565 > 981)
+11	45.0	13	False	21	None	None			217	relay 3: not relieved by its deadline 1526 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1807 > 1277)
+11	45.0	3	False	18	None	None			331	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1663 > 1035)
+11	40.0	47	False	10	None	None			608	surveyor 6: no first-round handover between 399 and 1139 s (target 947); last: spare ardupilot_iris_gimbal_1 not ready (1210 > 343)
+11	40.0	51	False	12	None	None			529	surveyor 8: no first-round handover between 399 and 1183 s (target 1090); last: spare ardupilot_iris_gimbal_8 not ready (1363 > 286)
+11	45.0	11	False	18	None	None			243	relay 2: not relieved by its deadline 1400 s (+60); last: relay side point outside the fence
+11	45.0	14	False	18	None	None			184	relay 0: not relieved by its deadline 1362 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1613 > 986)
+11	45.0	21	False	18	None	None			139	relay 0: not relieved by its deadline 1360 s (+60); last: relay side point outside the fence
+11	40.0	41	False	19	None	None			747	relay 3: not relieved by its deadline 1404 s (+60); last: separation 6.0 m ('ardupilot_iris_gimbal_13', 'ardupilot_iris_gimbal_2', 1312.0)
+11	45.0	8	False	19	None	None			359	surveyor 3: not relieved by its deadline 1452 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1625 > 983)
+11	45.0	15	False	18	None	None			254	relay 1: not relieved by its deadline 1317 s (+60); last: relay side point outside the fence
+11	45.0	12	False	18	None	None			323	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1664 > 1143)
+11	45.0	19	False	16	None	None			209	relay 1: not relieved by its deadline 1295 s (+60); last: relay side point outside the fence
+11	45.0	27	False	16	None	None			128	relay 1: not relieved by its deadline 1293 s (+60); last: relay side point outside the fence
+11	45.0	23	False	17	None	None			192	relay 0: not relieved by its deadline 1402 s (+60); last: relay side point outside the fence
+11	45.0	6	False	12	None	None			430	surveyor 8: no first-round handover between 399 and 1183 s (target 1103); last: spare ardupilot_iris_gimbal_8 not ready (1324 > 265)
+11	40.0	50	False	17	None	None			694	relay 0: not relieved by its deadline 1350 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1583 > 993)
+11	45.0	30	False	16	None	None			151	surveyor 8: not relieved by its deadline 1216 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1450 > 729)
+11	40.0	54	False	10	None	None			647	surveyor 6: no first-round handover between 399 and 1139 s (target 1003); last: spare ardupilot_iris_gimbal_1 not ready (1311 > 275)
+11	45.0	28	False	16	None	None			196	surveyor 8: not relieved by its deadline 1191 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1449 > 733)
+11	45.0	22	False	20	None	None			313	relay 3: not relieved by its deadline 1443 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1710 > 1106)
+11	45.0	31	False	15	None	None			243	surveyor 8: not relieved by its deadline 1217 s (+60); last: spare ardupilot_iris_gimbal_18 not ready (1469 > 731)
+11	45.0	29	False	17	None	None			280	relay 1: not relieved by its deadline 1284 s (+60); last: relay side point outside the fence
+11	45.0	44	False	18	None	None			141	relay 1: not relieved by its deadline 1278 s (+60); last: relay side point outside the fence
+11	45.0	32	False	12	None	None			283	surveyor 8: no first-round handover between 399 and 1183 s (target 1071); last: spare ardupilot_iris_gimbal_9 not ready (1377 > 283)
+11	45.0	33	False	16	None	None			280	relay 1: not relieved by its deadline 1286 s (+60); last: relay side point outside the fence
+11	45.0	42	False	16	None	None			196	relay 1: not relieved by its deadline 1292 s (+60); last: relay side point outside the fence
+11	45.0	18	False	16	None	None			453	relay 1: not relieved by its deadline 1279 s (+60); last: relay side point outside the fence
+11	45.0	26	False	18	None	None			426	relay 0: not relieved by its deadline 1369 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1584 > 981)
+11	45.0	35	False	25	None	None			323	surveyor 6: not relieved by its deadline 1732 s (+60); last: spare ardupilot_iris_gimbal_6 not ready (2046 > 1233)
+11	45.0	38	False	20	None	None			300	relay 0: not relieved by its deadline 1362 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1606 > 1090)
+11	45.0	25	False	17	None	None			461	relay 2: not relieved by its deadline 1427 s (+60); last: relay side point outside the fence
+11	45.0	45	False	16	None	None			253	surveyor 1: not relieved by its deadline 1323 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1517 > 941)
+11	45.0	39	False	23	None	None			407	surveyor 2: not relieved by its deadline 1623 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1953 > 1198)
+11	45.0	53	False	14	None	None			197	surveyor 8: not relieved by its deadline 1174 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 675)
+11	45.0	43	False	21	None	None			389	surveyor 0: not relieved by its deadline 1554 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1836 > 1101)
+11	45.0	52	False	16	None	None			230	relay 1: not relieved by its deadline 1319 s (+60); last: relay side point outside the fence
+11	40.0	40	False	9	None	None			1261	surveyor 5: no first-round handover between 399 and 1110 s (target 906); last: spare ardupilot_iris_gimbal_7 not ready (1255 > 302)
+11	45.0	55	False	15	None	None			176	surveyor 8: not relieved by its deadline 1222 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1431 > 729)
+11	40.0	56	False	18	None	None			1058	relay 0: not relieved by its deadline 1402 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1621 > 1085)
+11	45.0	24	False	12	None	None			660	surveyor 8: no first-round handover between 399 and 1183 s (target 1077); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 288)
+11	45.0	16	False	12	None	None			759	surveyor 8: no first-round handover between 399 and 1183 s (target 1105); last: spare ardupilot_iris_gimbal_9 not ready (1342 > 331)
+11	45.0	59	False	17	None	None			224	relay 1: not relieved by its deadline 1278 s (+60); last: relay side point outside the fence
+11	45.0	46	False	19	None	None			452	relay 0: not relieved by its deadline 1403 s (+60); last: relay side point outside the fence
+11	50.0	0	False	18	None	None			127	relay 0: not relieved by its deadline 1349 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1540 > 966)
+11	45.0	58	False	19	None	None			245	surveyor 3: not relieved by its deadline 1401 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1678 > 933)
+11	45.0	48	False	20	None	None			411	surveyor 3: not relieved by its deadline 1454 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1786 > 1039)
+11	45.0	49	False	21	None	None			384	surveyor 3: not relieved by its deadline 1507 s (+60); last: spare ardupilot_iris_gimbal_12 not ready (1815 > 1092)
+11	50.0	1	False	16	None	None			172	surveyor 8: not relieved by its deadline 1218 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1407 > 729)
+11	45.0	57	False	16	None	None			306	relay 1: not relieved by its deadline 1278 s (+60); last: relay side point outside the fence
+11	45.0	34	False	12	None	None			684	surveyor 8: no first-round handover between 399 and 1183 s (target 1062); last: spare ardupilot_iris_gimbal_9 not ready (1344 > 287)
+11	45.0	37	False	17	None	None			645	surveyor 4: not relieved by its deadline 1235 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1455 > 774)
+11	50.0	2	False	14	None	None			224	surveyor 8: not relieved by its deadline 1190 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1392 > 730)
+11	45.0	20	False	11	None	None			880	surveyor 7: no first-round handover between 399 and 1167 s (target 1070); last: spare ardupilot_iris_gimbal_8 not ready (1323 > 272)
+11	50.0	5	False	18	None	None			219	relay 0: not relieved by its deadline 1366 s (+60); last: relay side point outside the fence
+11	45.0	36	False	18	None	None			738	relay 0: not relieved by its deadline 1381 s (+60); last: relay side point outside the fence
+11	45.0	47	False	10	None	None			594	surveyor 6: no first-round handover between 399 and 1139 s (target 947); last: spare ardupilot_iris_gimbal_1 not ready (1210 > 343)
+11	50.0	10	False	17	None	None			195	relay 0: not relieved by its deadline 1357 s (+60); last: relay side point outside the fence
+11	50.0	11	False	19	None	None			216	relay 0: not relieved by its deadline 1347 s (+60); last: relay side point outside the fence
+11	45.0	51	False	12	None	None			564	surveyor 8: no first-round handover between 399 and 1183 s (target 1090); last: spare ardupilot_iris_gimbal_8 not ready (1363 > 286)
+11	50.0	17	False	19	None	None			122	relay 2: not relieved by its deadline 1394 s (+60); last: relay side point outside the fence
+11	50.0	4	False	19	None	None			319	surveyor 3: not relieved by its deadline 1450 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1715 > 1039)
+11	50.0	3	False	17	None	None			352	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1529 > 1300)
+11	50.0	9	False	17	None	None			251	relay 0: not relieved by its deadline 1350 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1543 > 964)
+11	50.0	7	False	15	None	None			315	surveyor 1: not relieved by its deadline 1322 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1428 > 889)
+11	50.0	8	False	18	None	None			315	surveyor 1: not relieved by its deadline 1376 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1531 > 943)
+11	50.0	13	False	21	None	None			280	surveyor 4: not relieved by its deadline 1569 s (+60); last: spare ardupilot_iris_gimbal_10 not ready (1854 > 1145)
+11	50.0	14	False	19	None	None			278	surveyor 3: not relieved by its deadline 1450 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1732 > 1038)
+11	50.0	15	False	18	None	None			257	relay 1: not relieved by its deadline 1317 s (+60); last: relay side point outside the fence
+11	50.0	19	False	16	None	None			219	relay 1: not relieved by its deadline 1295 s (+60); last: relay side point outside the fence
+11	45.0	54	False	10	None	None			636	surveyor 6: no first-round handover between 399 and 1139 s (target 1003); last: spare ardupilot_iris_gimbal_1 not ready (1311 > 275)
+11	50.0	12	False	15	None	None			336	relay 1: not relieved by its deadline 1276 s (+60); last: relay side point outside the fence
+11	50.0	6	False	12	None	None			408	surveyor 8: no first-round handover between 399 and 1183 s (target 1103); last: spare ardupilot_iris_gimbal_8 not ready (1324 > 265)
+11	45.0	41	False	20	None	None			877	surveyor 1: not relieved by its deadline 1486 s (+60); last: spare ardupilot_iris_gimbal_18 not ready (1767 > 1047)
+11	50.0	21	False	17	None	None			234	surveyor 3: not relieved by its deadline 1401 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1512 > 987)
+11	45.0	50	False	16	None	None			742	relay 0: not relieved by its deadline 1350 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1511 > 993)
+11	50.0	30	False	16	None	None			153	surveyor 8: not relieved by its deadline 1216 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1448 > 729)
+11	50.0	27	False	17	None	None			179	relay 0: not relieved by its deadline 1362 s (+60); last: relay side point outside the fence
+11	50.0	23	False	20	None	None			212	relay 3: not relieved by its deadline 1440 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1730 > 1098)
+11	50.0	28	False	16	None	None			188	surveyor 8: not relieved by its deadline 1191 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1406 > 730)
+11	50.0	22	False	16	None	None			333	surveyor 7: not relieved by its deadline 1275 s (+60); last: spare ardupilot_iris_gimbal_21 not ready (1467 > 797)
+11	50.0	31	False	16	None	None			245	surveyor 8: not relieved by its deadline 1217 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1472 > 729)
+11	50.0	44	False	19	None	None			160	relay 2: not relieved by its deadline 1389 s (+60); last: relay side point outside the fence
+11	50.0	32	False	12	None	None			275	surveyor 8: no first-round handover between 399 and 1183 s (target 1071); last: spare ardupilot_iris_gimbal_9 not ready (1377 > 283)
+11	50.0	29	False	21	None	None			350	surveyor 4: not relieved by its deadline 1498 s (+60); last: spare ardupilot_iris_gimbal_16 not ready (1784 > 1036)
+11	50.0	39	False	18	None	None			249	relay 0: not relieved by its deadline 1348 s (+60); last: relay side point outside the fence
+11	50.0	35	False	16	None	None			289	surveyor 1: not relieved by its deadline 1268 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1472 > 837)
+11	50.0	25	False	18	None	None			394	relay 0: not relieved by its deadline 1377 s (+60); last: relay side point outside the fence
+11	50.0	33	False	16	None	None			322	relay 0: not relieved by its deadline 1356 s (+60); last: relay side point outside the fence
+11	50.0	18	False	16	None	None			519	surveyor 1: not relieved by its deadline 1329 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1606 > 886)
+11	50.0	26	False	18	None	None			420	relay 0: not relieved by its deadline 1369 s (+60); last: spare ardupilot_iris_gimbal_14 not ready (1571 > 981)
+11	50.0	42	False	18	None	None			247	relay 3: not relieved by its deadline 1413 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1661 > 1250)
+11	50.0	45	False	17	None	None			255	surveyor 1: not relieved by its deadline 1323 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1573 > 941)
+11	45.0	40	False	9	None	None			1237	surveyor 5: no first-round handover between 399 and 1110 s (target 906); last: spare ardupilot_iris_gimbal_7 not ready (1255 > 302)
+11	50.0	43	False	19	None	None			324	relay 0: not relieved by its deadline 1360 s (+60); last: relay side point outside the fence
+11	50.0	38	False	19	None	None			383	relay 0: not relieved by its deadline 1362 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1633 > 1074)
+11	50.0	53	False	14	None	None			178	surveyor 8: not relieved by its deadline 1174 s (+60); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 675)
+11	50.0	55	False	15	None	None			183	surveyor 8: not relieved by its deadline 1222 s (+60); last: spare ardupilot_iris_gimbal_17 not ready (1431 > 729)
+11	50.0	16	False	12	None	None			738	surveyor 8: no first-round handover between 399 and 1183 s (target 1105); last: spare ardupilot_iris_gimbal_9 not ready (1342 > 331)
+11	45.0	56	False	19	None	None			1050	relay 0: not relieved by its deadline 1402 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1623 > 1086)
+11	50.0	49	False	16	None	None			262	surveyor 8: not relieved by its deadline 1216 s (+60); last: spare ardupilot_iris_gimbal_23 not ready (1457 > 732)
+11	50.0	52	False	17	None	None			229	relay 1: not relieved by its deadline 1319 s (+60); last: relay side point outside the fence
+11	50.0	24	False	12	None	None			666	surveyor 8: no first-round handover between 399 and 1183 s (target 1077); last: spare ardupilot_iris_gimbal_9 not ready (1394 > 288)
+11	50.0	48	False	24	None	None			346	surveyor 0: not relieved by its deadline 1604 s (+60); last: spare ardupilot_iris_gimbal_22 not ready (1907 > 1153)
+11	50.0	46	False	18	None	None			468	surveyor 1: not relieved by its deadline 1377 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1646 > 941)
+11	50.0	58	False	17	None	None			291	surveyor 3: not relieved by its deadline 1401 s (+60); last: spare ardupilot_iris_gimbal_15 not ready (1565 > 984)
+11	50.0	37	False	17	None	None			601	surveyor 4: not relieved by its deadline 1235 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1455 > 774)
+11	50.0	59	False	19	None	None			285	surveyor 3: not relieved by its deadline 1452 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1734 > 1039)
+11	50.0	34	False	12	None	None			687	surveyor 8: no first-round handover between 399 and 1183 s (target 1062); last: spare ardupilot_iris_gimbal_9 not ready (1344 > 287)
+11	50.0	36	False	17	None	None			663	relay 1: not relieved by its deadline 1280 s (+60); last: relay side point outside the fence
+11	50.0	20	False	11	None	None			877	surveyor 7: no first-round handover between 399 and 1167 s (target 1070); last: spare ardupilot_iris_gimbal_8 not ready (1323 > 272)
+11	50.0	47	False	10	None	None			593	surveyor 6: no first-round handover between 399 and 1139 s (target 947); last: spare ardupilot_iris_gimbal_1 not ready (1210 > 343)
+11	50.0	57	False	22	None	None			477	surveyor 0: not relieved by its deadline 1603 s (+60); last: spare ardupilot_iris_gimbal_19 not ready (1895 > 1151)
+11	50.0	51	False	12	None	None			529	surveyor 8: no first-round handover between 399 and 1183 s (target 1090); last: spare ardupilot_iris_gimbal_8 not ready (1363 > 286)
+11	50.0	41	False	18	None	None			755	relay 3: not relieved by its deadline 1404 s (+60); last: relay spare late
+11	50.0	54	False	10	None	None			618	surveyor 6: no first-round handover between 399 and 1139 s (target 1003); last: spare ardupilot_iris_gimbal_1 not ready (1311 > 275)
+11	50.0	50	False	18	None	None			686	relay 3: not relieved by its deadline 1404 s (+60); last: spare ardupilot_iris_gimbal_2 not ready (1584 > 1341)
+11	50.0	40	False	9	None	None			1208	surveyor 5: no first-round handover between 399 and 1110 s (target 906); last: spare ardupilot_iris_gimbal_7 not ready (1255 > 302)
+11	50.0	56	False	18	None	None			1011	relay 1: not relieved by its deadline 1313 s (+60); last: relay side point outside the fence

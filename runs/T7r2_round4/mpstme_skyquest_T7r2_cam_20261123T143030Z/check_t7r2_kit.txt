@@ -1,0 +1,19 @@
+$ python3 -m analysis.t7r2_kit_check runs/mpstme_skyquest_T7r2_cam_20261123T143030Z uavsim/uavsim_runs/mpstme_skyquest_20261123T142828Z
+(exit 0)
+kit - ours = +0.01 s (fit rms 0.04 m); rows without a kit position: 0
+  [kit positions] separation     PASS  {"airborne_min_m": 23.76, "at": 86.6805, "pair": ["ardupilot_iris_gimbal_6", "ardupilot_iris_gimbal_4"], "parked_min_m": 6.24, "parked_pair": ["ardupilot_iris_gimbal_6", "ardupilot_iris_gimbal_7"]}
+  [kit positions] geofence       PASS  {"outside": []}
+  [kit positions] speed_cmd      PASS  {"max_commanded_mps": 9.575, "at": ["ardupilot_iris_gimbal_7", 478.7, "sweeping"], "max_flown_mps_our_telemetry": 9.97, "flown_at": ["ardupilot_iris_gimbal_9", 1825.7, "sweeping"], "flown_flag": false}
+  [kit positions] hops           PASS  {"max_hop_no_failure_m": 69.25, "max_hop_with_failure_m": 0.0, "where": {"no_failure": [1873.7, 4]}, "limits_m": [85.0, 95.0]}
+  [kit positions] pads           PASS  {"clashes": [], "pad_uses": 52}
+  [kit positions] landed         PASS  {"off_pad": [], "not_home_pad": []}
+  [kit positions] battery        PASS  {"longest_sortie_s": 991.0, "cap_s": 1080.0, "too_long": [], "lowest_battery_pct": 19.29, "lowest_at": ["ardupilot_iris_gimbal_12", 1019.7]}
+  [kit positions] connectivity   PASS  {"share": {"ardupilot_iris_gimbal_0": 1.0, "ardupilot_iris_gimbal_1": 1.0, "ardupilot_iris_gimbal_10": 1.0, "ardupilot_iris_gimbal_11": 1.0, "ardupilot_iris_gimbal_12": 1.0, "ardupilot_iris_gimbal_13": 1.0, "ardupilot_ir
+  [kit positions] sweep_window   PASS  {"sweeps": [[443.7, 523.6, 1], [1791.7, 1859.7, 2]], "need": [1800, 1906.1]}
+  [kit positions] ended          PASS  {"end": "done", "mission_end": {"t": 1859.731, "reason": "all_markers_reported"}}
+  [kit positions] team_log       PASS  {"records": {"mission": 2, "comms": 69, "state": 348, "command": 9694, "detection": 28, "report": 10}, "problems": []}
+  [kit 10 Hz]     separation_10hz PASS  {"airborne_min_m": 23.75, "at_common_s": 86.76, "pair": ["ardupilot_iris_gimbal_4", "ardupilot_iris_gimbal_6"], "r_safe_m": 20.0, "program_end_common_s": 2381.68, "after_program_end": {"airborne_min_m": null, "at_common_
+  [kit 10 Hz]     landed_kit     PASS  {"landings": 26, "off_pad_over_1m": []}
+  [kit 10 Hz]     speed_kit      PASS  {"peak_h_0p1s_mps": 10.324, "drone": "ardupilot_iris_gimbal_8", "at_kit_s": 1825.4, "peak_3d_0p1s_mps": 10.325, "peak_h_1s_mps": 10.045, "flag_above_mps": 12.0, "flagged": false}
+RESULT: PASS
+[INFO] [1795487578.395488258] [rosbag2_storage]: Opened database 'uavsim/uavsim_runs/mpstme_skyquest_20261123T142828Z/bag/bag_0.db3' for READ_ONLY.

@@ -1,0 +1,254 @@
+# T9 replay batch (tools/t9loop/replay.py batch). Compare: replay.py compare r001
+name: r001
+note: replay library (40 cases, quick)
+procs: 16
+speedup: 1.0
+max_min: 150
+replay: true
+runs:
+- label: b004_s1
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1092
+- label: b004_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1193
+- label: b004_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1622
+- label: b004_s3
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1193
+- label: b004_s4
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1774
+- label: b004_s6
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1234
+- label: b004_s9
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1248
+- label: b005_s1
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 958
+- label: b005_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1648
+- label: b005_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 953
+- label: b005_s3
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1890
+- label: b005_s5
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1409
+- label: b005_s7
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+- label: b005_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 1376
+- label: b005_s9
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+  max_sim_s: 2065
+- label: b006_probe_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_t80_106/ok_11_50_106.json
+- label: b007_s1
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 984
+- label: b007_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 983
+- label: b007_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1371
+- label: b007_s3
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 990
+- label: b007_s5
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 991
+- label: b008_s1
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1140
+- label: b008_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1030
+- label: b008_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1032
+- label: b008_s3
+  seed: 3
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1037
+- label: b008_s6
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1064
+- label: b008_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1077
+- label: b008_s9
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1079
+- label: b009_s10
+  seed: 10
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1122
+- label: b009_s11
+  seed: 11
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1062
+- label: b009_s12
+  seed: 12
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1729
+- label: b009_s2
+  seed: 2
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1626
+- label: b009_s4
+  seed: 4
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1180
+- label: b009_s5
+  seed: 5
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1768
+- label: b009_s6
+  seed: 6
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1490
+- label: b009_s7
+  seed: 7
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1072
+- label: b009_s8
+  seed: 8
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1422
+- label: b009_s9
+  seed: 9
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0,35,60,90,-35,-60]
+  max_sim_s: 1062
+- label: sim_shakedown1_0655
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]
+  max_sim_s: 1223
+- label: sim_shakedown4_1132
+  seed: 1
+  set:
+  - swaps.schedule_file=runs/swap_plans/rev2_w100b/ok_11_45_51.json
+  - geofence.v.edge_half_width_m=100
+  - swaps.relay_side_angles_deg=[0, 35, 60, 90, -35, -60]
+  max_sim_s: 982

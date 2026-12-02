@@ -1,0 +1,7 @@
+# queue_t6e_check.yaml - task T6e step 9: ONE full-size simulator run (seed 12) with the
+# T6e fix (governor leash, brake-and-hold stop). The night queue (queue.yaml, seeds 21-29)
+# is started only if this run passes the landing phase.
+#   python3 tools/batch/run_queue.py --queue tools/batch/queue_t6e_check.yaml
+batch: "2026-11-10-t6e-check"
+runs:
+  - {label: full_s12, scenario: mission/scenarios/t6b_full.yaml, seed: 12, overrides: {}, expected_min: 70, max_min: 105}

@@ -1,0 +1,34 @@
+# b015 - b014 again (same plan rev2_ne ok_11_47_2, V +-120 m, gap 47 s, same 12 seeds) on the code
+# with the four end-of-mission fixes of round 09:01 IST 29 Nov (all plain bugs found in b014, where
+# all 12 runs reached the mission end at 1,906 s and then never finished landing):
+#   T9-127: a yielder whose route is at the top height (74 m) steps DOWN out of a mutual hold
+#           (s2/s4/s5/s7/s8: relay 14 and surveyor 16 held for each other in the home corridor).
+#   T9-128: a spare recalled beside its worker (no handover yet) climbs and rides home
+#           (s3/s9/s11: spares hovered out of radio range when their workers moved to the stop).
+#   T9-129: a spare recalled after its handover flies to its lane's place at the line's stop
+#           (s1/s3/s10/s12: lane 5 empty after an early handover, the east of the line cut off).
+#   T9-130: the landing trickle sends spares beyond the GCS's direct reach home farthest first
+#           (s6: the near spare was the far one's only link).
+# D57: plain seeds only, buffer 1.0 m. 12 at once (replay r004 6 cores, search rev2_nh 8).
+name: b015
+note: "b014 rerun on T9-127..130 (plan rev2_ne ok_11_47_2, V +-120, gap 47); D57 plain seeds; buffer 1.0 m"
+procs: 12
+speedup: 1.0
+max_min: 90
+set:
+  - swaps.schedule_file=runs/swap_plans/rev2_ne/ok_11_47_2.json
+  - geofence.v.edge_half_width_m=120
+  - "swaps.relay_side_angles_deg=[0,35,60,90,-35,-60,-90,180]"
+runs:
+  - {label: s1, seed: 1}
+  - {label: s2, seed: 2}
+  - {label: s3, seed: 3}
+  - {label: s4, seed: 4}
+  - {label: s5, seed: 5}
+  - {label: s6, seed: 6}
+  - {label: s7, seed: 7}
+  - {label: s8, seed: 8}
+  - {label: s9, seed: 9}
+  - {label: s10, seed: 10}
+  - {label: s11, seed: 11}
+  - {label: s12, seed: 12}

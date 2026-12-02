@@ -1,0 +1,28 @@
+# VS Code C/C++ extension local database
+.vscode/browse.*
+.vscode/ipch/
+
+# uavsim's compiled gz_plugins
+uavsim/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# General
+.DS_Store
+# Our runs: per-frame camera dumps stay local (CLAUDE.md rule 9)
+runs/*/frames/
+runs/batch_logs/
+.venv/
+# T9 loop (D56): dry-run folders, round logs and runner output stay local; batch SUMMARY.md and
+# t9_check.json files are small and committed by the rounds
+runs/*_T9_dry_*/
+runs/t9loop/rounds/
+runs/t9loop/round.lock
+runs/t9loop/watchers/
+runs/t9_batches/*/*/stdout.log
+runs/t9_batches/*.runner.log
+runs/swap_plans/*.log
+dist/
+runs/scenarios/

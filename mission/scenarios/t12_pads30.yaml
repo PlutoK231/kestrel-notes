@@ -1,0 +1,34 @@
+# T12: 30 camera-free drones on the pads30 pads (mission/config/pads.yaml: the same numbers)
+
+name: t12_pads30
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-615, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: lab_iris_gimbal_nocam
+    count: 30
+
+spawn:
+  pads: {rows: 5, cols: 6, spacing_m: 17.0, apron_x_m: 25.0, apron_y_m: 0.0}
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

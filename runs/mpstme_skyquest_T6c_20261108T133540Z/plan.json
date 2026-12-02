@@ -1,0 +1,79 @@
+{
+ "surveyors": 2,
+ "relays": 1,
+ "flying": 3,
+ "extent": [
+  -250,
+  -140,
+  -60,
+  60
+ ],
+ "lanes_x": [
+  -221.35,
+  -168.65
+ ],
+ "spacing_m": 52.7,
+ "y_turn_m": 39.14,
+ "pass_s": 13.61,
+ "roles": {
+  "ardupilot_iris_gimbal_0": [
+   "relay",
+   0
+  ],
+  "ardupilot_iris_gimbal_1": [
+   "surveyor",
+   0
+  ],
+  "ardupilot_iris_gimbal_2": [
+   "surveyor",
+   1
+  ]
+ },
+ "launch_groups": [
+  [
+   "ardupilot_iris_gimbal_0"
+  ],
+  [
+   "ardupilot_iris_gimbal_1"
+  ],
+  [
+   "ardupilot_iris_gimbal_2"
+  ]
+ ],
+ "corridor_y": {
+  "ardupilot_iris_gimbal_0": -30,
+  "ardupilot_iris_gimbal_1": -30,
+  "ardupilot_iris_gimbal_2": -30
+ },
+ "chain": [
+  "ardupilot_iris_gimbal_2",
+  "ardupilot_iris_gimbal_1",
+  "ardupilot_iris_gimbal_0",
+  "GCS"
+ ],
+ "sortie_cap_s": 1080.0,
+ "sweep_end_after_first_takeoff_s": 915.9,
+ "expected": {
+  "start_t": 147.5,
+  "takeoff": {
+   "ardupilot_iris_gimbal_0": 0.0,
+   "ardupilot_iris_gimbal_1": 31.1,
+   "ardupilot_iris_gimbal_2": 62.3
+  },
+  "on_station": {
+   "ardupilot_iris_gimbal_0": 65.0,
+   "ardupilot_iris_gimbal_1": 105.4,
+   "ardupilot_iris_gimbal_2": 143.5
+  },
+  "landing": {
+   "ardupilot_iris_gimbal_0": 1020.0,
+   "ardupilot_iris_gimbal_1": 1044.6,
+   "ardupilot_iris_gimbal_2": 1069.2
+  },
+  "sortie_s": {
+   "ardupilot_iris_gimbal_0": 1020.0,
+   "ardupilot_iris_gimbal_1": 1013.4,
+   "ardupilot_iris_gimbal_2": 1007.0
+  }
+ }
+}

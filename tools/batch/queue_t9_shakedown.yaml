@@ -1,0 +1,19 @@
+# queue_t9_shakedown.yaml - T9 Review 3 item 1: ONE full-size camera-off simulator mission now,
+# as a shakedown, on the best current plan and code (b009's), next to the dry batches.
+#
+#   python3 tools/batch/run_queue.py --queue tools/batch/queue_t9_shakedown.yaml --cpu-only
+#
+# In-flight swaps (mission.mode inflight), 24 lab drones (no camera), V +-100 m, plan
+# rev2_w100b/ok_11_45_51 (the b007-b009 plan). D57: run-time buffer 1.0 m; the run flies on past
+# breaches and stops only if two drones come within 5 m. The real-time factor is measured in the
+# first 10 minutes (Review 3 item 2: >= 0.12 per simulator). It does not count toward rung 2
+# unless the code is unchanged when rung 1 passes.
+batch: "t9-shakedown-3"
+
+runs:
+  - {label: shakedown1, t9: true, no_cameras: true, scenario: mission/scenarios/t9_lab.yaml, seed: 1,
+     expected_min: 600, max_min: 1500,
+     overrides: {"mission.mode": "inflight", "mission.run_tag": "T9_sim_shakedown1",
+                 "swaps.schedule_file": "runs/swap_plans/rev2_w100b/ok_11_45_51.json",
+                 "geofence.v.edge_half_width_m": 100,
+                 "swaps.relay_side_angles_deg": [0, 35, 60, 90, -35, -60]}}

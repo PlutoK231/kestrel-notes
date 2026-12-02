@@ -1,0 +1,39 @@
+# T6b full-size scenario (cloud): python3 -m mission.run; the planner picks 12 drones
+# (9 surveyors + 3 relays) for the manifest's full search area.
+# We never edit the kit's scenarios; our runs use copies in mission/scenarios/.
+# Changes from the kit's original: the name, headless Gazebo (no window on the cloud node)
+# and the 'subprocess' supervisor (no tmux / MAVProxy). World, targets (10 markers) and
+# spawn spacing are unchanged; the fleet count is the planner's 12.
+
+name: t6b_full
+
+world:
+  name: rescue
+  roi: roi_forest
+  gcs_pose: [-365, 0, 0, 0, 0, 0]
+
+targets:
+  rois:
+    count: 10
+
+fleet:
+  - type: ardupilot_iris_gimbal
+    count: 12
+
+spawn:
+  spacing_m: 6
+
+backends:
+  ardupilot:
+    extra_out: ["127.0.0.1:1475{index}"]
+
+ros2:
+  bridge: true
+  clock: true
+
+supervisor: subprocess
+
+gazebo:
+  headless: true
+  verbosity: 3
+  start: true

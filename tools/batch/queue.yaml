@@ -1,0 +1,39 @@
+# queue.yaml - the overnight run list (task T6d). Read by tools/batch/run_queue.py.
+#
+# The queue runs these one after another, unattended, on the cloud node. After EACH run
+# the small result files go to runs/batch_<batch>/<label>/ on the git branch batch/<batch>,
+# with one row in runs/batch_<batch>/SUMMARY.md, and are pushed at once.
+#
+# batch: names the branch (batch/<batch>) and the results folder. Use a new name for a new
+#        night. Starting the queue again with the same name skips runs already finished
+#        (resume after a crash or a reboot).
+# Each run:
+#   label          short unique name (folder name)
+#   scenario       our kit scenario, path in this repo (the kit gets the /workspace copy)
+#   seed           the kit's random seed (marker layout and appear times)
+#   profile        optional: mission.run --profile (e.g. t6a_small)
+#   overrides      optional: mission.yaml values changed for this run only, e.g.
+#                  {"mission.speed_ceiling_mps": 8.6}. Empty = mission.yaml as committed.
+#   expected_min   expected wall time of the whole run (sim start to checks), minutes
+#   max_min        watchdog: past this many wall minutes the mission is stopped (TIMEOUT)
+
+batch: "2026-11-11-t6j"
+
+# T6j (11 Nov): the recall lab passed in round 2 (all 12 lanes, code 9a8fb7f). These are the full
+# missions with that code: the trickle recall plus T6j's two changes (GO HOME waits until earlier
+# drones' remaining routes are 40 m clear; trip home at 7 m/s). New batch name so nothing is skipped.
+#
+# T6h: the T6b mission with the trickle recall (D32, corrected by D33 and D34): drones wait at
+# their working positions and go home one at a time from the far end (along the line and the
+# relay chain, at 45 m); the next one only once the previous is 40 m clear sideways, and right
+# of way by departure order (no deadlocks). Gentle starts, T6e leash, speed loop off (fixed
+# cruise 8.5). 12 drones, cameras, one battery. Seeds 21-25 (review round 2: 5 runs, about
+# 8.5 h). Started only after the seed-12 check run (queue_t6h_check.yaml) passed.
+# Timings (review round 2): the T4 node ran the 12-drone mission at 0.14-0.22 x real time
+# (T6h seed-12 run), about 100 wall min a run; watchdog 150 min.
+runs:
+  - {label: full_s21, scenario: mission/scenarios/t6b_full.yaml, seed: 21, overrides: {}, expected_min: 100, max_min: 150}
+  - {label: full_s22, scenario: mission/scenarios/t6b_full.yaml, seed: 22, overrides: {}, expected_min: 100, max_min: 150}
+  - {label: full_s23, scenario: mission/scenarios/t6b_full.yaml, seed: 23, overrides: {}, expected_min: 100, max_min: 150}
+  - {label: full_s24, scenario: mission/scenarios/t6b_full.yaml, seed: 24, overrides: {}, expected_min: 100, max_min: 150}
+  - {label: full_s25, scenario: mission/scenarios/t6b_full.yaml, seed: 25, overrides: {}, expected_min: 100, max_min: 150}

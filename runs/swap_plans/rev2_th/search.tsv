@@ -1,0 +1,7 @@
+11	47.0	0	False	12	None	None			359	surveyor 8: no first-round handover between 399 and 1183 s (target 1083); last: spare ardupilot_iris_gimbal_12 not ready (686 > 261)
+11	47.0	3	False	12	None	None			549	surveyor 8: no first-round handover between 399 and 1183 s (target 1113); last: spare ardupilot_iris_gimbal_2 launch 260 s before the formation's take-offs end (291 s)
+11	47.0	1	False	11	None	None			666	surveyor 7: no first-round handover between 399 and 1167 s (target 1020); last: spare ardupilot_iris_gimbal_17 launch 260 s before the formation's take-offs end (291 s)
+11	47.0	4	False	20	None	None			695	relay 3: not relieved by its deadline 1332 s (+60); last: separation 14.1 m ('ardupilot_iris_gimbal_1', 'slot0', 1294.5)
+11	49.0	0	False	12	None	None			362	surveyor 8: no first-round handover between 399 and 1183 s (target 1083); last: spare ardupilot_iris_gimbal_12 not ready (686 > 261)
+11	47.0	5	False	11	None	None			798	surveyor 7: no first-round handover between 399 and 1167 s (target 991); last: spare ardupilot_iris_gimbal_15 launch 262 s before the formation's take-offs end (291 s)
+11	47.0	2	False	12	None	None			902	surveyor 8: no first-round handover between 399 and 1183 s (target 1076); last: spare ardupilot_iris_gimbal_21 launch 240 s before the formation's take-offs end (291 s)
