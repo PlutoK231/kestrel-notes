@@ -101,6 +101,14 @@ trap 'cleanup; exit 130' INT TERM
 
 # ---- 3. the simulator ----
 N=$(python3 -c "import yaml,sys; print(sum(int(e.get('count',1)) for e in yaml.safe_load(open(sys.argv[1]))['fleet']))" "${REPO}/${SCEN}")
+# POST-DEADLINE FIX (3 Dec 2026, not in the submitted commit 245b4f7): plan the lane turn points for the
+# 4K image (3840 x 2160, 16:9) the surveyors fly. Planned for the default 640 x 480 image, the lines
+# turned at y = 444.1 and the 4K camera saw only to y = 487.9, so a marker in the outer ~14 m at the
+# north or south edge was never seen (found in our in-flight camera run inf_cam7). With 4K planning the
+# turn is at y = 458.7; the fleet, sortie lengths and timings stay the same (checked with the planner).
+if grep -q "iris_gimbal_4k" "${REPO}/${SCEN}"; then
+    SETS+=(--set planner.image_w_px=3840 --set planner.image_h_px=2160)
+fi
 say "uavsim up ${SCEN} (${N} drones), seed ${SEED}"
 T_UP=$(date +%s)
 in_c "cd /workspace/uavsim && ./bin/uavsim up ${SC_WS} --seed ${SEED} --team ${TEAM}" | tail -4

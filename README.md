@@ -14,7 +14,7 @@ Docker image. Our code is in `mission/`, and the organisers' original kit README
 
 ## This repository
 
-**The tag `stage2-submission` is the submitted state** (Stage 2 deadline, 2 Dec 2026, 23:59 IST). Any commit after it is later work: kept for the record and the Grand Finale, not part of the submission.
+**The branch `stage2-submission` (commit `245b4f7`) is the submitted state** (Stage 2 deadline, 2 Dec 2026, 23:59 IST). Any commit after it on `main` is later work: kept for the record and the Grand Finale, not part of the submission. Each one is listed under [Post-deadline fixes](#post-deadline-fixes).
 
 | Folder | What it holds |
 |---|---|
@@ -176,6 +176,14 @@ Seen in our tests and real-simulator runs, not fixed in this entry:
   GCS for about 2 s, because the 74 m homing height is about 91 m from the GCS.
 - **T_MAX_BATTERY 15 min:** two sorties do not fit, so the planner flies one sortie of 7 lanes. The
   east 518 m of the forest is not swept. It prints the plan it chose and why (the `PLAN:` line).
+
+## Post-deadline fixes
+
+Made after the Stage 2 deadline, on `main` only. The submitted state (`stage2-submission`, `245b4f7`) is unchanged.
+
+| Date | Fix | Tested |
+|---|---|---|
+| 3 Dec 2026 | **Blind strips at the north and south edges.** The lane turn points were planned for the default 640 × 480 image, but the surveyors fly a 3840 × 2160 (4K, 16:9) camera, which sees only 43.8 m ahead at 50 m (58.4 m planned). The lines turned at y = 444.1, so the camera reached y = 487.9 and a marker in the outer ~14 m of the north or south edge was never seen (about 2.8 % of the forest; with 10 markers, roughly one run in four has one there). Found in our in-flight camera run `inf_cam7`, where a marker 8 m inside the north edge was missed. **Fix:** `tools/demo.sh` plans for the 4K image whenever the scenario flies 4K cameras; the turn is now at y = 458.7. | Unit tests (706 pass) and the planner: same fleet (11 surveyors, 6 relays, 1 spare), the same sortie lengths and both sorties still fit. **Not yet flown in the simulator.** |
 
 ## How it works (short)
 
