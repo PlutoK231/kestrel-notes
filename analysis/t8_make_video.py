@@ -116,6 +116,8 @@ def main():
     subs = dict(v.split("=", 1) for v in a.var)
 
     def fill(x):
+        if isinstance(x, list):                               # (T12: image lists too, e.g. RUN/images/...)
+            return [fill(v) for v in x]
         if isinstance(x, str):
             for k in sorted(subs, key=len, reverse=True):     # REC_KILL before REC
                 x = x.replace(k, subs[k])

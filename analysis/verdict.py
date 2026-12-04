@@ -307,8 +307,8 @@ if __name__ == "__main__":
     out = a.json or os.path.join(a.run_dir, "verdict.json")
     try:
         json.dump(r, open(out, "w"), indent=1, default=str)
-    except OSError:
-        pass
+    except OSError as e:                                  # say so: a silent skip lost the first verdict files
+        print(f"WARNING: verdict file not written ({out}): {e}", file=sys.stderr)
     print(r["verdict"])
     for k, v in {**r["absolute"], **r["warnings"]}.items():
         print(f"  {k:22s} " + json.dumps({x: y for x, y in v.items() if x != 'source'}, default=str)[:300])

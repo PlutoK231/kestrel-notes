@@ -23,14 +23,14 @@ RAMP_S = 6.0          # back from rest to full speed over this long
 DEAF_S = 3.0          # most of the fleet unheard this long = the GCS's own radio is out
 
 
-def played(g):
-    """How much of a TRACK a drone has played g seconds after its first point (no newer one)."""
-    lim = TRACK_S - SLOW_TAIL_S
+def played(g, track_s=TRACK_S):
+    """How much of a TRACK (track_s long) a drone has played g seconds after its first point (no newer one)."""
+    lim = track_s - SLOW_TAIL_S
     if g <= lim:
         return g, 1.0
     u = g - lim
     if u >= 2.0 * SLOW_TAIL_S:
-        return TRACK_S, 0.0
+        return track_s, 0.0
     return lim + u - u * u / (4.0 * SLOW_TAIL_S), 1.0 - u / (2.0 * SLOW_TAIL_S)
 
 
@@ -39,6 +39,8 @@ class PlanClock:
 
     def __init__(self, conductor, log=None):
         self.c, self.log = conductor, log or (lambda t, s: None)
+        # T12-57: the drones hold snip_s + track_ahead_s of their plan, and slow down only at its end
+        self.track_s = float(getattr(conductor, "track_s", TRACK_S))
         self.shift, self.ramp = 0.0, None      # settled shift; ramp = (t0, tau0, rate0, T)
         self.last = None                       # sim time of the last tick streamed
         self.sent_at = {}                      # name -> {seq: sim time of that TRACK's first point}
@@ -62,7 +64,7 @@ class PlanClock:
 
     def _resume(self, now, t_ref):
         """The drones' last TRACK began at t_ref: if they have begun to slow down, move the clock."""
-        p, r0 = played(now - t_ref)
+        p, r0 = played(now - t_ref, self.track_s)
         if r0 >= 1.0:
             return
         tau_now = self.tau(t_ref + p)

@@ -317,3 +317,99 @@ def test_the_camera_is_on_at_the_work_height_and_off_elsewhere():
     assert det.finished == 1
     me.detector = None
     ConductorDrone.camera_by_height(me, 50.0)                    # a camera-free drone: nothing to do
+
+
+def test_a_track_that_arrives_late_costs_nothing_while_the_drone_holds_more_of_its_plan():
+    """T12-57, seen in inf_smoke3 (446 s): TRACKs reached the three farthest drones 4-5 s late; with only
+    the 6 committed seconds on board they slowed from 14 to 5 m/s alone, were 28 m behind, one held and
+    lost its radio. A TRACK that also carries the next 6 s of the plan lets the drone fly on: a TRACK
+    6.6 s old (the drones were down to 5 m/s: that old) costs nothing, and the drone still comes to rest
+    at the end of what it holds."""
+    from mission.agents.follower import Follower
+    from mission.conductor.clock import PlanClock, played
+    from mission.messages import TRACK_BYTES, decode_track, encode_track
+
+    def track(t0, n):
+        return dict(seq=int(t0 * 2) + 1, t_start=t0, dt=0.5, arm=False, land_k=None,
+                    points=np.array([[14.0 * (t0 + 0.5 * k), 0.0, 50.0] for k in range(n)]))
+    behind = {}
+    for n in (13, 25):                                        # 6 s (before) and 6 + 6 s
+        f = Follower("a", on_ground=False)
+        f.slow_tail = True
+        f.on_track(track(0.0, n))
+        for k in range(0, 67):                                # nothing arrives for 6.6 s
+            pos, vel = f.step(0.1 * k)[:2]
+        behind[n] = (14.0 * 6.6 - pos[0], float(vel[0]))
+    assert behind[13][0] > 10.0 and behind[13][1] < 5.5     # 12 m behind and down to 5 m/s, as flown
+    assert behind[25][0] < 1e-6 and behind[25][1] > 13.9
+    assert played(9.9, 12.0) == (9.9, 1.0) and played(16.0, 12.0) == (12.0, 0.0)   # full speed, then at rest at its end
+    # on the air: 13 points are the same 94 bytes as before; 25 points are 166 (one radio fragment)
+    gcs = (-615.0, 0.0, 2.0)
+    assert len(encode_track(track(0.0, 13), 3, gcs)) == TRACK_BYTES == 94
+    data = encode_track(track(0.0, 25), 3, gcs)
+    back = decode_track(data, gcs)
+    assert len(data) == 166 and back["points"].shape == (25, 3) and np.allclose(back["points"], track(0.0, 25)["points"], atol=0.06)
+    # the conductor: the longer TRACK does not move the commit horizon (what was sent as committed)
+    c, _cfg, _params = _conductor(["conductor.track_ahead_s=6"])
+    out = c.tick(c.t_start + 1.0, {})
+    n0 = next(iter(out))
+    assert len(out[n0]["points"]) == 25 and c.track_s == 12.0
+    assert c.sent[n0] == c.i(c.t_start + 1.0) + 12
+    assert PlanClock(c).track_s == 12.0
+
+
+# ---------------------------------------------------------------- T12-63: the planned end and START
+import pytest  # noqa: E402
+
+
+def test_live_start_does_not_end_the_mission_before_the_last_site():
+    """inf_cam7 and inf_head_s2 (real simulator): the live mission STARTs at its first take-off
+    (14.6 s), 260 s before the planner model's START. The planned end moved 260 s earlier with it,
+    to 1,737 s; the line was recalled before the last site appears (1,800 s) and one marker was
+    never reported. The end must stay at least one full cycle after last_marker_s of sim time."""
+    from mission.conductor.geometry import build_planner
+    from mission.settings import load_config, load_params
+    from mission.tools.t6a_dry_run import kit_manifest
+    cfg = load_config()
+    params = load_params(cfg["params_file"])
+    man = kit_manifest(24)
+    model, _, _ = build_planner(cfg, params, man)                    # the model's START (dry tools)
+    live, _, _ = build_planner(cfg, params, man, t0=14.6)            # the START the live run had
+    late, _, _ = build_planner(cfg, params, man, t0=model.t0 + 50.0)
+    assert live.t0 == pytest.approx(14.6)
+    assert live.end_t == pytest.approx(model.end_t)                  # not 260 s earlier
+    assert live.end_t > cfg["mission"]["last_marker_s"]              # was 1,737 s in the flown runs
+    assert late.end_t == pytest.approx(model.end_t + 50.0)           # a later START still moves the end
+
+
+def test_planned_end_closes_the_mission_when_markers_are_missing():
+    """inf_cam7 (real simulator): 9 of 10 markers, the conductor recalled everyone at its planned end,
+    all drones were down at 2,254 s and the run never closed (the GCS stayed in "sweep")."""
+    from types import SimpleNamespace as NS
+    from mission.agents.swap_gcs import SwapGcs
+    calls = []
+    cond = NS(conductor=NS(t_end=1997.0), clock=NS(tau=lambda now: now), end=lambda now: calls.append("end"),
+              cycle=lambda now: calls.append("cycle"))
+    g = NS(reports=list(range(9)), plan=NS(roi_count=10), cameras=True, lab_end=1e9, cond=cond,
+           conductor_begin=lambda now: None, end_mission=lambda now, why: calls.append(why))
+    SwapGcs.conductor_sweep(g, 1990.0)
+    assert calls == ["cycle"]                                   # before the planned end: fly on
+    SwapGcs.conductor_sweep(g, 1997.5)
+    assert calls == ["cycle", "plan_end"]                       # at the planned end: the mission ends
+
+
+def test_inflight_entry_sees_the_forest_edge_with_the_4k_image():
+    """inf_cam7 (real simulator, seed 3): marker 1 at y = 491.8, 8 m inside the north edge, was never
+    seen. The turn points were planned for a 640 x 480 image (58 m ahead at 50 m); the 4K camera this
+    entry flies is 3840 x 2160 (44 m ahead), so the strip beyond y = 488 was outside every image.
+    Run as the mission runs it (own process: these tests' default world is the 500 m one)."""
+    import math, os, subprocess, sys
+    env = {k: v for k, v in os.environ.items() if not k.startswith("UAVX_")}
+    code = ("from mission.tools import t10_dry_run as D\n"
+            "c, cfg, _ = D.build([], entry='inflight_1km')\n"
+            "print('RESULT', c.sp.plan.y_turn, cfg['layers']['work_m'], cfg['camera_hfov_rad'], cfg['planner']['edge_see_m'])")
+    out = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True, check=True).stdout
+    y_turn, work_m, hfov, edge = (float(v) for v in [ln for ln in out.splitlines() if ln.startswith("RESULT")][0].split()[1:])
+    ahead = work_m * math.tan(hfov / 2.0) * 2160.0 / 3840.0          # what the 4K image sees ahead of the drone
+    assert y_turn + ahead >= 500.0 + edge - 1e-6                     # the 1 km forest's edge, and edge_see_m past it
+    assert y_turn + ahead > 491.8 + 2.2                              # the flown marker, whole plate in view

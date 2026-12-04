@@ -95,7 +95,8 @@ def build(sets, params_over=None, entry=None):
 
 
 def run(c, cfg, params, seed=1, loss=0.02, ber=1e-5, prep=(8.0, 16.0), land=(12.0, 20.0), start_at=None,
-        stop_at=None, verbose=False, brakes=None, kills=None, silences=None, outages=None, stalls=None):
+        stop_at=None, verbose=False, brakes=None, kills=None, silences=None, outages=None, stalls=None,
+        deafs=None, deaf_every=None):
     """Fly one mission. Returns the realised history and counters.
     brakes: [(name or its last 2 characters, from sim s, seconds)] - force a drone to brake there
     (Review 2 item 1c's test: it must come back on a re-timed track, never above 10 m/s)."""
@@ -169,6 +170,16 @@ def run(c, cfg, params, seed=1, loss=0.02, ber=1e-5, prep=(8.0, 16.0), land=(12.
     silences = [(str(s[0]), _tm(s[1]), float(s[2])) for s in (silences or [])]
     outages = [(_tm(o[0]), float(o[1])) for o in (outages or [])]
     stalls = [(_tm(o[0]), float(o[1])) for o in (stalls or [])]      # T12-44: the GCS's loop stands still (no tick)
+    # T12-55 (real simulator, inf_smoke3): TRACKs reach the far end of the radio chain seconds late while
+    # the GCS hears those drones' heartbeats and knows nothing of it.
+    #   deafs      [(who, t, seconds)]  no TRACK reaches it (its heartbeats still arrive). who: a drone, S<lane>,
+    #                                   R<relay>, or E<k> = the k airborne drones furthest east at that moment
+    #   deaf_every (period, seconds, k) every `period` s from the start, the k furthest east for `seconds`
+    deafs = [(str(d[0]), _tm(d[1]), float(d[2])) for d in (deafs or [])]
+    if deaf_every:
+        P_, S_, K_ = float(deaf_every[0]), float(deaf_every[1]), int(deaf_every[2])
+        deafs += [(f"E{K_}", t_start + P_ * q, S_) for q in range(1, int((c.t_end + 900.0 - t_start) / P_))]
+    deaf_now = {}                                 # name -> deaf until
     from mission.conductor.clock import PlanClock
     pclock = PlanClock(c, log=lambda tt, s: c.log(tt, s))
     resolved = {}
@@ -199,6 +210,17 @@ def run(c, cfg, params, seed=1, loss=0.02, ber=1e-5, prep=(8.0, 16.0), land=(12.
             if ("s", q) not in resolved and t >= ts_:
                 resolved[("s", q)] = _who(sel, t)
                 counters.setdefault("silenced", []).append((round(t, 1), str(resolved[("s", q)])[-2:], dur))
+        for q, (sel, td, dur) in enumerate(deafs):
+            if ("d", q) not in resolved and t >= td:
+                if sel[:1] == "E" and sel[1:].isdigit():
+                    air = sorted((m for m in names if ap.active[k_of[m]] and ap.p[k_of[m], 2] > 5.0),
+                                 key=lambda m: -ap.p[k_of[m], 0])[:int(sel[1:])]
+                else:
+                    air = [m for m in [_who(sel, t)] if m is not None]
+                resolved[("d", q)] = air
+                for m in air:
+                    deaf_now[m] = max(deaf_now.get(m, 0.0), td + dur)
+                counters["deaf"] = counters.get("deaf", 0) + len(air)
         for q, (sel, tk) in enumerate(kills):
             if ("k", q) not in resolved and t >= tk:
                 n = _who(sel, t)
@@ -227,7 +249,7 @@ def run(c, cfg, params, seed=1, loss=0.02, ber=1e-5, prep=(8.0, 16.0), land=(12.
             out = pclock.tick(t, {n: dict(h) for n, h in hb.items()})
             tick_ms.append((time.perf_counter() - c0) * 1000.0)
             for n, msg in (out or {}).items():
-                if cut_off(n, t):
+                if cut_off(n, t) or deaf_now.get(n, 0.0) > t:
                     continue
                 counters["tracks_sent"] += 1
                 d = links[n].track_delay(float(np.linalg.norm(ap.p[k_of[n]] - gcs)))
@@ -251,7 +273,7 @@ def run(c, cfg, params, seed=1, loss=0.02, ber=1e-5, prep=(8.0, 16.0), land=(12.
                         # the commit rule: a new TRACK must not move the seconds the old one already
                         # covered (beyond the 0.1 m of the int16 encoding); measure how far it does
                         old = f_old.track
-                        t_end = float(old["t_start"]) + float(old["dt"]) * (len(old["points"]) - 1)
+                        t_end = float(old["t_start"]) + float(old["dt"]) * (min(len(old["points"]), c.K) - 1)   # (T12-57: the committed part)
                         worst = 0.0
                         for j, q in enumerate(np.asarray(msg["points"], float)):
                             tj = float(msg["t_start"]) + j * float(msg["dt"])
@@ -479,7 +501,8 @@ def one(seed, args):
             start_at=args.start_at, stop_at=args.stop_at,
             brakes=[b.split(":") for b in (args.brake or [])],
             kills=[k.split(":") for k in (args.kill or [])], silences=[k.split(":") for k in (args.silence or [])],
-            outages=[k.split(":") for k in (args.outage or [])], stalls=[k.split(":") for k in (args.stall or [])])
+            outages=[k.split(":") for k in (args.outage or [])], stalls=[k.split(":") for k in (args.stall or [])],
+            deafs=[k.split(":") for k in (args.deaf or [])], deaf_every=(args.deaf_every.split(":") if args.deaf_every else None))
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
     from analysis.t10_check import check
     m = check(c, cfg, params, r)
@@ -545,6 +568,10 @@ def main():
     ap.add_argument("--silence", action="append", default=[], metavar="WHO:T:SECONDS", help="it hears nothing and is not heard")
     ap.add_argument("--stall", action="append", default=[], metavar="T:SECONDS", help="the GCS's loop stands still (T12-44)")
     ap.add_argument("--outage", action="append", default=[], metavar="T:SECONDS", help="the GCS's radio is off")
+    ap.add_argument("--deaf", action="append", default=[], metavar="WHO:T:SECONDS",
+                    help="no TRACK reaches it, its heartbeats still arrive (WHO may be E<k>: the k airborne drones furthest east)")
+    ap.add_argument("--deaf-every", default=None, metavar="PERIOD:SECONDS:K",
+                    help="every PERIOD s the K airborne drones furthest east get no TRACK for SECONDS")
     ap.add_argument("--r-comm", type=float, default=None, help="R_COMM for this run (as the organisers will change it)")
     ap.add_argument("--r-safe", type=float, default=None)
     ap.add_argument("--t-max", type=float, default=None, help="T_MAX_BATTERY, minutes (as in test/params.yaml)")

@@ -75,7 +75,12 @@ def build_planner(cfg, params, man, n_spares=11, takeoff=None, t0=None):
     end_t = float(cfg["mission"]["last_marker_s"]) + float(sw.get("plan_end_cycles", 1)) * tl["cycle_s"]
     shift = 0.0 if t0 is None else float(t0) - model_t0
     t0 = model_t0 + shift
-    end_t += shift                                       # the mission lasts as long, from the real START
+    # T12-63 (inf_cam7, inf_head_s2): the last site appears at last_marker_s of SIM time whenever START
+    # was, so the end never moves EARLIER than the model's. The live in-flight mission STARTs at the
+    # first take-off (about 14 s), 260 s before the model's START: with the plain shift the mission
+    # ended at 1,737 s, the east lanes were recalled before 1,800 s and the last site was never swept.
+    # A START later than the model's still moves the end later (the line's phase moves with START).
+    end_t += max(shift, 0.0)
     # (a drone whose real take-off was not seen: the model's, moved with START)
     takeoff = dict({n: t + shift for n, t in tl["s1"]["takeoff_rel"].items()}, **(takeoff or {}))
     roster = {"surveyor": {}, "relay": {}}

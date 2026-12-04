@@ -181,3 +181,60 @@ def test_conductor_begins_when_start_is_decided_and_again_when_start_is_postpone
     assert all(c2.seq[n] >= seq[n] for n in c2.names)
     g.cond.cycle(445.0)
     assert [m for now, n, m in gcs.tracks if now == 445.0 and n == worker][0]["seq"] > seq[worker]
+
+
+def test_a_drone_that_disarms_after_the_check_arms_again_before_its_take_off():
+    """T12-50, seen in inf_smoke2 (drone 26, sim 562 s): ARMed 12.5 s before its lift, the
+    autopilot disarmed itself after the one armed-check; the take-off went out disarmed and the
+    agent failed. Now the check runs every step, and a take-off is never sent disarmed."""
+    CD, me, events = _ground_drone(armed=True)
+    CD._ground(me, -1.7)                       # the check: still armed, nothing to do
+    assert me.drone.calls == []
+    me.drone.armed = False                     # the autopilot's own disarm on the pad
+    CD._ground(me, -0.5)                       # still before the take-off command: armed again
+    assert me.drone.calls == ["guided", "arm"]
+    CD2, me2, _ = _ground_drone(armed=True)
+    CD2._ground(me2, -1.7)
+    me2.drone.armed = False
+    me2.drone.takeoff = lambda alt: (_ for _ in ()).throw(AssertionError("take-off sent disarmed"))
+    me2.drone.arm = lambda: setattr(me2.drone, "armed", False)    # arming does not take yet
+    CD2._ground(me2, 0.3)                      # the moment of take-off, disarmed: no take-off
+    assert me2.follower.on_ground
+    me2.drone.arm = lambda: setattr(me2.drone, "armed", True)
+    me2.drone.takeoff = lambda alt: me2.drone.calls.append("takeoff")
+    CD2._ground(me2, 0.5)                      # armed again: it takes off now (the lift pause
+    CD2._ground(me2, 0.6)                      # and the missed-lift rule cover the delay)
+    assert me2.drone.calls[-1] == "takeoff" and not me2.follower.on_ground
+
+
+def test_no_take_off_goes_out_while_the_autopilots_disarm_timer_may_fire_and_a_failed_one_is_a_missed_lift():
+    """T12-62, seen in inf_pkg2_s2 (package 2, drone 4k_19, sim 560 s): armed at 550.07, take-off command
+    at 560.07, the autopilot's 10 s disarm in the same instant; the take-off was resent for 90 s to a
+    disarmed drone and the agent's failure ended the mission."""
+    CD, me, events = _ground_drone(armed=True)
+    me.disarm_guard_s, me._armed_at, me._takeoff_waits = (8.5, 11.5), -9.7, False     # armed 10 s before the command
+    CD._ground(me, 0.3)                        # the take-off moment, armed for 10.0 s: nothing is sent
+    assert me.drone.calls == [] and me.follower.on_ground
+    me.drone.armed = False                     # the autopilot's timer fired
+    CD._ground(me, 0.4)                        # armed again, and (freshly armed) it takes off at once
+    assert me.drone.calls == ["guided", "arm", "takeoff"] and me._armed_at == 0.4 and not me.follower.on_ground
+    # armed only 4 s before (the usual case): no waiting
+    CD2, me2, _ = _ground_drone(armed=True)
+    me2.disarm_guard_s, me2._armed_at, me2._takeoff_waits = (8.5, 11.5), -3.7, False
+    CD2._ground(me2, 0.3)
+    assert me2.drone.calls == ["takeoff"]
+    # a take-off the flight library reports as failed: the drone stays on its pad and says so
+    CD3, me3, ev3 = _ground_drone(armed=True)
+    me3.disarm_guard_s, me3._armed_at, me3._takeoff_waits = (8.5, 11.5), -3.7, False
+
+    class Failed:
+        reason = "take off to 2 m: not done after 90 sim s"
+
+        def __bool__(self):
+            return False
+    me3.drone.takeoff = lambda alt: Failed()
+    CD3._ground(me3, 0.3)                      # (before: RuntimeError, the agent failed, the mission ended)
+    assert me3.follower.on_ground and me3.extra["lift_missed"] and not me3.extra["ready"]
+    assert any(e[1] == "t10_takeoff_failed" for e in ev3)
+    from mission.settings import load_config
+    assert load_config()["conductor"]["disarm_guard_s"] == [8.5, 11.5]

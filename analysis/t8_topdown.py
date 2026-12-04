@@ -120,8 +120,14 @@ def load_events(run):
 def fence(run):
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from mission.settings import load_config
-    g = load_config()["geofence"]
-    return g.get("polygon")
+    from mission.world import apply_world
+    cfg = load_config()
+    man = os.path.join(run, "manifest.json")
+    if os.path.exists(man):                       # (T12: the run's own world, so the 1 km fence is drawn there)
+        cfg = apply_world(cfg, json.load(open(man)))
+    g = cfg["geofence"]
+    # the fence the mission flew: D72's rectangle in the 1 km world, the corridor polygon (D48 c) otherwise
+    return g.get("rectangle") if g.get("area") == "rectangle" and g.get("rectangle") else g.get("polygon")
 
 
 def main():

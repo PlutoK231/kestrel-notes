@@ -52,8 +52,16 @@ class Conductor(Grants, Jobs, Override, Rejoin, Respace):
         self.geo = Geometry(sp, cfg, man)
         self.n, self.ts = self.geo.n, self.geo.ts
         self.t_start, self.t_end = sp.t0, sp.end_t
+        self.n_fixes = len(self.geo.fixes)            # (T12-48: the convoy's end points follow the hold fixes)
+        self.geo.fixes = self.geo.fixes + [(float(self.geo.gcs[0] + dx), float(self.geo.gcs[1] + dy))
+                                           for dx, dy in ((self.c.get("end_points_from_gcs") or []) if self.c.get("recall_convoy", False) else [])]
         self.snip = float(self.c["snip_s"])
-        self.K = int(round(self.snip / self.g.dt)) + 1               # points per TRACK
+        self.K = int(round(self.snip / self.g.dt)) + 1               # points per TRACK (the committed part)
+        # T12-57: a TRACK also carries the next track_ahead_s of the plan AS IT STANDS (not committed: a
+        # later TRACK may change it). A drone whose TRACKs arrive late flies on along it instead of
+        # slowing down alone (inf_smoke3: TRACKs 4-5 s late to the far lanes broke the launch).
+        self.K_ahead = int(round(float(self.c.get("track_ahead_s") or 0.0) / self.g.dt))
+        self.track_s = (self.K + self.K_ahead - 1) * self.g.dt
         self._log = log
         self.events = []
         # --- the drones
@@ -481,9 +489,10 @@ class Conductor(Grants, Jobs, Override, Rejoin, Respace):
             self.sent[n] = max(self.sent[n], min(self.n - 1, i_a + self.K - 1))
             if st in ("ground", "lost"):
                 continue
-            pts = self.R[n][i_a:i_a + self.K]
-            if len(pts) < self.K:
-                pts = np.vstack([pts, np.repeat(pts[-1:], self.K - len(pts), axis=0)])
+            K = self.K + self.K_ahead
+            pts = self.R[n][i_a:i_a + K]
+            if len(pts) < K:
+                pts = np.vstack([pts, np.repeat(pts[-1:], K - len(pts), axis=0)])
             land_k = None
             if st == "descend":
                 k = int(math.ceil((self.land_t[n] - self.ts[i_a]) / self.g.dt - 1e-9))

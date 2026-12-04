@@ -302,10 +302,16 @@ class Jobs:
             # take its place for want of the chain behind it, and stood in everyone's way)
             # (T12-46: an EARLIER place that lost its lift goes before one that waits for it)
             first = min(launch, key=lambda j: j["num"])
-            if any(j.get("launch") and j["state"] == "prep" and j["num"] < first["num"] for j in self.jobs) or \
+            ahead = self.c.get("launch_arm_ahead", False)
+            if (not ahead and any(j.get("launch") and j["state"] == "prep" and j["num"] < first["num"] for j in self.jobs)) or \
                     sum(1 for j in self.jobs if j.get("launch") and j["state"] == "prep") >= 2:
                 return None
-            if any(j.get("launch") and j["state"] == "prep" for j in self.jobs) and not first.get("spare_lost"):
+            # T12-51 (launch_arm_ahead): the next place's spare is armed while the one before it still
+            # waits for its lift (at most 2 armed), so it is READY the moment its turn comes: one at a
+            # time, every launch lift waited about 19 s for its spare to arm after the one before it
+            # (17 places, about 300 s of the 550 s launch). The lifts themselves stay in order (grant_lifts).
+            if any(j.get("launch") and j["state"] == "prep" for j in self.jobs) and not first.get("spare_lost") \
+                    and not ahead:
                 return None
             return first
         if planned and self.c.get("overdue_first", False):

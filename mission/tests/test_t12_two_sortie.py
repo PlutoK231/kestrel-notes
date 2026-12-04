@@ -202,3 +202,17 @@ def test_a_surveyor_does_not_outrun_its_west_neighbour_still_taking_off():
     assert not A.leash_applies("outbound", 3.0, 6.0)          # same side, flying out: free (T12-7, no chaining)
     assert A.leash_applies("outbound", -40.0, 6.0)            # other side: leashed (T12-7)
     assert not A.leash_applies("sweeping", -40.0, 6.0)
+
+
+def test_frame_delivery_lag_is_not_taken_as_the_camera_clock_offset():
+    """T13-2 (camera run B, 8d011810, seed 613): frames arrived ~2.5 sim s late; the median offset
+    became -2.5 s and sortie 2's reports were 24-25 m ahead along a 9.5 m/s sweep."""
+    from mission.detect import camera_clock_offset
+    from mission.settings import load_config
+    cap = load_config()["detect"]["clock_offset_max_s"]
+    assert camera_clock_offset([0.06] * 50, cap) == 0.06              # T4's real offset stays
+    lagged = [-2.5 + 0.01 * i for i in range(50)]                        # B: delivery lag
+    off = camera_clock_offset(lagged, cap)
+    assert abs(off) <= cap
+    assert abs(off) * 9.5 < 3.0                                          # error at B's sweep speed
+    assert camera_clock_offset([], cap) == 0.0

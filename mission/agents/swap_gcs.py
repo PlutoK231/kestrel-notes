@@ -205,6 +205,12 @@ class SwapGcs(SortieGcs):
         if not self.cameras and now >= self.lab_end:
             self.cond.end(now)
             return self.end_mission(now, "lab_end_time")
+        c = self.cond.conductor
+        if c is not None and self.cond.clock.tau(now) >= c.t_end:
+            # T12-63 (inf_cam7): with cameras and fewer than all markers, the conductor recalled the
+            # fleet at its planned end but the GCS stayed in "sweep": every drone was down at 2,254 s
+            # and the run sat idle to its time limit. The planned end is a mission end like the others.
+            return self.end_mission(now, "plan_end")
         self.cond.cycle(now)
 
     def conductor_recall(self, now):
