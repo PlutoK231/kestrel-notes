@@ -176,21 +176,6 @@ def image_from_msg(msg):
 # ---------------------------------------------------------------------------
 # Camera subscriber
 # ---------------------------------------------------------------------------
-def camera_clock_offset(samples, max_s=None):
-    """The camera-vs-autopilot clock offset used to look up the drone's pose at a frame's time:
-    the median of (frame time - autopilot time when the frame ARRIVED), clamped to +-max_s.
-    T13-2 (camera run B, 8d011810): with 11 4K cameras the frames arrived about 2.5 sim s late,
-    and the median took that delivery lag as the clock offset; positions were read at arrival,
-    not at capture, 24-25 m ahead in a 9.5 m/s sweep. The two clocks share the simulator's time
-    base (T4 measured +0.06 s), so a larger offset can only be delivery lag. None: no clamp."""
-    if not samples:
-        return 0.0
-    m = statistics.median(samples)
-    if max_s is None:
-        return m
-    return max(-float(max_s), min(float(max_s), m))
-
-
 class CameraDetector:
     """Runs the detector on every frame of ONE drone's own camera.
 
@@ -243,7 +228,7 @@ class CameraDetector:
                 self.aruco, self.aruco_width = make_aruco_detector(self.cfg, img.shape[1]), img.shape[1]
             if self.cfg["clock_offset_correction"] and now is not None:
                 self.offset_samples.append(t - now)
-                self.clock_offset = camera_clock_offset(self.offset_samples, self.cfg.get("clock_offset_max_s"))
+                self.clock_offset = statistics.median(self.offset_samples)
             self.stats["frames"] += 1
             if self.frames_dir:
                 cv2.imwrite(os.path.join(self.frames_dir, f"{t:010.3f}.jpg"), img,

@@ -89,11 +89,10 @@ class Follower:
         2 s, so all drones come to rest together at its end. Returns (time to play, rate 0..1)."""
         from mission.conductor.clock import played
         tr = self.track
-        span = 0.0 if tr is None else (len(tr["points"]) - 1) * float(tr["dt"])
-        if not self.slow_tail or tr is None or span < 5.9:
+        if not self.slow_tail or tr is None or (len(tr["points"]) - 1) * float(tr["dt"]) < 5.9:
             return t, 1.0
         t0 = float(tr["t_start"])
-        p, rate = played(t - t0, span)                 # (T12-57: over the last 2 s of what it holds)
+        p, rate = played(t - t0)
         return (t, 1.0) if rate >= 1.0 else (t0 + p, rate)
 
     def land_point(self, t):
@@ -409,9 +408,6 @@ class ConductorDrone(SwapDrone):
         # T12 Review 3: a drone that had to arm AGAIN leaves the pad 3.6-3.8 s after the take-off command
         # (Dev 3's measurement), not 1.8 s: the lead for the drone's actual state
         self.takeoff_lead_rearmed_s = float(c.get("takeoff_lead_rearmed_s", self.takeoff_lead_s))
-        g = c.get("disarm_guard_s")                    # T12-62: [from, to] s after arming: no take-off command then
-        self.disarm_guard_s = (float(g[0]), float(g[1])) if g else None
-        self._armed_at = None
         self._rearmed = False
         self.takeoff_alt = float(c.get("takeoff_alt_m", 2.0))
         self.follower = Follower(name, on_ground=True)
@@ -543,22 +539,17 @@ class ConductorDrone(SwapDrone):
         if not self.extra["ready"]:                      # ARM: armed and GUIDED on the pad
             self.step(d.set_guided())
             self.step(d.arm())
-            self._armed_at = now
             self.extra.update(ready=True, landed=False, lift_missed=False)
             self.set_state("ready")
             self.log.event(now, "t10_ready", node=self.name, seq=f.seq)
         # Review 3 item 3a: rearm_before_s before the take-off command, still armed? If not, again
         # (the check comes early enough for the LONGER lead of a re-armed drone)
-        # T12-50 (inf_smoke2, drone 26): ARMed 12.5 s before its lift, the autopilot disarmed itself
-        # (about 10 s armed on the ground) AFTER the one check: the take-off then went out disarmed
-        # and the agent failed. So the check runs on EVERY step from then until the take-off.
         soon = f.sample(now + max(self.takeoff_lead_s, self.takeoff_lead_rearmed_s) + self.rearm_before_s)
-        if soon is not None and soon[0][2] > AIRBORNE_Z:
+        if soon is not None and soon[0][2] > AIRBORNE_Z and not self._rearm_checked:
             self._rearm_checked = True
             if not getattr(d.telemetry(), "armed", True):
                 self.step(d.set_guided())
                 self.step(d.arm())
-                self._armed_at = now
                 self._rearmed = True
                 self.log.event(now, "t10_rearm", node=self.name, seq=f.seq)
         # lift-off: the take-off command goes out takeoff_lead_s before the TRACK leaves the pad
@@ -577,40 +568,9 @@ class ConductorDrone(SwapDrone):
             return
         self.extra["lift_missed"] = False
         if ahead is not None and ahead[0][2] > AIRBORNE_Z:
-            armed = getattr(d.telemetry(), "armed", True)
-            guard, at = getattr(self, "disarm_guard_s", None), getattr(self, "_armed_at", None)
-            if armed and guard and at is not None and guard[0] <= now - at <= guard[1]:
-                # T12-62 (inf_pkg2_s2, drone 4k_19, 560 s): armed 10.0 s before its take-off command, the
-                # autopilot's own disarm timer (10 s armed on the ground) fired in the same instant: the
-                # armed check passed, the take-off was resent to a disarmed drone for 90 s, and the
-                # agent's failure ended the mission. No take-off goes out while that timer may fire:
-                # wait for it, then arm again (below) and take off late (the pause at take-off height
-                # and the missed-lift rule are made for that).
-                if not getattr(self, "_takeoff_waits", False):
-                    self._takeoff_waits = True
-                    self.log.event(now, "t10_takeoff_wait", node=self.name, seq=f.seq, armed_for_s=round(now - at, 1))
-                return
-            self._takeoff_waits = False
-            if not armed:                                # T12-50: never a take-off disarmed
-                self.step(d.set_guided())
-                self.step(d.arm())
-                self._armed_at = now
-                self._rearmed = True
-                self.log.event(now, "t10_rearm", node=self.name, seq=f.seq)
-                return                                   # next step: take off (or the lift is missed)
             self.log.event(now, "takeoff", node=self.name, gps_node=self.name, t10=True)
             self.set_state("taking_off")
-            r = d.takeoff(self.takeoff_alt)
-            if r is not None and not r:
-                # T12-62: a take-off that fails never ends the mission: the drone stays on its pad and
-                # says the lift was missed; the conductor takes it back and grants another (T12-46)
-                self.log.event(now, "t10_takeoff_failed", node=self.name, seq=f.seq, reason=str(getattr(r, "reason", r))[:200])
-                self.extra["lift_missed"] = True
-                self.extra["ready"] = False
-                f.armed = False
-                self._rearm_checked = self._rearmed = False
-                self.set_state("ground")
-                return
+            self.step(d.takeoff(self.takeoff_alt))
             self.step(d.point_camera_down())
             f.on_ground = False
             self.extra["ready"] = False

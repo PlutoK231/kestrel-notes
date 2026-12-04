@@ -95,9 +95,7 @@ def signature(run):
     sig = []
     br = [e for e in ev if e["kind"] == "SAFETY_BREACH" and e["t_common_s"] < t_fail]
     if br:
-        b0 = br[0]["breaches"][0]                    # [kind, a, b, d, t] (or [kind, a, b, d]: t from the event)
-        kind, a, b, d = b0[:4]
-        t = b0[4] if len(b0) > 4 else br[0]["t_common_s"]
+        kind, a, b, d, t = br[0]["breaches"][0]
         sig.append({"what": "pair" if kind == "separation" else kind, "phase": phase_at(ev, t), "t": round(t),
                     "detail": f"{a[-2:]}-{b[-2:]} {d} m"})
     ch = c["checks"]

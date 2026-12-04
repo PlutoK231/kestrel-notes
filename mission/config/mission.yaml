@@ -92,8 +92,6 @@ detect:
   frame_save_quality: 75    # every frame saved locally for checking misses (T4 only)
   clock_offset_correction: true   # match frames to telemetry using the measured camera-vs-
   clock_offset_samples: 50        # autopilot clock offset (median of the last N frames)
-  clock_offset_max_s: 0.1         # T13-2: |offset| at most this (T4: +0.06 s); beyond it is frame delivery lag
-                                  # (camera run B: steady-sweep frames fit -0.1 s, the median said -2.5 s)
 
 # Our geofence, ENU metres from the forest centre, derived from the manifest (mission/world.py).
 # T11 (D72, owner, 1 Dec): geofence.area "rectangle" = the whole rectangle from the apron's rear
@@ -187,12 +185,6 @@ scoring:
 # test/params.yaml. Every value marked live can be changed during a run with
 # radio.set_param(name, value) (T5b's control panel calls the same function).
 radio:
-  # T12-59: how a unicast finds its next hop when the destination is not a neighbour.
-  #   greedy  the neighbour nearest the destination (SPEC 8.3); a node with nobody further on holds the message
-  #   graph   the first hop of the cheapest path through the drones whose positions this node has heard
-  route: greedy
-  route_slack_m: 3.0          # graph: positions are a heartbeat old; a hop counts this much longer
-  route_cache_s: 0.2          # graph: a path is kept this long
   tick_hz: 20               # link table rebuilt this often (SIMULATED time)
   ber: 0.0                  # live: bit error rate, 0..1 (FAQ Q33)
   extra_loss: 0.0           # live: extra packet-loss probability per fragment, 0..1
@@ -1086,11 +1078,6 @@ conductor:
   # (T11: written from the GCS; fixes is derived; the 500 m world's -335 / -305 / -275 = GCS + 30 / 60 / 90)
   launch_by_conductor: false   # T12-36: the conductor launches the line itself: every place starts empty and is filled by a checked
   launch_gap_s: 20.0           # lift, relays near to far then lanes west to east, this far apart (false = T7r2's launch, then START)
-  launch_arm_ahead: false     # T12-51: arm the next launch place's spare while the one before it waits for its lift (lifts stay in order)
-  relay_wait_max_s: 0         # T12-52: a relay spare is lifted only if it waits at most this long over its relay after arriving (0 = off)
-  track_ahead_s: 0.0          # T12-57: a TRACK also carries this much of the plan after its committed snip_s (0-6 s; the drone slows down only at the end of what it holds)
-  disarm_guard_s: [8.5, 11.5]  # T12-62: the autopilot disarms a drone 10 s after arming on the ground; no take-off command goes out this long after arming (the drone waits, arms again, takes off late)
-  relay_cam_only_late_s: null  # T12-60: a relay's relief takes a camera drone only when its deadline is closer than its trip plus this (null = any free drone)
   camera_by_type: true      # T12-38: false = the manifest's drone types are not looked at (a camera-off flying check)
   camera_band_m: 6.0        # T12-47: a conductor drone's detector is on within this of the work height
   camera_free_last: null    # T12-38: for the dry tools: the last N drones of the manifest count as camera-free (relays only)
@@ -1109,15 +1096,6 @@ conductor:
   land_nominal_s: 16.0      # ... the track itself shows this
   end_recall: null          # T12-29: [first_s, gap_s], e.g. [60, 35] = each place's last drone must last until its own turn in
                             # the recall (the east lane first_s after the end, each next place gap_s later) plus its trip home
-  relay_handover_on_arrival: false   # T12-49: a relay's spare hands over as soon as it is above its relay (not at its timetable moment)
-  relay_arrival_settle_s: 6.0
-  recall_convoy: false      # T12-48: at the mission end all lanes leave together, one jointly checked grant (tried for recall_convoy_s,
-  recall_convoy_s: 45.0     # then one by one); end_finish_max_s: a swap under way is finished only if its handover is this near
-  end_finish_max_s: 1000.0
-  recall_convoy_mps: 10.0   # (the far lane's speed west in it; with the line's 9.5 m/s across: 13.8 m/s)
-  # the convoy's end points, from the GCS (pads30_inflight3: seven above pads, 27 m and more apart, the rest east of them)
-  end_points_from_gcs: [[-9, -54], [-9, -18], [-9, 18], [-9, 54], [15, -42], [15, -6], [15, 30], [45, -60], [45, -30], [45, 0], [45, 30],
-                        [45, 60], [75, -45], [75, -15], [75, 15], [75, 45], [105, -30], [105, 0], [105, 30]]
   end_finish_swaps: false   # T12-34: at the mission end a spare already out for a drone that cannot last through the recall still
   end_finish_wait_s: 240.0  # relieves it (the place is recalled after that handover, or after this long)
   recall_any_spare: false   # T12-27: at the mission end the spares that are out go home in any order (false = strictly in turn)
@@ -1252,7 +1230,7 @@ entries:
       - "conductor.tt_far_first=true"
       - "conductor.overdue_first=true"
       - "conductor.recall_any_spare=true"
-      - "conductor.hold_m=45"                      # T12-58 (was 30): a drone at the end of a 12 s TRACK is up to 29 m behind; k89, k90, k91
+      - "conductor.hold_m=30"
       - "conductor.resume_m=15"
       - "conductor.join_direct=true"
       - "conductor.tt_per_moment=1"
@@ -1260,13 +1238,6 @@ entries:
       - "conductor.end_finish_swaps=true"
       - "conductor.lane_west_if_free=true"
       - "conductor.launch_by_conductor=true"
-      - "conductor.launch_arm_ahead=true"          # T12-51, adopted 2 Dec 03:41 UTC (batches k71 + k71b, 16 seeds)
-      - "conductor.relay_wait_max_s=40"            # T12-52, adopted 2 Dec 03:47 UTC (batch k73, 16 seeds)
-      - "conductor.launch_gap_s=10"                 # T12-53, adopted 2 Dec 06:03 UTC (batch k76, 16 seeds)
-      - "conductor.track_ahead_s=6"                 # T12-57, adopted 2 Dec 07:18 UTC (k86 = k76 on time; k87: 16 of 16 safe with TRACKs 5.5 s late)
-      - "radio.route=graph"                         # T12-59: unicasts (the TRACKs) follow a path through the drones heard, not the nearest neighbour (inf_cam4, 830 s)
-      - "planner.image_w_px=3840"                   # T12-64: plan the turn points for the 4K image this entry flies (16:9). Planned for 640 x 480
-      - "planner.image_h_px=2160"                   # the line turned at y = 444 and the camera saw only to 488: a marker at y = 491.8 was never seen (inf_cam7)
       - "conductor.camera_free_last=10"
       - "conductor.lift_hover_s=4.0"
       - "conductor.slow_tail=true"

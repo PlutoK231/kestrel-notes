@@ -392,7 +392,7 @@ class Grants:
     # ================================================================== free places
     def free_fixes(self):
         used = set(self.fix_of.values())
-        return [k for k in range(self.n_fixes) if k not in used]      # (the end points behind them: the convoy's, T12-48)
+        return [k for k in range(len(self.geo.fixes)) if k not in used]
 
     def free_pads(self):
         """Pads with no drone on them and none descending to them."""
@@ -527,15 +527,7 @@ class Grants:
                 if j["pos"][0] == "surveyor":
                     free = [n for n in free if n not in self.nocam]
                 else:
-                    own = [n for n in free if n in self.nocam]
-                    late = c.get("relay_cam_only_late_s")
-                    if not own and late is not None and t + self.lead_min(j["pos"]) + float(late) <= j["deadline"]:
-                        # T12-60: a relay's relief waits for a camera-free drone while its deadline allows:
-                        # the one camera drone it took at about 1,100 s was missing when all eleven
-                        # lanes needed relief (nine camera spares for eleven lanes, k86).
-                        free = []
-                    else:
-                        free = own or free
+                    free = [n for n in free if n in self.nocam] or free
             if not free:
                 j["wait_spare"] = j.get("wait_spare", 0) + 1
             else:
@@ -622,8 +614,6 @@ class Grants:
             if late:
                 due = [min(late, key=lambda j: j["lift_planned"])]
         for j in due:
-            if j.get("launch") and self.c.get("launch_arm_ahead", False) and any(x.get("launch") and x["state"] == "prep" and x["num"] < j["num"] for x in self.jobs):
-                continue                              # (T12-51: a launch lift never goes before an earlier place's)
             if self.ready.get(j["spare"]) and t >= j.get("next_try", 0.0) and \
                     (j.get("cursor", 0) > 0 or self.lift_is_timely(j["pos"], self.ts[i_new])):
                 # T10-A17: a lift may be granted for a moment a little AHEAD (the spare stays on
@@ -691,15 +681,6 @@ class Grants:
             self._lift_budget -= cost
             if not math.isfinite(arr) or arr > Hb - 2.0:
                 continue
-            wmax = float(c.get("relay_wait_max_s") or 0.0)
-            if wmax > 0 and pos[0] == "relay" and pos not in self.vacant and Hx - arr > wmax:
-                # T12-52: a relay's spare waits over its relay at the OUT layer, the height every
-                # other spare flies out at, and relay column 5 is on lane 0's way out. Granted with
-                # 58-106 s to wait there, it refused the lanes' lifts hundreds of times (k70 seed 4).
-                # Not now: asked again later, when its trip ends nearer its handover.
-                rs["early"] = rs.get("early", 0) + 1
-                self.chk.count("lift", "early")
-                continue
             i_b = min(self.n, self.i(Hx + float(c["check_tail_s"])))
             ok, why = (self.chk.ok(n, cand, i_new, i_b) if self.repair(cand, i_new, i_b) else (False, "fly jump"))
             if not ok:
@@ -738,17 +719,6 @@ class Grants:
                 # (T12 Review 2 item 4) the place is EMPTY and its spare is there: it takes over now
                 if not self.try_handover(j, t, i_new, self.ts[i_new]):
                     self.metrics["refused_handover"] += 1
-                continue
-            if j["state"] == "out" and not j.get("recalling") and j["pos"][0] == "relay" and \
-                    self.c.get("relay_handover_on_arrival", False) and self.ts[i_new] < j["H"] - early and \
-                    self.ts[i_new] >= j.get("arrive", math.inf) + float(self.c.get("relay_arrival_settle_s", 6.0)):
-                # T12-49: a relay's spare that is in position hands over NOW. Its place moves with the
-                # line, so it is lifted when the trip is short and then hovered above its relay, at the
-                # OUT layer, for up to 100 s, moving across the lanes' way out: in seed 4 it refused the
-                # lanes' lifts about 500 times and a lane's relief was 300 s late. The handover itself is
-                # checked as any other (a refusal: it waits for its time, as before).
-                if self.try_handover(j, t, i_new, self.ts[i_new]):
-                    self.metrics["relay_early_handovers"] = self.metrics.get("relay_early_handovers", 0) + 1
                 continue
             if j["state"] != "out" or j.get("recalling") or self.ts[i_new] < j["H"] - early:
                 continue
@@ -1007,7 +977,6 @@ class Grants:
                 for j in self.jobs:
                     h = self.holder.get(j["pos"])
                     if j["state"] in ("out", "above") and h is not None and \
-                            j["H"] <= t + float(self.c.get("end_finish_max_s", 1e9)) and \
                             self.takeoff[h] + self.sc.cap_s < self.need[j["pos"]]:
                         keep.add(j["num"])
             self._end_keep = keep
@@ -1033,11 +1002,6 @@ class Grants:
         # T12-27: the spares that are out may go home in ANY order (nobody's radio hangs on them); the
         # places go east to west as before. One spare whose way home was refused stood at the head
         # of the list and stopped the whole recall for the rest of the run (seeds 4 and 8 of k31).
-        if self.c.get("recall_convoy", False):
-            if self._recall_convoy(t, i_new):
-                return
-            if getattr(self, "_convoy", None) != "done" and t <= self.t_end + float(self.c.get("recall_convoy_s", 30.0)):
-                return                                # (nobody is recalled alone while the convoy may still go)
         heads = [q for q in self.recall_q if q[0] == "spare"] if self.c.get("recall_any_spare", False) else []
         first_pos = next((q for q in self.recall_q if q[0] == "pos"), None)
         cands = (heads + ([first_pos] if first_pos else [])) if heads else [self.recall_q[0]]
@@ -1053,91 +1017,6 @@ class Grants:
         self.recall_next = t + float(self.c["recall_gap_s"])
         self.metrics["grants_recall"] += 1
         self.log(t, f"RECALL {n[-2:]} ({fmt(x) if kind == 'pos' else 'spare out'}) to fix {fix}")
-
-    def _recall_convoy(self, t, i_new):
-        """T12-48: all lanes go home TOGETHER, one grant checked as a whole: the line shrinks onto the end
-        points (conductor.end_points_from_gcs, west to east as the lanes are). Every drone flies
-            (1 - f(t)) x its place on the line + f(t) x its end point,   f from 0 to 1, the same for all,
-        and down to the HOME layer meanwhile. Neighbours only come from a lane spacing to the hold
-        spacing, so the radio chain stays joined, and the westmost lane slides along the relay columns
-        (they stand on the straight line from the GCS to it). One after the other the recall took 35 s
-        per lane. Tried once a tick for recall_convoy_s, then one by one as before. True = granted."""
-        c, sc = self.c, self.sc
-        if getattr(self, "_convoy", None) == "done" or t > self.t_end + float(c.get("recall_convoy_s", 60.0)):
-            return False
-        lanes = sorted((p for k, p in self.recall_q if k == "pos" and p[0] == "surveyor" and p in self.holder), key=lambda p: p[1])
-        # (the end points nobody holds or is on his way to)
-        busy = [self.geo.fix_xy(k) for k in self.fix_of.values()]
-        ends = [k for k in range(self.n_fixes, len(self.geo.fixes))
-                if all(math.dist(self.geo.fix_xy(k), q) >= self.chk.sep_m for q in busy)]
-        # everybody who still hangs on the lanes' radio goes with them: the spares that are out too
-        self._convoy_try = getattr(self, "_convoy_try", -1) + 1
-        x0 = min(self.geo.lane_xt[p[1]][i_new] for p in lanes) if lanes else 0.0
-        outs = [x for k, x in self.recall_q if k == "spare" and self.state[x] in ("out", "above") and self.R[x][i_new][0] >= x0 - 10.0]
-        outs = outs if self._convoy_try % 4 < 3 else []      # (spares west of the lanes have the relays' radio: recalled alone)
-        who = [(self.holder[p], p) for p in lanes] + [(x, None) for x in outs]
-        who.sort(key=lambda w: float(self.R[w[0]][i_new][0]))
-        if len(lanes) < 3 or len(ends) < len(who):
-            return False
-        # (the west ones get the west points)
-        ends = sorted(ends, key=lambda k: self.geo.fix_xy(k)[0])
-        k = (self._convoy_try // 2) % (len(ends) - len(who) + 1)     # (a different run of end points every other try)
-        ends = ends[k:k + len(who)]
-        if any(j["pos"] in lanes and ((j["state"] == "done" and j["H_done"] + 30.0 > t) or
-                                      (j["state"] in ("out", "above") and j["num"] in getattr(self, "_end_keep", ()))) for j in self.jobs):
-            return False                              # (a handover is being flown, or its last one is still to come)
-        ts, n_g = self.ts, self.n
-        far = max(math.dist((float(self.R[n][i_new][0]), 0.0), self.geo.fix_xy(ends[r])) for r, (n, p) in enumerate(who))
-        rate, T_acc = float(c.get("recall_convoy_mps", 10.0)) / far, 8.0     # (df/dt: west speed of the far lane; + the line's own 9.5)
-        tau = np.clip(ts - ts[i_new], 0.0, None)
-        T = 1.0 / rate + T_acc                        # speed up over T_acc, cruise, slow down over T_acc
-        f = np.where(tau < T_acc, rate * tau ** 2 / (2 * T_acc),
-                     np.where(tau < T - T_acc, rate * (tau - T_acc / 2), 1.0 - rate * np.clip(T - tau, 0.0, None) ** 2 / (2 * T_acc)))
-        f = np.clip(f, 0.0, 1.0)
-        cands = {}
-        for r, (n, pos) in enumerate(who):
-            e = np.array(self.geo.fix_xy(ends[r]), float)
-            if pos is not None:
-                P = self.geo.place(pos)
-            else:
-                # a spare: from where it is it moves with the line; what it was faster than the line fades in 4 s
-                p0, dt = self.R[n][i_new], self.g.dt
-                ly = np.asarray(self.sp.ly, float)
-                v0 = (self.R[n][i_new + 1] - self.R[n][i_new]) / dt
-                dv = np.array([v0[0], v0[1] - (ly[i_new + 1] - ly[i_new]) / dt])
-                fade = np.where(tau < 4.0, tau - tau ** 2 / 8.0, 2.0)
-                P = np.stack([p0[0] + dv[0] * fade, p0[1] + (ly - ly[i_new]) + dv[1] * fade], axis=1)
-            z0 = float(self.R[n][i_new][2])
-            z = np.maximum(sc.back_alt, z0 - sc.descent * tau) if sc.back_alt < z0 else np.minimum(sc.back_alt, z0 + sc.climb * tau)
-            cand = self.R[n].copy()
-            cand[i_new:, :2] = (1 - f[i_new:, None]) * P[i_new:, :2] + f[i_new:, None] * e
-            cand[i_new:, 2] = z[i_new:]
-            cands[n] = self.shape(n, cand)
-        names = list(cands)
-        for k, n in enumerate(names):                 # each against everyone (the others at their candidates); radio once
-            also = {m: cands[m] for m in names if m != n}
-            ok, why = self.chk.ok(n, cands[n], i_new, self.n, also=also, radio=(k == 0))
-            if not ok:
-                self.chk.count("recall", "convoy " + str(why))
-                return False
-        for r, (n, pos) in enumerate(who):
-            self.commit(n, cands[n], i_new)
-            self.fix_of[n] = ends[r]
-            self.state[n] = "home"
-            self.metrics["grants_recall"] += 1
-            if pos is not None:
-                self.holder.pop(pos)
-                self.pos_of.pop(n, None)
-                self.recall_q.remove(("pos", pos))
-            else:
-                self.recall_q.remove(("spare", n))
-                for j in self.jobs:
-                    if j.get("spare") == n and j["state"] in ("out", "above"):
-                        j["state"] = "cancelled"
-        self._convoy = "done"
-        self.recall_next = t + float(c["recall_gap_s"])
-        self.log(t, f"RECALL CONVOY: {len(lanes)} lanes and {len(outs)} spares leave together, home in {T:.0f} s")
-        return True
 
     def _recall_one(self, t, i_new, kind, x):
         """One try to recall `x` (a spare that is out, or the drone of a place). Returns

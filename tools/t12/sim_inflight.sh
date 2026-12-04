@@ -25,11 +25,7 @@ else
     SC=/workspace/mission/scenarios/t12_inflight_nocam.yaml; CAMS="--no-cameras"; EXTRA="--set conductor.camera_by_type=false"
     GPU=(-e LIBGL_ALWAYS_SOFTWARE=1)
 fi
-# Each run gets its own ROS domain. Without it, two runs on one machine exchange camera images over ROS 2
-# (same topic names, same default domain 0, same Docker bridge): on 3 Dec inf_cam11 reported marker 7 at
-# 568 s from an image of inf_cam8's world (image stamp 2,001.8 s), 1,230 s before the marker appears.
-DOMAIN=$(( $(printf '%s' "${NAME}" | cksum | cut -d' ' -f1) % 90 + 10 ))
-docker run -d --name "${C}" "${GPU[@]}" -e GZ_PARTITION="inf_${NAME}" -e GZ_IP=127.0.0.1 -e ROS_DOMAIN_ID="${DOMAIN}" \
+docker run -d --name "${C}" "${GPU[@]}" -e GZ_PARTITION="inf_${NAME}" -e GZ_IP=127.0.0.1 \
     -v "${OUT}/runs:/workspace/runs" -v "${OUT}/kit:/workspace/uavsim/uavsim_runs" -v "${OUT}/gz:/home/meitychallenge/.gz" \
     -w /workspace "${IMG}" sleep infinity >/dev/null || exit 1
 say "uavsim up (${N} drones, ${KIND}), seed ${SEED}"

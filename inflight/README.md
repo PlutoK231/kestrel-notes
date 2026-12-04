@@ -1,6 +1,6 @@
 # In-flight battery-swap mission (experimental mode)
 
-**Status on 4 Dec 2026 (after the deadline): first PASS on the real simulator (seed 3); the same code fails the battery limit on seed 2. Safe in every run. Not our entry.** Our submitted entry is the two-sortie mission (top-level README). This is our main design: the line never lands, and tired drones are relieved in mid-air by fresh ones from the pads.
+**Status at the Stage 2 deadline (2 Dec 2026): safe in every test, not yet within the battery limit, so not our entry.** Our submitted entry is the two-sortie mission (top-level README). This is our main design: the line never lands, and tired drones are relieved in mid-air by fresh ones from the pads.
 
 ## How it works
 - A live central planner at the GCS (the "conductor", `mission/conductor/`) plans every drone's path as a time-indexed track and streams the next part of it to each drone once a second. It never changes a track already sent.
@@ -10,32 +10,16 @@
 
 ## Run it
 ```bash
-tools/demo.sh 3 --entry inflight_1km
+tools/demo.sh 613 --entry inflight_1km
 ```
-(The `--entry` option was added to `tools/demo.sh` after the deadline; the submitted commit cannot run this mode from `demo.sh`.)
 
-## Results after the deadline (POST-DEADLINE, 3-4 Dec 2026)
+## Results at the deadline
+| Test | Result |
+|---|---|
+| Fast autopilot model, 16 seeds | every drone landed; closest pair 23.65 m; radio 100 %; no fence exit; 10 flights over T_MAX in 16 seeds (longest 1,352 s); 7 of 16 seeds meet every limit |
+| GCS loop stopped 8-30 s; GCS radio out 15 s | no pair under 20 m, radio 100 %, every drone landed |
+| Every lift 3 s late; every drone misses its first lift | no pair under 20 m; every drone landed |
+| Real simulator, cameras, seed 1 | all 17 places filled in 580 s; 14 mid-air handovers; 8 markers reported in 0.2-3.0 s; closest pair 23.2 m; later degraded by a radio-forwarding fault (fixed after the deadline) |
+| Real simulator, seed 2 | 20 take-offs, 5 markers in 0.8-2.6 s, closest 24.0 m; ended at 650 s when a take-off met the autopilot's automatic disarm (fixed after the deadline) |
 
-Real simulator, 30 drones, 4K cameras, judged by `analysis/verdict.py` against the organisers' limits on the kit's 10 Hz pose log. Code: this repository's `main` from the commit that added this section (every fix below).
-
-| Run | Seed | Verdict | A1 closest pair | A4 battery (1,200 s) | A5 markers | Handovers in the air |
-|---|---|---|---|---|---|---|
-| [`inf_cam13`](runs/inf_cam13/) | 3 | **PASS** (warnings W1, W3, W4) | 23.63 m | 91 flights, longest 1,168.2 s | 10 of 10, slowest 4.07 s | 34 |
-| [`inf_cam14`](runs/inf_cam14/) | 2 | **FAIL on A4 only** | 23.19 m | 4 of 95 flights over (1,225 to 1,410 s) | 10 of 10, slowest 1.32 s | 33 |
-
-In both: connectivity 100 %, no geofence exit, commanded speed at most 14.32 m/s, no drone lost. **One passing seed of two, so not yet a passing mission.** The margins in the pass are thin: 32 s of battery and 3.6 m of separation.
-
-**What still fails (A4):** at the mission end the places are recalled one after another, and the relays come home last; the drones that wait for their turn run past T_MAX (1,410 s and 1,401 s in `inf_cam14`). Lane reliefs near 1,200 s add the rest. This is the next design problem; it is not fixed.
-
-**Fixes made after the deadline (all in this repository's `main`):**
-
-| Fix | Fault seen in a real-simulator run | Effect |
-|---|---|---|
-| Planned end never earlier than the last site + one cycle; the planned end closes the mission | The fleet was recalled 260 s early, before the last site appeared (a marker missed) | Confirmed: runs end on their own |
-| Turn points planned for the 4K image (16:9) | The outer ~14 m at the north and south edges was never seen (a marker missed) | Confirmed: the north-edge marker reported 17 s after it appeared |
-| A radio message is never handed straight back to the node it came from | Two drones passed a marker report back and forth for 28 s | No late report since |
-| No take-off command while the autopilot's automatic disarm may fire | A run ended at 650 s on a failed take-off | Not seen since |
-| Camera clock offset clamped to ±0.1 s | Report positions about 25 m ahead in a moving sweep (also the two-sortie entry) | Unit-tested |
-| Test rig: each simulator run on its own ROS 2 domain | Two runs on one machine exchanged camera images | 0 foreign images in 335 detections (cannot happen in a single-simulator evaluation) |
-
-Earlier real-simulator runs of partly fixed code (2-3 Dec) each failed A4 and/or A5 for the faults above; their results are in our team's records.
+Real-simulator runs of the fixed code were flying at the deadline (about 18 hours each). Their results, and the fixed code, are added to this repository after the tag `stage2-submission`, in this folder.

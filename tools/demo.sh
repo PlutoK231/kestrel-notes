@@ -16,8 +16,6 @@
 #   --gui             also open the Gazebo 3D window (on the cloud node's KasmVNC desktop, or on
 #                     Windows through WSLg on a WSL2 laptop)
 #   --set KEY=VALUE   any mission.yaml override, passed to mission/run.py (repeatable)
-#   --entry inflight_1km   the EXTRA mode (not the entry): the in-flight mission, 30 drones, its own
-#                     scenario (mission/scenarios/t12_inflight_cam4k.yaml, or _nocam with --no-cameras)
 #
 # What it does:
 #   1. Makes sure the simulator container runs (start_container.sh, in the background).
@@ -38,9 +36,9 @@ set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 C="${UAVX_CONTAINER:-meity_uav_challenge}"
 TEAM="mpstme_skyquest"
-SEED="${1:?usage: tools/demo.sh <seed> [--scenario F] [--no-cameras] [--wait-start] [--lan] [--port N] [--gui] [--set K=V] [--entry inflight_1km]}"
+SEED="${1:?usage: tools/demo.sh <seed> [--scenario F] [--no-cameras] [--wait-start] [--lan] [--port N] [--gui] [--set K=V]}"
 shift
-SCEN="mission/scenarios/t12_two_sortie_cam4k.yaml"; SCEN_GIVEN=0; NOCAM=""; ENTRY=""; GUI=0; PORT=8080; HOST=""; SETS=()
+SCEN="mission/scenarios/t12_two_sortie_cam4k.yaml"; SCEN_GIVEN=0; NOCAM=""; GUI=0; PORT=8080; HOST=""; SETS=()
 while [ $# -gt 0 ]; do
     case "$1" in
         --scenario) SCEN="$2"; SCEN_GIVEN=1; shift ;;
@@ -50,7 +48,6 @@ while [ $# -gt 0 ]; do
         --port) PORT="$2"; shift ;;
         --gui) GUI=1 ;;
         --set) SETS+=(--set "$2"); shift ;;
-        --entry) ENTRY="$2"; shift ;;
         *) echo "unknown option $1" >&2; exit 2 ;;
     esac
     shift
@@ -68,19 +65,6 @@ XDISP=""
 if [ -e /dev/dxg ]; then
     XDISP="$("${REPO}/tools/wsl_display.sh")" || { say "virtual screen did not start"; exit 1; }
     say "WSL2: Gazebo draws on virtual screen ${XDISP} (GPU through Direct3D 12)"
-fi
-
-# ---- 1a. the extra in-flight mode (T12 Review 7: never the default) ----
-if [ -n "${ENTRY}" ]; then
-    [ "${ENTRY}" = inflight_1km ] || { say "unknown entry ${ENTRY}"; exit 2; }
-    if [ "${SCEN_GIVEN}" = "0" ]; then
-        SCEN=mission/scenarios/t12_inflight_cam4k.yaml
-        [ -n "${NOCAM}" ] && SCEN=mission/scenarios/t12_inflight_nocam.yaml
-        SCEN_GIVEN=1
-    fi
-    SETS+=(--entry "${ENTRY}")
-    [ -n "${NOCAM}" ] && SETS+=(--set conductor.camera_by_type=false)
-    say "EXTRA MODE ${ENTRY} (not the entry): ${SCEN}"
 fi
 
 # ---- 1b. the fleet the plan needs (T12 Review 5: degrade, don't refuse) ----
@@ -117,14 +101,6 @@ trap 'cleanup; exit 130' INT TERM
 
 # ---- 3. the simulator ----
 N=$(python3 -c "import yaml,sys; print(sum(int(e.get('count',1)) for e in yaml.safe_load(open(sys.argv[1]))['fleet']))" "${REPO}/${SCEN}")
-# POST-DEADLINE FIX (3 Dec 2026, not in the submitted commit 245b4f7): plan the lane turn points for the
-# 4K image (3840 x 2160, 16:9) the surveyors fly. Planned for the default 640 x 480 image, the lines
-# turned at y = 444.1 and the 4K camera saw only to y = 487.9, so a marker in the outer ~14 m at the
-# north or south edge was never seen (found in our in-flight camera run inf_cam7). With 4K planning the
-# turn is at y = 458.7; the fleet, sortie lengths and timings stay the same (checked with the planner).
-if grep -q "iris_gimbal_4k" "${REPO}/${SCEN}"; then
-    SETS+=(--set planner.image_w_px=3840 --set planner.image_h_px=2160)
-fi
 say "uavsim up ${SCEN} (${N} drones), seed ${SEED}"
 T_UP=$(date +%s)
 in_c "cd /workspace/uavsim && ./bin/uavsim up ${SC_WS} --seed ${SEED} --team ${TEAM}" | tail -4

@@ -127,7 +127,6 @@ class _Pending:
     frag: Fragment
     next_hop: str = None
     attempts: int = 0
-    frm: str = None           # T12-65: the node that handed us this fragment (never handed straight back)
 
 
 @dataclass
@@ -406,7 +405,6 @@ class NodeStack:
         self.position_of = position_of or (lambda _n: None)
         self.on_message = None            # the agent's handler: on_message(msg, t)
         self.heard = {}                   # neighbour -> sim time last heard directly
-        self._route_cache = {}            # {"t": sim time, "hop": {dst: first hop}}  (radio.route: graph)
         self._numbers = itertools.count(1)
         self._seq = itertools.count(1)
         self._pending = {}                # (msg_id, index) -> _Pending (unicast we sent)
@@ -466,14 +464,14 @@ class NodeStack:
         data = encode_track(payload, drone_id, gcs)
         span = float(payload["dt"]) * (len(payload["points"]) - 1)
         return self.send("TRACK", name, {"cmd": "TRACK", "to": name, "data": data, "gcs": tuple(gcs)},
-                         max(TRACK_BYTES, len(data)), deadline_s=1.0, give_up_s=span)
+                         TRACK_BYTES, deadline_s=1.0, give_up_s=span)
 
     # ----- routing (uses only this node's own knowledge) -----------------------
     def neighbours(self, now):
         """Nodes heard directly within neighbour_timeout_s."""
         return {n for n, t in self.heard.items() if now - t <= self.cfg["neighbour_timeout_s"]}
 
-    def next_hop(self, dst, now, avoid=None):
+    def next_hop(self, dst, now):
         """SPEC 8.3: the chain neighbour toward the GCS if it is a current neighbour;
         otherwise the neighbour closest to dst, if it is closer than we are (greedy)."""
         nb = self.neighbours(now)
@@ -483,74 +481,15 @@ class NodeStack:
             i = self.chain.index(self.name)
             if i + 1 < len(self.chain) and self.chain[i + 1] in nb:
                 return self.chain[i + 1]
-        if self.cfg.get("route", "greedy") == "graph":
-            hop = self._graph_hop(dst, nb, now)
-            if hop is not None and hop != avoid:
-                return hop                    # (no path in what this node knows: greedy, as before)
-            # T12-65 (inf_head_s2, 1,772-1,800 s): two lane drones each had the other as the first hop
-            # of its path (each counted on a link from the other to a relay that neither heard) and a
-            # marker report went back and forth between them for 28 s. A fragment is never handed
-            # straight back to the node it came from: greedy instead, which only ever moves nearer.
         target, me = self.position_of(dst), self.position_of(self.name)
         if target is None or me is None:
             return None
         best, best_d = None, math.dist(me, target)
         for n in sorted(nb):
             p = self.position_of(n)
-            if n != avoid and p is not None and math.dist(p, target) < best_d:
+            if p is not None and math.dist(p, target) < best_d:
                 best, best_d = n, math.dist(p, target)
         return best
-
-    def _graph_hop(self, dst, nb, now):
-        """T12-59 (radio.route: graph): the first hop of the cheapest PATH to dst through the nodes whose
-        positions this node knows (its own heartbeat table: heartbeats are flooded, so it knows all of
-        them). Greedy forwarding hands a message to the neighbour nearest the destination even when
-        nobody is further on from there: in inf_cam4 (830 s) a spare flying out below the relay fan
-        took every TRACK for the eleven lanes and could pass none on for 10 s. A hop costs its expected
-        number of sendings, 1 / (1 - distance loss), so hops inside the loss-free range are preferred
-        to the longest one that still reaches. The first hop must be a neighbour heard directly."""
-        tab = self._route_cache
-        if not tab or now - tab["t"] >= float(self.cfg.get("route_cache_s", 0.2)) or now < tab["t"] or \
-                tab["hop"].get(dst) not in nb:
-            tab = self._route_cache = {"t": now, "hop": self._graph_table(nb)}
-        return tab["hop"].get(dst)
-
-    def _graph_table(self, nb):
-        """dst -> first hop, for every node this one knows a path to (one shortest-path pass)."""
-        import numpy as np
-        prm = self.medium.params
-        names, pts = [], []
-        for n in self.medium.stacks:              # (the names: the manifest; the positions: what we heard)
-            q = self.position_of(n)
-            if q is not None:
-                names.append(n)
-                pts.append(q)
-        if self.name not in names:
-            return {}
-        P = np.asarray(pts, float)
-        d = np.linalg.norm(P[:, None, :] - P[None, :, :], axis=2) + float(self.cfg.get("route_slack_m", 3.0))
-        r = prm["r_comm"]                         # (positions are a heartbeat old: every hop counts a little longer)
-        r0, r1, pe = prm["dist_loss_start"] * r, max(prm["dist_loss_edge"], prm["dist_loss_start"]) * r, prm["dist_loss_p_edge"]
-        loss = np.where(d <= r0, 0.0, np.where(d <= r1, pe * (d - r0) / max(r1 - r0, 1e-9),
-                                              pe + (1.0 - pe) * (d - r1) / max(r - r1, 1e-9)))
-        cost = np.where(loss > 0.7, np.inf, 1.0 / np.maximum(1.0 - loss, 1e-9))
-        me = names.index(self.name)
-        cost[me, [k for k, n in enumerate(names) if n not in nb]] = np.inf     # the first hop: a neighbour heard directly
-        N = len(names)
-        dist = np.full(N, np.inf)
-        first = [None] * N
-        dist[me] = 0.0
-        done = np.zeros(N, bool)
-        for _ in range(N):
-            a = int(np.argmin(np.where(done, np.inf, dist)))
-            if done[a] or not np.isfinite(dist[a]):
-                break
-            done[a] = True
-            better = np.nonzero(~done & (dist[a] + cost[a] < dist))[0]
-            for k in better:
-                dist[k] = dist[a] + cost[a, k]
-                first[k] = names[k] if a == me else first[a]
-        return {names[k]: first[k] for k in range(N) if first[k] is not None}
 
     # ----- inner workings (run inside Medium.advance, lock held) ---------------
     def _try_send(self, t, p):
@@ -564,7 +503,7 @@ class NodeStack:
             del self._pending[key]
             self.medium.message_expired(msg)
             return
-        hop = self.next_hop(p.frag.msg.dst, t, avoid=p.frm)
+        hop = self.next_hop(p.frag.msg.dst, t)
         timeout = self.cfg["ack_timeout_s"]
         if hop is None:                       # nobody to give it to yet: try again later
             self.medium.schedule(t + timeout, lambda tt: self._try_send(tt, p))
@@ -620,7 +559,7 @@ class NodeStack:
         else:                                             # pass it on toward dst
             if frag.index == 0 and self.name not in msg.route:
                 msg.route.append(self.name)               # T11 item 6: relay order (first fragment's path)
-            p = _Pending(frag, frm=frm)
+            p = _Pending(frag)
             self._pending[key] = p
             self._try_send(t, p)
 

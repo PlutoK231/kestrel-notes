@@ -42,34 +42,3 @@ def test_plan_fleet_at_the_defaults_is_the_shipped_camera_scenario(tmp_path):
                    capture_output=True, cwd=repo_path("."), env=env)
     ship = yaml.safe_load(open(repo_path("mission/scenarios/t12_two_sortie_cam4k.yaml")))["fleet"]
     assert yaml.safe_load(open(out))["fleet"] == ship
-
-
-def test_post_deadline_4k_planning_sees_the_north_and_south_edges():
-    """POST-DEADLINE FIX (3 Dec 2026): demo.sh plans the turn points for the 4K image whenever the
-    scenario flies 4K cameras. With the default 640 x 480 planning the line turned at y = 444.1 and the
-    4K camera saw only to 487.9 (a marker 8 m inside the north edge was never seen in a camera run).
-    Here: the 4K-planned turn lets a whole plate be seen at the edge, and the plan keeps its fleet.
-    Run in its own process with the 1 km world of camera run B (these tests pin the 500 m world)."""
-    import math, os, subprocess, sys
-    assert "planner.image_w_px=3840" in open(repo_path("tools/demo.sh")).read()
-    env = {k: v for k, v in os.environ.items() if not k.startswith("UAVX_")}
-    code = ("import json\n"
-            "from mission.run import apply_overrides\n"
-            "from mission.settings import load_config, load_params, repo_path\n"
-            "from mission.fleet import load_manifest\n"
-            "from mission.world import apply_world\n"
-            "from mission.mission_plan import plan_mission\n"
-            "man = load_manifest(repo_path('evidence/camera_run_B_613/manifest.json'))\n"
-            "for sets in ([], ['planner.image_w_px=3840', 'planner.image_h_px=2160']):\n"
-            "    c = apply_world(apply_overrides(load_config(), sets), man)\n"
-            "    i = plan_mission(c, load_params(c['params_file']), man, c['mission']['extent_override']).info\n"
-            "    print('RESULT', json.dumps([i['y_turn_m'], i['surveyors'], i['relays'], c['layers']['work_m'],\n"
-            "          c['camera_hfov_rad'], c['planner']['edge_see_m']]))\n")
-    out = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True, check=True,
-                         cwd=repo_path(".")).stdout
-    import json
-    old, new = [json.loads(ln.split(" ", 1)[1]) for ln in out.splitlines() if ln.startswith("RESULT")]
-    ahead = new[3] * math.tan(new[4] / 2.0) * 2160.0 / 3840.0       # what the 4K image sees ahead
-    assert old[0] + ahead < 491.8                                    # old plan: the flown marker unseen
-    assert new[0] + ahead >= 500.0 + new[5] - 1e-6                   # new plan: the edge is seen
-    assert new[1:3] == old[1:3]                                      # same surveyors and relays
