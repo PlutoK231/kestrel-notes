@@ -16,7 +16,7 @@ tools/demo.sh 3 --entry inflight_1km
 
 ## Results after the deadline (POST-DEADLINE, 3-4 Dec 2026)
 
-Real simulator, 30 drones, 4K cameras, judged by `analysis/verdict.py` against the organisers' limits on the kit's 10 Hz pose log. Code: this repository's `main` from the commit that added this section (every fix below).
+Real simulator, 30 drones, 4K cameras, judged by `analysis/verdict.py` against the organisers' limits on the kit's 10 Hz pose log. Code: this branch (`post-deadline`) from the commit that added this section (every fix below).
 
 | Run | Seed | Verdict | A1 closest pair | A4 battery (1,200 s) | A5 markers | Handovers in the air |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ In both: connectivity 100 %, no geofence exit, commanded speed at most 14.32 m/s
 
 **What still fails (A4):** at the mission end the places are recalled one after another, and the relays come home last; the drones that wait for their turn run past T_MAX (1,410 s and 1,401 s in `inf_cam14`). Lane reliefs near 1,200 s add the rest. This is the next design problem; it is not fixed.
 
-**Fixes made after the deadline (all in this repository's `main`):**
+**Fixes made after the deadline (all on this branch, `post-deadline`):**
 
 | Fix | Fault seen in a real-simulator run | Effect |
 |---|---|---|

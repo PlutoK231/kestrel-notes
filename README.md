@@ -14,7 +14,7 @@ Docker image. Our code is in `mission/`, and the organisers' original kit README
 
 ## This repository
 
-**The branch `stage2-submission` (commit `245b4f7`) is the submitted state** (Stage 2 deadline, 2 Dec 2026, 23:59 IST). Any commit after it on `main` is later work: kept for the record and the Grand Finale, not part of the submission. Each one is listed under [Post-deadline fixes](#post-deadline-fixes).
+**The branch `stage2-submission` (commit `245b4f7`) is the submitted state** (Stage 2 deadline, 2 Dec 2026, 23:59 IST). **This branch, `post-deadline`, is later work**: kept for the record and the Grand Finale, not part of the submission. Each one is listed under [Post-deadline fixes](#post-deadline-fixes).
 
 | Folder | What it holds |
 |---|---|
@@ -179,7 +179,7 @@ Seen in our tests and real-simulator runs, not fixed in this entry:
 
 ## Post-deadline fixes
 
-Made after the Stage 2 deadline, on `main` only. The submitted state (`stage2-submission`, `245b4f7`) is unchanged.
+Made after the Stage 2 deadline, on this branch (`post-deadline`) only. The submitted state is unchanged on `main` and `stage2-submission` (`245b4f7`).
 
 | Date | Fix | Tested |
 |---|---|---|
